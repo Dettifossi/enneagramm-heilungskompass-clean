@@ -33710,6 +33710,11 @@ function startPage() {
     </section>
 
     <div style="text-align:center;margin:0 0 0.8rem;"><button data-route="impuls-heute" style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.5rem 1.1rem;border-radius:20px;border:1px solid var(--gold,#c4a456);background:transparent;color:var(--gold-dark,#8a6a1a);font-size:0.85rem;font-weight:700;cursor:pointer;letter-spacing:0.02em;">\u25c8 Impuls f\u00fcr heute \u2013 lesen und anh\u00f6ren mit Detlef</button></div>
+    ${new Date() < new Date(2027, 0, 7) ? `<div style="max-width:520px;margin:0 1rem 1rem;margin-left:auto;margin-right:auto;padding:14px 16px;text-align:center;border-radius:16px;border:1px solid #d8b454;background:linear-gradient(160deg,#24503a,#102418);color:#fbf4e2;box-shadow:0 6px 18px rgba(0,0,0,.2);">
+      <p style="margin:0 0 4px;font-weight:700;color:#f9e7ac;">🎄 Ein Geschenk für Sie: der Adventskalender</p>
+      <p style="margin:0 0 10px;font-size:.88rem;line-height:1.45;color:#fbf4e2;">24 Türchen mit Gedanken, Impulsen und stillen Augenblicken. Sie können ihn wie eine kleine App auf Ihren Startbildschirm legen. Die Anleitung für iPhone und Android steht ganz unten im Kalender.</p>
+      <a href="https://www.verlagshausrathmer.com/geschenk/" target="_blank" rel="noopener" style="display:inline-block;padding:9px 20px;border-radius:999px;background:#f4d88a;color:#2a1d02;font-weight:700;font-size:.9rem;text-decoration:none;">🎁 Geschenk öffnen</a>
+    </div>` : ''}
     <div style="text-align:center;margin:0 0 0.8rem;">${_gsLatestUpdateBadgeHTML()}</div>
     ${firstVisit && !localStorage.getItem("kompass:changelog-seen") ? "" : neuigkeitenSection()}
 
