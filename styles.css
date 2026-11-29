@@ -5971,3 +5971,9 @@ button.start-tafel--haupt{border:2px solid var(--gold,#c4a456);width:100%}
 .start-beratung .start-path__berater{margin-top:.4rem}
 .start-hinweis{max-width:648px;margin:1rem auto 0;padding:.8rem 1rem;border:1px solid var(--gold,#c4a456);border-radius:12px;background:var(--ivory);font-size:.9rem;display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;justify-content:space-between}
 .start-hinweis__ok{border:1px solid var(--gold,#c4a456);background:transparent;color:var(--ink);border-radius:20px;padding:.3rem 1rem;cursor:pointer}
+
+/* Beraterfotos (29.11.2026): kleines Foto bei jedem Beratungskontakt */
+.start-path__berater-card:nth-child(1) .start-path__berater-name::before,.beratungs-cta__berater-item:nth-child(1) .beratungs-cta__berater-name::before{content:"";display:block;width:76px;height:76px;border-radius:50%;margin:0 auto .5rem;background:url(assets/berater-detlef.jpg) 50% 25%/cover}
+.start-path__berater-card:nth-child(2) .start-path__berater-name::before,.beratungs-cta__berater-item:nth-child(2) .beratungs-cta__berater-name::before{content:"";display:block;width:76px;height:76px;border-radius:50%;margin:0 auto .5rem;background:url(assets/berater-david.jpg) 50% 25%/cover}
+a.typentest-cta-btn[href^="mailto:detlefrathmer"]::before,a.typentest-cta-btn[href*="wa.me/4915758786201"]::before,a[id^="gs-link-mail-detlef"]::before{content:"";display:inline-block;width:34px;height:34px;border-radius:50%;margin-right:.55rem;vertical-align:middle;background:url(assets/berater-detlef.jpg) 50% 25%/cover}
+a.typentest-cta-btn[href^="mailto:rathmer.david"]::before,a.typentest-cta-btn[href*="wa.me/4915901902479"]::before,a[id^="gs-link-mail-david"]::before{content:"";display:inline-block;width:34px;height:34px;border-radius:50%;margin-right:.55rem;vertical-align:middle;background:url(assets/berater-david.jpg) 50% 25%/cover}
