@@ -8347,6 +8347,7 @@ function startPage() {
     ${onboardingOverlay()}
     <p id="kompass-wetter" class="mut" style="display:none;flex-wrap:wrap;gap:2px 14px;align-items:center;justify-content:center;margin:.6rem 1rem 0;font-size:.85rem;color:var(--muted);" title="Weather at your location (in Germany: central Germany). Sources: German Weather Service (DWD), Open-Meteo"></p>
     <div style="position:fixed;top:calc(0.6rem + env(safe-area-inset-top));right:calc(0.75rem + env(safe-area-inset-right));z-index:10000;"><a href="/" class="lang-switcher" title="Zur deutschen Version" aria-label="Zur deutschen Version" onclick="_switchLangVoice(event, this.href, 'sounds/lang/switch_to_de.mp3')">🇩🇪 DE</a></div>
+    <div class="start-suche"><button class="suche-bar-btn" data-route="suche" aria-label="Search" style="flex:1;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span>Search…</span></button></div>
     <section class="hero">
       <div class="hero__symbol">${compassMark()}</div>
       <p class="eyebrow">${text.meta.modelLine}</p>
