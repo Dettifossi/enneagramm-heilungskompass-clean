@@ -626,6 +626,8 @@ const IGNORED_PAYMENT_LINKS = [
   "plink_1UeJJYHPQz587pegDEExSJwA", // Burnout – Wenn die Stille brennt (eigene App)
   "plink_1UfadlHPQz587pegoXixphSR", // Klangkompass (eigene App)
   "plink_1UfcDhHPQz587pegQfH9a7Ut", // Enneagramm-Zoo (eigene App)
+  "plink_1UgswGHPQz587pegJHmvL7Jg", // Typenblick (eigene App)
+  "plink_1Uh8HoHPQz587pegnL9eVE3d", // Der Balken im Auge (eigene App)
 ];
 
 async function handleStripeWebhook(request, env) {
