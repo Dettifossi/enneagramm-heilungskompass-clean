@@ -1,6 +1,6 @@
 // Register der nachladbaren Datenblöcke (muss vor den Einträgen in _LAZY_DATA stehen)
 const _LAZY_DATA = {};
-import { registerEntries, registerEntriesEN } from "./data/register.js?v=529";
+import { registerEntries, registerEntriesEN } from "./data/register.js?v=531";
 import { psychogrammErklaerung, psychogrammDaten } from "./data/psychogramme-erklaerung.js?v=3";
 
 // ── Porträt-Seiten werden erst beim Aufruf geladen (statt alle beim Start) ─────────
@@ -187,6 +187,7 @@ const sonntagsgeschichtePage = () => _lazyPage("./data/sonntagsgeschichte-de.js"
 const stresslinienSymmetriePage = () => _lazyPage("./data/stresslinien-symmetrie-de.js", "stresslinienSymmetriePage");
 const reizeFastenRuhetagPage = () => _lazyPage("./data/praxistipps-de/reize-fasten-ruhetag.js", "reizeFastenRuhetagPage");
 const gluecklichDreiGewohnheitenPage = () => _lazyPage("./data/praxistipps-de/gluecklich-drei-gewohnheiten.js", "gluecklichDreiGewohnheitenPage");
+const tugendenAlchemistischerWegPage = () => _lazyPage("./data/praxistipps-de/tugenden-alchemistischer-weg.js", "tugendenAlchemistischerWegPage");
 const zweiWegeEgoSelbsterkenntnisPage = () => _lazyPage("./data/praxistipps-de/zwei-wege-ego-selbsterkenntnis.js", "zweiWegeEgoSelbsterkenntnisPage");
 const achtGewohnheitenGlueckPage = () => _lazyPage("./data/praxistipps-de/acht-gewohnheiten-glueck.js", "achtGewohnheitenGlueckPage");
  _lazyPage("./data/praxistipps-de/kino-erwachen.js", "kinoErwachenPage");
@@ -17455,12 +17456,13 @@ const uiText = {
       { route: "homoeopathie-songs", label: "Enneagramm, Hom\u00f6opathie & Songs" },
       { route: "epochen-weltgeschichte", label: "Epochen der Weltgeschichte" },
       { route: "grimms-maerchen-der-9-typen", label: "Grimms Märchen der 9 Typen" },
-      { route: "haiku-der-9-typen", label: "Haiku der 9 Typen" },
       { route: "hoellenkreise-dante", label: "H\u00f6llenkreise nach Dantes Inferno" },
       { route: "humor-der-9-typen", label: "Humor der 9 Typen" },
-      { route: "limericks", label: "Limericks" },
       { route: "rumi-zitate", label: "Rumi-Zitate" },
       { route: "schopenhauer-zitat", label: "Schopenhauer-Zitat" },
+      { heading: "Gedichte der 9 Typen" },
+      { route: "haiku-der-9-typen", label: "Haiku der 9 Typen" },
+      { route: "limericks", label: "Limericks" },
     ]},
     { route: "stille", label: "\u23f1 Stille" },
     { route: "musik",  label: "\ud83c\udfb5 Entspannungs- und Heilungsmusik" },
@@ -33700,6 +33702,7 @@ function startPage() {
     ${onboardingOverlay()}
     <p id="kompass-wetter" class="mut" style="display:none;flex-wrap:wrap;gap:2px 14px;align-items:center;justify-content:center;margin:.6rem 1rem 0;font-size:.85rem;color:var(--muted);" title="Wetter an deinem Ort (in Deutschland: Mitte Deutschland). Quellen: Deutscher Wetterdienst (DWD), Open-Meteo"></p>
     <div style="position:absolute;top:calc(0.6rem + env(safe-area-inset-top));right:calc(0.75rem + env(safe-area-inset-right));z-index:10000;display:flex;align-items:center;justify-content:flex-end;gap:6px;"><a href="/en/" class="lang-switcher" title="Switch to English" aria-label="Switch to English" onclick="_switchLangVoice(event, this.href, 'sounds/lang/switch_to_en.mp3')">\ud83c\uddec\ud83c\udde7 EN</a></div>
+    <div class="start-suche"><button class="suche-bar-btn" data-route="suche" aria-label="Suche" style="flex:1;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span>Suchen\u2026</span></button></div>
     <section class="hero">
       <div class="hero__symbol">${compassMark()}</div>
       <p class="eyebrow">${text.meta.modelLine}</p>
@@ -33710,6 +33713,11 @@ function startPage() {
     </section>
 
     <div style="text-align:center;margin:0 0 0.8rem;"><button data-route="impuls-heute" style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.5rem 1.1rem;border-radius:20px;border:1px solid var(--gold,#c4a456);background:transparent;color:var(--gold-dark,#8a6a1a);font-size:0.85rem;font-weight:700;cursor:pointer;letter-spacing:0.02em;">\u25c8 Impuls f\u00fcr heute \u2013 lesen und anh\u00f6ren mit Detlef</button></div>
+    ${new Date() < new Date(2027, 0, 7) ? `<div style="max-width:520px;margin:0 1rem 1rem;margin-left:auto;margin-right:auto;padding:14px 16px;text-align:center;border-radius:16px;border:1px solid #d8b454;background:linear-gradient(160deg,#24503a,#102418);color:#fbf4e2;box-shadow:0 6px 18px rgba(0,0,0,.2);">
+      <p style="margin:0 0 4px;font-weight:700;color:#f9e7ac;">🎄 Ein Geschenk für Sie: der Adventskalender</p>
+      <p style="margin:0 0 10px;font-size:.88rem;line-height:1.45;color:#fbf4e2;">24 Türchen mit Gedanken, Impulsen und stillen Augenblicken. Sie können ihn wie eine kleine App auf Ihren Startbildschirm legen. Die Anleitung für iPhone und Android steht ganz unten im Kalender.</p>
+      <a href="https://www.verlagshausrathmer.com/geschenk/" target="_blank" rel="noopener" style="display:inline-block;padding:9px 20px;border-radius:999px;background:#f4d88a;color:#2a1d02;font-weight:700;font-size:.9rem;text-decoration:none;">🎁 Geschenk öffnen</a>
+    </div>` : ''}
     <div style="text-align:center;margin:0 0 0.8rem;">${_gsLatestUpdateBadgeHTML()}</div>
     ${firstVisit && !localStorage.getItem("kompass:changelog-seen") ? "" : neuigkeitenSection()}
 
@@ -35015,6 +35023,7 @@ function praxistippsHeilpraktikerPage() {
     { slug:"gluecklich-drei-gewohnheiten", titel:"Glück entsteht im Kleinen: Erfolge sammeln, Gutes auskosten, sich freuen", teaser:"Warum sich Zufriedenheit so schwer halten lässt und wie drei kleine Gewohnheiten helfen: drei kleine Erfolge am Abend, gute Momente 20 Sekunden festhalten, eine Vorfreude pro Woche.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/gluecklich-drei-gewohnheiten/gluecklich-drei-gewohnheiten-1.jpg", kategorie:"geist" },
     { slug:"zwei-wege-ego-selbsterkenntnis", titel:"Zwei Wege mit dem Enneagramm: vom Ego-Aufbau zur Selbsterkenntnis", teaser:"Warum Selbstoptimierung mit dem Enneagramm an Grenzen stößt: der Ego-Weg der ersten Lebenshälfte, die Wende der Lebensmitte und der Weg der Selbsterkenntnis.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/zwei-wege-ego-selbsterkenntnis/zwei-wege-ego-selbsterkenntnis-1.jpg", kategorie:"geist" },
     { slug:"acht-gewohnheiten-glueck", titel:"Acht kleine Gewohnheiten für mehr Freude – und was das Enneagramm dazu zeigt", teaser:"Von der ersten Minute am Morgen bis zum Schlaf: acht Gewohnheiten und drei stille Fallen, weitergedacht mit den neun Enneagrammtypen.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/acht-gewohnheiten-glueck/acht-gewohnheiten-glueck-1.jpg", kategorie:"geist" },
+    { slug:"tugenden-alchemistischer-weg", titel:"Die Tugenden des Enneagramms: Ein alchemistischer Weg jenseits moderner Begriffsverflachung", teaser:"Warum Gelassenheit, Demut und Mut mehr sind als Stimmungen: die neun Tugenden als innere Alchemie, die Verwandlung der Leidenschaft jedes Typs durch Beobachten, Erkennen und Bewusstwerden, ein Weg ohne Ziellinie.", img:"./assets/schaubilder/tugenden-alchemistischer-weg/tugenden-alchemistischer-weg.jpg", kategorie:"geist" },
   ];
   const TIPP_KATEGORIEN = [
     { id:"koerper", label:"K\u00f6rper & Bewegung", icon:"\ud83e\udded" },
@@ -35115,6 +35124,9 @@ function praxistippsHeilpraktikerPage() {
   }
   if (param === "gluecklich-drei-gewohnheiten") {
     return gluecklichDreiGewohnheitenPage();
+  }
+  if (param === "tugenden-alchemistischer-weg") {
+    return tugendenAlchemistischerWegPage();
   }
   if (param === "zwei-wege-ego-selbsterkenntnis") {
     return zweiWegeEgoSelbsterkenntnisPage();
@@ -60487,7 +60499,7 @@ function limericksPage() {
   return shell(`
     ${pageHeader("limericks")}
     <div style="max-width:680px;margin:0 auto;padding:0 1rem 3rem;">
-      <p class="eyebrow">Schaubilder &middot; Interessante Erkenntnisse</p>
+      <p class="eyebrow">Schaubilder &middot; Gedichte</p>
       <h1 class="section-title">Die 9 Enneagramm-Limericks</h1>
       <p class="psycho-intro">Ein Limerick ist ein kurzes, rhythmisches F\u00fcnfzeiler-Gedicht mit festem Reim und meist humorvoller oder gar transformierender Pointe \u2014 und damit ein \u00fcberraschend pr\u00e4zises Gef\u00e4\u00df f\u00fcr die neun Typen.</p>
       <img
@@ -60497,6 +60509,13 @@ function limericksPage() {
       />
 
       <p style="font-size:0.92rem;color:var(--gray-mid);line-height:1.7;margin-bottom:2rem;">Der Name geht sehr wahrscheinlich auf die irische Stadt Limerick zur\u00fcck. Dort gab es im 18. und fr\u00fchen 19. Jahrhundert ein geselliges Trink- und Spottlied-Spiel \u2014 nach jeder improvisierten Strophe sang die Runde einen Refrain: <em>\u201eWill you come up to Limerick?"</em> Daraus wurde eine Gedichtform. Hier tr\u00e4gt sie die neun Typen \u2014 jeder in f\u00fcnf Zeilen, jeder mit einer Wendung am Ende.</p>
+
+      <h2 style="font-family:'EB Garamond',serif;font-size:1.4rem;color:var(--anthracite);margin:2rem 0 0.75rem;">So ist ein Limerick gebaut</h2>
+      <p style="font-size:0.95rem;line-height:1.75;color:var(--anthracite);margin:0 0 0.9rem;">Fünf Zeilen, zwei Reime: Die erste, zweite und fünfte Zeile gehören zusammen, die kürzere dritte und vierte bilden ein Paar. Man nennt das Reimschema AABBA.</p>
+      <p style="font-size:0.95rem;line-height:1.75;color:var(--anthracite);margin:0 0 0.9rem;">Die ersten beiden Zeilen stellen meist eine Figur vor. In den beiden kurzen Zeilen geschieht etwas, und die letzte Zeile bringt die Wendung. Dieser Weg passt gut zum Enneagramm: ein Muster, ein Augenblick des Innehaltens, ein neuer Schritt.</p>
+      <h2 style="font-family:'EB Garamond',serif;font-size:1.4rem;color:var(--anthracite);margin:2rem 0 0.75rem;">Von Edward Lear bis heute</h2>
+      <p style="font-size:0.95rem;line-height:1.75;color:var(--anthracite);margin:0 0 0.9rem;">Bekannt gemacht hat die Form vor allem der englische Maler und Dichter Edward Lear mit seinem „Book of Nonsense“ (1846). Den Namen „Limerick“ verwendete er dafür noch nicht. Er ist erst gegen Ende des 19. Jahrhunderts belegt, und seine Herkunft ist bis heute nicht sicher geklärt.</p>
+      <h2 style="font-family:'EB Garamond',serif;font-size:1.4rem;color:var(--anthracite);margin:2rem 0 0.75rem;">Die 9 Limericks</h2>
 
       ${[
         ["1", "Der Reformer", "Es lebte ein Mensch, der nach Klarheit stets strebte,", "weil Ordnung im Innern nach Reinheit sich sehnte.", "Er milderte Pflicht,", "lie\u00df W\u00e4rme ins Licht \u2014", "und fand: G\u00fcte tr\u00e4gt weiter als strenger Zwang."],
@@ -60509,8 +60528,8 @@ function limericksPage() {
         ["8", "Der Herausforderer", "Es stand eine Kraft unbeugsam und klar,", "die sch\u00fctzte, was schwach und gef\u00e4hrdet oft war.", "Als Herz sich gezeigt,", "ward St\u00e4rke geweicht \u2014", "und Macht wurde Liebe, die tragender war."],
         ["9", "Der Friedvolle", "Es ruhte ein Mensch still im weiten Dazwischen,", "wo Gegens\u00e4tze leise sich l\u00f6sen und mischen.", "Er fand seine Spur,", "ward wach in sich nur \u2014", "und Frieden begann, als er aufh\u00f6rte, sich zu verwischen."],
       ].map(([nr, titel, z1, z2, z3, z4, z5]) => `
-        <div style="background:var(--cream);border-left:3px solid var(--gold);border-radius:0 8px 8px 0;padding:1.25rem 1.5rem;margin-bottom:1.5rem;">
-          <p style="font-size:0.72rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--gold-dark);margin:0 0 0.3rem;">Typ ${nr} &middot; ${titel}</p>
+        <div style="background:var(--cream);border-left:5px solid ${typeColor(nr)};border-radius:0 8px 8px 0;padding:1.25rem 1.5rem;margin-bottom:1.5rem;">
+          <p style="font-size:0.82rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:${typeColor(nr)};margin:0 0 0.3rem;">Typ ${nr} &middot; ${titel}</p>
           <p style="font-family:'EB Garamond',serif;font-size:1.05rem;line-height:1.85;color:var(--anthracite);margin:0;font-style:italic;">
             ${z1}<br>${z2}<br>${z3}<br>${z4}<br>${z5}
           </p>
@@ -60519,6 +60538,7 @@ function limericksPage() {
 
       ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer ganzen Tiefe &ndash; von der Leidenschaft bis zur Essenz.", "Wer du wirklich bist")}
       ${relatedLinks([
+        {route:"haiku-der-9-typen", label:"Haiku der 9 Typen"},
         {route:"interessante-erkenntnisse", label:"Interessante Erkenntnisse"},
         {route:"hunderassen", label:"Die Enneagrammtypen auf den Hund gekommen"},
         {route:"grundformel", label:"Grundformel der Typen"},
