@@ -11,7 +11,7 @@ _LAZY_DATA.beziehungen = { spec: "../data/beziehungspaarungen.js", assign: m => 
 import { DIFFERENZIERUNGEN } from "../data/differenzierungen.js?v=5";
 let SITUATIONSKOMPASS = null;
 _LAZY_DATA.situationskompass = { spec: "../data/situationskompass.js", assign: m => { SITUATIONSKOMPASS = m.SITUATIONSKOMPASS; } };
-import { registerEntries, registerEntriesEN } from "../data/register.js?v=534";
+import { registerEntries, registerEntriesEN } from "../data/register.js?v=535";
 import { psychogrammErklaerung, psychogrammDaten } from "../data/psychogramme-erklaerung.js?v=3";
 import { TIERENTSPRECHUNGEN_EN as TIERENTSPRECHUNGEN } from "../data/tierentsprechungen_en.js?v=1";
 import { VERHALTEN_EN as VERHALTEN } from "../data/verhalten_en.js?v=1";
@@ -1971,9 +1971,9 @@ const BERUEHMT_PORTRAITS = [
     heading:"Laís Ribeiro – Social Type 3",
     teaser:"SO3w4 · born 1989. Brazilian model from Piauí, from nursing student to a fixture on international runways. The cheetah who proves herself where it counts. Animal correspondence: Cheetah.",
     land:"Brazil", tags:["Fashion"], gender:"f"},
-{ route:"beruehmte-rianne-van-rompaey", name:"Rianne van Rompaey", added:"2026-11-30", subtyp:"SX4w3",
-    heading:"Rianne van Rompaey – Sexual Type 4",
-    teaser:"SX4w3 · born 1996. Dutch model and actress: from schoolgirl in Wageningen to the top of fashion, then the way toward a worth that does not depend on the last shoot. Animal correspondence: Chihuahua.",
+{ route:"beruehmte-rianne-van-rompaey", name:"Rianne van Rompaey", added:"2026-11-30", subtyp:"SO4w3",
+    heading:"Rianne van Rompaey – Social Type 4",
+    teaser:"SO4w3 · born 1996. Dutch model and actress: from schoolgirl in Wageningen to the top of fashion, then the way toward a worth that does not depend on the last shoot. Animal correspondence: Armadillo.",
     land:"Netherlands", tags:["Fashion"], gender:"f"},
 { route:"beruehmte-wolfgang-voelz", name:"Wolfgang V\u00f6lz", added:"2026-11-26", subtyp:"SO8w7",
     heading:"Wolfgang V\u00f6lz \u2013 Social Type 8",
@@ -50551,7 +50551,7 @@ document.addEventListener("click", async (e) => {
 let _pdfMod = null;
 function _pdfMount() {
   if (!document.querySelector('.krim-portrait-wrap:not([data-pdf])')) return;
-  (_pdfMod || (_pdfMod = import("../data/pdf-share.js?v=24"))).then(m => m.mountPdfButton("en")).catch(() => {});
+  (_pdfMod || (_pdfMod = import("../data/pdf-share.js?v=25"))).then(m => m.mountPdfButton("en")).catch(() => {});
 }
 let _sbMod = null;
 function _sbMount() {

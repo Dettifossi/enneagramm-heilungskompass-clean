@@ -368,7 +368,7 @@ export const LEBENSMUSTERKOMPASS = {
   SX4: {
     tier: "Chihuahua",
     kernthema: "Klein von Gestalt, riesig im Innenleben – Intensität, die keine Halbheiten kennt (Naranjo: Konkurrenzneid)",
-    beispiele: ["Rianne van Rompaey", "James Dean", "Voltaire", "Freddie Mercury", "Rihanna", "Billie Eilish", "Ana de Armas", "Linda Leinweber", "Dante Alighieri", "Claude Debussy", "Marquis de Sade", "Bonnie Parker", "Adolf Hitler", "Charles Starkweather", "Paris Hilton", "Bill Kaulitz", "Judas Thaddäus", "Gangaji", "Augustinus von Hippo", "Francisco de Goya", "Jean-Paul Sartre", "Arthur Rimbaud", "Chester Bennington", "David Garrett", "Palina Rojinski", "Prince Rogers Nelson", "Marleen Lohse", "Andrea Sawatzki", "Senta Berger", "Charlie Chaplin", "Camille Claudel"],
+    beispiele: ["James Dean", "Voltaire", "Freddie Mercury", "Rihanna", "Billie Eilish", "Ana de Armas", "Linda Leinweber", "Dante Alighieri", "Claude Debussy", "Marquis de Sade", "Bonnie Parker", "Adolf Hitler", "Charles Starkweather", "Paris Hilton", "Bill Kaulitz", "Judas Thaddäus", "Gangaji", "Augustinus von Hippo", "Francisco de Goya", "Jean-Paul Sartre", "Arthur Rimbaud", "Chester Bennington", "David Garrett", "Palina Rojinski", "Prince Rogers Nelson", "Marleen Lohse", "Andrea Sawatzki", "Senta Berger", "Charlie Chaplin", "Camille Claudel"],
     fingerabdruecke: [
       {
         titel: "Klein von Gestalt oder Herkunft, riesig im Innenleben – Intensität ohne Halbheiten",
@@ -395,7 +395,7 @@ export const LEBENSMUSTERKOMPASS = {
   SO4: {
     tier: "Gürteltier",
     kernthema: "Ein harter Panzer nach außen, ein außergewöhnlich empfindsames Inneres darunter (Naranjo: Scham)",
-    beispiele: ["Martha Graham", "Romy Schneider", "Michael Jackson", "Taddl (Daniel Tjarks)", "Til Schweiger", "Johnny Depp", "John Lennon", "Leonard Cohen", "Javier Parisi", "Cat Stevens", "Fiona Apple", "Edgar Allan Poe", "Heraklit", "Hippokrates von Kos", "Gustav Mahler", "Marcel Proust", "Elliot Rodger", "Dr. Mariella Superina", "Thomas", "Heinrich Heine", "Edvard Munch", "Alan Watts", "Ajeet Kaur", "Prof. Lauren Gardner", "Cat Stevens / Yusuf Islam", "Hans Christian Andersen", "Hugh Grant", "Michael Stipe", "Alice Miller", "Fabian Kahl", "Ole Nymoen", "Eddie Redmayne", "Joachim Löw", "Benny Safdie", "Reinhard Mey", "William James Sidis"],
+    beispiele: ["Rianne van Rompaey", "Martha Graham", "Romy Schneider", "Michael Jackson", "Taddl (Daniel Tjarks)", "Til Schweiger", "Johnny Depp", "John Lennon", "Leonard Cohen", "Javier Parisi", "Cat Stevens", "Fiona Apple", "Edgar Allan Poe", "Heraklit", "Hippokrates von Kos", "Gustav Mahler", "Marcel Proust", "Elliot Rodger", "Dr. Mariella Superina", "Thomas", "Heinrich Heine", "Edvard Munch", "Alan Watts", "Ajeet Kaur", "Prof. Lauren Gardner", "Cat Stevens / Yusuf Islam", "Hans Christian Andersen", "Hugh Grant", "Michael Stipe", "Alice Miller", "Fabian Kahl", "Ole Nymoen", "Eddie Redmayne", "Joachim Löw", "Benny Safdie", "Reinhard Mey", "William James Sidis"],
     fingerabdruecke: [
       {
         titel: "Ein harter Panzer nach außen, ein außergewöhnlich empfindsames Inneres darunter",

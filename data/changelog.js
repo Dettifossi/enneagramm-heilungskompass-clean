@@ -2,7 +2,7 @@
 // Format: { date: "JJJJ-MM-TT", text: "Deutscher Text", text_en: "English text" }
 // Neueste Einträge oben. Datum als ISO-String (wird alphabetisch verglichen).
 var CHANGELOG = [
-    { version: "v2813", date: "2026-11-30", text: "Neues Porträt: Rianne van Rompaey (SX4w3) – niederländisches Model und Schauspielerin, der Chihuahua.", text_en: "New portrait: Rianne van Rompaey (SX4w3) – Dutch model and actress, the Chihuahua.", route: "beruehmte-rianne-van-rompaey" },
+    { version: "v2813", date: "2026-11-30", text: "Neues Porträt: Rianne van Rompaey (SO4w3) – niederländisches Model und Schauspielerin, das Gürteltier.", text_en: "New portrait: Rianne van Rompaey (SO4w3) – Dutch model and actress, the armadillo.", route: "beruehmte-rianne-van-rompaey" },
     { version: "v2812", date: "2026-11-30", text: "Neues Porträt: Laís Ribeiro (SO3w4) – brasilianisches Model, der Gepard auf dem Laufsteg.", text_en: "New portrait: Laís Ribeiro (SO3w4) – Brazilian model, the cheetah on the runway.", route: "beruehmte-lais-ribeiro" },
     { version: "v2811", date: "2026-11-30", text: "Neues Porträt: Anna Nicole Smith (SX6w7) – Model und Fernsehdarstellerin, der Wolf, der gesehen werden wollte.", text_en: "New portrait: Anna Nicole Smith (SX6w7) – model and television personality, the wolf who wanted to be noticed.", route: "beruehmte-anna-nicole-smith" },
     { version: "v2810", date: "2026-11-30", text: "Neues Porträt: Jörg Kachelmann (SO9w1) – Meteorologe und Moderator, der in der Herde das Wetter erklärt.", text_en: "New portrait: Jörg Kachelmann (SO9w1) – meteorologist and broadcaster who explains the weather in the herd.", route: "beruehmte-joerg-kachelmann" },

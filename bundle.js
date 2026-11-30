@@ -1,6 +1,6 @@
 // Register der nachladbaren Datenblöcke (muss vor den Einträgen in _LAZY_DATA stehen)
 const _LAZY_DATA = {};
-import { registerEntries, registerEntriesEN } from "./data/register.js?v=537";
+import { registerEntries, registerEntriesEN } from "./data/register.js?v=538";
 import { psychogrammErklaerung, psychogrammDaten } from "./data/psychogramme-erklaerung.js?v=3";
 
 // ── Porträt-Seiten werden erst beim Aufruf geladen (statt alle beim Start) ─────────
@@ -27751,9 +27751,9 @@ const BERUEHMT_PORTRAITS = [
     heading:"Laís Ribeiro – Sozialer Typ 3",
     teaser:"SO3w4 · geb. 1989. Brasilianisches Model aus Piauí, von der angehenden Krankenschwester zur festen Größe auf den internationalen Laufstegen. Der Gepard, der sich dort beweist, wo es zählt. Tierentsprechung: Gepard.",
     land:"Brasilien", tags:["Mode"], gender:"f"},
-  { route:"beruehmte-rianne-van-rompaey", name:"Rianne van Rompaey", added:"2026-11-30", subtyp:"SX4w3",
-    heading:"Rianne van Rompaey – Sexueller Typ 4",
-    teaser:"SX4w3 · geb. 1996. Niederländisches Model und Schauspielerin: vom Schulkind aus Wageningen an die Spitze der Modewelt, danach der Weg zu einem Wert, der nicht vom letzten Shooting abhängt. Tierentsprechung: Chihuahua.",
+  { route:"beruehmte-rianne-van-rompaey", name:"Rianne van Rompaey", added:"2026-11-30", subtyp:"SO4w3",
+    heading:"Rianne van Rompaey – Sozialer Typ 4",
+    teaser:"SO4w3 · geb. 1996. Niederländisches Model und Schauspielerin: vom Schulkind aus Wageningen an die Spitze der Modewelt, danach der Weg zu einem Wert, der nicht vom letzten Shooting abhängt. Tierentsprechung: Gürteltier.",
     land:"Niederlande", tags:["Mode"], gender:"f"},
   { route:"beruehmte-wolfgang-voelz", name:"Wolfgang V\u00f6lz", added:"2026-11-26", subtyp:"SO8w7",
     heading:"Wolfgang V\u00f6lz \u2013 Sozialer Typ 8",
@@ -70736,7 +70736,7 @@ document.addEventListener("click", async (e) => {
 let _pdfMod = null;
 function _pdfMount() {
   if (!document.querySelector('.krim-portrait-wrap:not([data-pdf])')) return;
-  (_pdfMod || (_pdfMod = import("./data/pdf-share.js?v=24"))).then(m => m.mountPdfButton("de")).catch(() => {});
+  (_pdfMod || (_pdfMod = import("./data/pdf-share.js?v=25"))).then(m => m.mountPdfButton("de")).catch(() => {});
 }
 let _sbMod = null;
 function _sbMount() {

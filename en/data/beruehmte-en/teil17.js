@@ -3501,14 +3501,14 @@ export function rianneVanRompaeyPortraitPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-rianne-van-rompaey-portrait.jpg" alt="Rianne van Rompaey – Portrait" class="krim-portrait-img" loading="lazy" />
         </div>
         <p class="krim-portrait-name">Rianne van Rompaey</p>
-        <p class="krim-portrait-typ">SX4w3 &middot; Sexual Type 4 with Three-wing</p>
-        <p class="krim-portrait-subtitle">Dutch model and actress, born 1996 &ndash; Animal correspondence: Chihuahua</p>
+        <p class="krim-portrait-typ">SO4w3 &middot; Social Type 4 with Three-wing</p>
+        <p class="krim-portrait-subtitle">Dutch model and actress, born 1996 &ndash; Animal correspondence: Armadillo</p>
       </div>
       <div class="page-content">
 
-        <h2 class="vb-section">1. A small dog, wide awake</h2>
+        <h2 class="vb-section">1. The armadillo with the quiet gaze</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">In the Compass, the Chihuahua is the animal of the sexual Four: fine, alert, deeply feeling and hard to press into a shape that is not its own. With Rianne van Rompaey we first meet something quieter, a face with red hair and fair skin, and behind it a woman who likes to laugh at herself.</p>
+          <p class="vb-intro">In the Compass, the armadillo is the animal of the social Four: a shell on the outside, a very sensitive inner life beneath it, and the quiet question of whether one belongs. With Rianne van Rompaey we first meet something quieter, a face with red hair and fair skin, and behind it a woman who likes to laugh at herself.</p>
           <p class="vb-intro">She was born on January 3, 1996, in Hoofddorp, and grew up in Wageningen, a small university town that, in her words, you can cross quickly by bike. She attended a Montessori school there and later earned the higher secondary diploma. She began modeling while still at school, after sending photos to the Amsterdam agency Paparazzi. Her first shoot appeared in Dutch Elle in early 2013. She had wanted to be an actress since childhood.</p>
         </blockquote>
 
@@ -3518,9 +3518,9 @@ export function rianneVanRompaeyPortraitPage() {
           <p class="vb-intro">Such a leap asks a lot of a young person. By her own account, she felt somewhat out of place at first. This is where the reading as a Four begins. The basic question of this type is whether you belong with what you are, or whether others have been given something you lack. In the middle of the most sought-after faces in the world, that question can grow very loud. That it sounded just so for her is an interpretation.</p>
         </blockquote>
 
-        <h2 class="vb-section">3. The sexual Four and one's own worth</h2>
+        <h2 class="vb-section">3. The social Four and one's own worth</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Naranjo describes the sexual Four with competition: the sense of lack moves outward and becomes demand, intensity and the urge to be unmistakable. In van Rompaey's interviews there is little sign of a fight. What shows is more a struggle for her own worth.</p>
+          <p class="vb-intro">Naranjo describes the social Four with shame: the sense of lack turns inward and becomes the question of whether one, as one is, belongs to a community. In van Rompaey's interviews there is little sign of competition. What shows is more a struggle for her own worth and for her place among others.</p>
           <p class="vb-intro">In a 2020 interview with i-D, she named “my growing sense of self-worth” as her biggest personal success. Someone who calls that her biggest success has apparently not always been able to take it for granted. In 2022 she told ELLE she had realized that neither her body nor her face had to look a certain way. Since she no longer had to be perfect, she enjoyed the work more. She also described the pressure behind it: in this job it feels as if you are only ever as good as your last shoot or show.</p>
           <p class="vb-intro">The same interview shows what she wants to be: compassionate, relaxed and free, and then an actress. For 2020 she set out to take life more slowly and to be more present. The Four often longs for what is far off; the wish for presence points the other way. Asked how she would change the world, she spoke of putting women in power, and in her dream girl band she placed Simone de Beauvoir, Gloria Steinem, Ruth Bader Ginsburg and Madonna, among others, next to herself. It is meant playfully and still says something about the women who impress her: headstrong figures with a voice of their own.</p>
         </blockquote>
@@ -3539,16 +3539,15 @@ export function rianneVanRompaeyPortraitPage() {
           <p class="vb-intro">She also works with the Dutch organization VluchtelingenWerk on behalf of refugees and listens to their stories. In February 2025 she announced a break from modeling.</p>
         </blockquote>
 
-        <h2 class="vb-section">6. Parallels in the same subtype: Billie Eilish and David Garrett</h2>
+        <h2 class="vb-section">6. Parallel in the same subtype: Eddie Redmayne</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro"><a href="#beruehmte-billie-eilish">Billie Eilish (SX4w3)</a> also became visible worldwide at a very young age and made her relationship to her body under other people's eyes a public subject. She answered with loose clothes and candid lyrics. Van Rompaey works precisely with her image and is separating her worth from it step by step.</p>
-          <p class="vb-intro"><a href="#beruehmte-david-garrett">David Garrett (SX4w3)</a> left a prescribed frame to find a form of his own. A related movement lies in her wish to go from being the face for others to playing difficult characters, though without his sharp break.</p>
+          <p class="vb-intro"><a href="#beruehmte-eddie-redmayne">Eddie Redmayne (SO4w3)</a> turned the experience of standing at the edge into his profession: he chose characters beyond the norm and spoke up publicly for those affected. Something similar shows in van Rompaey's wish for roles of people who are falling apart and in her work for refugees. Redmayne stands where she is now heading: from image to role.</p>
         </blockquote>
 
         <h2 class="vb-section">7. Light and shadow</h2>
         <blockquote class="vb-blockquote">
           <p class="vb-intro">The bright side of this path is her humor and her ability to question the industry's yardstick while succeeding within it. In Amsterdam, ELLE wrote, she lives far from the fashion bubble and will happily ride her bike in pajamas.</p>
-          <p class="vb-intro">The shadow that threatens the sexual Four is looking for one's worth in comparison, in a profession made of comparisons. Her path leads to the experience that nothing essential is missing. Van Rompaey's sentences about self-worth sound like someone who has worked on exactly this. The sources do not show the open competitiveness that Naranjo's description would lead one to expect, so the reading as SX4w3 remains an interpretation to be taken with care.</p>
+          <p class="vb-intro">The shadow that threatens the social Four is feeling that one does not belong when measured against the others, in a profession made of comparisons. Her path leads to the experience that nothing essential is missing. Van Rompaey's sentences about self-worth sound like someone who has worked on exactly this. The sources do not show the open competitiveness the sexual Four would display; they point rather to shame, the question of belonging and a sense of community. The reading as SO4w3 remains an interpretation to be taken with care.</p>
         </blockquote>
 
       </div>
@@ -3557,10 +3556,9 @@ export function rianneVanRompaeyPortraitPage() {
       ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 personalities, 27 inner logics &ndash; the handbook for precise self- and other-awareness in the Enneagram.", "Die 27 Persönlichkeiten des Enneagramms")}
       ${relatedLinks([
         {route:"beruehmte-persoenlichkeiten", label:"All famous personalities"},
-        {route:"subtype/sx4", label:"SX4 – The Chihuahua: Subtype Profile"},
-        {route:"beruehmte-billie-eilish", label:"Portrait: Billie Eilish (SX4w3)"},
-        {route:"beruehmte-david-garrett", label:"Portrait: David Garrett (SX4w3)"},
-        {route:"lebensmusterkompass/sx4", label:"Life Pattern Compass: SX4 – Chihuahua"},
+        {route:"subtype/so4", label:"SO4 – The Armadillo: Subtype profile"},
+        {route:"beruehmte-eddie-redmayne", label:"Portrait: Eddie Redmayne (SO4w3)"},
+        {route:"lebensmusterkompass/so4", label:"Life Pattern Compass: SO4 – Armadillo"},
       ])}
     </div>
   `);

@@ -368,7 +368,7 @@ export const LEBENSMUSTERKOMPASS = {
   SX4: {
     tier: "Chihuahua",
     kernthema: "Small in stature, immense inner life – intensity that knows no half-measures (Naranjo: Competitiveness)",
-    beispiele: ["Rianne van Rompaey", "James Dean", "Voltaire", "Freddie Mercury", "Rihanna", "Billie Eilish", "Ana de Armas", "Linda Leinweber", "Dante Alighieri", "Claude Debussy", "Marquis de Sade", "Bonnie Parker", "Adolf Hitler", "Charles Starkweather", "Paris Hilton", "Bill Kaulitz", "Jude Thaddaeus", "Gangaji", "Augustine of Hippo", "Francisco de Goya", "Jean-Paul Sartre", "Arthur Rimbaud", "Chester Bennington", "David Garrett", "Palina Rojinski", "Prince Rogers Nelson", "Marleen Lohse", "Andrea Sawatzki", "Senta Berger", "Camille Claudel"],
+    beispiele: ["James Dean", "Voltaire", "Freddie Mercury", "Rihanna", "Billie Eilish", "Ana de Armas", "Linda Leinweber", "Dante Alighieri", "Claude Debussy", "Marquis de Sade", "Bonnie Parker", "Adolf Hitler", "Charles Starkweather", "Paris Hilton", "Bill Kaulitz", "Jude Thaddaeus", "Gangaji", "Augustine of Hippo", "Francisco de Goya", "Jean-Paul Sartre", "Arthur Rimbaud", "Chester Bennington", "David Garrett", "Palina Rojinski", "Prince Rogers Nelson", "Marleen Lohse", "Andrea Sawatzki", "Senta Berger", "Camille Claudel"],
     fingerabdruecke: [
       {
         titel: "Small in stature or origin, immense inner life – intensity without half-measures",
@@ -395,7 +395,7 @@ export const LEBENSMUSTERKOMPASS = {
   SO4: {
     tier: "Armadillo",
     kernthema: "A hard shell on the outside, an extraordinarily sensitive inside underneath (Naranjo: Shame)",
-    beispiele: ["Martha Graham", "Romy Schneider", "Michael Jackson", "Taddl (Daniel Tjarks)", "Til Schweiger", "Johnny Depp", "John Lennon", "Javier Parisi", "Fiona Apple", "Edgar Allan Poe", "Heraclitus", "Hippocrates of Kos", "Gustav Mahler", "Marcel Proust", "Elliot Rodger", "Dr. Mariella Superina", "Thomas", "Heinrich Heine", "Edvard Munch", "Alan Watts", "Ajeet Kaur", "Prof. Lauren Gardner", "Cat Stevens / Yusuf Islam", "Hans Christian Andersen", "Hugh Grant", "Michael Stipe", "Alice Miller", "Fabian Kahl", "Ole Nymoen", "Eddie Redmayne", "Joachim Löw", "Benny Safdie", "Reinhard Mey", "William James Sidis"],
+    beispiele: ["Rianne van Rompaey", "Martha Graham", "Romy Schneider", "Michael Jackson", "Taddl (Daniel Tjarks)", "Til Schweiger", "Johnny Depp", "John Lennon", "Javier Parisi", "Fiona Apple", "Edgar Allan Poe", "Heraclitus", "Hippocrates of Kos", "Gustav Mahler", "Marcel Proust", "Elliot Rodger", "Dr. Mariella Superina", "Thomas", "Heinrich Heine", "Edvard Munch", "Alan Watts", "Ajeet Kaur", "Prof. Lauren Gardner", "Cat Stevens / Yusuf Islam", "Hans Christian Andersen", "Hugh Grant", "Michael Stipe", "Alice Miller", "Fabian Kahl", "Ole Nymoen", "Eddie Redmayne", "Joachim Löw", "Benny Safdie", "Reinhard Mey", "William James Sidis"],
     fingerabdruecke: [
       {
         titel: "A hard shell on the outside, an extraordinarily sensitive inside underneath",
