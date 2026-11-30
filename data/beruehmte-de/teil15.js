@@ -3972,3 +3972,79 @@ export function paulinaKrasaPortraitPage() {
     </div>
   `);
 }
+
+export function stefanLoiblPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-stefan-loibl-portrait.jpg" alt="Stefan Loibl – Porträt" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Stefan Loibl</p>
+        <p class="krim-portrait-typ">SX5w6 &middot; Sexueller Typ 5 mit Sechserflügel</p>
+        <p class="krim-portrait-subtitle">Unternehmer, Autor und Podcaster, Mitgründer von immocation &ndash; Tierentsprechung: Igel</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Der Igel, der erst nachrechnet</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Igel steht im Enneagramm-Heilungskompass für die sexuelle Fünf. Er ist vorsichtig, beobachtet lange und schützt sich. Hat er aber Vertrauen gefasst, geht er erstaunlich entschlossen vor. Beim Weg von Stefan Loibl lässt sich dieses Bild an einem Thema anlegen, das viele Menschen nervös macht: dem Kauf einer Wohnung, um sie zu vermieten.</p>
+          <p class="vb-intro">Loibl ist Wirtschaftsinformatiker. Im Studium lernte er Marco Lücke kennen. Beide gingen in die Konzernwelt und blieben dort rund zehn Jahre. Ein Autorenprofil nennt für Loibl die Stationen IBM und Hilti als Projekt- und Finanzleiter; Lücke beschreibt die Rollen knapp so, dass er selbst in den Vertrieb ging und Stefan zum Finanzer wurde. Geld legte Loibl schon früh in Aktien an. In einem Podcast nennt er auch ein Ziel dahinter: „Ich wollte nicht bis Mitte 60 arbeiten.“</p>
+          <p class="vb-intro">Gegenüber Immobilien hatte er zunächst die verbreiteten Vorbehalte, etwa die Sorge vor Mietern, die nicht zahlen. Eine Veranstaltung über Vertriebsimmobilien mit Steuersparmodellen überzeugte ihn nicht. Später stellte er einen Bezug her, den er lange nicht gesehen hatte: Sein Großvater hatte als Unternehmer einen Einzelhandel aufgebaut und seinen Lebensabend mit Mieteinnahmen finanziert.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Die sexuelle Fünf: Öffnung über einen Menschen</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Die sexuelle Fünf gilt in der Subtypenlehre nach Naranjo als die Fünf, deren Thema das Vertrauen ist. Sie hält wie jede Fünf Abstand und geht sparsam mit ihren Kräften um. Zugleich sucht sie die eine Verbindung, in der sie sich ganz einlassen kann.</p>
+          <p class="vb-intro">Die folgende Deutung ist eine Lesart und kein Befund über Loibls Inneres. Auffällig ist, wie stark sein Einstieg an einer Person hängt. Lücke hatte in einem Blogbeitrag von einer Wohnung gelesen, die sich über die Miete selbst abbezahlt, und von der Hebelwirkung des Kredits. Nach Darstellung im Magazin AIZ ließ sich Stefan schnell überzeugen. Im Podcast nennt Loibl selbst zwei weitere Antriebe: den Wettbewerb mit dem Freund und die Sorge, eine Chance zu verpassen. Ungefähr zwei Monate nach dem Gespräch kaufte er seine erste Wohnung.</p>
+          <p class="vb-intro">Danach blieb es nicht beim Austausch von Tipps. Die beiden beschlossen, Vermögen gemeinsam aufzubauen, und gründeten dafür eine gemeinsame Holding. Eine Fünf teilt gewöhnlich ungern die Kontrolle über das, was ihr Sicherheit gibt. Hier liegt ein Teil davon bewusst bei einem zweiten Menschen, den er seit dem Studium kennt. Aus der Fünferperspektive lässt sich das als das Vertrauensthema des sexuellen Subtyps verstehen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Der Sechserflügel: Prüfen, absichern, Checkliste</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Sechserflügel bringt der Fünf den Blick für Risiken und den Wunsch nach einem geprüften Verfahren. Bei Loibl sind die beobachtbaren Spuren handfest. Das gemeinsame erste Investment von Ende 2015 wird mit genauen Zahlen erzählt: Kaufpreis 58.000 Euro, 7.000 Euro eigenes Geld, 256 Euro Rate an die Bank, 420 Euro Miete.</p>
+          <p class="vb-intro">Für Standorte zählte der erwartete Cashflow, Heidenheim an der Brenz ist ein Beispiel. Man muss nach seiner Darstellung nicht ständig vor Ort sein, wenn eine Wohnung vermietet ist. In Bonn ließen sie einen Studenten Besichtigungen nach ihrer Checkliste übernehmen. So wird aus persönlicher Anschauung ein Ablauf, den auch ein anderer ausführen kann.</p>
+          <p class="vb-intro">Die Altersvorsorge war das Motiv, das die beiden öffentlich nennen. Nach der Beschreibung ihres Buches bauten sie mit sechs kleinen Eigentumswohnungen innerhalb von zwei Jahren ihre eigene Rente auf. Das ist ihre Darstellung, und sie bezieht sich auf eine bestimmte Marktzeit. Als Aussage über künftige Erträge anderer taugt sie nicht. In der Lesart des Sechserflügels passt vor allem die Frage dahinter: Worauf kann ich mich später verlassen, wenn ich mich auf andere Zusagen nicht verlassen will?</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Die Substanz: Eine Rechnung, die andere nachvollziehen können</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Loibls fachlicher Beitrag liegt darin, eine unübersichtliche Entscheidung in prüfbare Schritte zu zerlegen. 2017 stellte ihn ein Fachblog als Controller vor, der in Wohnimmobilien investiert, und sprach mit ihm über „Excel für Immobilien“. Zu dem Angebot gehörte ein Rechenwerkzeug namens Immobilien Deal Optimizer, in einer freien und einer vollständigen Fassung, nutzbar auch mit LibreOffice und auf dem Mac. Wer so ein Blatt baut, muss festlegen, welche Größen über ein Angebot entscheiden und wie sie zusammenhängen. Die Berufserfahrung im Finanzcontrolling, die sein Autorenprofil hervorhebt, kommt hier zur Anwendung.</p>
+          <p class="vb-intro">Dazu trat das gemeinsame Buch „immocation – Die Do-it-yourself-Rente“, 2017 im Selbstverlag erschienen, mit gut 300 Seiten. Ein Teil begründet den Ansatz, der andere führt von der Suche über Prüfung, Kalkulation und Bankgespräch bis zum Notar und zum Eigentumsübergang. Eine Rezension auf dem Blog bookbeaches, die drei von fünf Sternen vergab, lobte den Praxisteil ausdrücklich. Den ersten Teil hielt sie für einseitig: Alternativen wie ETFs kämen kurz und abwertend vor, wissenschaftliche Grundlagen spielten kaum eine Rolle, und die Autoren hätten ein eigenes geschäftliches Interesse am Thema. Beides gehört zum Bild. Die Stärke liegt in der Anleitung, die Frage, ob eine vermietete Wohnung für einen bestimmten Menschen die richtige Anlage ist, beantwortet sie damit noch nicht.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Vom eigenen Wissen zur Plattform</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Auf YouTube begannen die beiden, von ihren Erfahrungen zu berichten, und die Sache wuchs schnell. immocation wurde nach Angaben des eigenen Shops 2016 von Lücke und Loibl gegründet. Die Konzernlaufbahn gaben sie auf. Heute gehören ein Podcast, Videos, ein Buch und ein Coaching-Programm dazu; das AIZ-Interview nennt 24 Coaches mit unterschiedlichen Strategien. Das Unternehmen beschreibt sich selbst als größte Ausbildungsplattform für private Immobilieninvestoren im deutschsprachigen Raum und spricht von fast hundert Mitarbeitenden. Als Ziel nennen die Gründer, das Investieren verständlicher zu erklären als die Angebote, die sie vorgefunden hatten.</p>
+          <p class="vb-intro">Für eine Fünf ist das ein weiter Weg. Wissen, das zunächst dem eigenen Schutz diente, wird öffentlich. Eine mögliche Lesart: Das Mikrofon fällt leichter, wenn es um eine Sache geht, die man durchdrungen hat, und wenn der vertraute Partner dabei ist. Bemerkenswert ist auch eine Angabe aus dem AIZ-Interview, nach der Stefan das Investieren in Immobilien eher als Hobby betrachtet. Das klingt nach jemandem, den der Gegenstand selbst beschäftigt.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallelen im selben Subtyp: Mark Zuckerberg, Blaise Pascal und Louis Klamroth</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Mit <a href="#beruehmte-mark-zuckerberg">Mark Zuckerberg (SX5w6)</a> verbindet Loibl im vorhandenen Porträt vor allem ein Motiv: Wesentliche Entscheidungen werden in einem sehr kleinen Kreis des Vertrauens getragen. Größe und Art der Unternehmen sind nicht vergleichbar. Das Porträt von <a href="#beruehmte-blaise-pascal">Blaise Pascal (SX5w6)</a> beschreibt, wie der Sechserflügel selbst eine große Frage in eine Abwägung von Gewinn und Verlust übersetzt. Bei Loibl geschieht das im Kleinen, bei Kaufpreis, Eigenkapital, Rate und Miete. <a href="#beruehmte-louis-klamroth">Louis Klamroth (SX5w6)</a> wird dort als jemand gelesen, der vor einem riskanten Schritt die Regeln klärt, die ihn schützen. Checkliste und gemeinsame Struktur bei Loibl haben eine verwandte Funktion.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Licht, Schatten und eine offene Frage</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Das Licht dieses Musters ist Verlässlichkeit im Konkreten. Aus Skepsis wird keine pauschale Ablehnung. Loibl prüft, probiert mit überschaubaren Objekten und hält fest, was er gelernt hat. Andere bekommen eine Rechnung und eine Reihenfolge in die Hand.</p>
+          <p class="vb-intro">Der mögliche Schatten liegt beim gleichen Werkzeug. Eine Tabelle zeigt nur, was jemand in sie einträgt. Annahmen über Miete, Zinsen, Reparaturen oder Leerstand können falsch sein, und ein sauber gerechnetes Ergebnis wirkt sicherer, als die Zukunft ist. Wer aus eigener Erfahrung lehrt, trägt außerdem die Versuchung, den eigenen Weg für den naheliegenden zu halten. Die Kritik der Rezension am einseitigen Begründungsteil berührt diesen Punkt. Ob und wie Loibl damit heute umgeht, geben die gelesenen Quellen nicht her.</p>
+          <p class="vb-intro">Der Entwicklungsweg der Fünf führt vom Sammeln und Absichern zum Teilnehmen, auch wo etwas unberechenbar bleibt. Beim sexuellen Subtyp mit Sechserflügel gehört dazu, Vertrauen zu schenken, ohne es vollständig durch Regeln ersetzen zu wollen. Die gemeinsame Holding und die offene Weitergabe des Gelernten lassen sich als solche Schritte lesen. Der Igel bleibt dabei ein Igel: Er rechnet nach, bevor er läuft.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/sx5", label:"SX5 – Der Igel: Subtyp-Profil"},
+        {route:"beruehmte-mark-zuckerberg", label:"Porträt: Mark Zuckerberg (SX5w6)"},
+        {route:"beruehmte-blaise-pascal", label:"Porträt: Blaise Pascal (SX5w6)"},
+        {route:"beruehmte-louis-klamroth", label:"Porträt: Louis Klamroth (SX5w6)"},
+        {route:"lebensmusterkompass/sx5", label:"Lebensmusterkompass: SX5 – Igel"},
+      ])}
+    </div>
+  `);
+}

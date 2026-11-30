@@ -3930,3 +3930,79 @@ export function paulinaKrasaPortraitPage() {
     </div>
   `);
 }
+
+export function stefanLoiblPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Famous Personalities")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-stefan-loibl-portrait.jpg" alt="Stefan Loibl – Portrait" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Stefan Loibl</p>
+        <p class="krim-portrait-typ">SX5w6 &middot; Sexual Type 5 with Six-wing</p>
+        <p class="krim-portrait-subtitle">Entrepreneur, author and podcaster, co-founder of immocation &ndash; Animal correspondence: Hedgehog</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. The hedgehog that does the sums first</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">In the Enneagram Healing Compass, the hedgehog stands for the sexual Five. It is careful, watches for a long time and protects itself. Once it has gained trust, though, it moves with surprising determination. In Stefan Loibl's path, this image can be applied to a subject that makes many people nervous: buying an apartment in order to rent it out.</p>
+          <p class="vb-intro">Loibl studied business informatics. At university he met Marco Lücke. Both went into the corporate world and stayed for about ten years. An author profile names IBM and Hilti as Loibl's stations, where he worked as a project and finance manager; Lücke puts the roles simply: he went into sales and Stefan became the finance person. Loibl invested in shares early on. In a podcast he also names a goal behind it, in German: „Ich wollte nicht bis Mitte 60 arbeiten“ – he did not want to work until his mid-sixties.</p>
+          <p class="vb-intro">At first he had the common reservations about property, such as the worry about tenants who do not pay. An event on property sold through sales organisations with tax-saving models did not convince him. Later he drew a connection he had not seen for a long time: his grandfather, an entrepreneur who built up a retail business, had financed his old age with rental income.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. The sexual Five: opening up through one person</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">In Naranjo's teaching on subtypes, the theme of the sexual Five is trust. Like every Five, this one keeps some distance and is economical with its energy. At the same time it looks for the one connection in which it can commit completely.</p>
+          <p class="vb-intro">What follows is an interpretation and not a finding about Loibl's inner life. It is striking how closely his start is tied to one person. Lücke had read in a blog post about an apartment that pays itself off through rent, and about the leverage effect of a loan. According to the account in the magazine AIZ, Stefan was quickly convinced. In the podcast Loibl himself names two further drivers: competition with his friend and the worry of missing an opportunity. About two months after the conversation he bought his first apartment.</p>
+          <p class="vb-intro">It did not stop at swapping tips. The two decided to build wealth together and set up a joint holding company for this. A Five usually dislikes sharing control over the things that give it security. Here, part of that control deliberately rests with a second person he has known since university. From the perspective of the Five, this can be understood as the trust theme of the sexual subtype.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. The Six wing: check, secure, make a checklist</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The Six wing gives the Five an eye for risk and a wish for a tested procedure. In Loibl's case the observable traces are concrete. The first joint investment, at the end of 2015, is told with exact figures: a purchase price of 58,000 euros, 7,000 euros of their own money, a bank instalment of 256 euros and a rent of 420 euros.</p>
+          <p class="vb-intro">What counted for locations was the expected cash flow; Heidenheim an der Brenz is one example. In his account you do not need to be on site all the time once an apartment is let. In Bonn they had a student carry out viewings according to their checklist. In this way personal observation becomes a process that someone else can carry out too.</p>
+          <p class="vb-intro">Retirement provision is the motive the two name publicly. According to the description of their book, they built their own pension with six small condominiums within two years. That is their account, and it refers to a particular period in the market. It says nothing reliable about what others will earn in the future. Read through the Six wing, what fits above all is the question behind it: What can I rely on later if I do not want to rely on other people's promises?</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. The substance: a calculation others can follow</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Loibl's professional contribution lies in breaking a confusing decision into steps that can be checked. In 2017 a specialist blog introduced him as a controller who invests in residential property and spoke with him about "Excel für Immobilien" (Excel for property). The offer included a calculation tool called Immobilien Deal Optimizer, in a free and a full version, which also ran in LibreOffice and on the Mac. Anyone who builds such a sheet has to decide which figures determine whether an offer is good and how they depend on each other. The experience in financial controlling that his author profile highlights is put to use here.</p>
+          <p class="vb-intro">Then came the joint book "immocation – Die Do-it-yourself-Rente" (the do-it-yourself pension), self-published in 2017, with a good 300 pages. One part argues for the approach; the other leads from the search through checking, calculation and the talk with the bank to the notary and the transfer of ownership. A review on the blog bookbeaches, which gave three out of five stars, expressly praised the practical part. It found the first part one-sided: alternatives such as ETFs were treated briefly and dismissively, research played hardly any role, and the authors had a business interest of their own in the subject. Both belong to the picture. The strength lies in the instructions; they do not yet answer whether a rented apartment is the right investment for a particular person.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. From private knowledge to a platform</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The two began to report on their experiences on YouTube, and the project grew quickly. According to the company's own shop, Lücke and Loibl founded immocation in 2016. They gave up their corporate careers. Today there is a podcast, videos, a book and a coaching programme; the AIZ interview mentions 24 coaches with different strategies. The company describes itself as the largest training platform for private property investors in the German-speaking world and speaks of almost a hundred staff. The founders say their aim is to explain investing more clearly than the offers they had found.</p>
+          <p class="vb-intro">For a Five this is a long way. Knowledge that first served one's own protection becomes public. One possible reading: the microphone is easier when the subject is one you have worked through thoroughly, and when the trusted partner is there. Also notable is a remark in the AIZ interview that Stefan sees property investing more as a hobby. It sounds like someone who is occupied by the subject itself.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallels in the same subtype: Mark Zuckerberg, Blaise Pascal and Louis Klamroth</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">What links Loibl with the existing portrait of <a href="#beruehmte-mark-zuckerberg">Mark Zuckerberg (SX5w6)</a> is mainly one motif: major decisions are carried within a very small circle of trust. The companies are not comparable in size or kind. The portrait of <a href="#beruehmte-blaise-pascal">Blaise Pascal (SX5w6)</a> describes how the Six wing turns even a vast question into a weighing of gain and loss. With Loibl this happens on a small scale, with purchase price, own capital, instalment and rent. The portrait of <a href="#beruehmte-louis-klamroth">Louis Klamroth (SX5w6)</a> reads him as someone who settles the protective rules before a risky step. Loibl's checklist and shared structure serve a related purpose.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Light, shadow and an open question</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The light side of this pattern is reliability in concrete matters. Scepticism does not turn into blanket rejection. Loibl checks, tries things out with manageable properties and records what he has learned. Others are given a calculation and a sequence of steps.</p>
+          <p class="vb-intro">The possible shadow lies in the same tool. A spreadsheet shows only what someone enters into it. Assumptions about rent, interest, repairs or vacancy can be wrong, and a neatly calculated result looks more certain than the future is. Anyone who teaches from personal experience also faces the temptation to treat their own path as the obvious one. The review's criticism of the one-sided argument touches on this point. The sources read here do not show whether or how Loibl deals with it today.</p>
+          <p class="vb-intro">The Five's path of development leads from collecting and securing towards taking part, even where something remains unpredictable. For the sexual subtype with a Six wing this includes giving trust without trying to replace it entirely with rules. The joint holding company and the open sharing of what was learned can be read as such steps. The hedgehog remains a hedgehog: it does the sums before it runs.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "The nine types in depth &ndash; protective patterns, passions and the path to essence.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 subtypes: passions, protective strategies, and paths to healing from therapeutic practice.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 personalities, 27 inner logics &ndash; the handbook for precise self- and other-awareness in the Enneagram.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"All famous personalities"},
+        {route:"subtype/sx5", label:"SX5 – The Hedgehog: Subtype Profile"},
+        {route:"beruehmte-mark-zuckerberg", label:"Portrait: Mark Zuckerberg (SX5w6)"},
+        {route:"beruehmte-blaise-pascal", label:"Portrait: Blaise Pascal (SX5w6)"},
+        {route:"beruehmte-louis-klamroth", label:"Portrait: Louis Klamroth (SX5w6)"},
+        {route:"lebensmusterkompass/sx5", label:"Life Pattern Compass: SX5 – Hedgehog"},
+      ])}
+    </div>
+  `);
+}

@@ -2,6 +2,7 @@
 // Format: { date: "JJJJ-MM-TT", text: "Deutscher Text", text_en: "English text" }
 // Neueste Einträge oben. Datum als ISO-String (wird alphabetisch verglichen).
 var CHANGELOG = [
+    { version: "v2819", date: "2026-11-30", text: "Neues Porträt: Stefan Loibl (SX5w6) – Unternehmer und Podcaster, der Igel, der erst nachrechnet.", text_en: "New portrait: Stefan Loibl (SX5w6) – entrepreneur and podcaster, the hedgehog that does the sums first.", route: "beruehmte-stefan-loibl" },
     { version: "v2818", date: "2026-11-30", text: "Neues Porträt: Paulina Krasa (SO1w2) – Journalistin und Podcasterin (›Mordlust‹), die Gans, die auf die Lücke aufmerksam macht.", text_en: "New portrait: Paulina Krasa (SO1w2) – journalist and podcaster (‘Mordlust’), the goose that points out the gap.", route: "beruehmte-paulina-krasa" },
     { version: "v2817", date: "2026-11-30", text: "Neues Porträt: Ed Yardeni (SO5w6) – US-amerikanischer Ökonom und Marktstratege, der Oktopus am Datenmeer.", text_en: "New portrait: Ed Yardeni (SO5w6) – American economist and market strategist, the octopus by a sea of data.", route: "beruehmte-ed-yardeni" },
     { version: "v2816", date: "2026-11-30", text: "Neues Porträt: Reeve Collins (SO7w6) – Internet- und Blockchain-Unternehmer, der Biber der digitalen Gewässer.", text_en: "New portrait: Reeve Collins (SO7w6) – internet and blockchain entrepreneur, the beaver of digital waters.", route: "beruehmte-reeve-collins" },

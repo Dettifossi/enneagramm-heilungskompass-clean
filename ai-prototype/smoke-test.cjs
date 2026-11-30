@@ -377,6 +377,8 @@ const ROUTES = [
   { hash: "en/#beruehmte-ed-yardeni", label: "Neues EN-Porträt: Ed Yardeni" },
   { hash: "#beruehmte-paulina-krasa", label: "Neues Porträt: Paulina Krasa" },
   { hash: "en/#beruehmte-paulina-krasa", label: "Neues EN-Porträt: Paulina Krasa" },
+  { hash: "#beruehmte-stefan-loibl", label: "Neues Porträt: Stefan Loibl" },
+  { hash: "en/#beruehmte-stefan-loibl", label: "Neues EN-Porträt: Stefan Loibl" },
   { hash: "#beruehmte-wolfgang-voelz", label: "Neues Porträt: Wolfgang Völz" },
   { hash: "en/#beruehmte-wolfgang-voelz", label: "Neues EN-Porträt: Wolfgang Völz" },
   { hash: "#beruehmte-henri-rousseau", label: "Neues Porträt: Henri Rousseau" },

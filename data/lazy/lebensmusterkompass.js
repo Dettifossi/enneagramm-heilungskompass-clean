@@ -287,7 +287,7 @@ export const LEBENSMUSTERKOMPASS = {
   SX5: {
     tier: "Igel",
     kernthema: "Stacheln nach außen, Weichheit innen – Vertrauen als exklusiver, geschützter Raum",
-    beispiele: ["Frédéric Chopin", "Taylor Swift", "Tilda Swinton", "Friedrich Nietzsche", "Greta Garbo", "Mark Zuckerberg", "Edward Snowden", "Jodie Foster", "Jeffrey Dahmer", "Joel Rifkin", "Hugh Warwick", "Der Mann von Gerasa", "Alan Turing", "Blaise Pascal", "Jean-Jacques Rousseau", "Bryan Johnson", "Archimedes", "Andy Warhol", "Roman Polanski", "Louis Klamroth"],
+    beispiele: ["Stefan Loibl", "Frédéric Chopin", "Taylor Swift", "Tilda Swinton", "Friedrich Nietzsche", "Greta Garbo", "Mark Zuckerberg", "Edward Snowden", "Jodie Foster", "Jeffrey Dahmer", "Joel Rifkin", "Hugh Warwick", "Der Mann von Gerasa", "Alan Turing", "Blaise Pascal", "Jean-Jacques Rousseau", "Bryan Johnson", "Archimedes", "Andy Warhol", "Roman Polanski", "Louis Klamroth"],
     fingerabdruecke: [
       {
         titel: "Stacheln nach außen, außergewöhnliche Weichheit darunter – nur für sehr wenige zugänglich",
