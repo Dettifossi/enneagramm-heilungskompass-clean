@@ -2,6 +2,7 @@
 // Format: { date: "JJJJ-MM-TT", text: "Deutscher Text", text_en: "English text" }
 // Neueste Einträge oben. Datum als ISO-String (wird alphabetisch verglichen).
 var CHANGELOG = [
+    { version: "v2814", date: "2026-11-30", text: "Neues Porträt: Lisa Maria Potthoff (SX6w7) – deutsche Schauspielerin, die Wölfin ohne Heldenpose.", text_en: "New portrait: Lisa Maria Potthoff (SX6w7) – German actress, the she-wolf without a hero's pose.", route: "beruehmte-lisa-maria-potthoff" },
     { version: "v2813", date: "2026-11-30", text: "Neues Porträt: Rianne van Rompaey (SO4w3) – niederländisches Model und Schauspielerin, das Gürteltier.", text_en: "New portrait: Rianne van Rompaey (SO4w3) – Dutch model and actress, the armadillo.", route: "beruehmte-rianne-van-rompaey" },
     { version: "v2812", date: "2026-11-30", text: "Neues Porträt: Laís Ribeiro (SO3w4) – brasilianisches Model, der Gepard auf dem Laufsteg.", text_en: "New portrait: Laís Ribeiro (SO3w4) – Brazilian model, the cheetah on the runway.", route: "beruehmte-lais-ribeiro" },
     { version: "v2811", date: "2026-11-30", text: "Neues Porträt: Anna Nicole Smith (SX6w7) – Model und Fernsehdarstellerin, der Wolf, der gesehen werden wollte.", text_en: "New portrait: Anna Nicole Smith (SX6w7) – model and television personality, the wolf who wanted to be noticed.", route: "beruehmte-anna-nicole-smith" },

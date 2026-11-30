@@ -3563,3 +3563,76 @@ export function rianneVanRompaeyPortraitPage() {
     </div>
   `);
 }
+
+export function lisaMariaPotthoffPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Famous Personalities")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-lisa-maria-potthoff-portrait.jpg" alt="Lisa Maria Potthoff – Portrait" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Lisa Maria Potthoff</p>
+        <p class="krim-portrait-typ">SX6w7 &middot; Sexual Type 6 with Seven-wing</p>
+        <p class="krim-portrait-subtitle">German actress, born 1978 in Berlin &ndash; Animal correspondence: Wolf</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. A she-wolf without a hero's pose</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">In the Compass, the wolf is the animal of the sexual Six. It is attentive, scans its surroundings and knows that strength can be an answer to danger. With Lisa Maria Potthoff, this alertness comes with something rarely heard from action performers: she does not play the danger down.</p>
+          <p class="vb-intro">She was born in Berlin on July 25, 1978, and grew up in the Munich area. At 14 she appeared as an extra on “Derrick”, from 16 she took small parts in series, and in 1995 she was seen in “Polizeiruf 110” and “SOKO 5113”. From 1997 she trained as an actress in Munich and later also performed on stage in Munich and Dortmund. So she came into the profession early and step by step.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. The sexual Six: putting something up against fear</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The sexual Six counts as the counter-type: it meets fear by growing strong and moving forward. Naranjo speaks of strength and beauty. Behind it stands the question whether you can defend yourself when it matters.</p>
+          <p class="vb-intro">Potthoff has told of a memory. As a teenager she was sitting alone on a commuter train when a man deliberately harassed her with looks and words. He did not touch her, and she got off at the next station. The experience stayed with her for a long time. She called it a terrible feeling that many women have nothing physical to set against a man.</p>
+          <p class="vb-intro">For her role as Sarah Kohr she learned several martial arts, Krav Maga among them, and she has stayed with it. The training gives her a sense of security, she said in 2022, but hardly makes her braver, since she remains physically weaker. One should avoid danger. She does believe, though, that today she would not freeze as easily. This is how someone speaks who looks closely at a threat and judges her own strength soberly. In this mix of preparation and caution the Six is easy to recognize. Whether that train ride shaped her life we do not know; it should not become an explanation for everything.</p>
+          <p class="vb-intro">She has thought about other women too. The biggest problem in a threatening situation, in her view, is that many do not scream and do not use the moment of surprise. That is why in Krav Maga one first learns to summon aggression. Nor would she walk provocatively across Berlin's Alexanderplatz at night. For her, courage and avoidance do not exclude each other.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. What she can do</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Potthoff's particular ability lies in the range between comedy and physical work. Her film breakthrough came in 2003 with “Soloalbum” alongside Matthias Schweighöfer. Comedies and dramas such as “Schwere Jungs” and “Pornorama” followed, and in 2008 her first leading film role in “Die Geschichte vom Brandner Kaspar”.</p>
+          <p class="vb-intro">Since “Dampfnudelblues” (2013) she has played Susi in the Eberhofer crime films based on Rita Falk's books, the girlfriend of the lead character opposite Sebastian Bezzel. Keeping a comic figure alive across many films takes exact timing and the ability to take her seriously. She says she loves the character but also has a great deal of respect for playing her.</p>
+          <p class="vb-intro">Sarah Kohr, in the ZDF series of the same name, is quite different: an investigator who goes in with her body. According to Potthoff, each film has one to three fights that cannot be worked out on set, and rehearsals sometimes begin a month ahead. A believable fight is choreography and acting at once. You have to command the movement so securely that a character still shows within it.</p>
+          <p class="vb-intro">For her, a character's exterior is part of the craft too. Susi's costumes, including the leopard-print jeans and the pink pair, were settled together in 2012; she likes developing a character through costume. She sees no need for a spin-off about Susi, since the series works best as it is, though she is glad the character now carries more weight. That, too, is an eye for the whole: a popular supporting figure does not have to stand alone at the centre.</p>
+          <p class="vb-intro">Beyond these two series the range is wide as well. She played a bride in a black comedy, the manager of a gay soccer team in “Guys and Balls” and Eleonore Schikaneder in “Sommer der Gaukler”. On television she already carried a leading role in 2001 in “Die Tochter des Kommissars”. For a time she also investigated in the Usedom crime series. Moving like this between farce, period material and crime guards against being fixed to one kind of role.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. The Seven wing: variety, sociability, plain speaking</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The Seven wing makes the Six more agile, more outgoing and curious about possibilities. The best thing about her job, Potthoff says, is getting to slip into very different roles. She could also imagine a superhero film or a historical figure. Compared with Sarah Kohr, she describes herself as far more communicative and sociable.</p>
+          <p class="vb-intro">By her own account she shares one attitude with her character: when she is convinced of something, she mostly has little fear of how her actions come across. She is willing to be open to attack in discussions, and when she thinks she can solve a problem, it is hard to talk her out of it. She does not share the character's walks along the edge of legality. Here is a Six whose courage is tied to conviction.</p>
+          <p class="vb-intro">She also stays grounded about success. The Eberhofer series, she says, should not go on at any price, not merely for the sake of filming. The team decides from film to film, and the quality has to be right.</p>
+          <p class="vb-intro">Her distance from self-presentation fits the picture. She admits that Instagram does impress her and that she then compares herself with ideals, of motherhood, work or looks. Telling others to do things the way she does would strike her as vain. The Six examines authorities, the smiling ones too, and is reluctant to set itself up as one.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Parallels in the same subtype: Katja Riemann and Anna Loos</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="#beruehmte-katja-riemann">Katja Riemann (SX6w7)</a> stands for the combative side of the same subtype in plain speaking: she takes positions and does not dodge disagreement. Potthoff, too, describes making herself open to attack for a conviction, though with a quieter public presence.</p>
+          <p class="vb-intro"><a href="#beruehmte-anna-loos">Anna Loos (SX6w7)</a> likewise combines versatility with a role as an investigator in a German crime series. Both show how the Seven wing turns the Six's watchfulness into agility and a love of play.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Failure, light and shadow</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">In an interview she said she would rather talk openly about her everyday failures than present herself as perfect. As a recent example she named a martial arts move, the tornado kick, that she failed at. Professional rejections hit her, but the experience that things always go on helps. She no longer falls into weeks-long crises, and getting older makes her calmer. Without failures, she thinks, one grows comfortable and stops working on oneself. She often has to remind herself, though, to see setbacks as a chance. That very afterthought is convincing: composure is something practiced.</p>
+          <p class="vb-intro">The light side of this subtype includes loyalty to what one holds to be right, commitment with the whole body and a humor that loosens toughness. The possible shadow lies in wanting to be armed at all times and drawing safety only from one's own ability to fight back. The Six's path leads to trust, also where not everything can be checked and fended off. When Potthoff says openly that she remains vulnerable despite training, it sounds like a step in that direction.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "The nine types in depth &ndash; protective patterns, passions and the path to essence.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 subtypes: passions, protective strategies, and paths to healing from therapeutic practice.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 personalities, 27 inner logics &ndash; the handbook for precise self- and other-awareness in the Enneagram.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"All famous personalities"},
+        {route:"subtype/sx6", label:"SX6 – The Wolf: Subtype Profile"},
+        {route:"beruehmte-katja-riemann", label:"Portrait: Katja Riemann (SX6w7)"},
+        {route:"beruehmte-anna-loos", label:"Portrait: Anna Loos (SX6w7)"},
+        {route:"lebensmusterkompass/sx6", label:"Life Pattern Compass: SX6 – Wolf"},
+      ])}
+    </div>
+  `);
+}

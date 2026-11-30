@@ -3605,3 +3605,76 @@ export function rianneVanRompaeyPortraitPage() {
     </div>
   `);
 }
+
+export function lisaMariaPotthoffPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-lisa-maria-potthoff-portrait.jpg" alt="Lisa Maria Potthoff – Porträt" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Lisa Maria Potthoff</p>
+        <p class="krim-portrait-typ">SX6w7 &middot; Sexueller Typ 6 mit Siebenerflügel</p>
+        <p class="krim-portrait-subtitle">Deutsche Schauspielerin, geb. 1978 in Berlin &ndash; Tierentsprechung: Wolf</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Eine Wölfin ohne Heldenpose</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Wolf ist im Kompass das Tier der sexuellen Sechs. Er ist aufmerksam, prüft seine Umgebung und weiß, dass Stärke eine Antwort auf Gefahr sein kann. Bei Lisa Maria Potthoff gehört zu dieser Wachheit etwas, das man bei Actiondarstellerinnen selten hört: Sie redet die Gefahr nicht klein.</p>
+          <p class="vb-intro">Geboren wurde sie am 25. Juli 1978 in Berlin, aufgewachsen ist sie im Raum München. Mit 14 stand sie als Komparsin für „Derrick“ vor der Kamera, ab 16 übernahm sie kleine Rollen in Serien, 1995 war sie in „Polizeiruf 110“ und „SOKO 5113“ zu sehen. Ab 1997 absolvierte sie eine Schauspielausbildung in München, danach spielte sie auch Theater in München und Dortmund. Sie kam also früh und Schritt für Schritt in den Beruf.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Die sexuelle Sechs: der Angst etwas entgegensetzen</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Die sexuelle Sechs gilt als Kontratyp: Sie begegnet der Angst, indem sie stark wird und nach vorn geht. Naranjo spricht von Stärke und Schönheit. Dahinter steht die Frage, ob man sich wehren kann, wenn es darauf ankommt.</p>
+          <p class="vb-intro">Potthoff hat dazu eine Erinnerung erzählt. Als Jugendliche saß sie allein in einer S-Bahn, als ein Mann sie mit Blicken und Worten gezielt bedrängte. Er rührte sie nicht an, und sie stieg an der nächsten Station aus. Das Erlebte beschäftigte sie noch lange. Dass viele Frauen einem Mann körperlich nichts entgegensetzen können, nannte sie ein furchtbares Gefühl.</p>
+          <p class="vb-intro">Für ihre Rolle als Sarah Kohr lernte sie mehrere Kampfsportarten, darunter Krav Maga, und sie ist dabei geblieben. Das Training gebe ihr Sicherheit, sagte sie 2022, mache sie aber kaum mutiger, denn körperlich bleibe sie unterlegen. Gefahren solle man meiden. Sie glaubt allerdings, dass sie heute nicht mehr so leicht erstarren würde. So spricht jemand, der die Bedrohung genau ansieht und die eigene Stärke nüchtern einschätzt. In dieser Mischung aus Vorbereitung und Vorsicht lässt sich die Sechs gut erkennen. Ob jene Fahrt in der S-Bahn für ihr Leben prägend war, wissen wir nicht; sie sollte nicht zur Erklärung für alles werden.</p>
+          <p class="vb-intro">Auch über andere Frauen hat sie sich Gedanken gemacht. Das größte Problem in einer Bedrohung sieht sie darin, dass viele nicht schreien und den Moment der Überraschung nicht nutzen. Deshalb lerne man im Krav Maga zuerst, Aggression aufzubauen. Sie würde nachts auch nicht herausfordernd über den Berliner Alexanderplatz gehen. Mut und Vermeidung schließen sich für sie nicht aus.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Was sie kann</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Potthoffs besondere Fähigkeit liegt in der Spannweite zwischen Komik und Körperarbeit. Ihren Kinodurchbruch hatte sie 2003 mit „Soloalbum“ neben Matthias Schweighöfer. Es folgten Komödien und Dramen wie „Schwere Jungs“ und „Pornorama“, 2008 die erste Kinohauptrolle in „Die Geschichte vom Brandner Kaspar“.</p>
+          <p class="vb-intro">Seit „Dampfnudelblues“ (2013) spielt sie in den Eberhofer-Krimis nach Rita Falk die Susi, die Freundin der Hauptfigur an der Seite von Sebastian Bezzel. Eine Komödienfigur über viele Filme lebendig zu halten, verlangt genaues Timing und die Fähigkeit, sie ernst zu nehmen. Von sich selbst sagt sie, sie liebe die Figur, habe „aber auch ganz viel Respekt davor, sie zu spielen“.</p>
+          <p class="vb-intro">Ganz anders Sarah Kohr in der gleichnamigen ZDF-Reihe: eine Ermittlerin, die körperlich hineingeht. Pro Film gibt es nach Potthoffs Worten ein bis drei Kämpfe, die sich nicht erst am Set erarbeiten lassen; die Proben beginnen teils einen Monat vorher. Glaubwürdige Kämpfe sind Choreografie und Spiel zugleich. Man muss die Bewegung so sicher beherrschen, dass darin noch eine Figur sichtbar bleibt.</p>
+          <p class="vb-intro">Zum Handwerk gehört bei ihr auch das Äußere einer Figur. Die Kostüme der Susi, darunter die Jeans im Leopardenmuster und die pinke, wurden 2012 gemeinsam festgelegt; sie schätzt es, eine Figur auch über das Kostüm zu entwickeln. Ein eigener Ableger für die Susi sei nicht nötig, die Reihe funktioniere so, wie sie ist, am besten. Sie freue sich aber, dass die Figur inzwischen eine tragendere Rolle habe. Auch das ist Blick für das Ganze: Eine beliebte Nebenfigur muss nicht allein im Mittelpunkt stehen.</p>
+          <p class="vb-intro">Auch jenseits dieser beiden Reihen ist die Spanne groß. In einer schwarzen Komödie über eine Hochzeitsgesellschaft spielte sie die Braut, in „Männer wie wir“ die Managerin einer schwulen Fußballmannschaft, in „Sommer der Gaukler“ Eleonore Schikaneder. Im Fernsehen trug sie schon 2001 mit „Die Tochter des Kommissars“ eine Hauptrolle. Zeitweise ermittelte sie außerdem in der Usedom-Krimireihe. Solche Wechsel zwischen Klamauk, Historienstoff und Krimi schützen davor, auf einen Typ von Rolle festgelegt zu werden.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Der Siebenerflügel: Vielfalt, Geselligkeit, offenes Wort</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Siebenerflügel macht die Sechs beweglicher, kontaktfreudiger und neugierig auf Möglichkeiten. Das Schönste an ihrem Beruf sei, in die verschiedensten Rollen schlüpfen zu dürfen, sagt Potthoff. Sie könne sich auch einen Superheldenfilm oder eine historische Figur vorstellen. Im Vergleich zu Sarah Kohr beschreibt sie sich als deutlich kommunikativer und geselliger.</p>
+          <p class="vb-intro">Mit ihrer Figur teilt sie nach eigener Aussage eine Haltung: Wenn sie von etwas überzeugt ist, fürchtet sie meist wenig, wie ihr Handeln ankommt. Sie lässt sich in Diskussionen angreifen, und wenn sie meint, ein Problem lösen zu können, ist sie schwer davon abzubringen. Die Grenzgänge der Figur am Rand der Legalität teile sie nicht. Hier zeigt sich eine Sechs, deren Mut an eine Überzeugung gebunden ist.</p>
+          <p class="vb-intro">Auch beim Erfolgsdenken bleibt sie bodenständig. Die Eberhofer-Reihe solle nicht um jeden Preis weitergehen: „Nur um des Filmens willen wollen wir nicht weitermachen.“ Entschieden werde von Film zu Film, die Qualität solle stimmen.</p>
+          <p class="vb-intro">Zu dem Bild passt ihr Abstand zur Selbstdarstellung. Von Instagram lasse sie sich selbst beeindrucken und vergleiche sich dann mit Idealbildern, etwa von Mutterschaft, Beruf oder Aussehen. Anderen zu sagen, sie sollten es machen wie sie, fände sie eitel. Die Sechs prüft Autoritäten, auch die freundlich lächelnden, und stellt sich ungern selbst als eine hin.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Parallelen im selben Subtyp: Katja Riemann und Anna Loos</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="#beruehmte-katja-riemann">Katja Riemann (SX6w7)</a> steht für die kämpferische Seite desselben Subtyps im offenen Wort: Sie bezieht Position und weicht Widerspruch nicht aus. Auch Potthoff beschreibt, dass sie sich für eine Überzeugung angreifbar macht, wenn auch in einem leiseren öffentlichen Auftreten.</p>
+          <p class="vb-intro"><a href="#beruehmte-anna-loos">Anna Loos (SX6w7)</a> verbindet ebenfalls Wandlungsfähigkeit mit einer deutschen Krimireihe als Ermittlerin. Beide zeigen, wie der Siebenerflügel die Wachsamkeit der Sechs in Beweglichkeit und Spielfreude übersetzt.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Scheitern, Licht und Schatten</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Sie spreche lieber offen über ihr alltägliches Scheitern, als sich perfekt zu zeigen, sagte sie im Interview. Als jüngstes Beispiel nannte sie einen Tritt im Kampfsport, den Tornado-Kick, der ihr nicht gelang. Berufliche Absagen träfen sie, doch die Erfahrung, dass es immer weitergeht, helfe ihr. In eine wochenlange Krise falle sie nicht mehr, auch das Älterwerden mache sie gelassener. Ohne Misserfolge, meint sie, werde man bequem und arbeite nicht mehr an sich. Misserfolge als Chance zu sehen, müsse sie sich allerdings oft erst wieder sagen. Gerade dieser Nachsatz ist glaubwürdig: Die Gelassenheit wird geübt.</p>
+          <p class="vb-intro">Zum Licht dieses Subtyps gehören Loyalität zu dem, was man für richtig hält, Einsatz mit dem ganzen Körper und ein Humor, der Härte auflockert. Der mögliche Schatten liegt darin, immer gerüstet sein zu wollen und Sicherheit allein aus der eigenen Wehrhaftigkeit zu ziehen. Der Weg der Sechs führt zum Vertrauen, auch dort, wo man nicht alles prüfen und abwehren kann. Wenn Potthoff offen sagt, dass sie trotz Training verletzlich bleibt, klingt das wie ein Schritt in diese Richtung.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/sx6", label:"SX6 – Der Wolf: Subtyp-Profil"},
+        {route:"beruehmte-katja-riemann", label:"Porträt: Katja Riemann (SX6w7)"},
+        {route:"beruehmte-anna-loos", label:"Porträt: Anna Loos (SX6w7)"},
+        {route:"lebensmusterkompass/sx6", label:"Lebensmusterkompass: SX6 – Wolf"},
+      ])}
+    </div>
+  `);
+}
