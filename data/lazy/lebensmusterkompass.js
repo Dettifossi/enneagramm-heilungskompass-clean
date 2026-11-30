@@ -368,7 +368,7 @@ export const LEBENSMUSTERKOMPASS = {
   SX4: {
     tier: "Chihuahua",
     kernthema: "Klein von Gestalt, riesig im Innenleben – Intensität, die keine Halbheiten kennt (Naranjo: Konkurrenzneid)",
-    beispiele: ["James Dean", "Voltaire", "Freddie Mercury", "Rihanna", "Billie Eilish", "Ana de Armas", "Linda Leinweber", "Dante Alighieri", "Claude Debussy", "Marquis de Sade", "Bonnie Parker", "Adolf Hitler", "Charles Starkweather", "Paris Hilton", "Bill Kaulitz", "Judas Thaddäus", "Gangaji", "Augustinus von Hippo", "Francisco de Goya", "Jean-Paul Sartre", "Arthur Rimbaud", "Chester Bennington", "David Garrett", "Palina Rojinski", "Prince Rogers Nelson", "Marleen Lohse", "Andrea Sawatzki", "Senta Berger", "Charlie Chaplin", "Camille Claudel"],
+    beispiele: ["Rianne van Rompaey", "James Dean", "Voltaire", "Freddie Mercury", "Rihanna", "Billie Eilish", "Ana de Armas", "Linda Leinweber", "Dante Alighieri", "Claude Debussy", "Marquis de Sade", "Bonnie Parker", "Adolf Hitler", "Charles Starkweather", "Paris Hilton", "Bill Kaulitz", "Judas Thaddäus", "Gangaji", "Augustinus von Hippo", "Francisco de Goya", "Jean-Paul Sartre", "Arthur Rimbaud", "Chester Bennington", "David Garrett", "Palina Rojinski", "Prince Rogers Nelson", "Marleen Lohse", "Andrea Sawatzki", "Senta Berger", "Charlie Chaplin", "Camille Claudel"],
     fingerabdruecke: [
       {
         titel: "Klein von Gestalt oder Herkunft, riesig im Innenleben – Intensität ohne Halbheiten",

@@ -3490,3 +3490,78 @@ export function laisRibeiroPortraitPage() {
     </div>
   `);
 }
+
+export function rianneVanRompaeyPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Famous Personalities")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-rianne-van-rompaey-portrait.jpg" alt="Rianne van Rompaey – Portrait" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Rianne van Rompaey</p>
+        <p class="krim-portrait-typ">SX4w3 &middot; Sexual Type 4 with Three-wing</p>
+        <p class="krim-portrait-subtitle">Dutch model and actress, born 1996 &ndash; Animal correspondence: Chihuahua</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. A small dog, wide awake</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">In the Compass, the Chihuahua is the animal of the sexual Four: fine, alert, deeply feeling and hard to press into a shape that is not its own. With Rianne van Rompaey we first meet something quieter, a face with red hair and fair skin, and behind it a woman who likes to laugh at herself.</p>
+          <p class="vb-intro">She was born on January 3, 1996, in Hoofddorp, and grew up in Wageningen, a small university town that, in her words, you can cross quickly by bike. She attended a Montessori school there and later earned the higher secondary diploma. She began modeling while still at school, after sending photos to the Amsterdam agency Paparazzi. Her first shoot appeared in Dutch Elle in early 2013. She had wanted to be an actress since childhood.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. One day that moved everything</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">In 2014 Nicolas Ghesquière chose her for his first show at Louis Vuitton, and she began her international career as an exclusive model for the house. Looking back, she said she went from high school kid to the top of the industry within a day.</p>
+          <p class="vb-intro">Such a leap asks a lot of a young person. By her own account, she felt somewhat out of place at first. This is where the reading as a Four begins. The basic question of this type is whether you belong with what you are, or whether others have been given something you lack. In the middle of the most sought-after faces in the world, that question can grow very loud. That it sounded just so for her is an interpretation.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. The sexual Four and one's own worth</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Naranjo describes the sexual Four with competition: the sense of lack moves outward and becomes demand, intensity and the urge to be unmistakable. In van Rompaey's interviews there is little sign of a fight. What shows is more a struggle for her own worth.</p>
+          <p class="vb-intro">In a 2020 interview with i-D, she named “my growing sense of self-worth” as her biggest personal success. Someone who calls that her biggest success has apparently not always been able to take it for granted. In 2022 she told ELLE she had realized that neither her body nor her face had to look a certain way. Since she no longer had to be perfect, she enjoyed the work more. She also described the pressure behind it: in this job it feels as if you are only ever as good as your last shoot or show.</p>
+          <p class="vb-intro">The same interview shows what she wants to be: compassionate, relaxed and free, and then an actress. For 2020 she set out to take life more slowly and to be more present. The Four often longs for what is far off; the wish for presence points the other way. Asked how she would change the world, she spoke of putting women in power, and in her dream girl band she placed Simone de Beauvoir, Gloria Steinem, Ruth Bader Ginsburg and Madonna, among others, next to herself. It is meant playfully and still says something about the women who impress her: headstrong figures with a voice of their own.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. What she can do</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Ghesquière's choice was the start of an unusually steady career. She has worked for Chanel, Prada, Valentino, Miu Miu, Alexander McQueen and Bottega Veneta, among others, and appeared on the covers of many national editions of Vogue. For the 1000th issue of Vogue Paris in September 2019 there were four different covers featuring her; she herself called them her greatest professional success. In 2019 Models.com named her runner-up for “Model of the Year”, and it now lists her as an “Industry Icon”.</p>
+          <p class="vb-intro">Her substance lies in her range. The same face carries severe couture as well as a playful staging without the person underneath disappearing. Emmanuelle Alt, then editor-in-chief of Vogue Paris, described her as enthusiastic, interactive and charismatic. A model who thinks along and plays along gives photographers more than a beautiful surface.</p>
+          <p class="vb-intro">There are also tasks that go beyond the still image. She appeared in Louis Vuitton's spring/summer 2016 campaign, for which Jaden Smith also posed, and later in short advertising films for Louis Vuitton and Chanel. A brand that comes back over years is not only booking a face. It is relying on someone being able to create a mood.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. The Three wing: stage, role and protection</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The Three wing gives the Four a sense of direction and a feel for how things come across. With van Rompaey it shows in how clearly she sets her eyes on the next field once something is achieved. The covers were ticked off, ELLE reported in 2022, and now she wanted to act in films; she was taking acting classes. In 2024 she appeared in David Findlay's short film “Faces”, and the film “Forty Love” is listed for 2026.</p>
+          <p class="vb-intro">The parts she wishes for are revealing: characters who are falling apart, physically and emotionally. That is far from the pretty-girl parts she knows from modeling. And she says that putting on such characters is also a way to protect herself. For a Four this is a telling thought: inside a role, the whole feeling may be there without one's own person being up for judgment.</p>
+          <p class="vb-intro">She also works with the Dutch organization VluchtelingenWerk on behalf of refugees and listens to their stories. In February 2025 she announced a break from modeling.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallels in the same subtype: Billie Eilish and David Garrett</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="#beruehmte-billie-eilish">Billie Eilish (SX4w3)</a> also became visible worldwide at a very young age and made her relationship to her body under other people's eyes a public subject. She answered with loose clothes and candid lyrics. Van Rompaey works precisely with her image and is separating her worth from it step by step.</p>
+          <p class="vb-intro"><a href="#beruehmte-david-garrett">David Garrett (SX4w3)</a> left a prescribed frame to find a form of his own. A related movement lies in her wish to go from being the face for others to playing difficult characters, though without his sharp break.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Light and shadow</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The bright side of this path is her humor and her ability to question the industry's yardstick while succeeding within it. In Amsterdam, ELLE wrote, she lives far from the fashion bubble and will happily ride her bike in pajamas.</p>
+          <p class="vb-intro">The shadow that threatens the sexual Four is looking for one's worth in comparison, in a profession made of comparisons. Her path leads to the experience that nothing essential is missing. Van Rompaey's sentences about self-worth sound like someone who has worked on exactly this. The sources do not show the open competitiveness that Naranjo's description would lead one to expect, so the reading as SX4w3 remains an interpretation to be taken with care.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "The nine types in depth &ndash; protective patterns, passions and the path to essence.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 subtypes: passions, protective strategies, and paths to healing from therapeutic practice.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 personalities, 27 inner logics &ndash; the handbook for precise self- and other-awareness in the Enneagram.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"All famous personalities"},
+        {route:"subtype/sx4", label:"SX4 – The Chihuahua: Subtype Profile"},
+        {route:"beruehmte-billie-eilish", label:"Portrait: Billie Eilish (SX4w3)"},
+        {route:"beruehmte-david-garrett", label:"Portrait: David Garrett (SX4w3)"},
+        {route:"lebensmusterkompass/sx4", label:"Life Pattern Compass: SX4 – Chihuahua"},
+      ])}
+    </div>
+  `);
+}

@@ -3532,3 +3532,78 @@ export function laisRibeiroPortraitPage() {
     </div>
   `);
 }
+
+export function rianneVanRompaeyPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-rianne-van-rompaey-portrait.jpg" alt="Rianne van Rompaey – Porträt" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Rianne van Rompaey</p>
+        <p class="krim-portrait-typ">SX4w3 &middot; Sexueller Typ 4 mit Dreierflügel</p>
+        <p class="krim-portrait-subtitle">Niederländisches Model und Schauspielerin, geb. 1996 &ndash; Tierentsprechung: Chihuahua</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Kleiner Hund, große Wachheit</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Chihuahua ist im Kompass das Tier der sexuellen Vier: fein, wach, von starker Empfindung und schwer in eine fremde Form zu bringen. Bei Rianne van Rompaey begegnet uns zunächst etwas Leiseres, ein Gesicht mit rotem Haar und heller Haut, und dahinter eine Frau, die gern über sich selbst lacht.</p>
+          <p class="vb-intro">Geboren wurde sie am 3. Januar 1996 in Hoofddorp. Aufgewachsen ist sie in Wageningen, einer kleinen Universitätsstadt, die man nach ihren Worten mit dem Rad rasch durchquert. Dort besuchte sie eine Montessorischule und legte später den höheren Schulabschluss ab. Noch als Schülerin begann sie zu modeln, nachdem sie der Agentur Paparazzi in Amsterdam Fotos geschickt hatte. Anfang 2013 erschien ihre erste Strecke in der niederländischen Elle. Schauspielerin wollte sie schon als Kind werden.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Ein Tag, der alles verschob</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">2014 wählte Nicolas Ghesquière sie für seine erste Schau bei Louis Vuitton aus, sie eröffnete damit ihre internationale Laufbahn als Exklusivmodel des Hauses. Rückblickend sagte sie, sie sei innerhalb eines Tages von der Oberschülerin an die Spitze der Branche geraten.</p>
+          <p class="vb-intro">Ein solcher Sprung verlangt viel von einem jungen Menschen. Anfangs fühlte sie sich nach eigener Darstellung etwas fehl am Platz. Hier setzt die Deutung als Vier an. Die Grundfrage dieses Typs lautet, ob man mit dem, was man ist, dazugehört oder ob den anderen etwas gegeben ist, das einem selbst fehlt. Mitten unter den begehrtesten Gesichtern der Welt kann diese Frage sehr laut werden. Dass sie bei ihr genau so geklungen hat, ist eine Lesart.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Die sexuelle Vier und der Wert der eigenen Person</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Naranjo beschreibt die sexuelle Vier mit Wettstreit: Das Gefühl des Mangels geht nach außen, wird zu Anspruch, Intensität und dem Drang, unverwechselbar zu sein. In den Gesprächen mit van Rompaey ist davon wenig Kampf zu sehen. Sichtbar wird eher das Ringen um den eigenen Wert.</p>
+          <p class="vb-intro">2020 nannte sie in einem Interview mit dem Magazin i-D als größten persönlichen Erfolg ihr „growing sense of self-worth“, ein wachsendes Gefühl für den eigenen Wert. Wer das als größten Erfolg nennt, hat ihn offenbar nicht immer selbstverständlich gehabt. 2022 sagte sie der ELLE, sie habe verstanden, dass weder ihr Körper noch ihr Gesicht auf eine bestimmte Weise aussehen müssten. Seit sie nicht mehr perfekt sein müsse, habe sie mehr Freude an der Arbeit. Sie beschrieb auch den Druck dahinter: In diesem Beruf fühle es sich an, als sei man stets nur so gut wie das letzte Shooting oder die letzte Schau.</p>
+          <p class="vb-intro">Aus demselben Gespräch stammt, was sie sein möchte: mitfühlend, entspannt und frei, und dann Schauspielerin. Für das Jahr 2020 nahm sie sich vor, langsamer zu leben und gegenwärtiger zu sein. Die Vier sehnt sich oft nach dem, was fern ist. Der Wunsch nach Gegenwart weist in die andere Richtung. Auf die Frage, wie sie die Welt verändern wolle, nannte sie Frauen an die Macht zu bringen, und in ihre erträumte Mädchenband stellte sie unter anderem Simone de Beauvoir, Gloria Steinem, Ruth Bader Ginsburg und Madonna neben sich selbst. Das ist spielerisch gemeint und verrät doch etwas über die Frauen, die ihr Eindruck machen: eigenwillige Gestalten mit einer eigenen Stimme.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Was sie kann</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Ghesquières Wahl war der Anfang einer ungewöhnlich beständigen Laufbahn. Sie arbeitete unter anderem für Chanel, Prada, Valentino, Miu Miu, Alexander McQueen und Bottega Veneta und stand auf Titelseiten vieler Länderausgaben der Vogue. Zur 1000. Ausgabe der Vogue Paris im September 2019 erschienen vier verschiedene Cover mit ihr; sie selbst nannte diese Titel ihren größten beruflichen Erfolg. Models.com wählte sie 2019 auf den zweiten Platz beim „Model of the Year“ und führt sie inzwischen als „Industry Icon“.</p>
+          <p class="vb-intro">Ihre Substanz liegt in der Wandlungsfähigkeit. Dasselbe Gesicht trägt strenge Haute Couture ebenso wie eine verspielte Inszenierung, ohne dass die Person darunter verschwindet. Die damalige Chefredakteurin der Vogue Paris, Emmanuelle Alt, beschrieb sie als begeisterungsfähig, interaktiv und charismatisch. Ein Model, das mitdenkt und mitspielt, gibt Fotografen mehr als eine schöne Oberfläche.</p>
+          <p class="vb-intro">Dazu kommen Aufgaben, die über das stille Bild hinausgehen. In der Louis-Vuitton-Kampagne für Frühjahr/Sommer 2016 war sie in der Zeit zu sehen, in der auch Jaden Smith für das Haus vor der Kamera stand, und später wirkte sie in kurzen Werbefilmen für Louis Vuitton und Chanel mit. Eine Marke, die über Jahre wiederkommt, bucht nicht nur ein Gesicht. Sie verlässt sich darauf, dass jemand eine Stimmung herstellen kann.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Der Dreierflügel: Bühne, Rolle und Schutz</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Dreierflügel gibt der Vier Zielstrebigkeit und ein Gefühl dafür, wie etwas wirkt. Bei van Rompaey zeigt sich das in der Klarheit, mit der sie nach dem Erreichten das nächste Feld ins Auge fasst. Die Titelseiten seien abgehakt, nun wolle sie ins Kino, hieß es 2022; sie nahm Schauspielunterricht. 2024 spielte sie in David Findlays Kurzfilm „Faces“, für 2026 ist der Film „Forty Love“ verzeichnet.</p>
+          <p class="vb-intro">Aufschlussreich ist, welche Rollen sie sich wünscht: Figuren, die körperlich und seelisch auseinanderfallen. Das ist weit weg von den Rollen des hübschen Mädchens, die sie vom Modeln kennt. Und sie sagt, in solche Figuren zu schlüpfen sei auch eine Art, sich selbst zu schützen. Für eine Vier ist das ein sprechender Gedanke: In der Rolle darf das ganze Gefühl da sein, ohne dass die eigene Person zur Bewertung steht.</p>
+          <p class="vb-intro">Daneben engagiert sie sich mit der niederländischen Organisation VluchtelingenWerk für Geflüchtete und hört sich deren Geschichten an. Im Februar 2025 kündigte sie eine Pause vom Modeln an.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallelen im selben Subtyp: Billie Eilish und David Garrett</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="#beruehmte-billie-eilish">Billie Eilish (SX4w3)</a> wurde ebenfalls sehr jung weltweit sichtbar und hat das Verhältnis zum eigenen Körper unter fremden Blicken öffentlich zum Thema gemacht. Sie antwortete mit weiter Kleidung und offenen Texten. Van Rompaey arbeitet gerade mit ihrem Bild und löst den eigenen Wert Schritt für Schritt davon.</p>
+          <p class="vb-intro"><a href="#beruehmte-david-garrett">David Garrett (SX4w3)</a> verließ den vorgezeichneten Rahmen, um eine eigene Form zu finden. Eine verwandte Bewegung liegt in ihrem Wunsch, vom Gesicht der anderen zur Darstellerin schwieriger Figuren zu werden, wenn auch ohne seinen scharfen Bruch.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Licht und Schatten</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Hell an diesem Weg sind ihr Humor und die Fähigkeit, den Maßstab der Branche zu befragen, während sie darin Erfolg hat. In Amsterdam, so beschrieb es die ELLE, lebt sie weit weg von der Modeblase und fährt schon einmal im Schlafanzug Rad.</p>
+          <p class="vb-intro">Als Schatten droht der sexuellen Vier, den eigenen Wert im Vergleich zu suchen, in einem Beruf, der aus Vergleichen besteht. Ihr Weg führt zu der Erfahrung, dass nichts Wesentliches fehlt. Van Rompaeys Sätze über Selbstwert klingen nach jemandem, der an dieser Stelle gearbeitet hat. Offenen Wettstreit, wie ihn Naranjos Beschreibung erwarten ließe, belegen die Quellen nicht; die Einordnung als SX4w3 bleibt deshalb eine Deutung, die vorsichtig gelesen werden will.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/sx4", label:"SX4 – Der Chihuahua: Subtyp-Profil"},
+        {route:"beruehmte-billie-eilish", label:"Porträt: Billie Eilish (SX4w3)"},
+        {route:"beruehmte-david-garrett", label:"Porträt: David Garrett (SX4w3)"},
+        {route:"lebensmusterkompass/sx4", label:"Lebensmusterkompass: SX4 – Chihuahua"},
+      ])}
+    </div>
+  `);
+}
