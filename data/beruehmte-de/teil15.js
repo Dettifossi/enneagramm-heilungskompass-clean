@@ -3923,7 +3923,7 @@ export function paulinaKrasaPortraitPage() {
 
         <h2 class="vb-section">2. Die soziale Eins: ein Maßstab für alle</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Bei der sozialen Eins (SO1) richtet sich das Streben nach Richtigkeit auf die Gemeinschaft. Naranjo verband mit diesem Subtyp das Wort Unangepasstheit: Die SO1 misst sich und das Zusammenleben an einem hohen Maßstab und will zeigen, wie es richtig ginge.</p>
+          <p class="vb-intro">Bei der sozialen Eins (SO1) richtet sich das Streben nach Richtigkeit auf die Gemeinschaft. Naranjo verband mit diesem Subtyp das Wort Unangepasstheit: Die SO1 misst sich und das Zusammenleben an einem hohen Maßstab und will zeigen, wie es richtig geht.</p>
           <p class="vb-intro">An Krasas eigenen Worten fällt auf, wohin ihr Interesse geht. Sie sagt, weniger die Tat selbst beschäftige sie als die Frage, wie es dazu kam und was danach passiert. Ein Verbrechen verrate viel über eine Gesellschaft, auch darüber, wie die Justiz versucht, Gerechtigkeit wiederherzustellen. Das ist der Blick der sozialen Eins: Der Einzelfall wird zum Prüfstein für die Ordnung, in der er geschieht. Die Formate ihrer Firma versteht sie auch als politisch; als Beispiele nennt sie Folgen über Gewalt in Partnerschaften und über die Kriminalisierung von Schwangerschaftsabbrüchen in Deutschland.</p>
         </blockquote>
 
