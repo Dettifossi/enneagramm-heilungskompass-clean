@@ -11,7 +11,7 @@ _LAZY_DATA.beziehungen = { spec: "../data/beziehungspaarungen.js", assign: m => 
 import { DIFFERENZIERUNGEN } from "../data/differenzierungen.js?v=5";
 let SITUATIONSKOMPASS = null;
 _LAZY_DATA.situationskompass = { spec: "../data/situationskompass.js", assign: m => { SITUATIONSKOMPASS = m.SITUATIONSKOMPASS; } };
-import { registerEntries, registerEntriesEN } from "../data/register.js?v=532";
+import { registerEntries, registerEntriesEN } from "../data/register.js?v=533";
 import { psychogrammErklaerung, psychogrammDaten } from "../data/psychogramme-erklaerung.js?v=3";
 import { TIERENTSPRECHUNGEN_EN as TIERENTSPRECHUNGEN } from "../data/tierentsprechungen_en.js?v=1";
 import { VERHALTEN_EN as VERHALTEN } from "../data/verhalten_en.js?v=1";
@@ -147,6 +147,7 @@ const mohammedPortraitPage = () => _lazyPage("./data/beruehmte-en/teil1.js", "mo
 const natalieDormerPortraitPage = () => _lazyPage("./data/beruehmte-en/teil1.js", "natalieDormerPortraitPage");
 const ninaChubaPortraitPage = () => _lazyPage("./data/beruehmte-en/teil1.js", "ninaChubaPortraitPage");
 const pierceBrosnanPortraitPage = () => _lazyPage("./data/beruehmte-en/teil1.js", "pierceBrosnanPortraitPage");
+const laisRibeiroPortraitPage = () => _lazyPage("./data/beruehmte-en/teil17.js", "laisRibeiroPortraitPage");
 const jeanMaraisPortraitPage = () => _lazyPage("./data/beruehmte-en/teil17.js", "jeanMaraisPortraitPage");
 const martinaGedeckPortraitPage = () => _lazyPage("./data/beruehmte-en/teil10.js", "martinaGedeckPortraitPage");
 const joeVitalePortraitPage = () => _lazyPage("./data/beruehmte-en/teil2.js", "joeVitalePortraitPage");
@@ -1965,6 +1966,10 @@ const BERUEHMT_PORTRAITS = [
     heading:"Anna Nicole Smith – Sexual Type 6",
     teaser:"SX6w7 · 1967–2007. American model and television personality: Playmate of the Year 1993, face of the Guess campaign, ‘The Anna Nicole Show’. The wolf who wanted to be noticed. Animal correspondence: Wolf.",
     land:"USA", tags:["Fashion","Film"], gender:"f"},
+{ route:"beruehmte-lais-ribeiro", name:"Laís Ribeiro", added:"2026-11-30", subtyp:"SO3w4",
+    heading:"Laís Ribeiro – Social Type 3",
+    teaser:"SO3w4 · born 1989. Brazilian model from Piauí, from nursing student to a fixture on international runways. The cheetah who proves herself where it counts. Animal correspondence: Cheetah.",
+    land:"Brazil", tags:["Fashion"], gender:"f"},
 { route:"beruehmte-wolfgang-voelz", name:"Wolfgang V\u00f6lz", added:"2026-11-26", subtyp:"SO8w7",
     heading:"Wolfgang V\u00f6lz \u2013 Social Type 8",
     teaser:"SO8w7 \u00b7 1930\u20132018. Actor and dubbing voice: K\u00e4pt\u2019n Blaub\u00e4r, Majestix, Mario de Monti in \u2018Raumpatrouille Orion\u2019, the German voice of Walter Matthau and Mel Brooks. The lion who, for all his gruffness, is there for his pride. Animal correspondence: Lion.",
@@ -49080,7 +49085,7 @@ function subtypeSchaubilderPage() {
       "beruehmte-pamela-reif": pamelaReifPortraitPage,
       "beruehmte-queen-elizabeth-ii": queenElizabethIIPortraitPage,
       "beruehmte-phil-collins": philCollinsPortraitPage,
-      "beruehmte-anna-nicole-smith": annaNicoleSmithPortraitPage, "beruehmte-wolfgang-voelz": wolfgangVoelzPortraitPage, "beruehmte-oliver-reed": oliverReedPortraitPage, "beruehmte-michael-fassbender": michaelFassbenderPortraitPage, "beruehmte-paul-dano": paulDanoPortraitPage, "beruehmte-axel-prahl": axelPrahlPortraitPage, "beruehmte-marisa-burger": marisaBurgerPortraitPage, "beruehmte-igor-jeftic": igorJefticPortraitPage, "beruehmte-alexander-duda": alexanderDudaPortraitPage, "beruehmte-max-mueller": maxMuellerPortraitPage, "beruehmte-jan-josef-liefers": janJosefLiefersPortraitPage, "beruehmte-anna-loos": annaLoosPortraitPage, "beruehmte-otto-waalkes": ottoWaalkesPortraitPage, "beruehmte-tim-cook": timCookPortraitPage, "beruehmte-hubert-aiwanger": hubertAiwangerPortraitPage, "beruehmte-lewis-capaldi": lewisCapaldiPortraitPage, "beruehmte-paul-ronzheimer": paulRonzheimerPortraitPage, "beruehmte-grandma-moses": grandmaMosesPortraitPage, "beruehmte-ilse-aigner": ilseAignerPortraitPage, "beruehmte-bruce-darnell": bruceDarnellPortraitPage, "beruehmte-lea-bosco": leaBoscoPortraitPage, "beruehmte-roland-trettl": rolandTrettlPortraitPage, "beruehmte-kida-khodr-ramadan": kidaKhodrRamadanPortraitPage, "beruehmte-maryam-zaree": maryamZareePortraitPage, "beruehmte-rauand-taleb": rauandTalebPortraitPage, "beruehmte-steven-krueger": stevenKruegerPortraitPage, "beruehmte-carmen-herrera": carmenHerreraPortraitPage, "beruehmte-harland-sanders": harlandSandersPortraitPage, "beruehmte-henri-rousseau": henriRousseauPortraitPage, "beruehmte-rainer-hunold": rainerHunoldPortraitPage, "beruehmte-heinz-erhardt": heinzErhardtPortraitPage, "beruehmte-claus-theo-gaertner": clausTheoGaertnerPortraitPage, "beruehmte-leonie-benesch": leonieBeneschPortraitPage, "beruehmte-maria-hasbolat": mariaHasbolatPortraitPage,
+      "beruehmte-anna-nicole-smith": annaNicoleSmithPortraitPage, "beruehmte-lais-ribeiro": laisRibeiroPortraitPage, "beruehmte-wolfgang-voelz": wolfgangVoelzPortraitPage, "beruehmte-oliver-reed": oliverReedPortraitPage, "beruehmte-michael-fassbender": michaelFassbenderPortraitPage, "beruehmte-paul-dano": paulDanoPortraitPage, "beruehmte-axel-prahl": axelPrahlPortraitPage, "beruehmte-marisa-burger": marisaBurgerPortraitPage, "beruehmte-igor-jeftic": igorJefticPortraitPage, "beruehmte-alexander-duda": alexanderDudaPortraitPage, "beruehmte-max-mueller": maxMuellerPortraitPage, "beruehmte-jan-josef-liefers": janJosefLiefersPortraitPage, "beruehmte-anna-loos": annaLoosPortraitPage, "beruehmte-otto-waalkes": ottoWaalkesPortraitPage, "beruehmte-tim-cook": timCookPortraitPage, "beruehmte-hubert-aiwanger": hubertAiwangerPortraitPage, "beruehmte-lewis-capaldi": lewisCapaldiPortraitPage, "beruehmte-paul-ronzheimer": paulRonzheimerPortraitPage, "beruehmte-grandma-moses": grandmaMosesPortraitPage, "beruehmte-ilse-aigner": ilseAignerPortraitPage, "beruehmte-bruce-darnell": bruceDarnellPortraitPage, "beruehmte-lea-bosco": leaBoscoPortraitPage, "beruehmte-roland-trettl": rolandTrettlPortraitPage, "beruehmte-kida-khodr-ramadan": kidaKhodrRamadanPortraitPage, "beruehmte-maryam-zaree": maryamZareePortraitPage, "beruehmte-rauand-taleb": rauandTalebPortraitPage, "beruehmte-steven-krueger": stevenKruegerPortraitPage, "beruehmte-carmen-herrera": carmenHerreraPortraitPage, "beruehmte-harland-sanders": harlandSandersPortraitPage, "beruehmte-henri-rousseau": henriRousseauPortraitPage, "beruehmte-rainer-hunold": rainerHunoldPortraitPage, "beruehmte-heinz-erhardt": heinzErhardtPortraitPage, "beruehmte-claus-theo-gaertner": clausTheoGaertnerPortraitPage, "beruehmte-leonie-benesch": leonieBeneschPortraitPage, "beruehmte-maria-hasbolat": mariaHasbolatPortraitPage,
       "beruehmte-harald-v": haraldVPortraitPage,
       "beruehmte-carl-xvi-gustaf": carlXVIGustafPortraitPage,
       "beruehmte-johannes-paul-ii": johannesPaulIIPortraitPage,
@@ -50541,7 +50546,7 @@ document.addEventListener("click", async (e) => {
 let _pdfMod = null;
 function _pdfMount() {
   if (!document.querySelector('.krim-portrait-wrap:not([data-pdf])')) return;
-  (_pdfMod || (_pdfMod = import("../data/pdf-share.js?v=22"))).then(m => m.mountPdfButton("en")).catch(() => {});
+  (_pdfMod || (_pdfMod = import("../data/pdf-share.js?v=23"))).then(m => m.mountPdfButton("en")).catch(() => {});
 }
 let _sbMod = null;
 function _sbMount() {

@@ -734,7 +734,7 @@ export const LEBENSMUSTERKOMPASS = {
   SO3: {
     tier: "Gepard",
     kernthema: "Kontrolle über das eigene Bild und den entscheidenden öffentlichen Moment",
-    beispiele: ["Rauand Taleb", "Romina Palm", "Sarah Paulson", "Falco", "Bruce Lee", "Sven Platte", "Johannes B. Kerner", "Franziska van Almsick", "Danielle Vasinova", "Christiane Hörbiger", "Karl Lagerfeld", "Coco Chanel", "Cristiano Ronaldo", "Sahra Wagenknecht", "Pharrell Williams", "Dr. Christiaan Barnard", "Ludwig XIV.", "Sean Connery", "Teresa von Ávila", "Bella Thorne", "Gottfried Wilhelm Leibniz", "Dr. Laurie Marker", "Pedro Alonso López", "Andrew Cunanan", "Vincenzo Peruggia", "Wade Wilson", "Pontius Pilatus", "Klemens von Metternich", "Zoë Kravitz", "Sonoya Mizuno", "Will Yun Lee", "Virgil van Dijk", "William James", "Dmitri Hvorostovsky", "Pedro Alonso (Schauspieler)", "Leon Goretzka", "Katharina die Große", "Harry Houdini"],
+    beispiele: ["Laís Ribeiro", "Rauand Taleb", "Romina Palm", "Sarah Paulson", "Falco", "Bruce Lee", "Sven Platte", "Johannes B. Kerner", "Franziska van Almsick", "Danielle Vasinova", "Christiane Hörbiger", "Karl Lagerfeld", "Coco Chanel", "Cristiano Ronaldo", "Sahra Wagenknecht", "Pharrell Williams", "Dr. Christiaan Barnard", "Ludwig XIV.", "Sean Connery", "Teresa von Ávila", "Bella Thorne", "Gottfried Wilhelm Leibniz", "Dr. Laurie Marker", "Pedro Alonso López", "Andrew Cunanan", "Vincenzo Peruggia", "Wade Wilson", "Pontius Pilatus", "Klemens von Metternich", "Zoë Kravitz", "Sonoya Mizuno", "Will Yun Lee", "Virgil van Dijk", "William James", "Dmitri Hvorostovsky", "Pedro Alonso (Schauspieler)", "Leon Goretzka", "Katharina die Große", "Harry Houdini"],
     fingerabdruecke: [
       {
         titel: "Der kontrollierte Blick als Machtinstrument",

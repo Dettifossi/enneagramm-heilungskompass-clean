@@ -3463,3 +3463,72 @@ export function annaNicoleSmithPortraitPage() {
     </div>
   `);
 }
+
+export function laisRibeiroPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-lais-ribeiro-portrait.jpg" alt="Laís Ribeiro – Porträt" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Laís Ribeiro</p>
+        <p class="krim-portrait-typ">SO3w4 &middot; Sozialer Typ 3 mit Viererflügel</p>
+        <p class="krim-portrait-subtitle">Brasilianisches Model, geb. 1989 &ndash; Tierentsprechung: Gepard</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Der Gepard auf dem Laufsteg</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Gepard ist im Kompass das Tier der sozialen Drei. Er verschwendet keine Kraft, und wenn es darauf ankommt, ist er ganz da. Ein Laufsteg verlangt Ähnliches: wenige Sekunden, ein Gang, ein Blick, und danach steht das Urteil.</p>
+          <p class="vb-intro">Laís Ribeiro, geboren 1989, stammt aus Miguel Alves im Bundesstaat Piauí im Nordosten Brasiliens. Ihr Plan war ein anderer Beruf: Sie wollte Krankenschwester werden. Zum Studium kam sie nach Teresina, die Hauptstadt des Bundesstaates. Dort lernte sie eine Freundin kennen, die als Werbemodel arbeitete und ihr riet, zu einem Casting zu gehen. 2009 nahm sie am Wettbewerb Beleza Mundial der Agentur JOY aus São Paulo teil und gehörte zu den Bestplatzierten. Damals war sie etwa 19 Jahre alt, für den Einstieg in diese Branche vergleichsweise spät.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Die soziale Drei: sich an dem Ort beweisen, der zählt</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Naranjo verbindet die soziale Drei mit dem Streben nach Ansehen und Geltung in der Gemeinschaft. Diese Drei lernt, welche Regeln ein Feld hat, und füllt die verlangte Rolle so gut aus, dass sie dazugehört und herausragt.</p>
+          <p class="vb-intro">Bei Ribeiro fällt das Tempo auf. Kurz nach dem Wettbewerb arbeitete sie international. In der Saison Frühjahr/Sommer 2011 lief sie in São Paulo und Rio mehr als 50 Schauen und galt damit als Rekordhalterin. Dann zog sie nach New York, ohne Englisch zu sprechen. Die Anpassung sei nicht leicht gewesen, sagte sie später, besonders in den ersten fünf Jahren, fern von ihrer Familie. Wer so etwas durchhält, hat ein klares Ziel vor Augen. In der Sprache des Enneagramms: Die Drei richtet ihre Energie auf das, was gelingen soll, und stellt das eigene Befinden eine Weile zurück. Wie sich das für sie angefühlt hat, wissen wir nur aus wenigen Sätzen.</p>
+          <p class="vb-intro">Von der selbsterhaltenden Drei, die vor allem durch Arbeit Sicherheit schaffen will, und von der sexuellen Drei, die für ein Gegenüber anziehend sein möchte, unterscheidet sich die soziale Drei durch ihren Blick auf das ganze Feld: Wer gibt hier den Ton an, welche Aufgabe gilt als Auszeichnung, wo steht man selbst? Die Mode ist ein Feld mit sehr sichtbaren Rangstufen, von der heimischen Schau über die großen Häuser bis zum Werbevertrag. Ribeiros Weg lässt sich entlang dieser Stufen erzählen. Dass sie die Stufen auch innerlich so erlebt hat, ist damit nicht gesagt. Sie selbst betonte rückblickend, wie knapp die Gelegenheiten zu Beginn gewesen seien.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Was sie kann</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Das Handwerk eines Laufstegmodels wird leicht unterschätzt. Ein Entwurf soll im Gehen wirken, jedes Haus verlangt eine andere Haltung, und die Trägerin darf das Kleid weder verschlucken noch hinter ihm verschwinden. Ribeiro lief unter anderem für Dolce &amp; Gabbana, Givenchy und Gucci. 2010 ging sie zum ersten Mal in der Schau von Victoria's Secret, 2015 wurde sie zu einem der „Angels“ des Hauses ernannt. 2017 trug sie in der Schau den Fantasy Bra, ein mit zwei Millionen Dollar bewertetes Schmuckstück von Mouawad, eine Aufgabe, die das Haus jeweils nur einem Model gab. 2018 lief sie in der vorerst letzten Ausgabe der Schau mit.</p>
+          <p class="vb-intro">Daneben beherrscht sie die zweite Seite des Berufs: das bewegte Bild vor der Kamera. Sie war in internationalen Ausgaben von Vogue, Elle und Harper's Bazaar zu sehen und viermal in der Swimsuit-Ausgabe von Sports Illustrated (2017, 2018, 2019 und 2021). Für ein Shooting auf den Bahamas ließ der Fotograf sie springen, durch die Brandung laufen und mit einem Fußball jonglieren. Aus solchen Bewegungen ein ruhiges, offenes Bild zu gewinnen, braucht Körpergefühl und Ausdauer. Die Schönheit ist ihre Begabung. Dass daraus eine Laufbahn über viele Jahre wurde, ist Arbeit.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Der Viererflügel: Herkunft und eigene Stimme</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Viererflügel gibt der Drei den Wunsch, mit dem Erfolg auch als unverwechselbarer Mensch mit eigener Geschichte sichtbar zu sein. Bei Ribeiro lässt sich das an den Themen ablesen, die sie öffentlich vertritt. Sie spricht über die engen Castings ihrer Anfangszeit: Unter mehr als 60 Bewerberinnen sei eine einzige Schwarze Frau nichts Ungewöhnliches gewesen. Es habe sich etwas verbessert, aber nicht genug. Sie moderierte das Format „Born to Fashion“ und tritt für mehr Vielfalt in der Mode ein.</p>
+          <p class="vb-intro">Auch ihrer Herkunft bleibt sie verbunden. Nach eigenen Angaben unterstützt sie Kunsthandwerkerinnen und Kunsthandwerker aus dem Nordosten Brasiliens, nachhaltiges Bauen und den Schutz Amazoniens gemeinsam mit indigenen Gemeinschaften. Sichtbarkeit solle man, so sagt sie, verantwortungsvoll und mit Sinn nutzen. In diesem Satz begegnen sich die beiden Seiten der Konstellation: Die Drei gewinnt die Bühne, der Viererflügel fragt, wofür sie da ist.</p>
+          <p class="vb-intro">Wo andere vom schnellen Durchbruch erzählen, rät sie zur Geduld. Alles geschehe zu seiner Zeit, würde sie ihrem 16-jährigen Ich sagen, man solle ohne Hast weitergehen. Von einer Frau, deren Aufstieg so rasch begann, klingt das wie eine später gewonnene Einsicht.</p>
+          <p class="vb-intro">Auch auf die veränderte Branche blickt sie nüchtern. Karrieren seien nicht wegwerfbar, sagt sie, doch das Tempo und der Wettbewerb hätten zugenommen. Man müsse eine Balance finden und das natürliche Timing der Dinge achten. Wer heute neu beginne, auch als Influencerin, solle professionell sein, sich verpflichten und sein Talent auf die eigene Weise zeigen. Hier spricht die Drei, der Verlässlichkeit wichtig ist.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Parallelen im selben Subtyp: Franziska van Almsick und Sarah Paulson</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="#beruehmte-franziska-van-almsick">Franziska van Almsick (SO3w4)</a> wurde sehr jung zum Gesicht, an das eine Öffentlichkeit Erwartungen knüpfte, und beschrieb später, wie weit das äußere Bild und das innere Erleben auseinandergehen können. Ihre Geschichte zeigt die Belastung, die in der öffentlichen Rolle der sozialen Drei stecken kann. Für Ribeiro ist ein solcher Bruch nicht belegt; gemeinsam ist beiden ein Beruf, in dem der Körper vor Publikum bestehen muss.</p>
+          <p class="vb-intro"><a href="#beruehmte-sarah-paulson">Sarah Paulson (SO3w4)</a> zeigt die handwerkliche Seite desselben Musters: Ansehen entsteht aus der Gründlichkeit, mit der eine Rolle ausgefüllt wird, und der Viererflügel fragt dabei nach dem Echten.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Licht und Schatten</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Im Licht stehen Mut zum Sprung in ein fremdes Land, Verlässlichkeit im Beruf und ein Selbstvertrauen, das sie als Grundlage von Schönheit beschreibt. Nach ihren Worten wuchs es, als sie aufhörte, sich für ihren Körper zu schämen, wie sie es als Kind getan hatte. Man müsse sich selbst annehmen.</p>
+          <p class="vb-intro">Der mögliche Schatten der sozialen Drei liegt darin, dass das gelungene Bild den Menschen überdeckt: Man funktioniert, liefert, lächelt und merkt spät, was man selbst braucht. In einem Beruf, der den Körper zum Arbeitsmittel macht, liegt diese Gefahr nahe. Ob und wie Ribeiro sie erlebt hat, lässt sich aus den verwendeten Quellen nicht sagen. Als Weg gilt für diesen Subtyp, den eigenen Wert auch dort zu spüren, wo gerade niemand zuschaut.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/so3", label:"SO3 – Der Gepard: Subtyp-Profil"},
+        {route:"beruehmte-franziska-van-almsick", label:"Porträt: Franziska van Almsick (SO3w4)"},
+        {route:"beruehmte-sarah-paulson", label:"Porträt: Sarah Paulson (SO3w4)"},
+        {route:"lebensmusterkompass/so3", label:"Lebensmusterkompass: SO3 – Gepard"},
+      ])}
+    </div>
+  `);
+}

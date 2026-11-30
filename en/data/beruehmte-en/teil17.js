@@ -3421,3 +3421,72 @@ export function annaNicoleSmithPortraitPage() {
     </div>
   `);
 }
+
+export function laisRibeiroPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Famous Personalities")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-lais-ribeiro-portrait.jpg" alt="Laís Ribeiro – Portrait" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Laís Ribeiro</p>
+        <p class="krim-portrait-typ">SO3w4 &middot; Social Type 3 with Four-wing</p>
+        <p class="krim-portrait-subtitle">Brazilian model, born 1989 &ndash; Animal correspondence: Cheetah</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. The cheetah on the runway</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">In the Compass, the cheetah is the animal of the social Three. It wastes no strength, and when it counts, it is fully there. A runway asks for something similar: a few seconds, a walk, a look, and then the verdict stands.</p>
+          <p class="vb-intro">Laís Ribeiro, born in 1989, comes from Miguel Alves in the state of Piauí in northeastern Brazil. She had a different profession in mind: she wanted to be a nurse. For her studies she came to Teresina, the state capital. There a friend who worked as a commercial model advised her to go to a casting. In 2009 she entered the Beleza Mundial contest run by the São Paulo agency JOY and placed among the best. She was about 19, comparatively late for starting in this industry.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. The social Three: proving yourself where it counts</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Naranjo links the social Three with the striving for prestige and standing within a community. This Three learns the rules of a field and fills the required role so well that it both belongs and stands out.</p>
+          <p class="vb-intro">With Ribeiro, the speed is striking. Soon after the contest she was working internationally. In the spring/summer 2011 season she walked more than 50 shows in São Paulo and Rio and was considered the record holder. Then she moved to New York without speaking English. Adjusting was not easy, she said later, especially in the first five years, far from her family. Whoever gets through that has a clear goal in view. In the language of the Enneagram: the Three directs its energy toward what has to succeed and sets its own state aside for a while. How it felt to her we know from only a few sentences.</p>
+          <p class="vb-intro">The social Three differs from the self-preservation Three, who mainly seeks security through work, and from the sexual Three, who wants to be attractive to a counterpart, by its eye for the whole field: who sets the tone here, which task counts as a distinction, where do I stand? Fashion is a field with very visible ranks, from the home show to the great houses and the advertising contract. Ribeiro's path can be told along these steps. That does not mean she experienced them that way inwardly. Looking back, she herself stressed how scarce the opportunities had been at the start.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. What she can do</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The craft of a runway model is easily underrated. A design has to work in motion, every house asks for a different bearing, and the wearer must neither swallow the garment nor disappear behind it. Ribeiro has walked for Dolce &amp; Gabbana, Givenchy and Gucci, among others. In 2010 she walked in the Victoria's Secret show for the first time, and in 2015 she was named one of the house's “Angels”. In 2017 she wore the Fantasy Bra in the show, a Mouawad jewelry piece valued at two million dollars, a task the house gave to only one model at a time. In 2018 she walked in what was then the last edition of the show.</p>
+          <p class="vb-intro">She also masters the other side of the job: movement in front of a camera. She has appeared in international editions of Vogue, Elle and Harper's Bazaar, and four times in the Sports Illustrated Swimsuit Issue (2017, 2018, 2019 and 2021). At a shoot in the Bahamas the photographer had her jump, run through the surf and juggle a soccer ball. Getting a calm, open picture out of such movements takes body awareness and stamina. Her beauty is a gift. Turning it into a career that lasted many years is work.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. The Four wing: origins and a voice of her own</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The Four wing gives the Three a wish to be visible not only as successful but as an unmistakable person with a story of her own. With Ribeiro this shows in the subjects she speaks up for. She talks about the narrow castings of her early days: a single Black woman among more than 60 applicants was nothing unusual. Things have improved, she says, but not enough. She hosted the program “Born to Fashion” and argues for more diversity in fashion.</p>
+          <p class="vb-intro">She also stays connected to where she comes from. By her own account she supports artisans from northeastern Brazil, sustainable building and the protection of the Amazon together with Indigenous communities. Visibility, she says, should be used responsibly and with purpose. In that sentence the two sides of this constellation meet: the Three wins the stage, and the Four wing asks what it is for.</p>
+          <p class="vb-intro">Where others tell of a quick breakthrough, she advises patience. Everything happens at the right time, she would tell her 16-year-old self, so keep walking without rushing. Coming from a woman whose rise began so fast, it sounds like an insight gained later.</p>
+          <p class="vb-intro">She also looks soberly at how the industry has changed. Careers are not disposable, she says, but the pace and the competition have increased. You have to find a balance and respect the natural timing of things. Whoever starts today, also as an influencer, should be professional, commit and show their talent in their own way. This is a Three for whom reliability matters.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Parallels in the same subtype: Franziska van Almsick and Sarah Paulson</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="#beruehmte-franziska-van-almsick">Franziska van Almsick (SO3w4)</a> became, very young, a face onto which a public projected expectations, and later described how far the outer image and inner experience can drift apart. Her story shows the burden that can lie in the public role of the social Three. No such break is documented for Ribeiro; what the two share is a profession in which the body has to hold up before an audience.</p>
+          <p class="vb-intro"><a href="#beruehmte-sarah-paulson">Sarah Paulson (SO3w4)</a> shows the craft side of the same pattern: standing grows out of the thoroughness with which a role is filled, while the Four wing asks for what is genuine.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Light and shadow</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">On the side of light stand the courage to leap into a foreign country, reliability at work and a self-confidence she describes as the basis of beauty. In her words, it grew once she stopped feeling self-conscious about her body, as she had as a child. You have to accept yourself.</p>
+          <p class="vb-intro">The possible shadow of the social Three is that the successful image covers the person: you function, deliver, smile and notice late what you need yourself. In a job that makes the body a working tool, that risk is close. Whether and how Ribeiro has experienced it cannot be told from the sources used here. The path for this subtype is to feel one's own worth also where nobody is watching.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "The nine types in depth &ndash; protective patterns, passions and the path to essence.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 subtypes: passions, protective strategies, and paths to healing from therapeutic practice.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 personalities, 27 inner logics &ndash; the handbook for precise self- and other-awareness in the Enneagram.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"All famous personalities"},
+        {route:"subtype/so3", label:"SO3 – The Cheetah: Subtype Profile"},
+        {route:"beruehmte-franziska-van-almsick", label:"Portrait: Franziska van Almsick (SO3w4)"},
+        {route:"beruehmte-sarah-paulson", label:"Portrait: Sarah Paulson (SO3w4)"},
+        {route:"lebensmusterkompass/so3", label:"Life Pattern Compass: SO3 – Cheetah"},
+      ])}
+    </div>
+  `);
+}

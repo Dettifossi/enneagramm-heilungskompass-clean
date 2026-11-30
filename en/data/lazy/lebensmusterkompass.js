@@ -734,7 +734,7 @@ export const LEBENSMUSTERKOMPASS = {
   SO3: {
     tier: "Cheetah",
     kernthema: "Control over one's own image and the decisive public moment",
-    beispiele: ["Rauand Taleb", "Romina Palm", "Sarah Paulson", "Falco", "Bruce Lee", "Sven Platte", "Johannes B. Kerner", "Franziska van Almsick", "Danielle Vasinova", "Christiane Hörbiger", "Karl Lagerfeld", "Coco Chanel", "Cristiano Ronaldo", "Sahra Wagenknecht", "Pharrell Williams", "Dr. Christiaan Barnard", "Louis XIV", "Sean Connery", "Teresa of Ávila", "Bella Thorne", "Gottfried Wilhelm Leibniz", "Dr. Laurie Marker", "Pontius Pilate", "Klemens von Metternich", "Zoë Kravitz", "Sonoya Mizuno", "Will Yun Lee", "Virgil van Dijk", "William James", "Dmitri Hvorostovsky", "Pedro Alonso", "Leon Goretzka", "Catherine the Great", "Harry Houdini"],
+    beispiele: ["Laís Ribeiro", "Rauand Taleb", "Romina Palm", "Sarah Paulson", "Falco", "Bruce Lee", "Sven Platte", "Johannes B. Kerner", "Franziska van Almsick", "Danielle Vasinova", "Christiane Hörbiger", "Karl Lagerfeld", "Coco Chanel", "Cristiano Ronaldo", "Sahra Wagenknecht", "Pharrell Williams", "Dr. Christiaan Barnard", "Louis XIV", "Sean Connery", "Teresa of Ávila", "Bella Thorne", "Gottfried Wilhelm Leibniz", "Dr. Laurie Marker", "Pontius Pilate", "Klemens von Metternich", "Zoë Kravitz", "Sonoya Mizuno", "Will Yun Lee", "Virgil van Dijk", "William James", "Dmitri Hvorostovsky", "Pedro Alonso", "Leon Goretzka", "Catherine the Great", "Harry Houdini"],
     fingerabdruecke: [
       {
         titel: "The controlled gaze as an instrument of power",
