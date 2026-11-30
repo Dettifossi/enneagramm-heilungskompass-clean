@@ -11,7 +11,7 @@ _LAZY_DATA.beziehungen = { spec: "../data/beziehungspaarungen.js", assign: m => 
 import { DIFFERENZIERUNGEN } from "../data/differenzierungen.js?v=5";
 let SITUATIONSKOMPASS = null;
 _LAZY_DATA.situationskompass = { spec: "../data/situationskompass.js", assign: m => { SITUATIONSKOMPASS = m.SITUATIONSKOMPASS; } };
-import { registerEntries, registerEntriesEN } from "../data/register.js?v=526";
+import { registerEntries, registerEntriesEN } from "../data/register.js?v=527";
 import { psychogrammErklaerung, psychogrammDaten } from "../data/psychogramme-erklaerung.js?v=3";
 import { TIERENTSPRECHUNGEN_EN as TIERENTSPRECHUNGEN } from "../data/tierentsprechungen_en.js?v=1";
 import { VERHALTEN_EN as VERHALTEN } from "../data/verhalten_en.js?v=1";
@@ -6720,11 +6720,12 @@ text.nav = [
     { route: "beruhmte-komponisten", label: "Famous Composers" },
     { route: "beruhmte-philosophen", label: "Famous Philosophers" },
     { route: "grimms-maerchen-der-9-typen", label: "Grimm's Fairy Tales of the 9 Types" },
-    { route: "haiku-der-9-typen", label: "Haiku of the 9 Types" },
     { route: "humor-der-9-typen", label: "Humor of the 9 Types" },
-    { route: "limericks", label: "Limericks" },
     { route: "rumi-zitate", label: "Rumi Quotes" },
     { route: "schopenhauer-zitat", label: "Schopenhauer Quote" },
+    { heading: "Poems of the 9 Types" },
+    { route: "haiku-der-9-typen", label: "Haiku of the 9 Types" },
+    { route: "limericks", label: "Limericks" },
   ]},
   { route: "stille", label: "⏱ Silence" },
   { route: "musik",  label: "🎵 Relaxation & Healing Music" },
@@ -40065,7 +40066,7 @@ function limericksPage() {
   return shell(`
     ${pageHeader("limericks")}
     <div style="max-width:680px;margin:0 auto;padding:0 1rem 3rem;">
-      <p class="eyebrow">Charts &middot; Interesting Insights</p>
+      <p class="eyebrow">Charts &middot; Poems</p>
       <h1 class="section-title">The 9 Enneagram Limericks</h1>
       <p class="psycho-intro">A limerick is a short, rhythmic five-line poem with a fixed rhyme scheme and usually a humorous or even transforming punchline &ndash; making it a surprisingly precise vessel for the nine types.</p>
       <img
@@ -40075,6 +40076,13 @@ function limericksPage() {
       />
 
       <p style="font-size:0.92rem;color:var(--gray-mid);line-height:1.7;margin-bottom:2rem;">The name most likely originates from the Irish city of Limerick. There, in the 18th and early 19th centuries, there was a social drinking and mocking-song game &ndash; after each improvised stanza, the circle sang a refrain: <em>&bdquo;Will you come up to Limerick?&ldquo;</em> From this, a poetic form developed. Here, it carries the nine types &ndash; each in five lines, each with a twist at the end.</p>
+
+      <h2 style="font-family:'EB Garamond',serif;font-size:1.4rem;color:var(--anthracite);margin:2rem 0 0.75rem;">How a limerick is built</h2>
+      <p style="font-size:0.95rem;line-height:1.75;color:var(--anthracite);margin:0 0 0.9rem;">Five lines, two rhymes: the first, second and fifth lines belong together, while the shorter third and fourth form a pair. This rhyme scheme is called AABBA.</p>
+      <p style="font-size:0.95rem;line-height:1.75;color:var(--anthracite);margin:0 0 0.9rem;">The first two lines usually introduce a character. Something happens in the two short lines, and the last line brings the turn. This path suits the Enneagram well: a pattern, a moment of pausing, a new step.</p>
+      <h2 style="font-family:'EB Garamond',serif;font-size:1.4rem;color:var(--anthracite);margin:2rem 0 0.75rem;">From Edward Lear to today</h2>
+      <p style="font-size:0.95rem;line-height:1.75;color:var(--anthracite);margin:0 0 0.9rem;">The form was made popular above all by the English painter and poet Edward Lear with his “Book of Nonsense” (1846). He did not yet use the name “limerick” for it. The name is only recorded towards the end of the 19th century, and its origin is still not certain.</p>
+      <h2 style="font-family:'EB Garamond',serif;font-size:1.4rem;color:var(--anthracite);margin:2rem 0 0.75rem;">The 9 limericks</h2>
 
       ${[
         ["1", "The Reformer", "There once was a man ruled by order,", "who policed every inch of his border.", "When he loosened his grip,", "and let warmth touch his lip,", "he found grace ruled better than order."],
@@ -40087,8 +40095,8 @@ function limericksPage() {
         ["8", "The Challenger", "There once was a force strong and clear,", "who guarded the weak, drawing near.", "When his heart came in view,", "his strength softened too —", "and power grew love, not just fear."],
         ["9", "The Peacemaker", "There once was a soul calm and wide,", "who rested where opposites collide.", "He found his own ground,", "awake and unbound —", "and peace bloomed the moment he ceased to hide."],
       ].map(([nr, titel, z1, z2, z3, z4, z5]) => `
-        <div style="background:var(--cream);border-left:3px solid var(--gold);border-radius:0 8px 8px 0;padding:1.25rem 1.5rem;margin-bottom:1.5rem;">
-          <p style="font-size:0.72rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--gold-dark);margin:0 0 0.3rem;">Type ${nr} &middot; ${titel}</p>
+        <div style="background:var(--cream);border-left:5px solid ${typeColor(nr)};border-radius:0 8px 8px 0;padding:1.25rem 1.5rem;margin-bottom:1.5rem;">
+          <p style="font-size:0.82rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:${typeColor(nr)};margin:0 0 0.3rem;">Type ${nr} &middot; ${titel}</p>
           <p style="font-family:'EB Garamond',serif;font-size:1.05rem;line-height:1.85;color:var(--anthracite);margin:0;font-style:italic;">
             ${z1}<br>${z2}<br>${z3}<br>${z4}<br>${z5}
           </p>
@@ -40097,6 +40105,7 @@ function limericksPage() {
 
       ${bookTip("wer-du-wirklich-bist-band-1", "The nine types in their entire depth &ndash; from passion to essence.", "Wer du wirklich bist")}
       ${relatedLinks([
+        {route:"haiku-der-9-typen", label:"Haiku of the 9 Types"},
         {route:"interessante-erkenntnisse", label:"Interesting Insights"},
         {route:"hunderassen", label:"The Enneagram Types Gone to the Dogs"},
         {route:"grundformel", label:"Core Formula of the Types"},
