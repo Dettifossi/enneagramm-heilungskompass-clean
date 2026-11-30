@@ -3343,3 +3343,81 @@ export function wolfgangVoelzPortraitPage() {
     </div>
   `);
 }
+
+export function annaNicoleSmithPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Famous Personalities")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-anna-nicole-smith-portrait.jpg" alt="Anna Nicole Smith – Portrait" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Anna Nicole Smith</p>
+        <p class="krim-portrait-typ">SX6w7 &middot; Sexual Type 6 with Seven-wing</p>
+        <p class="krim-portrait-subtitle">American model, actress and television personality, 1967&ndash;2007 &ndash; Animal correspondence: Wolf</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. The wolf who wanted to be noticed</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">In the Compass, the wolf stands for the sexual Six: alert, oriented toward a strong counterpart and able to hide insecurity behind a striking appearance. With Anna Nicole Smith, the world mostly saw the appearance.</p>
+          <p class="vb-intro">She was born Vickie Lynn Hogan in Houston on November 28, 1967, and grew up mainly with her mother and other relatives in the small Texas town of Mexia; her father left when she was a baby. She dropped out of high school. She worked at a fried chicken restaurant, at Walmart and later as a dancer in Houston. At 17 she married Billy Smith, a 16-year-old cook, and in January 1986 her son Daniel was born. The marriage did not last; the divorce came in 1993.</p>
+          <p class="vb-intro">She spoke herself about her hunger to be seen: “I've always liked attention. I didn't get very much growing up, and I always wanted to be, you know, noticed.”</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. The sexual Six: beauty as protection</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Claudio Naranjo describes the sexual Six with the words strength and beauty. Here fear shows itself less as hesitation. It turns into a countermove: you make yourself so strong or so attractive that nobody notices the insecurity, and perhaps someone appears who can offer support.</p>
+          <p class="vb-intro">Her departure from small-town life can be read this way. She called Marilyn Monroe her idol and said she wanted to be the new Monroe. A role model gives an anxious inner life a finished shape to grow into. If you look like the woman everyone watches, you can postpone the question of your own worth for a while. This is an interpretation; we know only fragments of what went on inside her.</p>
+          <p class="vb-intro">Her name changed along the way: during the Guess campaign, Vickie Lynn became Anna Nicole.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. What she could do</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">She appeared in Playboy in 1992 and was named Playmate of the Year in 1993. That same year she replaced Claudia Schiffer as the face of Guess, a position an established supermodel had held. She also modeled for H&amp;M, appeared on the cover of Marie Claire and walked for the label Heatherette in 2004.</p>
+          <p class="vb-intro">Her particular effect came from a curvaceous figure combined with imagery that recalled the film stars of the 1950s. The Guess ads presented her as a return of that era, partly in shoots modeled on Jayne Mansfield. In front of a camera she could embody a figure from another age who still seemed approachable. That goes beyond good looks: a picture has to summon a whole world in an instant, and hers did.</p>
+          <p class="vb-intro">The image travelled: in Sweden and Norway she appeared on H&amp;M billboards. In 1994 she sued New York magazine for putting a photo of her on its cover without permission; the dispute was settled. Someone who lives from her own image has reason to want a say in it.</p>
+          <p class="vb-intro">She got less far in film. In 1994 she appeared in “The Hudsucker Proxy” and “Naked Gun 33⅓”, which earned her a Golden Raspberry as worst new star, and later in smaller productions. From 2002 “The Anna Nicole Show” on E! carried her name for two years, a reality series in which her everyday life became the program. From 2003 she promoted the diet supplement TrimSpa.</p>
+          <p class="vb-intro">The series asked for something other than the ads. A still picture could be shaped; the camera in daily life showed her with her son, her assistant and her attorney Howard K. Stern. With TrimSpa her body, too, became a selling point; she said the product had helped her lose weight. Two days before her death a class action was filed against the company and her, alleging misleading advertising. In 2004 she posed for an anti-fur campaign by the animal rights group PETA titled “Gentlemen Prefer Fur-Free Blondes”, a nod to Monroe's film that shows how long the role model stayed with her.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. The Seven wing and the big story</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The Seven wing gives the Six agility, playfulness and a pull toward more: more glamour, more experience, more ways to slip out from under pressure. She herself understood her rise as a Cinderella story. The phrase sounds like a fairy tale in which someone arrives in the end and everything turns out well.</p>
+          <p class="vb-intro">In 1991 she had met the oil billionaire J. Howard Marshall II in Houston. They married in 1994; she was 26, he was 89. Many accused her of being after his money, which she denied. From the viewpoint of the sexual Six, such a bond can also be read as a search for a protector. Both can exist side by side, and nobody can settle the question from outside.</p>
+          <p class="vb-intro">Marshall died in August 1995. His will left her nothing. A legal fight over the estate followed for years, and she did not give up. In 2006 the Supreme Court ruled unanimously in her favor, though only on whether she could pursue her claim in federal court. In 2011, after her death, her estate lost there in Stern v. Marshall. In between came a bankruptcy after an $850,000 default judgment for sexual harassment of a nanny, and years in which the tabloids followed every turn.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Parallels in the same subtype: Heather Thomas and Steve McQueen</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">With <a href="#beruehmte-heather-thomas">Heather Thomas (SX6w7)</a> she shares the image of the flawless, desired woman behind whom stood a far more vulnerable person. Thomas later spoke openly about an eating disorder, turned to writing and found a voice of her own. Her life shows where this pattern can go once the facade is questioned.</p>
+          <p class="vb-intro"><a href="#beruehmte-steve-mcqueen">Steve McQueen (SX6w7)</a> also lost his father early, and in him too insecurity turned into a powerful public figure. He protected himself with toughness, she with softness and glamour. The countermove against fear can look very different.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. The collapse</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">On September 7, 2006, she gave birth to her daughter in the Bahamas. Three days later, on September 10, her 20-year-old son Daniel died in her hospital room. The autopsy found a combination of drugs, including methadone and antidepressants; a Bahamian jury ruled the death an accidental overdose. At the same time several men were disputing the paternity of the newborn. In 2007 a court established through DNA tests that Larry Birkhead is the father.</p>
+          <p class="vb-intro">On February 8, 2007, Anna Nicole Smith was found unresponsive in a hotel in Hollywood, Florida. She was 39. The medical examiner named combined drug intoxication, with chloral hydrate as the major component, and ruled it accidental.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Light, shadow and what remains open</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">On the side of light stand her courage in breaking out of a narrow world, her persistence in the legal fight and an openness in showing herself, even when it did not only serve her. Her will of 2001 had named her son as sole heir.</p>
+          <p class="vb-intro">In the shadow lies the fact that the attention she had longed for offered little protection. The sexual Six looks for security in its own effect and in strong bonds. When that effect becomes a target of mockery and bonds break away, little is left to stand on. The path of this subtype leads toward a hold that does not depend on how one is looked at. The pattern explains neither her son's death nor her own. It helps us understand why a woman whom everyone thought they knew was probably truly known by very few.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "The nine types in depth &ndash; protective patterns, passions and the path to essence.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 subtypes: passions, protective strategies, and paths to healing from therapeutic practice.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 personalities, 27 inner logics &ndash; the handbook for precise self- and other-awareness in the Enneagram.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"All famous personalities"},
+        {route:"subtype/sx6", label:"SX6 – The Wolf: Subtype Profile"},
+        {route:"beruehmte-heather-thomas", label:"Portrait: Heather Thomas (SX6w7)"},
+        {route:"beruehmte-steve-mcqueen", label:"Portrait: Steve McQueen (SX6w7)"},
+        {route:"lebensmusterkompass/sx6", label:"Life Pattern Compass: SX6 – Wolf"},
+      ])}
+    </div>
+  `);
+}

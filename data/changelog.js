@@ -2,6 +2,7 @@
 // Format: { date: "JJJJ-MM-TT", text: "Deutscher Text", text_en: "English text" }
 // Neueste Einträge oben. Datum als ISO-String (wird alphabetisch verglichen).
 var CHANGELOG = [
+    { version: "v2811", date: "2026-11-30", text: "Neues Porträt: Anna Nicole Smith (SX6w7) – Model und Fernsehdarstellerin, der Wolf, der gesehen werden wollte.", text_en: "New portrait: Anna Nicole Smith (SX6w7) – model and television personality, the wolf who wanted to be noticed.", route: "beruehmte-anna-nicole-smith" },
     { version: "v2810", date: "2026-11-30", text: "Neues Porträt: Jörg Kachelmann (SO9w1) – Meteorologe und Moderator, der in der Herde das Wetter erklärt.", text_en: "New portrait: Jörg Kachelmann (SO9w1) – meteorologist and broadcaster who explains the weather in the herd.", route: "beruehmte-joerg-kachelmann" },
     { version: "v2809", date: "2026-11-30", text: "Neues Porträt: Abdul Hayy Holdijk (SO5w4) – Niederländischer Sufi-Scheich, Homöopath und Enneagramm-Lehrer.", text_en: "New portrait: Abdul Hayy Holdijk (SO5w4) – Dutch Sufi sheikh, homeopath and Enneagram teacher.", route: "beruehmte-abdul-hayy-holdijk" },
     { version: "v2808", date: "2026-11-30", text: "Neues Porträt: Lewis Howes (SO2w3) – Unternehmer und Podcaster, der eine ganze Gemeinschaft zusammenrufen will.", text_en: "New portrait: Lewis Howes (SO2w3) – entrepreneur and podcaster who wants to call a whole community together.", route: "beruehmte-lewis-howes" },

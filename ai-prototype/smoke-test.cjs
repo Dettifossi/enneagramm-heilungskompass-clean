@@ -361,6 +361,8 @@ const ROUTES = [
   { hash: "en/#beruehmte-heinz-erhardt", label: "Neues EN-Porträt: Heinz Erhardt" },
   { hash: "#beruehmte-rainer-hunold", label: "Neues Porträt: Rainer Hunold" },
   { hash: "en/#beruehmte-rainer-hunold", label: "Neues EN-Porträt: Rainer Hunold" },
+  { hash: "#beruehmte-anna-nicole-smith", label: "Neues Porträt: Anna Nicole Smith" },
+  { hash: "en/#beruehmte-anna-nicole-smith", label: "Neues EN-Porträt: Anna Nicole Smith" },
   { hash: "#beruehmte-wolfgang-voelz", label: "Neues Porträt: Wolfgang Völz" },
   { hash: "en/#beruehmte-wolfgang-voelz", label: "Neues EN-Porträt: Wolfgang Völz" },
   { hash: "#beruehmte-henri-rousseau", label: "Neues Porträt: Henri Rousseau" },

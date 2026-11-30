@@ -3385,3 +3385,81 @@ export function wolfgangVoelzPortraitPage() {
     </div>
   `);
 }
+
+export function annaNicoleSmithPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-anna-nicole-smith-portrait.jpg" alt="Anna Nicole Smith – Porträt" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Anna Nicole Smith</p>
+        <p class="krim-portrait-typ">SX6w7 &middot; Sexueller Typ 6 mit Siebenerflügel</p>
+        <p class="krim-portrait-subtitle">US-amerikanisches Model, Schauspielerin und Fernsehdarstellerin, 1967&ndash;2007 &ndash; Tierentsprechung: Wolf</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Der Wolf, der gesehen werden wollte</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><strong>Der Wolf</strong> ist im Kompass das Tier der sexuellen Sechs: wachsam, auf ein starkes Gegenüber ausgerichtet und fähig, die eigene Unsicherheit hinter einer eindrucksvollen Erscheinung zu verbergen. Bei Anna Nicole Smith sah die Welt vor allem die Erscheinung.</p>
+          <p class="vb-intro">Geboren wurde sie am 28. November 1967 als Vickie Lynn Hogan in Houston. Aufgewachsen ist sie überwiegend bei der Mutter und weiteren Angehörigen in der texanischen Kleinstadt Mexia; der Vater ging, als sie noch ein Baby war. Die High School brach sie ab. Sie arbeitete in einem Hähnchen-Restaurant, bei Walmart und später als Tänzerin in Houston. Mit 17 heiratete sie den 16-jährigen Koch Billy Smith, im Januar 1986 kam ihr Sohn Daniel zur Welt. Die Ehe hielt nicht, geschieden wurde sie 1993.</p>
+          <p class="vb-intro">Über ihren Hunger nach Beachtung hat sie selbst gesprochen: „I've always liked attention. I didn't get very much growing up, and I always wanted to be, you know, noticed.“ Sie habe Aufmerksamkeit immer gemocht, als Kind wenig davon bekommen und stets bemerkt werden wollen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Die sexuelle Sechs: Schönheit als Schutz</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Claudio Naranjo beschreibt die sexuelle Sechs mit den Begriffen Stärke und Schönheit. Die Angst zeigt sich hier weniger als Zögern. Sie wird zur Gegenbewegung: Man macht sich so stark oder so anziehend, dass niemand die Unsicherheit bemerkt und sich vielleicht jemand findet, der Halt gibt.</p>
+          <p class="vb-intro">So lässt sich ihr Aufbruch lesen. Sie nannte Marilyn Monroe ihr Idol und sagte, sie wolle die neue Monroe werden. Ein Vorbild gibt einer ängstlichen Seele eine fertige Gestalt, in die sie hineinwachsen kann. Wer so aussieht wie die Frau, die alle anschauen, muss die Frage nach dem eigenen Wert eine Weile nicht stellen. Das ist eine Deutung; was in ihr vorging, wissen wir nur in Bruchstücken.</p>
+          <p class="vb-intro">Den Namen wechselte sie dabei mit: Aus Vickie Lynn wurde während der Guess-Kampagne Anna Nicole.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Was sie konnte</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">1992 erschien sie im Playboy, 1993 wurde sie Playmate of the Year. Im selben Jahr löste sie Claudia Schiffer als Gesicht von Guess ab, einem Platz, den zuvor ein etabliertes Supermodel innegehabt hatte. Sie modelte außerdem für H&amp;M, kam auf das Cover der Marie Claire und lief 2004 für das Label Heatherette.</p>
+          <p class="vb-intro">Ihre besondere Wirkung lag in der Verbindung von üppiger Figur und einer Bildsprache, die an die Filmstars der 1950er Jahre erinnerte. In den Guess-Anzeigen wurde sie als Wiedergängerin dieser Zeit inszeniert, teils in Aufnahmen nach dem Vorbild von Jayne Mansfield. Sie konnte vor der Kamera eine Figur aus einer anderen Epoche verkörpern, die zugleich nahbar wirkte. Das ist mehr als gutes Aussehen: Ein Bild muss in einem Augenblick eine ganze Welt aufrufen, und ihre Bilder taten das.</p>
+          <p class="vb-intro">Dieses Bild trug über Länder hinweg: In Schweden und Norwegen hing sie für H&amp;M auf Plakatwänden. 1994 verklagte sie das Magazin New York, weil es ein Foto von ihr ohne Erlaubnis auf den Titel gesetzt habe; der Streit endete mit einem Vergleich. Wer vom eigenen Bild lebt, hat Grund, darüber bestimmen zu wollen.</p>
+          <p class="vb-intro">Beim Film kam sie weniger weit. Sie spielte 1994 in „The Hudsucker Proxy“ und „Naked Gun 33⅓“, wofür sie die Goldene Himbeere als schlechtester neuer Star erhielt, später in kleineren Produktionen. Ab 2002 trug „The Anna Nicole Show“ auf E! zwei Jahre lang ihren Namen, eine Realityserie, in der ihr Alltag selbst zum Programm wurde. Ab 2003 warb sie für das Diätmittel TrimSpa.</p>
+          <p class="vb-intro">Das Serienformat verlangte etwas anderes als die Anzeigen. Das Standbild ließ sich gestalten, die Kamera im Alltag zeigte sie mit ihrem Sohn, ihrer Assistentin und ihrem Anwalt Howard K. Stern. Mit TrimSpa wurde auch ihr Körper zum Werbeargument; sie sagte, das Mittel habe ihr beim Abnehmen geholfen. Zwei Tage vor ihrem Tod wurde eine Sammelklage gegen die Firma und gegen sie eingereicht, weil die Werbung irreführend gewesen sei. Dass sie sich 2004 für eine Anti-Pelz-Kampagne der Tierschutzorganisation PETA fotografieren ließ, mit dem an Monroes Film angelehnten Titel „Gentlemen Prefer Fur-Free Blondes“, zeigt, wie lange das Vorbild sie begleitete.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Der Siebenerflügel und die große Geschichte</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Siebenerflügel bringt der Sechs Beweglichkeit, Verspieltheit und den Zug ins Mehr: mehr Glanz, mehr Erlebnis, mehr Möglichkeiten, dem Druck auszuweichen. Ihren Aufstieg verstand sie selbst als Aschenputtelgeschichte. Der Satz klingt nach einem Märchen, in dem am Ende jemand kommt und alles gut wird.</p>
+          <p class="vb-intro">1991 hatte sie in Houston den Ölmilliardär J. Howard Marshall II kennengelernt. 1994 heirateten sie, sie war 26, er 89. Viele unterstellten ihr, es gehe nur um Geld; sie bestritt das. Aus der Sicht der sexuellen Sechs lässt sich eine solche Bindung auch als Suche nach einem Beschützer lesen. Beides kann nebeneinander bestehen, und von außen lässt es sich nicht entscheiden.</p>
+          <p class="vb-intro">Marshall starb im August 1995. Sein Testament bedachte sie nicht. Es folgte ein jahrelanger Streit um das Erbe, in dem sie nicht aufgab. 2006 entschied der Supreme Court einstimmig zu ihren Gunsten, allerdings nur in der Frage, ob sie ihren Anspruch vor Bundesgerichten verfolgen durfte. 2011, nach ihrem Tod, unterlag ihr Nachlass dort im Verfahren Stern v. Marshall. Dazwischen lagen eine Insolvenz nach einem Versäumnisurteil über 850.000 Dollar wegen sexueller Belästigung eines Kindermädchens und Jahre, in denen die Boulevardpresse jede Wendung begleitete.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Parallelen im selben Subtyp: Heather Thomas und Steve McQueen</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Mit <a href="#beruehmte-heather-thomas">Heather Thomas (SX6w7)</a> teilt sie das Bild der makellosen, begehrten Frau, hinter dem eine weit verletzlichere Person stand. Thomas sprach später offen über eine Essstörung, wandte sich dem Schreiben zu und fand eine eigene Stimme. An ihr wird sichtbar, welchen Weg dieses Muster nehmen kann, wenn die Fassade irgendwann befragt wird.</p>
+          <p class="vb-intro">Bei <a href="#beruehmte-steve-mcqueen">Steve McQueen (SX6w7)</a> fehlt ebenfalls früh der Vater, und auch bei ihm wird aus der Unsicherheit eine starke öffentliche Gestalt. Er schützte sich durch Härte, sie durch Weichheit und Glanz. Die Gegenbewegung gegen die Angst kann sehr verschieden aussehen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Der Zusammenbruch</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Am 7. September 2006 brachte sie auf den Bahamas ihre Tochter zur Welt. Drei Tage später, am 10. September, starb ihr 20-jähriger Sohn Daniel in ihrem Krankenzimmer. Die Autopsie ergab eine Kombination von Medikamenten, darunter Methadon und Antidepressiva; eine Jury auf den Bahamas stufte den Tod als versehentliche Überdosis ein. Gleichzeitig stritten mehrere Männer um die Vaterschaft für das Neugeborene. 2007 stellte ein Gericht nach DNA-Tests fest, dass Larry Birkhead der Vater ist.</p>
+          <p class="vb-intro">Am 8. Februar 2007 wurde Anna Nicole Smith bewusstlos in einem Hotel in Hollywood, Florida, gefunden. Sie wurde 39 Jahre alt. Die Gerichtsmedizin nannte eine kombinierte Medikamentenvergiftung mit Chloralhydrat als Hauptbestandteil und wertete sie als Unfall.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Licht, Schatten und was offen bleibt</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Zum Licht gehören ihr Mut, aus einer engen Welt aufzubrechen, ihre Ausdauer im Rechtsstreit und eine Offenheit, mit der sie sich zeigte, auch wenn es ihr nicht nur nützte. Ihr Sohn war in ihrem Testament von 2001 als Alleinerbe eingesetzt.</p>
+          <p class="vb-intro">Im Schatten steht, dass die Aufmerksamkeit, nach der sie sich gesehnt hatte, kaum Schutz bot. Die sexuelle Sechs sucht Sicherheit in ihrer Wirkung und in starken Bindungen. Wird die Wirkung zum Gegenstand von Spott und brechen Bindungen weg, bleibt wenig, worauf sie stehen kann. Der Weg dieses Subtyps führt zu einem Halt, der nicht davon abhängt, wie man angeschaut wird. Das Muster erklärt weder den Tod ihres Sohnes noch ihren eigenen. Es hilft zu verstehen, warum eine Frau, die alle zu kennen glaubten, vermutlich nur von wenigen wirklich gekannt wurde.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/sx6", label:"SX6 – Der Wolf: Subtyp-Profil"},
+        {route:"beruehmte-heather-thomas", label:"Porträt: Heather Thomas (SX6w7)"},
+        {route:"beruehmte-steve-mcqueen", label:"Porträt: Steve McQueen (SX6w7)"},
+        {route:"lebensmusterkompass/sx6", label:"Lebensmusterkompass: SX6 – Wolf"},
+      ])}
+    </div>
+  `);
+}

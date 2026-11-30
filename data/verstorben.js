@@ -6,6 +6,7 @@ export const VERSTORBEN = new Set([
   "beruehmte-adam-smith",
   "beruehmte-alain-delon",
   "beruehmte-alan-turing",
+  "beruehmte-anna-nicole-smith",
   "beruehmte-alan-watts",
   "beruehmte-albert-einstein",
   "beruehmte-albert-schweitzer",
