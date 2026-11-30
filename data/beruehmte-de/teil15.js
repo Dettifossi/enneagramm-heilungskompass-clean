@@ -3828,3 +3828,74 @@ export function reeveCollinsPortraitPage() {
     </div>
   `);
 }
+
+export function edYardeniPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-ed-yardeni-portrait.jpg" alt="Ed Yardeni – Porträt" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Ed Yardeni</p>
+        <p class="krim-portrait-typ">SO5w6 &middot; Sozialer Typ 5 mit Sechserflügel</p>
+        <p class="krim-portrait-subtitle">US-amerikanischer Ökonom und Marktstratege israelischer Herkunft, geb. 1950 &ndash; Tierentsprechung: Oktopus</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Der Oktopus am Datenmeer</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Ein Oktopus greift mit vielen Armen zugleich, tastet, prüft und fügt die Eindrücke zu einem Bild. So ungefähr sieht die Arbeit von Edward Yardeni aus: Zinsen, Inflation, Unternehmensgewinne, Staatsschulden und Politik behandelt seine Firma als ein zusammenhängendes System und belegt es mit Tausenden von Schaubildern.</p>
+          <p class="vb-intro">Yardeni wurde am 15. März 1950 in Haifa geboren. Als er sieben war, zog die Familie in die USA; Wikipedia nennt als Stationen Cleveland, Campbell und New Rochelle. Er studierte an der Cornell University und promovierte in Volkswirtschaft in Yale. Er lehrte an der Columbia Business School und arbeitete für die Notenbank in New York, für das Direktorium der Federal Reserve in Washington und für das US-Finanzministerium. Danach ging er an die Wall Street, als Chefökonom und Chefstratege unter anderem bei EF Hutton, Prudential, C. J. Lawrence und der Deutschen Bank. Im Januar 2007 gründete er Yardeni Research, deren Präsident und Chefstratege er ist.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Die soziale Fünf: Wissen als Mittelpunkt, um den sich andere sammeln</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Claudio Naranjo nannte die soziale Fünf „Totem“: Wissen wird zu einem Zeichen, um das sich eine Gruppe versammelt. Die SO5 hält Abstand wie jede Fünf, sucht ihren Platz in der Gemeinschaft aber über das, was sie versteht. Bei Yardeni ist diese Gemeinschaft die Welt der Anleger, Fachleute und Wirtschaftsjournalisten. Er wird in großen Finanzblättern zitiert und tritt oft bei amerikanischen Wirtschaftssendern auf.</p>
+          <p class="vb-intro">Bezeichnend ist die Form seiner Autorität. Er verwaltet in dieser Rolle keine Macht, er deutet. Seine Firma betont, dass sie keine Börsengeschäfte begleitet und nicht gegen ihre Kunden handelt; sie will unabhängig sein. Das lässt sich als Verkaufsargument lesen und zugleich als Fünferhaltung: Wer erkennen will, hält sich aus dem Gedränge heraus, damit der Blick frei bleibt. Auch der Untertitel seines Buchs „Predicting the Markets“ (2018) ist aufschlussreich: eine berufliche Autobiografie. Er erzählt sein Leben entlang dessen, was er über Märkte gelernt hat.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Der Sechserflügel: Prüfen, absichern, auf Institutionen schauen</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Sechserflügel (w6) gibt der Fünf Bodenhaftung, Sinn für Verlässlichkeit und Aufmerksamkeit für Gefahren in Systemen. Yardenis Lebenslauf beginnt in Institutionen: Hochschule, Notenbank, Ministerium, dann große Häuser. Erst nach Jahrzehnten stellte er sich auf eigene Füße, und auch dort arbeitet er mit einem festen Gerüst aus Daten.</p>
+          <p class="vb-intro">Die Wachsamkeit der Sechs zeigt sich in seinem Blick auf Staatsschulden. Mit dem Ausdruck „bond vigilantes“, den er nach eigenen Angaben 1983 prägte, beschreibt er Anleger, die eine unsolide Politik bestrafen, indem sie Staatsanleihen verkaufen und so die Zinsen nach oben treiben. Gemeint ist eine Art Bürgerwehr des Kapitalmarkts. Er schreibt seit Jahrzehnten über Schulden und sagt zugleich in einem Interview: „I will worry about a debt crisis when the bond vigilantes worry about it.“ Er will sich also erst sorgen, wenn diese Wächter es tun. Das ist die typische Mischung aus Wachsamkeit und nüchternem Abwarten: Die Gefahr bleibt im Blick, der Alarm folgt einem Messfühler.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Die Substanz: Begriffe, die das Denken ordnen</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Was Yardeni besonders kann: Er verdichtet verwickelte Zusammenhänge zu Bildern und Formeln, die in Gesprächen hängen bleiben. „Bond vigilantes“ gehört heute zum Wortschatz der Finanzwelt. Ende der 1990er-Jahre beschrieb er das sogenannte Fed-Modell. Es vergleicht die erwartete Gewinnrendite des Aktienmarkts mit der Rendite zehnjähriger Staatsanleihen, um die Bewertung einzuschätzen. Das Modell ist umstritten. Yardeni selbst sagte 2014, seine Vorhersagekraft habe bald nach der Entdeckung nachgelassen. Dass ein Urheber das über das eigene Werkzeug sagt, verdient Beachtung.</p>
+          <p class="vb-intro">Dazu kommt seine Art, mit Zukunft umzugehen. Seit 2020 vertritt er die These von den „Roaring 2020s“, einem kräftigen Jahrzehnt, getragen unter anderem von Produktivität. Er versieht sie mit Wahrscheinlichkeiten, verschiebt diese je nach Lage und rechnet ein Gegenszenario mit. In einem Gespräch bewertete er den Markt entlang der erwarteten Gewinne und prägte für den Gewinnschwung die Abkürzung FEMO, „fabulous earnings momentum“. Auch hier erfindet er ein Etikett, an dem sich andere festhalten können. 1998 wählte ihn eine Umfrage des „Wall Street Journal“ zum besten Konjunkturprognostiker für die späte Phase des Jahres 1997. Schon 1988 hatte er einen Dow Jones von 5.000 Punkten bis 1993 vorhergesagt, 1995 dann 10.000 bis 2000.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Der große Irrtum und der Umgang damit</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">1999 sagte Yardeni voraus, das Jahr-2000-Problem der Computer werde Lieferketten so stören, dass eine Rezession folge. Sie blieb aus. Im Januar 2000, als größere Störungen ausgeblieben waren, räumte er den Irrtum ein. Als Lesart: Eine Fünf mit Sechserflügel, die ein Risiko in einem vernetzten System durchdenkt, kann ihm im Kopf eine Folgerichtigkeit geben, die die Wirklichkeit nicht einlöst. Dass er öffentlich sagte, er habe falsch gelegen, ist für jemanden, dessen Ansehen an Erkenntnis hängt, kein kleiner Schritt.</p>
+          <p class="vb-intro">Auch in jüngerer Zeit benennt er Fehler. Die Verschiebung weg von US-Aktien habe er nicht voll kommen sehen, und beim Gold ging eine Erwartung nicht auf, sodass er sein Kursziel senkte. Beim Gold bekennt er außerdem, bei Anlagen ohne Zins oder Dividende sei er bei der Bewertung „honestly clueless“, also ehrlich ratlos. Für eine Fünf, deren Sicherheit aus dem Verstehen kommt, ist dieser Satz bemerkenswert.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallelen im selben Subtyp: Jimmy Wales und Günther Jauch</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="#beruehmte-jimmy-wales">Jimmy Wales (SO5w6)</a> baute mit Wikipedia ein Wissenszeichen, um das sich eine Gemeinschaft sammelt. Bei Yardeni ist das Totem kleiner und persönlicher: sein Datengerüst und seine Begriffe. <a href="#beruehmte-guenther-jauch">Günther Jauch (SO5w6)</a> teilt mit ihm die öffentliche Rolle dessen, der ruhig und informiert auftritt und über Jahrzehnte eine Instanz bleibt. Jauch hält seine Person dabei weitgehend verdeckt; Yardeni erzählt sein Leben vor allem als Berufsgeschichte, was auf eine verwandte Grenze hindeutet.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Licht und Schatten</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Im Licht steht die Gabe, vielen Menschen Orientierung zu geben, ohne sie in Angst zu treiben. Er beschreibt bei sich einen gewissen Hang zum Widerspruch gegen die Mehrheit und versucht, offen zu bleiben. Dauerpessimisten wirft er sinngemäß vor, sie brächten Anleger oben, in der Mitte und unten aus dem Markt. Zur Geduld rät er, weil Aktien für ihn eine Sache der langen Frist sind.</p>
+          <p class="vb-intro">Der Schatten der Fünf ist der Geiz, hier verstanden als Rückzug in den Kopf. Wer die Welt über Modelle liest, kann das Modell mit der Welt verwechseln. In der sozialen Form kommt hinzu, dass das eigene Etikett zur Marke wird, die man verteidigen muss. Eine These über ein ganzes Jahrzehnt bindet ihren Urheber. Yardeni begegnet dem, soweit sichtbar, mit veränderbaren Wahrscheinlichkeiten. Nach seinem Privatleben und seinem inneren Erleben fragen die hier genutzten Quellen kaum. Welche Verletzung hinter dem Wunsch zu verstehen stehen könnte, bleibt deshalb offen. Der Entwicklungsweg der Fünf führt zur Nichtanhaftung: Wissen teilen und es auch wieder loslassen können. Wo Yardeni seine Irrtümer ausspricht, ist davon etwas zu sehen.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/so5", label:"SO5 – Der Oktopus: Subtyp-Profil"},
+        {route:"beruehmte-jimmy-wales", label:"Porträt: Jimmy Wales (SO5w6)"},
+        {route:"beruehmte-guenther-jauch", label:"Porträt: Günther Jauch (SO5w6)"},
+        {route:"lebensmusterkompass/so5", label:"Lebensmusterkompass: SO5 – Oktopus"},
+      ])}
+    </div>
+  `);
+}

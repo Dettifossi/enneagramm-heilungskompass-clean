@@ -314,7 +314,7 @@ export const LEBENSMUSTERKOMPASS = {
   SO5: {
     tier: "Octopus",
     kernthema: "Multi-armed, parallel knowledge that serves the community (Naranjo: Totem) – or is controlled as an instrument of power",
-    beispiele: ["Jimmy Wales", "Thomas Schmelzer", "Dr. Albert Einstein", "Gertrude Belle Elion", "Dr. Claudio Naranjo", "Dr. Rajan Sankaran", "Prof. George Vithoulkas", "Leonardo da Vinci", "Georg Wilhelm Friedrich Hegel", "Isaac Newton", "Pythagoras", "Jennifer Mather", "Bill Gates", "Günther Jauch", "Bernhard Hoëcker", "Wigald Boning", "Dirk Rossmann", "Eckhard Freise", "Simone de Beauvoir", "Hannah Arendt", "Siddhartha Gautama (Buddha)", "Milarepa", "Dr. Ted Kaczynski", "Dr. Harold Shipman", "Gamaliel", "Stephen Hawking", "Anton Zeilinger", "David Hockney", "Carl Gustav Jung", "Dmitri Shostakovich", "Henri Poincaré", "Abdul Hayy Holdijk"],
+    beispiele: ["Ed Yardeni", "Jimmy Wales", "Thomas Schmelzer", "Dr. Albert Einstein", "Gertrude Belle Elion", "Dr. Claudio Naranjo", "Dr. Rajan Sankaran", "Prof. George Vithoulkas", "Leonardo da Vinci", "Georg Wilhelm Friedrich Hegel", "Isaac Newton", "Pythagoras", "Jennifer Mather", "Bill Gates", "Günther Jauch", "Bernhard Hoëcker", "Wigald Boning", "Dirk Rossmann", "Eckhard Freise", "Simone de Beauvoir", "Hannah Arendt", "Siddhartha Gautama (Buddha)", "Milarepa", "Dr. Ted Kaczynski", "Dr. Harold Shipman", "Gamaliel", "Stephen Hawking", "Anton Zeilinger", "David Hockney", "Carl Gustav Jung", "Dmitri Shostakovich", "Henri Poincaré", "Abdul Hayy Holdijk"],
     fingerabdruecke: [
       {
         titel: "Multi-armed, parallel thinking made available to the community",

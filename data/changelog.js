@@ -2,6 +2,7 @@
 // Format: { date: "JJJJ-MM-TT", text: "Deutscher Text", text_en: "English text" }
 // Neueste Einträge oben. Datum als ISO-String (wird alphabetisch verglichen).
 var CHANGELOG = [
+    { version: "v2817", date: "2026-11-30", text: "Neues Porträt: Ed Yardeni (SO5w6) – US-amerikanischer Ökonom und Marktstratege, der Oktopus am Datenmeer.", text_en: "New portrait: Ed Yardeni (SO5w6) – American economist and market strategist, the octopus by a sea of data.", route: "beruehmte-ed-yardeni" },
     { version: "v2816", date: "2026-11-30", text: "Neues Porträt: Reeve Collins (SO7w6) – Internet- und Blockchain-Unternehmer, der Biber der digitalen Gewässer.", text_en: "New portrait: Reeve Collins (SO7w6) – internet and blockchain entrepreneur, the beaver of digital waters.", route: "beruehmte-reeve-collins" },
     { version: "v2815", date: "2026-11-30", text: "Neues Porträt: Saffron Burrows (SX6w7) – britisch-amerikanische Schauspielerin, die Wölfin aus Stoke Newington.", text_en: "New portrait: Saffron Burrows (SX6w7) – British-American actress, the she-wolf from Stoke Newington.", route: "beruehmte-saffron-burrows" },
     { version: "v2814", date: "2026-11-30", text: "Neues Porträt: Lisa Maria Potthoff (SX6w7) – deutsche Schauspielerin, die Wölfin ohne Heldenpose.", text_en: "New portrait: Lisa Maria Potthoff (SX6w7) – German actress, the she-wolf without a hero's pose.", route: "beruehmte-lisa-maria-potthoff" },

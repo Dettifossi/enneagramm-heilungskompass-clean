@@ -314,7 +314,7 @@ export const LEBENSMUSTERKOMPASS = {
   SO5: {
     tier: "Oktopus",
     kernthema: "Vielarmiges, paralleles Wissen, das der Gemeinschaft dient (Naranjo: Totem) – oder als Machtinstrument kontrolliert wird",
-    beispiele: ["Jimmy Wales", "Thomas Schmelzer", "Dr. Albert Einstein", "Gertrude Belle Elion", "Dr. Claudio Naranjo", "Dr. Rajan Sankaran", "Prof. George Vithoulkas", "Leonardo da Vinci", "Georg Wilhelm Friedrich Hegel", "Isaac Newton", "Pythagoras", "Jennifer Mather", "Bill Gates", "Günther Jauch", "Bernhard Hoëcker", "Wigald Boning", "Dirk Rossmann", "Eckhard Freise", "Simone de Beauvoir", "Hannah Arendt", "Lise Meitner", "Siddhartha Gautama (Buddha)", "Milarepa", "Dr. Ted Kaczynski", "Dr. Harold Shipman", "Gamaliel", "Stephen Hawking", "Anton Zeilinger", "David Hockney", "Carl Gustav Jung", "Dmitri Schostakowitsch", "Henri Poincaré", "Abdul Hayy Holdijk"],
+    beispiele: ["Ed Yardeni", "Jimmy Wales", "Thomas Schmelzer", "Dr. Albert Einstein", "Gertrude Belle Elion", "Dr. Claudio Naranjo", "Dr. Rajan Sankaran", "Prof. George Vithoulkas", "Leonardo da Vinci", "Georg Wilhelm Friedrich Hegel", "Isaac Newton", "Pythagoras", "Jennifer Mather", "Bill Gates", "Günther Jauch", "Bernhard Hoëcker", "Wigald Boning", "Dirk Rossmann", "Eckhard Freise", "Simone de Beauvoir", "Hannah Arendt", "Lise Meitner", "Siddhartha Gautama (Buddha)", "Milarepa", "Dr. Ted Kaczynski", "Dr. Harold Shipman", "Gamaliel", "Stephen Hawking", "Anton Zeilinger", "David Hockney", "Carl Gustav Jung", "Dmitri Schostakowitsch", "Henri Poincaré", "Abdul Hayy Holdijk"],
     fingerabdruecke: [
       {
         titel: "Vielarmiges, paralleles Denken, das der Gemeinschaft zur Verfügung gestellt wird",

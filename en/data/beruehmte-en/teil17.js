@@ -3786,3 +3786,74 @@ export function reeveCollinsPortraitPage() {
     </div>
   `);
 }
+
+export function edYardeniPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Famous Personalities")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-ed-yardeni-portrait.jpg" alt="Ed Yardeni – Portrait" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Ed Yardeni</p>
+        <p class="krim-portrait-typ">SO5w6 &middot; Social Type 5 with Six-wing</p>
+        <p class="krim-portrait-subtitle">American economist and market strategist of Israeli origin, born 1950 &ndash; Animal correspondence: Octopus</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. The octopus by a sea of data</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">An octopus reaches out with many arms at once, feels, tests and joins the impressions into one picture. Edward Yardeni's work looks much like that: his firm treats interest rates, inflation, corporate earnings, public debt and politics as one connected system and backs this with thousands of charts.</p>
+          <p class="vb-intro">Yardeni was born in Haifa on 15 March 1950. When he was seven the family moved to the United States; Wikipedia names Cleveland, Campbell and New Rochelle as places. He studied at Cornell and earned a PhD in economics at Yale. He taught at Columbia Business School and worked for the Federal Reserve Bank of New York, the Federal Reserve Board in Washington and the US Treasury. He then went to Wall Street as chief economist and chief strategist at firms including EF Hutton, Prudential, C. J. Lawrence and Deutsche Bank. In January 2007 he founded Yardeni Research, where he is president and chief strategist.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. The social Five: knowledge as a centre others gather around</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Claudio Naranjo called the social Five the "totem": knowledge becomes a sign around which a group assembles. The SO5 keeps its distance like every Five, but looks for its place in the community through what it understands. For Yardeni that community is the world of investors, professionals and financial journalists. Major financial papers quote him and he often appears on American business channels.</p>
+          <p class="vb-intro">The form of his authority is telling. In this role he does not wield power; he interprets. His firm stresses that it does not underwrite deals or trade against its clients and wants to be independent. One can read this as a sales argument and also as a Five's stance: whoever wants to see clearly stays out of the crush so the view remains free. The subtitle of his book "Predicting the Markets" (2018) is revealing too: a professional autobiography. He tells his life along what he learned about markets.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. The Six wing: checking, securing, watching institutions</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The Six wing (w6) gives the Five grounding, a sense for reliability and attention to dangers within systems. Yardeni's career begins in institutions: university, central bank, ministry, then large firms. Only after decades did he stand on his own, and there too he works with a solid scaffold of data.</p>
+          <p class="vb-intro">The Six's watchfulness shows in his view of public debt. With the phrase "bond vigilantes", which by his own account he coined in 1983, he describes investors who punish unsound policy by selling government bonds and so pushing up interest rates: a kind of citizens' watch of the capital market. He has written about debt for decades and says in an interview: "I will worry about a debt crisis when the bond vigilantes worry about it." This is a typical blend of vigilance and sober waiting: the danger stays in view, and the alarm follows a sensor.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. The substance: terms that organise thinking</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">What Yardeni does especially well is to condense tangled relationships into images and formulas that stay in people's talk. "Bond vigilantes" now belongs to the vocabulary of finance. In the late 1990s he described the so-called Fed model, which compares the stock market's forward earnings yield with the yield on ten-year government bonds to judge valuation. The model is disputed. Yardeni himself said in 2014 that its predictive power faded soon after he had identified it. That an author says this about his own tool deserves notice.</p>
+          <p class="vb-intro">Then there is his way of handling the future. Since 2020 he has held the thesis of the "Roaring 2020s", a strong decade driven among other things by productivity. He attaches probabilities to it, shifts them as conditions change and keeps a counter-scenario. In one conversation he valued the market along expected earnings and coined FEMO, "fabulous earnings momentum". Again he creates a label others can hold on to. In 1998 a Wall Street Journal survey named him the best economic forecaster for the late part of 1997. In 1988 he had already predicted a Dow Jones of 5,000 by 1993, and in 1995 one of 10,000 by 2000.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. The big mistake and how he dealt with it</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">In 1999 Yardeni predicted that the year 2000 computer problem would disrupt supply chains badly enough to cause a recession. It did not come. In January 2000, after no major disruption had occurred, he admitted he had been wrong. As a reading: when a Five with a Six wing thinks through a risk in a networked system, it can gain a logic in the mind that reality does not confirm. For someone whose standing depends on insight, saying publicly that he had been wrong is no small step.</p>
+          <p class="vb-intro">He names mistakes more recently as well. He did not fully foresee the rotation away from US stocks, and an expectation about gold failed, so he lowered his price target. About gold he also admits that when it comes to valuing assets without interest or dividends he is "honestly clueless". For a Five whose security comes from understanding, that sentence is notable.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallels in the same subtype: Jimmy Wales and Günther Jauch</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">With Wikipedia, <a href="#beruehmte-jimmy-wales">Jimmy Wales (SO5w6)</a> built a sign of knowledge around which a community gathers. Yardeni's totem is smaller and more personal: his scaffold of data and his terms. <a href="#beruehmte-guenther-jauch">Günther Jauch (SO5w6)</a> shares with him the public role of someone who appears calm and informed and remains an authority for decades. Jauch largely keeps his person covered; Yardeni tells his life mainly as a professional story, which points to a related boundary.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Light and shadow</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">On the light side is the gift of giving many people orientation without driving them into fear. He describes a bit of a contrarian streak in himself and tries to stay open-minded. He says, in substance, that permanent pessimists get investors out at the top, in the middle and at the bottom. He advises patience, since for him stocks are a long-term matter.</p>
+          <p class="vb-intro">The Five's passion is avarice, understood here as withdrawal into the head. Whoever reads the world through models can mistake the model for the world. In the social form one's own label can also become a brand that has to be defended. A thesis about a whole decade binds its author. Yardeni meets this, as far as can be seen, with probabilities that can change. The sources used here barely ask about his private life or inner experience, so which hurt might lie behind the wish to understand remains open. The Five's path of development leads to non-attachment: sharing knowledge and being able to let it go. Where Yardeni states his mistakes, some of this is visible.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "The nine types in depth &ndash; protective patterns, passions and the path to essence.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 subtypes: passions, protective strategies, and paths to healing from therapeutic practice.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 personalities, 27 inner logics &ndash; the handbook for precise self- and other-awareness in the Enneagram.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"All famous personalities"},
+        {route:"subtype/so5", label:"SO5 – The Octopus: Subtype Profile"},
+        {route:"beruehmte-jimmy-wales", label:"Portrait: Jimmy Wales (SO5w6)"},
+        {route:"beruehmte-guenther-jauch", label:"Portrait: Günther Jauch (SO5w6)"},
+        {route:"lebensmusterkompass/so5", label:"Life Pattern Compass: SO5 – Octopus"},
+      ])}
+    </div>
+  `);
+}

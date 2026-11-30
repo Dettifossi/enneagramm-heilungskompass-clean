@@ -373,6 +373,8 @@ const ROUTES = [
   { hash: "en/#beruehmte-saffron-burrows", label: "Neues EN-Porträt: Saffron Burrows" },
   { hash: "#beruehmte-reeve-collins", label: "Neues Porträt: Reeve Collins" },
   { hash: "en/#beruehmte-reeve-collins", label: "Neues EN-Porträt: Reeve Collins" },
+  { hash: "#beruehmte-ed-yardeni", label: "Neues Porträt: Ed Yardeni" },
+  { hash: "en/#beruehmte-ed-yardeni", label: "Neues EN-Porträt: Ed Yardeni" },
   { hash: "#beruehmte-wolfgang-voelz", label: "Neues Porträt: Wolfgang Völz" },
   { hash: "en/#beruehmte-wolfgang-voelz", label: "Neues EN-Porträt: Wolfgang Völz" },
   { hash: "#beruehmte-henri-rousseau", label: "Neues Porträt: Henri Rousseau" },
