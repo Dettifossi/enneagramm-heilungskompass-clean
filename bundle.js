@@ -190,7 +190,7 @@ const gluecklichDreiGewohnheitenPage = () => _lazyPage("./data/praxistipps-de/gl
 const tugendenAlchemistischerWegPage = () => _lazyPage("./data/praxistipps-de/tugenden-alchemistischer-weg.js", "tugendenAlchemistischerWegPage");
 const zweiWegeEgoSelbsterkenntnisPage = () => _lazyPage("./data/praxistipps-de/zwei-wege-ego-selbsterkenntnis.js", "zweiWegeEgoSelbsterkenntnisPage");
 const achtGewohnheitenGlueckPage = () => _lazyPage("./data/praxistipps-de/acht-gewohnheiten-glueck.js", "achtGewohnheitenGlueckPage");
- _lazyPage("./data/praxistipps-de/kino-erwachen.js", "kinoErwachenPage");
+const kinoErwachenPage = () => _lazyPage("./data/praxistipps-de/kino-erwachen.js", "kinoErwachenPage");
 const albertBrooksPortraitPage = () => _lazyPage("./data/beruehmte-de/teil8.js", "albertBrooksPortraitPage");
 const emilyBluntPortraitPage = () => _lazyPage("./data/beruehmte-de/teil13.js", "emilyBluntPortraitPage");
 const rjMittePortraitPage = () => _lazyPage("./data/beruehmte-de/teil9.js", "rjMittePortraitPage");
@@ -38797,7 +38797,7 @@ const DYNAMIK_TYPE_NAMES = {
 };
 
 function dynamikDerTypenPage() {
-  const typeColors = ["","#7B7B52","#6B8E6B","#8B5E3C","#4A6670","#5A6E8C","#8B7355","#6B8E8C","#8B3A3A","#5A7A5A"];
+  const typeColors = ["","#5f5f5f","#7a2fa8","#1fa688","#3cbf1f","#124fcc","#8a5222","#d4a800","#a00802","#cc6e00"];
   const cards = Object.entries(DYNAMIK_VIDEOS).map(([num, vid]) => {
     const n = parseInt(num);
     const col = typeColors[n] || "var(--copper)";
@@ -41073,8 +41073,8 @@ function typentestMotivationalPage() {
     const top3 = sorted.slice(0, 3);
 
     const typColors = {
-      1:"#7d593d",2:"#a5603d",3:"#30483d",4:"#5a4070",
-      5:"#243948",6:"#607468",7:"#d4900a",8:"#8b2020",9:"#556b2f"
+      1:"#5f5f5f",2:"#7a2fa8",3:"#1fa688",4:"#3cbf1f",
+      5:"#124fcc",6:"#8a5222",7:"#d4a800",8:"#a00802",9:"#cc6e00"
     };
     const typColor = typColors[topType] || "var(--copper)";
 
@@ -61491,7 +61491,7 @@ function differenzierungPage() {
 }
 
 function krisenkompassPage() {
-  const typeColors = {"1":"#8b6f47","2":"#7a2d90","3":"#c8860a","4":"#5b4fa0","5":"#2e7d6e","6":"#4a6fa5","7":"#b5870a","8":"#8b2014","9":"#5a7a3a"};
+  const typeColors = {"1":"#5f5f5f","2":"#7a2fa8","3":"#1fa688","4":"#3cbf1f","5":"#124fcc","6":"#8a5222","7":"#d4a800","8":"#a00802","9":"#cc6e00"};
   const typeNames = {"1":"Der Reformer","2":"Der Helfer","3":"Der Dynamiker","4":"Der Individualist","5":"Der Beobachter","6":"Der Loyale","7":"Der Enthusiast","8":"Der Herausforderer","9":"Der Friedensstifter"};
 
   const KRISEN = {
@@ -62177,48 +62177,48 @@ function tugendenEnneagrammPage() {
         <div class="tug-intro"><h2>Was ist eine Tugend im Enneagramm?</h2><ul><li>Sie ist <strong>nicht</strong> das moralische Gegenstück zur Leidenschaft, sondern eine <strong>Qualität des Seins</strong>, die durch innere Arbeit und Bewusstheit von selbst entsteht.</li><li>Sie ist die <strong>verwandelte Kraft</strong> der jeweiligen Leidenschaft (Passion) oder Fixierung.</li><li>Die Beschreibungen von <strong>Claudio Naranjo</strong>, dem Enneagramm-Lehrer des Autors, geben den Leidenschaften lebendige Bilder und machen so den Weg zur Tugend klarer.</li></ul></div>
         <h2 class="vb-section tug-h2">Neun Leidenschaften, neun Tugenden</h2>
         <div class="tug-grid">
-          <article class="tug-card" style="--tc:#607468;">
+          <article class="tug-card" style="--tc:#5f5f5f;">
             <div class="tug-card__top"><span class="tug-card__num">1</span><span class="tug-card__role">Der Reformer</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Anger">Zorn, Groll</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Gelassenheit · Souveränität</span></div>
             <p class="tug-card__text">In Frieden mit sich selbst sein, auch wenn Ärger und der Drang nach Perfektion da sind, und nicht ständig dagegen ankämpfen.</p>
           </article>
-          <article class="tug-card" style="--tc:#c47f6b;">
+          <article class="tug-card" style="--tc:#7a2fa8;">
             <div class="tug-card__top"><span class="tug-card__num">2</span><span class="tug-card__role">Der Helfer</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Pride">Stolz, Hochmut</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Demut</span></div>
             <p class="tug-card__text">Liebe geben, ohne es zu merken und ohne verglichen zu werden: ein weises Loslassen des Bedürfnisses, selbst geliebt zu werden.</p>
           </article>
-          <article class="tug-card" style="--tc:#c9a84c;">
-            <div class="tug-card__top"><span class="tug-card__num">3</span><span class="tug-card__role">Der Macher</span></div>
+          <article class="tug-card" style="--tc:#1fa688;">
+            <div class="tug-card__top"><span class="tug-card__num" style="color:#1c1c1c;">3</span><span class="tug-card__role">Der Macher</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Vanity">Eitelkeit, Selbsttäuschung</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Wahrhaftigkeit · Authentizität</span></div>
             <p class="tug-card__text">Die Maske ablegen und leben, wer man ist, jenseits von Image, Erfolgsgesten und Zuschreibungen.</p>
           </article>
-          <article class="tug-card" style="--tc:#7a5c8a;">
-            <div class="tug-card__top"><span class="tug-card__num">4</span><span class="tug-card__role">Der Individualist</span></div>
+          <article class="tug-card" style="--tc:#3cbf1f;">
+            <div class="tug-card__top"><span class="tug-card__num" style="color:#1c1c1c;">4</span><span class="tug-card__role">Der Individualist</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Envy">Neid, Missgunst</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Gleichmut</span></div>
             <p class="tug-card__text">Tief fühlen können, ohne überflutet zu werden. Das ist keine Gleichgültigkeit, sondern Freiheit von der Tyrannei der Stimmungen und von der Illusion, dass mir etwas Wesentliches fehlt.</p>
           </article>
-          <article class="tug-card" style="--tc:#4a7f91;">
+          <article class="tug-card" style="--tc:#124fcc;">
             <div class="tug-card__top"><span class="tug-card__num">5</span><span class="tug-card__role">Der Beobachter</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Avarice">Geiz, Habgier</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Nicht-Anhaftung · Gelassenheit</span></div>
             <p class="tug-card__text">Mit innerer Weite beobachten, ohne in Gedanken zu verharren: im Wissen sein, ohne sich in der Welt der Konzepte zu verlieren.</p>
           </article>
-          <article class="tug-card" style="--tc:#8a6a3f;">
+          <article class="tug-card" style="--tc:#8a5222;">
             <div class="tug-card__top"><span class="tug-card__num">6</span><span class="tug-card__role">Der Loyale</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Fear">Angst, Zweifel, Misstrauen</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Mut</span></div>
             <p class="tug-card__text">Mut ist nicht das Fehlen von Angst, sondern die Fähigkeit, trotz Angst den nächsten Schritt zu tun, im Vertrauen auf sich selbst und das Leben.</p>
           </article>
-          <article class="tug-card" style="--tc:#d98c3a;">
-            <div class="tug-card__top"><span class="tug-card__num">7</span><span class="tug-card__role">Der Enthusiast</span></div>
+          <article class="tug-card" style="--tc:#d4a800;">
+            <div class="tug-card__top"><span class="tug-card__num" style="color:#1c1c1c;">7</span><span class="tug-card__role">Der Enthusiast</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Gluttony">Völlerei, Maßlosigkeit</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Enthaltsamkeit · Nüchternheit</span></div>
             <p class="tug-card__text">Den Augenblick ruhig erleben, ohne zu fliehen. So lässt sich das Leben genießen, ohne darin unterzugehen.</p>
           </article>
-          <article class="tug-card" style="--tc:#a5433a;">
+          <article class="tug-card" style="--tc:#a00802;">
             <div class="tug-card__top"><span class="tug-card__num">8</span><span class="tug-card__role">Der Herausforderer</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Lust">Wollust, Gier, Kontrolle</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Unschuld · Reinheit des Herzens</span></div>
             <p class="tug-card__text">Kraftvoll sein, ohne andere zu dominieren: ein starkes Herz, das im Mitgefühl verwurzelt bleibt.</p>
           </article>
-          <article class="tug-card" style="--tc:#6b8f5a;">
-            <div class="tug-card__top"><span class="tug-card__num">9</span><span class="tug-card__role">Der Vermittler</span></div>
+          <article class="tug-card" style="--tc:#cc6e00;">
+            <div class="tug-card__top"><span class="tug-card__num" style="color:#1c1c1c;">9</span><span class="tug-card__role">Der Vermittler</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Sloth">Trägheit, Selbstvergessenheit</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Tatkraft · Aktion</span></div>
             <p class="tug-card__text">Bewusst handeln aus innerer Präsenz: sich erheben, ohne Pause, in der Begegnung, ohne die eigene Mitte zu verlieren.</p>
           </article>
@@ -62237,7 +62237,7 @@ function tugendenEnneagrammPage() {
         <h2 class="vb-section tug-h2">Innehalten im Alltag: neun Beispiele</h2>
         <p style="font-size:0.98rem;line-height:1.75;margin:0 0 0.9rem;">Der Fokus liegt auf dem Moment des Innehaltens, in dem ein Typ seine Fixierung erkennt, nicht automatisch reagiert und sich damit den Weg in die Tugend öffnet. Auf einen Typ tippen, um das Beispiel zu öffnen.</p>
         <div class="tug-ex-grid">
-          <details class="tug-ex" style="--tc:#607468;">
+          <details class="tug-ex" style="--tc:#5f5f5f;">
             <summary><span class="tug-card__num">1</span><span class="tug-ex__title">Der Reformer<small>Tugend: Gelassenheit · Souveränität</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixierung:</strong> Perfektionismus, Rechthaberei, unterdrückte Wut</p>
@@ -62246,7 +62246,7 @@ function tugendenEnneagrammPage() {
               <p><strong>Wirkung:</strong> Plötzlich ist Frieden. Du hörst auf, der Welt dein inneres Regelbuch überzustülpen.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#c47f6b;">
+          <details class="tug-ex" style="--tc:#7a2fa8;">
             <summary><span class="tug-card__num">2</span><span class="tug-ex__title">Der Helfer<small>Tugend: Demut</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixierung:</strong> Bedürftigkeit, Helfersyndrom, Stolz</p>
@@ -62255,8 +62255,8 @@ function tugendenEnneagrammPage() {
               <p><strong>Wirkung:</strong> Du nimmst deine Bedürftigkeit an, ohne dich dafür zu verurteilen. Du hilfst oder nicht, aber frei von verdeckten Erwartungen.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#c9a84c;">
-            <summary><span class="tug-card__num">3</span><span class="tug-ex__title">Der Macher<small>Tugend: Wahrhaftigkeit · Authentizität</small></span></summary>
+          <details class="tug-ex" style="--tc:#1fa688;">
+            <summary><span class="tug-card__num" style="color:#1c1c1c;">3</span><span class="tug-ex__title">Der Macher<small>Tugend: Wahrhaftigkeit · Authentizität</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixierung:</strong> Image, Erfolg, Anpassung</p>
               <p><strong>Beispiel:</strong> Du erzählst in einer Runde von einem beruflichen Erfolg und merkst, dass du ein bisschen übertreibst. Du tust cooler, als du bist.</p>
@@ -62264,8 +62264,8 @@ function tugendenEnneagrammPage() {
               <p><strong>Wirkung:</strong> Du bist bereit, dich so zu zeigen, wie du bist, auch mit Schwächen. Es fühlt sich echter an, und näher.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#7a5c8a;">
-            <summary><span class="tug-card__num">4</span><span class="tug-ex__title">Der Individualist<small>Tugend: Gleichmut</small></span></summary>
+          <details class="tug-ex" style="--tc:#3cbf1f;">
+            <summary><span class="tug-card__num" style="color:#1c1c1c;">4</span><span class="tug-ex__title">Der Individualist<small>Tugend: Gleichmut</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixierung:</strong> Neid, Mangelgefühl, Selbstinszenierung</p>
               <p><strong>Beispiel:</strong> Du scrollst durch Instagram, siehst eine Kollegin auf Lesereise und denkst: „Toll. Die kriegt alles. Und ich? Bleibe wieder zurück.“</p>
@@ -62273,7 +62273,7 @@ function tugendenEnneagrammPage() {
               <p><strong>Wirkung:</strong> Du spürst das Ziehen im Herzen, gehst aber nicht hinein, sondern bleibst bewusst. Und merkst: Du bist vollständig. Jetzt.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#4a7f91;">
+          <details class="tug-ex" style="--tc:#124fcc;">
             <summary><span class="tug-card__num">5</span><span class="tug-ex__title">Der Beobachter<small>Tugend: Nicht-Anhaftung · Gelassenheit</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixierung:</strong> Rückzug, Geiz an Energie, Isolation</p>
@@ -62282,7 +62282,7 @@ function tugendenEnneagrammPage() {
               <p><strong>Wirkung:</strong> Du nimmst die innere Abwehr wahr. Vielleicht rufst du zurück, vielleicht nicht, aber du entscheidest frei und nicht aus Reflex.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#8a6a3f;">
+          <details class="tug-ex" style="--tc:#8a5222;">
             <summary><span class="tug-card__num">6</span><span class="tug-ex__title">Der Loyale<small>Tugend: Mut</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixierung:</strong> Angst, Zweifel, Kontrolle</p>
@@ -62291,8 +62291,8 @@ function tugendenEnneagrammPage() {
               <p><strong>Wirkung:</strong> Der Mut ist da, still, aber da. Du spürst die Angst und gehst trotzdem weiter. Keine Sicherheit, aber Klarheit.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#d98c3a;">
-            <summary><span class="tug-card__num">7</span><span class="tug-ex__title">Der Enthusiast<small>Tugend: Enthaltsamkeit · Nüchternheit</small></span></summary>
+          <details class="tug-ex" style="--tc:#d4a800;">
+            <summary><span class="tug-card__num" style="color:#1c1c1c;">7</span><span class="tug-ex__title">Der Enthusiast<small>Tugend: Enthaltsamkeit · Nüchternheit</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixierung:</strong> Ablenkung, Planen, Vermeidung von Schmerz</p>
               <p><strong>Beispiel:</strong> Du hast eine unangenehme Nachricht bekommen. Dein Impuls: etwas Schönes planen, ablenken, Netflix, Chat, einen Trip buchen.</p>
@@ -62300,7 +62300,7 @@ function tugendenEnneagrammPage() {
               <p><strong>Wirkung:</strong> Du bleibst da. Es tut weh, und es vergeht. Kein Fluchtweg, aber innerer Raum entsteht.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#a5433a;">
+          <details class="tug-ex" style="--tc:#a00802;">
             <summary><span class="tug-card__num">8</span><span class="tug-ex__title">Der Herausforderer<small>Tugend: Unschuld · Reinheit des Herzens</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixierung:</strong> Kontrolle, Härte, Dominanz</p>
@@ -62309,8 +62309,8 @@ function tugendenEnneagrammPage() {
               <p><strong>Wirkung:</strong> Du bleibst stark, aber weich. Du musst nicht kämpfen, du kannst verbinden. Du verlierst nichts, du gewinnst Nähe.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#6b8f5a;">
-            <summary><span class="tug-card__num">9</span><span class="tug-ex__title">Der Vermittler<small>Tugend: Tatkraft · Aktion</small></span></summary>
+          <details class="tug-ex" style="--tc:#cc6e00;">
+            <summary><span class="tug-card__num" style="color:#1c1c1c;">9</span><span class="tug-ex__title">Der Vermittler<small>Tugend: Tatkraft · Aktion</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixierung:</strong> Selbstvergessenheit, Trägheit, Vermeidung von Konflikt</p>
               <p><strong>Beispiel:</strong> Du merkst, dass du schon wieder stundenlang im Internet versunken bist. Deine Aufgaben türmen sich. Du denkst: „Ach, später …“</p>
@@ -63126,14 +63126,14 @@ function mikroimpresionenPage() {
       sx:"Weich, aber mit einer unterschwelligen Anziehung. Der Blick sucht Verbindung, zieht an ohne zu fordern. K\xf6rpersprache ist einladend, charmant-passiv. Wer genauer schaut, entdeckt darunter eine ruhige, aber echte Intensit\xe4t." },
   ];
 
-  const farben = { 1:"#8b5e3c", 2:"#9e4a6a", 3:"#7a6a30", 4:"#5a7058", 5:"#3a6b8a", 6:"#6a5a8a", 7:"#8a6a2a", 8:"#7a3a3a", 9:"#4a7a6a" };
+  const farben = { 1:"#5f5f5f", 2:"#7a2fa8", 3:"#1fa688", 4:"#3cbf1f", 5:"#124fcc", 6:"#8a5222", 7:"#d4a800", 8:"#a00802", 9:"#cc6e00" };
 
   const cards = typen.map(t => {
     const col = farben[t.nr] || "var(--copper)";
     return `
       <div style="margin-bottom:3rem;">
         <div style="display:flex;align-items:center;gap:.7rem;margin-bottom:1rem;">
-          <span style="display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;border-radius:50%;background:${col};color:#fff;font-weight:800;font-size:.9rem;flex-shrink:0;">${t.nr}</span>
+          <span style="display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;border-radius:50%;background:${col};color:${[3,4,7,9].includes(t.nr)?"#1c1c1c":"#fff"};font-weight:800;font-size:.9rem;flex-shrink:0;">${t.nr}</span>
           <h2 style="font-size:1.1rem;font-weight:700;color:var(--ink);margin:0;">Typ\xa0${t.nr} &ndash; ${t.name}</h2>
         </div>
         <img src="${R2_CDN}assets/mikroimpressionen-${t.nr}.jpg"

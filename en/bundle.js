@@ -204,7 +204,7 @@ const gluecklichDreiGewohnheitenPage = () => _lazyPage("./data/praxistipps-en/gl
 const tugendenAlchemistischerWegPage = () => _lazyPage("./data/praxistipps-en/tugenden-alchemistischer-weg.js", "tugendenAlchemistischerWegPage");
 const zweiWegeEgoSelbsterkenntnisPage = () => _lazyPage("./data/praxistipps-en/zwei-wege-ego-selbsterkenntnis.js", "zweiWegeEgoSelbsterkenntnisPage");
 const achtGewohnheitenGlueckPage = () => _lazyPage("./data/praxistipps-en/acht-gewohnheiten-glueck.js", "achtGewohnheitenGlueckPage");
- _lazyPage("./data/praxistipps-en/kino-erwachen.js", "kinoErwachenPage");
+const kinoErwachenPage = () => _lazyPage("./data/praxistipps-en/kino-erwachen.js", "kinoErwachenPage");
 const albertBrooksPortraitPage = () => _lazyPage("./data/beruehmte-en/teil18.js", "albertBrooksPortraitPage");
 const emilyBluntPortraitPage = () => _lazyPage("./data/beruehmte-en/teil7.js", "emilyBluntPortraitPage");
 const rjMittePortraitPage = () => _lazyPage("./data/beruehmte-en/teil13.js", "rjMittePortraitPage");
@@ -16654,7 +16654,7 @@ const DYNAMIK_TYPE_NAMES = {
 };
 
 function dynamikDerTypenPage() {
-  const typeColors = ["","#7B7B52","#6B8E6B","#8B5E3C","#4A6670","#5A6E8C","#8B7355","#6B8E8C","#8B3A3A","#5A7A5A"];
+  const typeColors = ["","#5f5f5f","#7a2fa8","#1fa688","#3cbf1f","#124fcc","#8a5222","#d4a800","#a00802","#cc6e00"];
   const cards = Object.entries(DYNAMIK_VIDEOS).map(([num, vid]) => {
     const n = parseInt(num);
     const col = typeColors[n] || "var(--copper)";
@@ -19875,8 +19875,8 @@ function typentestMotivationalPage() {
     const top3 = sorted.slice(0, 3);
 
     const typColors = {
-      1:"#7d593d",2:"#a5603d",3:"#30483d",4:"#5a4070",
-      5:"#243948",6:"#607468",7:"#d4900a",8:"#8b2020",9:"#556b2f"
+      1:"#5f5f5f",2:"#7a2fa8",3:"#1fa688",4:"#3cbf1f",
+      5:"#124fcc",6:"#8a5222",7:"#d4a800",8:"#a00802",9:"#cc6e00"
     };
     const typColor = typColors[topType] || "var(--copper)";
 
@@ -41112,7 +41112,7 @@ function differenzierungPage() {
 
 
 function krisenkompassPage() {
-  const typeColors = {"1":"#8b6f47","2":"#7a2d90","3":"#c8860a","4":"#5b4fa0","5":"#2e7d6e","6":"#4a6fa5","7":"#b5870a","8":"#8b2014","9":"#5a7a3a"};
+  const typeColors = {"1":"#5f5f5f","2":"#7a2fa8","3":"#1fa688","4":"#3cbf1f","5":"#124fcc","6":"#8a5222","7":"#d4a800","8":"#a00802","9":"#cc6e00"};
   const typeNames = {"1":"The Reformer","2":"The Helper","3":"The Achiever","4":"The Individualist","5":"The Observer","6":"The Loyalist","7":"The Enthusiast","8":"The Challenger","9":"The Peacemaker"};
 
   const KRISEN = {
@@ -41820,48 +41820,48 @@ function tugendenEnneagrammPage() {
         <div class="tug-intro"><h2>What is a virtue in the Enneagram?</h2><ul><li>It is <strong>not</strong> the moral counterpart of the passion but a <strong>quality of being</strong> that arises by itself through inner work and awareness.</li><li>It is the <strong>transformed energy</strong> of the respective passion or fixation.</li><li>The descriptions of <strong>Claudio Naranjo</strong>, the author's Enneagram teacher, give the passions vivid images and so make the way to virtue clearer.</li></ul></div>
         <h2 class="vb-section tug-h2">Nine passions, nine virtues</h2>
         <div class="tug-grid">
-          <article class="tug-card" style="--tc:#607468;">
+          <article class="tug-card" style="--tc:#5f5f5f;">
             <div class="tug-card__top"><span class="tug-card__num">1</span><span class="tug-card__role">The Reformer</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Anger">Anger, resentment</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Serenity · Composure</span></div>
             <p class="tug-card__text">Being at peace with oneself even when irritation and the drive for perfection are present, without constantly fighting them.</p>
           </article>
-          <article class="tug-card" style="--tc:#c47f6b;">
+          <article class="tug-card" style="--tc:#7a2fa8;">
             <div class="tug-card__top"><span class="tug-card__num">2</span><span class="tug-card__role">The Helper</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Pride">Pride, arrogance</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Humility</span></div>
             <p class="tug-card__text">Giving love without noticing it and without being compared: a wise letting go of the need to be loved oneself.</p>
           </article>
-          <article class="tug-card" style="--tc:#c9a84c;">
-            <div class="tug-card__top"><span class="tug-card__num">3</span><span class="tug-card__role">The Achiever</span></div>
+          <article class="tug-card" style="--tc:#1fa688;">
+            <div class="tug-card__top"><span class="tug-card__num" style="color:#1c1c1c;">3</span><span class="tug-card__role">The Achiever</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Vanity">Vanity, self-deception</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Truthfulness · Authenticity</span></div>
             <p class="tug-card__text">Taking off the mask and living who one is, beyond image, gestures of success and attributions.</p>
           </article>
-          <article class="tug-card" style="--tc:#7a5c8a;">
-            <div class="tug-card__top"><span class="tug-card__num">4</span><span class="tug-card__role">The Individualist</span></div>
+          <article class="tug-card" style="--tc:#3cbf1f;">
+            <div class="tug-card__top"><span class="tug-card__num" style="color:#1c1c1c;">4</span><span class="tug-card__role">The Individualist</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Envy">Envy, begrudging</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Equanimity</span></div>
             <p class="tug-card__text">Being able to feel deeply without being flooded. This is not indifference but freedom from the tyranny of moods and from the illusion that something essential is missing in me.</p>
           </article>
-          <article class="tug-card" style="--tc:#4a7f91;">
+          <article class="tug-card" style="--tc:#124fcc;">
             <div class="tug-card__top"><span class="tug-card__num">5</span><span class="tug-card__role">The Observer</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Avarice">Avarice, greed</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Non-attachment · Detachment</span></div>
             <p class="tug-card__text">Observing with inner spaciousness without dwelling in thoughts: being in knowing without losing oneself in the world of concepts.</p>
           </article>
-          <article class="tug-card" style="--tc:#8a6a3f;">
+          <article class="tug-card" style="--tc:#8a5222;">
             <div class="tug-card__top"><span class="tug-card__num">6</span><span class="tug-card__role">The Loyalist</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Fear">Fear, doubt, mistrust</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Courage</span></div>
             <p class="tug-card__text">Courage is not the absence of fear but the ability to take the next step despite fear, trusting oneself and life.</p>
           </article>
-          <article class="tug-card" style="--tc:#d98c3a;">
-            <div class="tug-card__top"><span class="tug-card__num">7</span><span class="tug-card__role">The Enthusiast</span></div>
+          <article class="tug-card" style="--tc:#d4a800;">
+            <div class="tug-card__top"><span class="tug-card__num" style="color:#1c1c1c;">7</span><span class="tug-card__role">The Enthusiast</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Gluttony">Gluttony, excess</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Sobriety · Temperance</span></div>
             <p class="tug-card__text">Experiencing the moment calmly without fleeing. In this way life can be enjoyed without being lost in it.</p>
           </article>
-          <article class="tug-card" style="--tc:#a5433a;">
+          <article class="tug-card" style="--tc:#a00802;">
             <div class="tug-card__top"><span class="tug-card__num">8</span><span class="tug-card__role">The Challenger</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Lust">Lust, greed, control</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Innocence · Purity of heart</span></div>
             <p class="tug-card__text">Being powerful without dominating others: a strong heart that stays rooted in compassion.</p>
           </article>
-          <article class="tug-card" style="--tc:#6b8f5a;">
-            <div class="tug-card__top"><span class="tug-card__num">9</span><span class="tug-card__role">The Peacemaker</span></div>
+          <article class="tug-card" style="--tc:#cc6e00;">
+            <div class="tug-card__top"><span class="tug-card__num" style="color:#1c1c1c;">9</span><span class="tug-card__role">The Peacemaker</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Sloth">Sloth, self-forgetting</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Right action · Drive</span></div>
             <p class="tug-card__text">Acting consciously from inner presence: rising up, without pause, in encounter, without losing one's own center.</p>
           </article>
@@ -41880,7 +41880,7 @@ function tugendenEnneagrammPage() {
         <h2 class="vb-section tug-h2">Pausing in everyday life: nine examples</h2>
         <p style="font-size:0.98rem;line-height:1.75;margin:0 0 0.9rem;">The focus is on the moment of pausing in which a type recognizes its fixation, does not react automatically and thereby opens the way into virtue. Tap a type to open the example.</p>
         <div class="tug-ex-grid">
-          <details class="tug-ex" style="--tc:#607468;">
+          <details class="tug-ex" style="--tc:#5f5f5f;">
             <summary><span class="tug-card__num">1</span><span class="tug-ex__title">The Reformer<small>Virtue: Serenity · Composure</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixation:</strong> Perfectionism, self-righteousness, suppressed anger</p>
@@ -41889,7 +41889,7 @@ function tugendenEnneagrammPage() {
               <p><strong>Effect:</strong> Suddenly there is peace. You stop imposing your inner rulebook on the world.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#c47f6b;">
+          <details class="tug-ex" style="--tc:#7a2fa8;">
             <summary><span class="tug-card__num">2</span><span class="tug-ex__title">The Helper<small>Virtue: Humility</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixation:</strong> Neediness, helper syndrome, pride</p>
@@ -41898,8 +41898,8 @@ function tugendenEnneagrammPage() {
               <p><strong>Effect:</strong> You accept your neediness without condemning yourself for it. You help or you don't, but free of hidden expectations.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#c9a84c;">
-            <summary><span class="tug-card__num">3</span><span class="tug-ex__title">The Achiever<small>Virtue: Truthfulness · Authenticity</small></span></summary>
+          <details class="tug-ex" style="--tc:#1fa688;">
+            <summary><span class="tug-card__num" style="color:#1c1c1c;">3</span><span class="tug-ex__title">The Achiever<small>Virtue: Truthfulness · Authenticity</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixation:</strong> Image, success, adaptation</p>
               <p><strong>Example:</strong> In a group you talk about a professional success and notice you are exaggerating a little. You act cooler than you are.</p>
@@ -41907,8 +41907,8 @@ function tugendenEnneagrammPage() {
               <p><strong>Effect:</strong> You are ready to show yourself as you are, weaknesses included. It feels more real, and closer.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#7a5c8a;">
-            <summary><span class="tug-card__num">4</span><span class="tug-ex__title">The Individualist<small>Virtue: Equanimity</small></span></summary>
+          <details class="tug-ex" style="--tc:#3cbf1f;">
+            <summary><span class="tug-card__num" style="color:#1c1c1c;">4</span><span class="tug-ex__title">The Individualist<small>Virtue: Equanimity</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixation:</strong> Envy, sense of lack, self-staging</p>
               <p><strong>Example:</strong> You scroll through Instagram, see a colleague on a reading tour and think: “Great. She gets everything. And me? Left behind again.”</p>
@@ -41916,7 +41916,7 @@ function tugendenEnneagrammPage() {
               <p><strong>Effect:</strong> You feel the pull in the heart but do not go into it; you stay conscious. And you notice: you are complete. Now.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#4a7f91;">
+          <details class="tug-ex" style="--tc:#124fcc;">
             <summary><span class="tug-card__num">5</span><span class="tug-ex__title">The Observer<small>Virtue: Non-attachment · Detachment</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixation:</strong> Withdrawal, stinginess with energy, isolation</p>
@@ -41925,7 +41925,7 @@ function tugendenEnneagrammPage() {
               <p><strong>Effect:</strong> You notice the inner defense. Perhaps you call back, perhaps not, but you decide freely and not out of reflex.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#8a6a3f;">
+          <details class="tug-ex" style="--tc:#8a5222;">
             <summary><span class="tug-card__num">6</span><span class="tug-ex__title">The Loyalist<small>Virtue: Courage</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixation:</strong> Fear, doubt, control</p>
@@ -41934,8 +41934,8 @@ function tugendenEnneagrammPage() {
               <p><strong>Effect:</strong> Courage is there, quiet but there. You feel the fear and go on anyway. No security, but clarity.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#d98c3a;">
-            <summary><span class="tug-card__num">7</span><span class="tug-ex__title">The Enthusiast<small>Virtue: Sobriety · Temperance</small></span></summary>
+          <details class="tug-ex" style="--tc:#d4a800;">
+            <summary><span class="tug-card__num" style="color:#1c1c1c;">7</span><span class="tug-ex__title">The Enthusiast<small>Virtue: Sobriety · Temperance</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixation:</strong> Distraction, planning, avoidance of pain</p>
               <p><strong>Example:</strong> You received an unpleasant message. Your impulse: plan something nice, distract, Netflix, chat, book a trip.</p>
@@ -41943,7 +41943,7 @@ function tugendenEnneagrammPage() {
               <p><strong>Effect:</strong> You stay. It hurts, and it passes. No escape route, but inner space arises.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#a5433a;">
+          <details class="tug-ex" style="--tc:#a00802;">
             <summary><span class="tug-card__num">8</span><span class="tug-ex__title">The Challenger<small>Virtue: Innocence · Purity of heart</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixation:</strong> Control, hardness, dominance</p>
@@ -41952,8 +41952,8 @@ function tugendenEnneagrammPage() {
               <p><strong>Effect:</strong> You stay strong but soft. You don't have to fight, you can connect. You lose nothing, you gain closeness.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#6b8f5a;">
-            <summary><span class="tug-card__num">9</span><span class="tug-ex__title">The Peacemaker<small>Virtue: Right action · Drive</small></span></summary>
+          <details class="tug-ex" style="--tc:#cc6e00;">
+            <summary><span class="tug-card__num" style="color:#1c1c1c;">9</span><span class="tug-ex__title">The Peacemaker<small>Virtue: Right action · Drive</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixation:</strong> Self-forgetting, sloth, avoidance of conflict</p>
               <p><strong>Example:</strong> You notice you have again been absorbed in the internet for hours. Your tasks pile up. You think: “Oh, later …”</p>
@@ -42798,14 +42798,14 @@ function mikroimpresionenPage() {
       sx:"Soft, but with an underlying attraction. The gaze seeks connection, draws you in without demanding. Body language is inviting, charmingly passive. Those who look closer discover a calm yet genuine intensity underneath." },
   ];
 
-  const farben = { 1:"#8b5e3c", 2:"#9e4a6a", 3:"#7a6a30", 4:"#5a7058", 5:"#3a6b8a", 6:"#6a5a8a", 7:"#8a6a2a", 8:"#7a3a3a", 9:"#4a7a6a" };
+  const farben = { 1:"#5f5f5f", 2:"#7a2fa8", 3:"#1fa688", 4:"#3cbf1f", 5:"#124fcc", 6:"#8a5222", 7:"#d4a800", 8:"#a00802", 9:"#cc6e00" };
 
   const cards = typen.map(t => {
     const col = farben[t.nr] || "var(--copper)";
     return `
       <div style="margin-bottom:3rem;">
         <div style="display:flex;align-items:center;gap:.7rem;margin-bottom:1rem;">
-          <span style="display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;border-radius:50%;background:${col};color:#fff;font-weight:800;font-size:.9rem;flex-shrink:0;">${t.nr}</span>
+          <span style="display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;border-radius:50%;background:${col};color:${[3,4,7,9].includes(t.nr)?"#1c1c1c":"#fff"};font-weight:800;font-size:.9rem;flex-shrink:0;">${t.nr}</span>
           <h2 style="font-size:1.1rem;font-weight:700;color:var(--ink);margin:0;">Type&nbsp;${t.nr} &ndash; ${t.name}</h2>
         </div>
         <img src="${CDN}assets/mikroimpressionen-${t.nr}.jpg"
@@ -45392,10 +45392,7 @@ function bundeslaenderPage() {
     },
   ];
 
-  const typenFarben = {
-    1: "#c0392b", 2: "#e67e22", 3: "#f1c40f", 4: "#27ae60",
-    5: "#2980b9", 6: "#8e44ad", 7: "#16a085", 8: "#d35400", 9: "#7f8c8d"
-  };
+  const typenFarben = TYPE_COLORS;
 
   const kartenHtml = `
     <div class="bl-karte-wrap">
