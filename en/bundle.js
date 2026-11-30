@@ -11,7 +11,7 @@ _LAZY_DATA.beziehungen = { spec: "../data/beziehungspaarungen.js", assign: m => 
 import { DIFFERENZIERUNGEN } from "../data/differenzierungen.js?v=5";
 let SITUATIONSKOMPASS = null;
 _LAZY_DATA.situationskompass = { spec: "../data/situationskompass.js", assign: m => { SITUATIONSKOMPASS = m.SITUATIONSKOMPASS; } };
-import { registerEntries, registerEntriesEN } from "../data/register.js?v=529";
+import { registerEntries, registerEntriesEN } from "../data/register.js?v=530";
 import { psychogrammErklaerung, psychogrammDaten } from "../data/psychogramme-erklaerung.js?v=3";
 import { TIERENTSPRECHUNGEN_EN as TIERENTSPRECHUNGEN } from "../data/tierentsprechungen_en.js?v=1";
 import { VERHALTEN_EN as VERHALTEN } from "../data/verhalten_en.js?v=1";
@@ -2258,9 +2258,9 @@ const BERUEHMT_PORTRAITS = [
     heading:"Michael Douglas – Social Type 1",
     teaser:"SO1w9 · b. 1944 in New Brunswick. American actor and producer (‘Wall Street’, ‘One Flew Over the Cuckoo's Nest’), UN Messenger of Peace since 1998. The goose that put stories about institutions and conscience on the screen.",
     land:"USA", tags:["Schauspiel","Film"], gender:"m"},
-{ route:"beruehmte-heino", name:"Heino", added:"2026-10-28", subtyp:"SX3w2",
-    heading:"Heino – Sexual Type 3",
-    teaser:"SX3w2 · b. 1938 in Düsseldorf. German singer (‘Blau blüht der Enzian’), over 55 million records, a stage persona with sunglasses. The peacock who invites his audience to sing along and is still on tour at 87.",
+{ route:"beruehmte-heino", name:"Heino", added:"2026-10-28", subtyp:"SX7w8",
+    heading:"Heino – Sexual Type 7",
+    teaser:"SX7w8 · b. 1938 in Düsseldorf. German singer (‘Blau blüht der Enzian’), over 55 million records, a stage persona with sunglasses. The chimpanzee who invites his audience to sing along and is still on tour at 87.",
     land:"Deutschland", tags:["Musik"], gender:"m"},
 { route:"beruehmte-john-brown", name:"John Brown", added:"2026-10-28", subtyp:"SX1w9",
     heading:"John Brown – Sexual Type 1",

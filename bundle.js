@@ -1,6 +1,6 @@
 // Register der nachladbaren Datenblöcke (muss vor den Einträgen in _LAZY_DATA stehen)
 const _LAZY_DATA = {};
-import { registerEntries, registerEntriesEN } from "./data/register.js?v=532";
+import { registerEntries, registerEntriesEN } from "./data/register.js?v=533";
 import { psychogrammErklaerung, psychogrammDaten } from "./data/psychogramme-erklaerung.js?v=3";
 
 // ── Porträt-Seiten werden erst beim Aufruf geladen (statt alle beim Start) ─────────
@@ -28010,9 +28010,9 @@ const BERUEHMT_PORTRAITS = [
     heading:"Michael Douglas – Sozialer Typ 1",
     teaser:"SO1w9 · geb. 1944 in New Brunswick. Amerikanischer Schauspieler und Produzent (›Wall Street‹, ›Einer flog über das Kuckucksnest‹), UN-Friedensbotschafter seit 1998. Die Gans, die Geschichten über Institutionen und Gewissen auf die Leinwand brachte.",
     land:"USA", tags:["Schauspiel","Film"], gender:"m"},
-  { route:"beruehmte-heino", name:"Heino", added:"2026-10-28", subtyp:"SX3w2",
-    heading:"Heino – Sexueller Typ 3",
-    teaser:"SX3w2 · geb. 1938 in Düsseldorf. Deutscher Sänger (›Blau blüht der Enzian‹), über 55 Millionen Tonträger, Kunstfigur mit Sonnenbrille. Der Pfau, der sein Publikum zum Mitsingen einlädt und mit 87 Jahren weiter auf Tournee geht.",
+  { route:"beruehmte-heino", name:"Heino", added:"2026-10-28", subtyp:"SX7w8",
+    heading:"Heino – Sexueller Typ 7",
+    teaser:"SX7w8 · geb. 1938 in Düsseldorf. Deutscher Sänger (›Blau blüht der Enzian‹), über 55 Millionen Tonträger, Kunstfigur mit Sonnenbrille. Der Schimpanse, der sein Publikum zum Mitsingen einlädt und mit 87 Jahren weiter auf Tournee geht.",
     land:"Deutschland", tags:["Musik"], gender:"m"},
   { route:"beruehmte-john-brown", name:"John Brown", added:"2026-10-28", subtyp:"SX1w9",
     heading:"John Brown – Sexueller Typ 1",
