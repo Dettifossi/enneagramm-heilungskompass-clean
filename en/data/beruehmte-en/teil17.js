@@ -3857,3 +3857,76 @@ export function edYardeniPortraitPage() {
     </div>
   `);
 }
+
+export function paulinaKrasaPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Famous Personalities")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-paulina-krasa-portrait.jpg" alt="Paulina Krasa – Portrait" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Paulina Krasa</p>
+        <p class="krim-portrait-typ">SO1w2 &middot; Social Type 1 with Two-wing</p>
+        <p class="krim-portrait-subtitle">German journalist, podcaster (‘Mordlust’) and presenter &ndash; Animal correspondence: Goose</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. The goose that points out the gap</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">A goose notices early when something is wrong and says so loudly enough that others look. Paulina Krasa does this with a journalist's means. She is known above all for the podcast "Mordlust – Verbrechen und ihre Hintergründe" (roughly: crimes and their backgrounds), which she has hosted with Laura Wohlers since July 2018.</p>
+          <p class="vb-intro">According to the broadcaster ZDF she studied communication studies in Berlin, completed an editorial traineeship at the production company Maz &amp; More and worked for Sat.1 breakfast television as an editor, reporter and presenter of a live segment. She says she was interested early on in the German crime programme "Aktenzeichen XY" and the magazine "Stern Crime". When the podcast market grew in 2018, the two friends noticed that there were hardly any crime formats in Germany, unlike in the United States. Krasa says they wanted to fill that gap. What began as a fun project is now a production company.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. The social One: a standard for everyone</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">In the social One (SO1) the striving for what is right is directed at the community. Naranjo linked this subtype with the idea of non-adaptability: the SO1 measures itself and shared life against a high standard and wants to show how it could be done properly.</p>
+          <p class="vb-intro">Krasa's own words show where her interest goes. She says she is less drawn to the crime itself than to how it came about and what happens afterwards. A crime reveals a lot about a society, including how the justice system tries to restore justice. That is the social One's view: the single case becomes a test of the order in which it happens. She also sees her company's formats as political and mentions episodes on violence in partnerships and on the criminalisation of abortion in Germany.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. The Two wing: who is heard?</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The Two wing (w2) gives the One care and an eye for the individual person. This eye returns in what Krasa says about her work. She values that "Schuld &amp; Sühne" (guilt and atonement) gives those affected a lot of room and shows how a crime shapes their lives long afterwards. During production it was especially hard to find cases in which victims or families wanted to speak.</p>
+          <p class="vb-intro">The first case of the ZDFinfo version shows what draws her: an 80-year-old man in Berlin disappears, and for years hardly anyone misses him. A neighbour complains repeatedly about a smell and is not taken seriously until the body is found ten years later. Krasa says the case paints a frightening picture of society. In the second case, the death of a young woman in Portugal, she sees how dangerous it can become for a woman to escape a man's control. In both readings she asks who was overlooked and who would have needed protection.</p>
+          <p class="vb-intro">The audience belongs to this too. Krasa sees the Instagram channel as a place where listeners can exchange views, and calls the tours a good chance to meet them in person.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. The substance: research, storytelling and context</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">What can she do? The basic format of "Mordlust" is simple and demanding at once. Each of the two researches a German criminal case on a shared theme and tells it to the other, who does not know it. Then comes the analysis: the crime, motives, psychology, often with experts, and the question of how prosecutors and courts worked. Suspense turns into an hour of legal education that does not sound like a lesson. Episode notes usually warn of violent passages with time stamps.</p>
+          <p class="vb-intro">From episode 13 to 85 the podcast ran on funk, the youth network of ARD and ZDF. Since January 2022 the two have produced it with their own company, Partner in Crime, with advertising. In 2021 and 2022 they toured with 17 shows. In 2023 the podcast won the audience award in the knowledge category at the German Podcast Awards. It is among the most successful German true crime podcasts and has appeared weekly since January 2024.</p>
+          <p class="vb-intro">For television, the funk format "Schuld &amp; Sühne" grew into the ZDFinfo series "Schuld &amp; Sühne mit Paulina Krasa", available since September 2023. She describes the process soberly: choose cases, write to those involved, build a concept, film with victims and experts, edit, and record the studio presentations last. It takes some months from filming to the finished episode. She likes that the series researches more thoroughly than productions that repackage published articles. Her standard is clear: this is how criminal cases should be told.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Correcting the view</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Part of the SO1 is the willingness to measure one's own work against the standard too. An article in the magazine of the victim support organisation Weisser Ring describes how the podcast's perspective has shifted. In episode 61 the hosts told a case of attempted sexual assault from the point of view of the person affected. Both say they have become more sensitive to victims' views over time, because legal proceedings often revolve around offenders. They avoid graphic detail, ask how victims and relatives would hear the story, give them plenty of room and try not to put the offender at the centre. They cover only cases with a verdict so that they can check their facts, although many people tell them about unsolved or never prosecuted crimes. And they admit earlier mistakes, such as insensitive wording.</p>
+          <p class="vb-intro">This is among the most revealing traits. A One that has dug in defends its first form. Here the work is improved.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallels in the same subtype: Wolfgang Niedecken and Hillary Clinton</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="#beruehmte-wolfgang-niedecken">Wolfgang Niedecken (SO1w2)</a> joins a stance for the community with practical help. He does this through songs and aid projects, Krasa through storytelling that wants to give those affected room. <a href="#beruehmte-hillary-clinton">Hillary Clinton (SO1w2)</a> directs the One's eye at faults in institutions and joins it with concern for people who lose out within them. Krasa shows this combination on a smaller, journalistic scale.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Light and shadow</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">On the light side is journalism that takes its audience seriously and shows it where the legal system has gaps. The hosts say the podcast can encourage victims to come forward. By their account about three quarters or more of their listeners are women.</p>
+          <p class="vb-intro">The shadow lies in the genre itself. True crime also lives on suspense, and the hosts know the criticism that it can feed voyeurism. They say they do not make the show for people who just want entertainment, but cannot control their motives. For an SO1 a tension remains here that cannot be dissolved: a high standard in a market that rewards attention. The One's passion is anger, often a held-back indignation at what is wrong. Whether Krasa experiences it that way is not known. It is reported that she watches little linear television and deliberately seeks a balance to her professional dealings with crime. The One's path of development leads to serenity: doing what is right without having to set everything right alone. In the sources used she has said little about her inner life, and it should stay that way.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "The nine types in depth &ndash; protective patterns, passions and the path to essence.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 subtypes: passions, protective strategies, and paths to healing from therapeutic practice.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 personalities, 27 inner logics &ndash; the handbook for precise self- and other-awareness in the Enneagram.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"All famous personalities"},
+        {route:"subtype/so1", label:"SO1 – The Goose: Subtype profile"},
+        {route:"beruehmte-wolfgang-niedecken", label:"Portrait: Wolfgang Niedecken (SO1w2)"},
+        {route:"beruehmte-hillary-clinton", label:"Portrait: Hillary Clinton (SO1w2)"},
+        {route:"lebensmusterkompass/so1", label:"Life Pattern Compass: SO1 – Goose"},
+      ])}
+    </div>
+  `);
+}

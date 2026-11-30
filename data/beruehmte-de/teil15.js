@@ -3899,3 +3899,76 @@ export function edYardeniPortraitPage() {
     </div>
   `);
 }
+
+export function paulinaKrasaPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-paulina-krasa-portrait.jpg" alt="Paulina Krasa – Porträt" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Paulina Krasa</p>
+        <p class="krim-portrait-typ">SO1w2 &middot; Sozialer Typ 1 mit Zweierflügel</p>
+        <p class="krim-portrait-subtitle">Deutsche Journalistin, Podcasterin (›Mordlust‹) und Moderatorin &ndash; Tierentsprechung: Gans</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Die Gans, die auf die Lücke aufmerksam macht</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Eine Gans merkt früh, wenn etwas nicht stimmt, und sie sagt es laut genug, dass die anderen hinschauen. Paulina Krasa tut das mit den Mitteln einer Journalistin. Bekannt ist sie vor allem durch den Podcast „Mordlust – Verbrechen und ihre Hintergründe“, den sie seit Juli 2018 gemeinsam mit Laura Wohlers führt.</p>
+          <p class="vb-intro">Sie studierte nach Angaben des ZDF Kommunikationswissenschaften in Berlin, machte ein redaktionelles Volontariat bei der Produktionsfirma Maz &amp; More und arbeitete beim Sat.1-Frühstücksfernsehen als Redakteurin, Reporterin und Moderatorin einer Live-Rubrik. Schon früh habe sie sich für „Aktenzeichen XY … ungelöst“ und das Magazin „Stern Crime“ interessiert. Als 2018 der Podcastmarkt wuchs, fiel den beiden Freundinnen auf, dass es hierzulande kaum Verbrechensformate gab, anders als in den USA. Krasa sagt dazu: „Diese Lücke wollten wir füllen.“ Was als Spaßprojekt begann, ist inzwischen eine Produktionsfirma.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Die soziale Eins: ein Maßstab für alle</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Bei der sozialen Eins (SO1) richtet sich das Streben nach Richtigkeit auf die Gemeinschaft. Naranjo verband mit diesem Subtyp das Wort Unangepasstheit: Die SO1 misst sich und das Zusammenleben an einem hohen Maßstab und will zeigen, wie es richtig ginge.</p>
+          <p class="vb-intro">An Krasas eigenen Worten fällt auf, wohin ihr Interesse geht. Sie sagt, weniger die Tat selbst beschäftige sie als die Frage, wie es dazu kam und was danach passiert. Ein Verbrechen verrate viel über eine Gesellschaft, auch darüber, wie die Justiz versucht, Gerechtigkeit wiederherzustellen. Das ist der Blick der sozialen Eins: Der Einzelfall wird zum Prüfstein für die Ordnung, in der er geschieht. Die Formate ihrer Firma versteht sie auch als politisch; als Beispiele nennt sie Folgen über Gewalt in Partnerschaften und über die Kriminalisierung von Schwangerschaftsabbrüchen in Deutschland.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Der Zweierflügel: Wer wird gehört?</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Zweierflügel (w2) gibt der Eins Zuwendung und den Blick auf den einzelnen Menschen. In dem, was Krasa über ihre Arbeit sagt, kehrt dieser Blick wieder. An „Schuld &amp; Sühne“ schätzt sie, dass Betroffene viel Raum bekommen und sichtbar wird, wie ein Verbrechen ihr Leben noch lange danach prägt. Bei den Dreharbeiten sei besonders schwierig gewesen, Fälle zu finden, in denen Betroffene oder Familien sprechen wollten.</p>
+          <p class="vb-intro">Ihr erster Fall der ZDFinfo-Fassung zeigt, was sie anzieht: Ein 80-jähriger Berliner verschwindet, und jahrelang vermisst ihn kaum jemand. Ein Nachbar beschwert sich wiederholt über einen Geruch und wird nicht ernst genommen, bis nach zehn Jahren die Leiche gefunden wird. Krasa sagt, der Fall zeichne ein erschreckendes Bild der Gesellschaft. Im zweiten Fall, dem Tod einer jungen Frau in Portugal, sieht sie, wie gefährlich es für eine Frau werden kann, sich der Kontrolle eines Mannes zu entziehen. In beiden Deutungen fragt sie, wer übersehen wurde und wer Schutz gebraucht hätte.</p>
+          <p class="vb-intro">Auch die Hörerschaft gehört dazu. Den Instagram-Kanal sieht Krasa als Ort, an dem sich Hörerinnen und Hörer austauschen können, und die Touren nennt sie eine schöne Gelegenheit, sie persönlich kennenzulernen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Die Substanz: Recherche, Dramaturgie und Einordnung</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Was kann sie? Das Grundformat von „Mordlust“ ist einfach und anspruchsvoll zugleich. Jede der beiden recherchiert für sich einen deutschen Kriminalfall zu einem gemeinsamen Thema und erzählt ihn der anderen, die ihn nicht kennt. Danach folgt die Einordnung: Tat, Motive, Psychologie, oft mit Fachleuten, und die Frage, wie Strafverfolgung und Gericht gearbeitet haben. So entsteht aus der Spannung eine Stunde Rechtskunde, ohne dass sie wie Unterricht klingt. Die Beschreibungen der Folgen warnen meist mit Zeitangaben vor gewalthaltigen Stellen.</p>
+          <p class="vb-intro">Von Folge 13 bis 85 lief der Podcast beim Netzwerk funk von ARD und ZDF. Seit Januar 2022 produzieren die beiden ihn mit ihrer eigenen Firma Partner in Crime, mit Werbung. 2021 und 2022 gingen sie mit 17 Auftritten auf Tour. 2023 gewann der Podcast beim Deutschen Podcastpreis den Publikumspreis in der Kategorie Wissen. Er zählt zu den erfolgreichsten deutschen True-Crime-Podcasts; seit Januar 2024 erscheint er wöchentlich.</p>
+          <p class="vb-intro">Für das Fernsehen entwickelte sich aus dem funk-Format „Schuld &amp; Sühne“ die ZDFinfo-Reihe „Schuld &amp; Sühne mit Paulina Krasa“, zu sehen seit September 2023. Den Ablauf beschreibt sie nüchtern: Fälle auswählen, Beteiligte anschreiben, ein Konzept bauen, mit Betroffenen und Fachleuten drehen, schneiden, zuletzt die Moderationen im Studio. Vom Dreh bis zur fertigen Folge vergingen einige Monate. An der Reihe gefällt ihr, dass sie gründlicher recherchiert als Produktionen, die bereits erschienene Artikel neu aufbereiten. Der Maßstab ist deutlich: So solle man Kriminalfälle erzählen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Den Blick korrigieren</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Zur SO1 gehört die Bereitschaft, auch die eigene Arbeit am Maßstab zu messen. Ein Beitrag im Magazin des Weissen Rings beschreibt, wie sich die Perspektive des Podcasts verschoben hat. In Folge 61 erzählten die Hosts den Fall eines versuchten sexuellen Übergriffs aus der Sicht der betroffenen Person. Beide sagen, sie seien mit der Zeit empfindsamer für die Sicht von Opfern geworden, weil sich Verfahren oft um die Täter drehen. Sie vermeiden drastische Einzelheiten, fragen sich, wie Opfer und Angehörige die Erzählung hören würden, geben ihnen viel Raum und wollen den Täter nicht in den Mittelpunkt stellen. Sie behandeln nur Fälle mit Urteil, damit sie ihre Angaben prüfen können, obwohl viele Menschen ihnen ungeklärte oder nie verfolgte Taten schildern. Und sie räumen frühere Fehler ein, etwa unsensible Wortwahl.</p>
+          <p class="vb-intro">Das gehört zu den aufschlussreichsten Zügen. Eine Eins, die sich festbeißt, verteidigt ihre erste Form. Hier wird nachgebessert.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallelen im selben Subtyp: Wolfgang Niedecken und Hillary Clinton</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="#beruehmte-wolfgang-niedecken">Wolfgang Niedecken (SO1w2)</a> verbindet Haltung für die Gemeinschaft mit konkreter Hilfe. Bei ihm geschieht das in Liedern und Hilfsprojekten, bei Krasa im Erzählen, das Betroffenen Raum geben will. <a href="#beruehmte-hillary-clinton">Hillary Clinton (SO1w2)</a> richtet den Blick der Eins auf Fehler in Institutionen und verbindet ihn mit der Sorge für Menschen, die darin zu kurz kommen. Diese Verbindung findet sich bei Krasa im kleineren, journalistischen Maßstab.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Licht und Schatten</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Im Licht steht ein Journalismus, der das Publikum ernst nimmt und ihm zeigt, wo das Rechtssystem Lücken hat. Die Hosts sagen, der Podcast könne Betroffene ermutigen, sich zu melden. Ihre Hörerschaft ist nach ihren Angaben zu etwa drei Vierteln oder mehr weiblich.</p>
+          <p class="vb-intro">Der Schatten liegt im Genre selbst. True Crime lebt auch von Spannung, und die Hosts wissen um die Kritik, es könne Schaulust bedienen. Sie sagen, sie machten die Sendung nicht für Menschen, die bloße Unterhaltung suchen, könnten deren Motive aber nicht steuern. Für eine SO1 bleibt hier eine Spannung, die sich nicht auflösen lässt: ein hoher Anspruch in einem Markt, der Aufmerksamkeit belohnt. Die Leidenschaft der Eins ist der Zorn, oft als gehaltene Empörung über das, was nicht stimmt. Ob Krasa ihn so erlebt, ist nicht bekannt. Berichtet wird, dass sie wenig lineares Fernsehen schaut und bewusst einen Ausgleich zu der beruflichen Beschäftigung mit Verbrechen sucht. Der Entwicklungsweg der Eins führt zur Gelassenheit: das Richtige tun, ohne alles allein richten zu müssen. Über ihr Inneres hat sie in den genutzten Quellen wenig gesagt, und dabei soll es bleiben.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/so1", label:"SO1 – Die Gans: Subtyp-Profil"},
+        {route:"beruehmte-wolfgang-niedecken", label:"Porträt: Wolfgang Niedecken (SO1w2)"},
+        {route:"beruehmte-hillary-clinton", label:"Porträt: Hillary Clinton (SO1w2)"},
+        {route:"lebensmusterkompass/so1", label:"Lebensmusterkompass: SO1 – Gans"},
+      ])}
+    </div>
+  `);
+}
