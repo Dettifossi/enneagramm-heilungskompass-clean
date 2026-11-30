@@ -3636,3 +3636,81 @@ export function lisaMariaPotthoffPortraitPage() {
     </div>
   `);
 }
+
+export function saffronBurrowsPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Famous Personalities")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-saffron-burrows-portrait.jpg" alt="Saffron Burrows – Portrait" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Saffron Burrows</p>
+        <p class="krim-portrait-typ">SX6w7 &middot; Sexual Type 6 with Seven-wing</p>
+        <p class="krim-portrait-subtitle">British-American actress and former model, born 1972 in London &ndash; Animal correspondence: Wolf</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. The she-wolf from Stoke Newington</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">In the Compass, the wolf is the animal of the sexual Six: alert, loyal to those who belong to it and ready to stand against what threatens. With Saffron Burrows this alertness turned early to questions larger than herself.</p>
+          <p class="vb-intro">She was born in St Pancras, London, on October 22, 1972, and grew up in Stoke Newington. Her mother was a primary school teacher and trade unionist, her father an architect and teacher. Political campaigns were part of everyday life around her; she speaks of a strong left-wing community. At eleven she joined an anti-racism group, and later she was vice president of the National Civil Rights Movement. Also at eleven she began acting classes at the Anna Scher Theatre.</p>
+          <p class="vb-intro">As she remembers it, the work there was largely based on improvisation. She had thought about the theatre very early, because her mother often took her to plays in London. She never dreamed she would be part of it or make a living from it.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. The sexual Six: fear and the step forward</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Naranjo describes the sexual Six as the counter-type: it tends not to avoid insecurity but to meet it, with strength and with an appearance that makes an impression. At the same time every Six needs something it can trust: a conviction, people, a community.</p>
+          <p class="vb-intro">With Burrows, both can be applied as a reading. What mattered, she said in summing up her core values, was equality and standing up against injustice, and she was as interested as ever. Here is an attitude that stands against the more powerful and draws strength from solidarity with others. Whether the basic insecurity of the Six works behind it is an interpretation. A politically committed home explains such engagement without any Enneagram.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. From Covent Garden to London and Paris</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">At 15 the photographer Beth Boldt approached her in Covent Garden. For five years Burrows worked as a model, moving between London and Paris and learning French along the way. Her memory of the beginning has two edges: “a combination of exhilaration and bewilderment”, along with some loneliness for her London life, her friends and their normality. Later she called the fashion world's obsession with an ideal body troubling.</p>
+          <p class="vb-intro">This look back shows a watchful eye. She used the world that opened to her and kept her distance from it. Beauty and the questioning of beauty stood side by side.</p>
+          <p class="vb-intro">She came to film sets with wonder. She loved the work there and could hardly believe how many people were around to have a conversation with. After the loneliness between two cities, this sounds like joy in a community working on something shared. As a mentor she names the filmmaker Ngozi Onwurah, who took her under her wing at 17. For a Six, who tests whom she can trust, such a person counts for much.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. What she can do</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">She made her film debut in 1993 with “In the Name of the Father”, and in 1995 she gained international notice as Nan in “Circle of Friends” alongside Minnie Driver. Very different tasks followed: the shark thriller “Deep Blue Sea”, “Gangster No. 1”, the wartime film “Enigma” with Kate Winslet, Andromache in “Troy”, “The Bank Job”. Under Mike Figgis she played the title role in “Miss Julie” after Strindberg, a chamber piece that lives almost entirely on the tension between a few people; critics received the film very differently. Also under Figgis she appeared in the experimental film “Timecode”.</p>
+          <p class="vb-intro">In the early 2000s she turned strongly to theater. At the National Theatre she appeared in Jeanette Winterson's “The Powerbook”, directed by Deborah Warner, which also played in Paris and Rome, and at the Almeida in 2005 she created the role of Janey Morris in “Earthly Paradise”. On television she was seen in “Boston Legal” and “Agents of S.H.I.E.L.D.”, from 2014 to 2018 as the cellist and orchestra member Cynthia Taylor in “Mozart in the Jungle”, and from 2019 to 2021, with a guest appearance in 2025, in the series “You”.</p>
+          <p class="vb-intro">Her strength lies in this range. She can seem cool and controlled and in the next moment show a character in whom something is giving way beneath the composure. For “Mozart in the Jungle” she worked her way into the music, which she compared to swotting for an exam.</p>
+          <p class="vb-intro">Often there are only four or five days to learn a piece; she enjoys it but tends to manage only about 90 seconds of each and always wishes for more time. For a Spanish-language film made in Cuba, she says, she learned near-fluent Spanish in three weeks. She also writes: her articles, diaries and book reviews have appeared in The Guardian, The Independent, The Times and the New Statesman, among others.</p>
+          <p class="vb-intro">Early on she also appeared in demanding television drama: in 1996 in Dennis Potter's “Karaoke” for the BBC. Later came films such as “Klimt”, “Fay Grim”, “Reign Over Me” and “The Guitar”, which premiered at the Sundance Festival. Beside large studio productions, her filmography keeps showing small, idiosyncratic work. Someone who chooses like this is evidently looking for more than a safe continuation of the familiar.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. The Seven wing: toward where she has not been</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The Seven wing brings curiosity, breadth and an appetite for the unknown into the Six's watchfulness. Burrows told Glass magazine she is drawn to challenges she has never faced before. For the future she hopes for more complicated people to play.</p>
+          <p class="vb-intro">The Six speaks up in the same breath. Of a demanding role she said she would lie in the bath wondering what she had taken on. This is what the interplay looks like in daily life: curiosity says yes, doubt reports afterwards, and the work gets done anyway.</p>
+          <p class="vb-intro">Her life also took her across countries and fields. In 2009 she became a US citizen. Her engagement continued: in 2010 she took part in the documentary “The People Speak”, contributed to an Enough Project video on conflict minerals from Congo and in 2011 to an Amnesty video on justice in Mexico. She has also been described as a campaigner for the rights of disabled people.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallels in the same subtype: Katja Riemann and Eva Mendes</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Like Burrows, <a href="#beruehmte-katja-riemann">Katja Riemann (SX6w7)</a> combines acting with public statements on social questions and moves without hesitation between very different material.</p>
+          <p class="vb-intro"><a href="#beruehmte-eva-mendes">Eva Mendes (SX6w7)</a> also comes from close to fashion and the image of beauty, and shows how a Six builds footholds beyond a single field. With Burrows these are theater, series, film and writing.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Light, shadow and a measure</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The light side of this path includes courage for difficult parts, loyalty to her own values and a mental agility that cannot be pinned to the looks with which it all began. As her priorities she named family, friends, love, equality and inclusiveness. Each of these words describes bonds or fairness.</p>
+          <p class="vb-intro">The possible shadow of the Six is the doubt that re-examines every yes, and a watchfulness that finds it hard to rest. In the counter-type this can also grow into a need always to stand against something. No such shadow is documented for Burrows herself. The path of the Six leads to trust in its own judgment, and a woman who tells of her doubts with humor and carries on regardless has a good starting point for it.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "The nine types in depth &ndash; protective patterns, passions and the path to essence.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 subtypes: passions, protective strategies, and paths to healing from therapeutic practice.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 personalities, 27 inner logics &ndash; the handbook for precise self- and other-awareness in the Enneagram.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"All famous personalities"},
+        {route:"subtype/sx6", label:"SX6 – The Wolf: Subtype Profile"},
+        {route:"beruehmte-katja-riemann", label:"Portrait: Katja Riemann (SX6w7)"},
+        {route:"beruehmte-eva-mendes", label:"Portrait: Eva Mendes (SX6w7)"},
+        {route:"lebensmusterkompass/sx6", label:"Life Pattern Compass: SX6 – Wolf"},
+      ])}
+    </div>
+  `);
+}

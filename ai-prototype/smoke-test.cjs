@@ -369,6 +369,8 @@ const ROUTES = [
   { hash: "en/#beruehmte-rianne-van-rompaey", label: "Neues EN-Porträt: Rianne van Rompaey" },
   { hash: "#beruehmte-lisa-maria-potthoff", label: "Neues Porträt: Lisa Maria Potthoff" },
   { hash: "en/#beruehmte-lisa-maria-potthoff", label: "Neues EN-Porträt: Lisa Maria Potthoff" },
+  { hash: "#beruehmte-saffron-burrows", label: "Neues Porträt: Saffron Burrows" },
+  { hash: "en/#beruehmte-saffron-burrows", label: "Neues EN-Porträt: Saffron Burrows" },
   { hash: "#beruehmte-wolfgang-voelz", label: "Neues Porträt: Wolfgang Völz" },
   { hash: "en/#beruehmte-wolfgang-voelz", label: "Neues EN-Porträt: Wolfgang Völz" },
   { hash: "#beruehmte-henri-rousseau", label: "Neues Porträt: Henri Rousseau" },

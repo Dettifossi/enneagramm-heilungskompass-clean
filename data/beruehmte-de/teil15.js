@@ -3678,3 +3678,81 @@ export function lisaMariaPotthoffPortraitPage() {
     </div>
   `);
 }
+
+export function saffronBurrowsPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-saffron-burrows-portrait.jpg" alt="Saffron Burrows – Porträt" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Saffron Burrows</p>
+        <p class="krim-portrait-typ">SX6w7 &middot; Sexueller Typ 6 mit Siebenerflügel</p>
+        <p class="krim-portrait-subtitle">Britisch-amerikanische Schauspielerin und früheres Model, geb. 1972 in London &ndash; Tierentsprechung: Wolf</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Die Wölfin aus Stoke Newington</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Wolf ist im Kompass das Tier der sexuellen Sechs: wachsam, treu zu denen, die zu ihm gehören, und bereit, sich dem entgegenzustellen, was bedroht. Bei Saffron Burrows richtete sich diese Wachheit früh auch auf Fragen, die größer waren als sie selbst.</p>
+          <p class="vb-intro">Geboren wurde sie am 22. Oktober 1972 im Londoner Stadtteil St Pancras, aufgewachsen ist sie in Stoke Newington. Ihre Mutter war Grundschullehrerin und Gewerkschafterin, ihr Vater Architekt und Lehrer. In ihrem Umfeld gehörten politische Kampagnen zum Alltag; sie selbst spricht von einer starken linken Gemeinschaft. Mit elf schloss sie sich einer Gruppe gegen Rassismus an, später war sie Vizepräsidentin des National Civil Rights Movement. Ebenfalls mit elf begann sie Schauspielunterricht am Anna Scher Theatre.</p>
+          <p class="vb-intro">Der Unterricht dort beruhte nach ihrer Erinnerung weitgehend auf Improvisation. Ans Theater hatte sie schon sehr früh gedacht, weil ihre Mutter sie oft zu Aufführungen in London mitnahm. Dass sie einmal zum Fach gehören oder davon leben würde, habe sie sich nicht träumen lassen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Die sexuelle Sechs: Angst und der Schritt nach vorn</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Naranjo beschreibt die sexuelle Sechs als Kontratyp: Sie weicht der Unsicherheit weniger aus, sie tritt ihr entgegen, mit Stärke und mit einer Erscheinung, die Eindruck macht. Zugleich braucht jede Sechs etwas, dem sie trauen kann, eine Überzeugung, Menschen, eine Gemeinschaft.</p>
+          <p class="vb-intro">Bei Burrows lässt sich beides als Lesart anlegen. Was zähle, so fasste sie ihre Grundwerte zusammen, sei Gleichheit und das Eintreten gegen Ungerechtigkeit. Sie sei daran so interessiert wie eh und je. Hier steht eine Haltung, die sich gegen Mächtigere stellt und aus der Verbundenheit mit anderen Kraft zieht. Ob dahinter die Grundunsicherheit der Sechs wirkt, ist eine Deutung. Ein politisch geprägtes Elternhaus erklärt solches Engagement auch ohne Enneagramm.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Von Covent Garden nach London und Paris</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Mit 15 sprach die Fotografin Beth Boldt sie in Covent Garden an. Fünf Jahre lang pendelte Burrows als Model zwischen London und Paris und lernte dabei Französisch. Ihre Erinnerung an den Anfang ist zweischneidig: „a combination of exhilaration and bewilderment“, Hochgefühl und Verwirrung zugleich, dazu eine gewisse Einsamkeit nach ihrem Londoner Leben, den Freunden und deren Normalität. Später nannte sie die Fixierung der Modewelt auf ein Körperideal beunruhigend.</p>
+          <p class="vb-intro">In dieser Rückschau zeigt sich ein wacher Blick. Sie nutzte die Welt, die sich ihr öffnete, und behielt Abstand zu ihr. Das Schöne und die Prüfung des Schönen standen nebeneinander.</p>
+          <p class="vb-intro">Ans Filmset kam sie mit Staunen. Sie habe die Arbeit dort geliebt und kaum fassen können, wie viele Menschen da waren, mit denen man reden konnte. Nach der Einsamkeit zwischen den Städten klingt das wie die Freude an einer Gemeinschaft, die an etwas Gemeinsamem arbeitet. Als Mentorin nennt sie die Filmemacherin Ngozi Onwurah, die sie mit 17 unter ihre Fittiche nahm. Für die Sechs, die prüft, wem sie trauen kann, wiegt ein solcher Mensch viel.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Was sie kann</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">1993 gab sie mit „In the Name of the Father“ ihr Filmdebüt, 1995 wurde sie als Nan in „Circle of Friends“ neben Minnie Driver international wahrgenommen. Danach folgten sehr unterschiedliche Aufgaben: der Hai-Thriller „Deep Blue Sea“, „Gangster No. 1“, der Kriegsfilm „Enigma“ mit Kate Winslet, Andromache in „Troy“, „The Bank Job“. Unter Mike Figgis spielte sie die Titelrolle in „Miss Julie“ nach Strindberg, ein Kammerspiel, das fast ganz von der Spannung zwischen wenigen Menschen lebt; die Kritik nahm den Film sehr unterschiedlich auf. Ebenfalls unter Figgis wirkte sie in dem Experimentalfilm „Timecode“ mit.</p>
+          <p class="vb-intro">Anfang der 2000er Jahre wandte sie sich stark dem Theater zu. Am National Theatre spielte sie unter Deborah Warner in Jeanette Wintersons „The Powerbook“, das auch in Paris und Rom gezeigt wurde, am Almeida Theatre schuf sie 2005 die Rolle der Janey Morris in „Earthly Paradise“. Im Fernsehen war sie in „Boston Legal“ und „Agents of S.H.I.E.L.D.“ zu sehen, von 2014 bis 2018 als Cellistin und Orchestermitglied Cynthia Taylor in „Mozart in the Jungle“ und von 2019 bis 2021 sowie in einem Gastauftritt 2025 in der Serie „You“.</p>
+          <p class="vb-intro">Ihre Stärke liegt in dieser Spanne. Sie kann kühl und beherrscht wirken und im nächsten Moment eine Figur zeigen, unter deren Fassung etwas ins Wanken gerät. Für „Mozart in the Jungle“ arbeitete sie sich in die Musik ein, was sie mit dem Büffeln für eine Prüfung verglich.</p>
+          <p class="vb-intro">Oft habe man nur vier oder fünf Tage, um ein Stück zu lernen; sie genieße das, schaffe aber meist nur etwa 90 Sekunden eines Stücks und wünsche sich mehr Zeit. Für einen spanischsprachigen Film, der in Kuba entstand, lernte sie nach eigenen Worten in drei Wochen beinahe fließend Spanisch. Daneben schreibt sie: Texte, Tagebücher und Buchbesprechungen von ihr erschienen unter anderem im Guardian, im Independent, in der Times und im New Statesman.</p>
+          <p class="vb-intro">Früh stand sie auch in anspruchsvollen Fernsehstoffen: 1996 in Dennis Potters „Karaoke“ für die BBC. Später folgten Kinofilme wie „Klimt“, „Fay Grim“, „Reign Over Me“ und „The Guitar“, das beim Sundance-Festival Premiere hatte. Neben großen Studioproduktionen stehen in ihrer Filmografie immer wieder kleine, eigenwillige Arbeiten. Wer so wählt, sucht offenbar mehr als die sichere Fortsetzung des Bekannten.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Der Siebenerflügel: dorthin, wo sie noch nicht war</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Siebenerflügel bringt Neugier, Weite und die Lust am Unbekannten in die Wachsamkeit der Sechs. Burrows sagte dem Magazin Glass, sie fühle sich zu Herausforderungen hingezogen, die sie noch nie gehabt habe. Für die Zukunft wünsche sie sich kompliziertere Figuren.</p>
+          <p class="vb-intro">Die Sechs meldet sich im selben Atemzug. Von einer anspruchsvollen Rolle erzählte sie, sie habe in der Badewanne gelegen und sich gefragt, was sie sich da aufgeladen habe. So sieht das Zusammenspiel im Alltag aus: Die Neugier sagt zu, der Zweifel meldet sich danach, und die Arbeit wird trotzdem getan.</p>
+          <p class="vb-intro">Ihr Leben führte sie auch über Länder und Felder hinweg. 2009 wurde sie US-Bürgerin. Ihr Engagement blieb: Sie wirkte 2010 an der Dokumentation „The People Speak“ mit, beteiligte sich an einem Video des Enough Project zu Konfliktmineralien aus dem Kongo und 2011 an einem Amnesty-Video über Gerechtigkeit in Mexiko. Sie wird auch als Fürsprecherin für die Rechte behinderter Menschen beschrieben.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallelen im selben Subtyp: Katja Riemann und Eva Mendes</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="#beruehmte-katja-riemann">Katja Riemann (SX6w7)</a> verbindet wie Burrows die Schauspielerei mit öffentlicher Stellungnahme zu gesellschaftlichen Fragen und wechselt ohne Scheu zwischen sehr verschiedenen Stoffen.</p>
+          <p class="vb-intro"><a href="#beruehmte-eva-mendes">Eva Mendes (SX6w7)</a> kommt ebenfalls aus der Nähe von Mode und Schönheitsbild und zeigt, wie eine Sechs sich Standbeine über ein einziges Feld hinaus schafft. Bei Burrows sind es Theater, Serie, Film und Schreiben.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Licht, Schatten und ein Maßstab</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Zum Licht dieses Weges gehören Mut zur schwierigen Rolle, Treue zu den eigenen Werten und eine geistige Beweglichkeit, die sich nicht auf das Aussehen festlegen lässt, mit dem alles begann. Als ihre Prioritäten nannte sie Familie, Freunde, Liebe, Gleichheit und Einbeziehung aller. Jedes dieser Worte beschreibt Bindung oder Gerechtigkeit.</p>
+          <p class="vb-intro">Der mögliche Schatten der Sechs ist der Zweifel, der jede Zusage nachträglich prüft, und eine Wachsamkeit, die schwer zur Ruhe kommt. Beim Gegentyp kann sich daraus auch die Neigung entwickeln, immer gegen etwas stehen zu müssen. Für Burrows selbst ist ein solcher Schatten nicht belegt. Der Weg der Sechs führt zum Vertrauen in das eigene Urteil, und eine Frau, die ihre Zweifel mit Humor erzählt und trotzdem weitergeht, hat dafür einen guten Ansatz.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/sx6", label:"SX6 – Der Wolf: Subtyp-Profil"},
+        {route:"beruehmte-katja-riemann", label:"Porträt: Katja Riemann (SX6w7)"},
+        {route:"beruehmte-eva-mendes", label:"Porträt: Eva Mendes (SX6w7)"},
+        {route:"lebensmusterkompass/sx6", label:"Lebensmusterkompass: SX6 – Wolf"},
+      ])}
+    </div>
+  `);
+}
