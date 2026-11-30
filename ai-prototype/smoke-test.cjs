@@ -473,6 +473,8 @@ const ROUTES = [
   { hash: "en/#beruehmte-wietske-van-tongeren", label: "Neues EN-Porträt: Wietske van Tongeren" },
   { hash: "#beruehmte-john-travolta", label: "Neues Porträt: John Travolta" },
   { hash: "en/#beruehmte-john-travolta", label: "Neues EN-Porträt: John Travolta" },
+  { hash: "#beruehmte-jack-nicholson", label: "Neues Porträt: Jack Nicholson" },
+  { hash: "en/#beruehmte-jack-nicholson", label: "Neues EN-Porträt: Jack Nicholson" },
   { hash: "#beruehmte-michael-greger", label: "Neues Porträt: Michael Greger" },
   { hash: "en/#beruehmte-michael-greger", label: "Neues EN-Porträt: Michael Greger" },
   { hash: "#beruehmte-thomas-schmelzer", label: "Neues Porträt: Thomas Schmelzer" },

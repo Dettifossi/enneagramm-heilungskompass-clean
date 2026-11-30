@@ -3350,3 +3350,74 @@ export function igorJefticPortraitPage() {
     </div>
   `);
 }
+
+export function jackNicholsonPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-jack-nicholson-portrait.jpg" alt="Jack Nicholson – Porträt" class="krim-portrait-img" loading="lazy" onerror="this.onerror=null;this.src='/assets/portraits/beruehmte-jack-nicholson-portrait.jpg'" />
+        </div>
+        <p class="krim-portrait-name">Jack Nicholson</p>
+        <p class="krim-portrait-typ">SX7w8 &middot; Sexueller Typ 7 mit Achterflügel</p>
+        <p class="krim-portrait-subtitle">Amerikanischer Schauspieler, geb. 1937 in Neptune, New Jersey &ndash; &rsaquo;Easy Rider&lsaquo;, &rsaquo;Chinatown&lsaquo;, &rsaquo;The Shining&lsaquo; &ndash; Tierentsprechung: Schimpanse</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Der Schimpanse aus Neptune: das Kind mit dem Familiengeheimnis</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der <strong>Schimpanse</strong> ist neugierig, beweglich und immer dort, wo gerade etwas geschieht. Jack Nicholson wurde am 22. April 1937 in Neptune, New Jersey, geboren und wuchs in einem Haushalt auf, in dem die Wahrheit über seine Herkunft verborgen blieb: Die Frau, die er für seine ältere Schwester hielt, June, war seine Mutter, und seine Großeltern John und Ethel May galten als seine Eltern. Die Großmutter führte als Friseurin und Malerin das Haus, der Großvater arbeitete als Schaufensterdekorateur. Die Wahrheit erfuhr Nicholson erst 1974, als ein Rechercheur des Magazins ›Time‹ für ein Porträt auf die Geburtsunterlagen stieß. June und Ethel May waren zu diesem Zeitpunkt bereits gestorben. Wer wirklich sein Vater war, ist bis heute nicht sicher geklärt.</p>
+          <p class="vb-intro">Nach der Highschool zog er 1954 nach Kalifornien, zu seiner älteren ›Schwester‹ Lorraine (in Wahrheit seiner Tante), und fand eine Stelle als Bürojunge in der Trickfilmabteilung von MGM. Von dort führte der Weg in die Schauspielkurse und zu Roger Corman, dem Produzenten schnell gedrehter Low-Budget-Filme: ›The Cry Baby Killer‹ (1958), ›The Little Shop of Horrors‹ (1960), ›The Raven‹ (1963). Zehn Jahre lang blieb er ein Darsteller in Nebenrollen und schrieb nebenbei Drehbücher, darunter ›The Trip‹ (1967) und ›Head‹ (1968). Der Durchbruch kam 1969 mit ›Easy Rider‹ als betrunkener, gutmütiger Anwalt George Hanson, mit einer ersten Oscar-Nominierung als bester Nebendarsteller, er war zu diesem Zeitpunkt 32 Jahre alt.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Die sexuelle Sieben: Hingabe an den Moment</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Die Sieben will Fülle statt Mangel und weicht dem Schmerz mit Beweglichkeit aus. Die <strong>sexuelle Sieben (SX7)</strong> nannte Claudio Naranjo den Subtyp der ›Suggestibility‹ (Beeinflussbarkeit durch die Faszination des Augenblicks): Sie wirft sich so vollständig in eine Person, eine Rolle oder eine Idee, dass nichts anderes mehr zählt, und reißt andere mit. Bei Nicholson zeigt sich das in der Totalität, mit der er seine Figuren bewohnt: Er spielt nicht über sie hinweg, er verschwindet in ihnen.</p>
+          <p class="vb-intro">Auch das Privatleben folgt dem Muster der Faszination. Siebzehn Jahre dauerte die Beziehung zu Anjelica Huston (1973 bis 1990), er hat fünf Kinder aus mehreren Beziehungen, und seit Jahrzehnten sitzt er bei den Los Angeles Lakers in der ersten Reihe am Spielfeldrand, ein Ort, an dem Gemeinschaft, Spannung und Leichtigkeit zusammenkommen. Die dunkle Sonnenbrille, die er fast überall trägt, gehört dazu: Sie lässt ihn sehen, ohne selbst gesehen zu werden, und macht aus einem Mann eine Figur.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Der Achterflügel: das Grinsen mit den Zähnen</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der <strong>Achterflügel (w8)</strong> gibt der Sieben Gewicht, Dominanz und eine Bedrohlichkeit, die der leichten Sieben fehlt. Bei Nicholson ist das sichtbar im Blick unter den hochgezogenen Augenbrauen und im Grinsen, das gleichzeitig einlädt und warnt. Die Figuren, mit denen er berühmt wurde, sind keine Sanftmütigen: Randle McMurphy in ›One Flew Over the Cuckoo&rsquo;s Nest‹ (deutsch ›Einer flog über das Kuckucksnest‹, 1975), der in einer psychiatrischen Klinik gegen die Stationsschwester aufbegehrt; Jack Torrance in ›The Shining‹ (1980), der Schriftsteller, der im einsamen Hotel dem Wahnsinn verfällt; der Joker in ›Batman‹ (1989), dem er eine lachende, genussvolle Bosheit gab.</p>
+          <p class="vb-intro">Der Achterflügel zeigt sich auch in der Weigerung, sich festlegen zu lassen: Nicholson führte selbst Regie (›Drive, He Said‹, 1971; ›Goin&rsquo; South‹, 1978; ›The Two Jakes‹, 1990), nahm Rollen gegen das Image des Stars an und nutzte seine Stellung, um sich unbequeme Figuren auszusuchen. Der berühmte Satz ›Here&rsquo;s Johnny!‹ in ›The Shining‹, mit dem Torrance die Badezimmertür zertrümmert, war ein Einfall des Darstellers: Er zitierte die Ansage der amerikanischen ›Tonight Show‹ und machte aus der Fernsehfloskel einen Albtraum.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Die Substanz: kontrolliertes Chaos</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Was Nicholson auszeichnet, ist die Fähigkeit, Charme und Gefahr in derselben Figur zu halten. In ›Chinatown‹ (1974, Regie Roman Polanski) spielt er den Privatdetektiv J. J. Gittes, einen witzigen, selbstsicheren Mann, den die Handlung Stück für Stück in die Niederlage führt, ohne dass die Figur ihre Lässigkeit verliert; in ›Five Easy Pieces‹ (1970) den Ölarbeiter Bobby Dupea, der als Sohn einer Musikerfamilie vor der eigenen Herkunft davonläuft und doch nirgends ankommt. Er arbeitet mit der Stimme, die gedehnt und leise daherkommt und plötzlich scharf wird, mit der Mimik der Brauen, mit einem Lächeln, das sich vom Gesagten löst. Das Publikum weiß nie, ob die nächste Szene Witz oder Gewalt bringt.</p>
+          <p class="vb-intro">Die Academy of Motion Picture Arts and Sciences nominierte ihn zwölfmal für den Oscar, öfter als jeden anderen männlichen Darsteller; gewonnen hat er dreimal: als bester Hauptdarsteller für ›One Flew Over the Cuckoo&rsquo;s Nest‹ (1975) und ›As Good as It Gets‹ (1997), als bester Nebendarsteller für ›Terms of Endearment‹ (1983). Dazu kommen der AFI Life Achievement Award (1994), der Cecil B. DeMille Award der Golden Globes (1999) und die Kennedy Center Honors (2001). Eine Szene aus ›A Few Good Men‹ (1992), der Wutausbruch ›You can&rsquo;t handle the truth!‹ (›Sie können die Wahrheit nicht ertragen!‹), gehört zum Filmgedächtnis.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Parallelen im selben Subtyp: Brandauer, Travolta und Stewart</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Unter den Porträts dieses Kompasses stehen mehrere SX7w8-Schauspieler, und der Vergleich zeigt, wie sich die Totalität der sexuellen Sieben mit der Härte des Achterflügels verbindet. <a href="javascript:void(0)" data-route="beruehmte-klaus-maria-brandauer">Klaus Maria Brandauer</a> (SX7w8) wirft sich ebenso vollständig in seine Rollen und gibt ihnen die gleiche Mischung aus Verführung und Härte. <a href="javascript:void(0)" data-route="beruehmte-john-travolta">John Travolta</a> (SX7w8) steckt mit der Bewegung an, wo Nicholson mit der Spannung ansteckt; beide hielten nach beruflichen Tiefschlägen durch und kehrten zurück, Travolta mit ›Pulp Fiction‹, Nicholson schon früh mit ›Easy Rider‹. <a href="javascript:void(0)" data-route="beruehmte-patrick-stewart">Sir Patrick Stewart</a> (SX7w8) machte aus einer schwierigen Herkunft die Hingabe an die Verwandlung, ein Zug, der auch Nicholsons Weg vom verborgenen Familiengeheimnis zur Figurenvielfalt prägt.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Licht und Schatten der sexuellen Sieben mit Achterflügel</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Das Licht liegt in der Großzügigkeit, im Humor und in der Neugier, mit der Nicholson jahrzehntelang Kollegen und Regisseure inspirierte. Der Schatten der Sieben ist das Ausweichen vor dem Schmerz: Wer als Kind erlebt, dass die Wahrheit über die eigene Herkunft verschwiegen wird, lernt früh, dass Beweglichkeit schützt. Dass Nicholson die Geschichte später offen und ohne Groll erzählte, zeigt die Stärke des Achterflügels, der die Dinge beim Namen nennt, wenn sie nicht mehr zu verbergen sind.</p>
+          <p class="vb-intro">Der Schatten des Achterflügels liegt in der Härte gegenüber Nähe: Die Beziehungen des Schauspielers wechselten, und er hat nur einmal geheiratet, von 1962 bis 1968 mit der Schauspielerin Sandra Knight. Das Muster der sexuellen Sieben, immer neue Faszination zu suchen, hat auch seinen Preis: Nähe, die bleibt, verlangt etwas anderes als Begeisterung.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Stand im November 2026</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Nicholson ist 89 Jahre alt. Sein letzter Kinofilm war ›How Do You Know‹ (2010, Regie James L. Brooks); einen Rückzug aus dem Beruf hat er nie förmlich erklärt. Nach Presseberichten lebt er zurückgezogen in Los Angeles und war zuletzt im Februar 2025 bei der Jubiläumsshow ›SNL50‹ zu sehen; verlässliche Angaben zu seinem Gesundheitszustand gibt es nicht. Die Typisierung SX7w8 stützt sich auf Lebenslauf, Rollenwahl und öffentliches Auftreten über sechs Jahrzehnte und auf das Enneagramm-Profiling-System von David L. Rathmer.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/sx7", label:"SX7 – Der Schimpanse: Subtyp-Profil"},
+        {route:"lebensmusterkompass/sx7", label:"Lebensmusterkompass: SX7 – Schimpanse"},
+        {route:"beruehmte-klaus-maria-brandauer", label:"Porträt: Klaus Maria Brandauer (SX7w8)"},
+        {route:"beruehmte-john-travolta", label:"Porträt: John Travolta (SX7w8)"},
+        {route:"beruehmte-patrick-stewart", label:"Porträt: Sir Patrick Stewart (SX7w8)"},
+      ])}
+    </div>
+  `);
+}
