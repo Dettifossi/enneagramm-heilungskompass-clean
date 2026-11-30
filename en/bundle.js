@@ -11,7 +11,7 @@ _LAZY_DATA.beziehungen = { spec: "../data/beziehungspaarungen.js", assign: m => 
 import { DIFFERENZIERUNGEN } from "../data/differenzierungen.js?v=5";
 let SITUATIONSKOMPASS = null;
 _LAZY_DATA.situationskompass = { spec: "../data/situationskompass.js", assign: m => { SITUATIONSKOMPASS = m.SITUATIONSKOMPASS; } };
-import { registerEntries, registerEntriesEN } from "../data/register.js?v=521";
+import { registerEntries, registerEntriesEN } from "../data/register.js?v=527";
 import { psychogrammErklaerung, psychogrammDaten } from "../data/psychogramme-erklaerung.js?v=3";
 import { TIERENTSPRECHUNGEN_EN as TIERENTSPRECHUNGEN } from "../data/tierentsprechungen_en.js?v=1";
 import { VERHALTEN_EN as VERHALTEN } from "../data/verhalten_en.js?v=1";
@@ -201,6 +201,8 @@ const sonntagsgeschichtePage = () => _lazyPage("./data/sonntagsgeschichte-en.js"
 const stresslinienSymmetriePage = () => _lazyPage("./data/stresslinien-symmetrie-en.js", "stresslinienSymmetriePage");
 const reizeFastenRuhetagPage = () => _lazyPage("./data/praxistipps-en/reize-fasten-ruhetag.js", "reizeFastenRuhetagPage");
 const gluecklichDreiGewohnheitenPage = () => _lazyPage("./data/praxistipps-en/gluecklich-drei-gewohnheiten.js", "gluecklichDreiGewohnheitenPage");
+const zweiWegeEgoSelbsterkenntnisPage = () => _lazyPage("./data/praxistipps-en/zwei-wege-ego-selbsterkenntnis.js", "zweiWegeEgoSelbsterkenntnisPage");
+const achtGewohnheitenGlueckPage = () => _lazyPage("./data/praxistipps-en/acht-gewohnheiten-glueck.js", "achtGewohnheitenGlueckPage");
  _lazyPage("./data/praxistipps-en/kino-erwachen.js", "kinoErwachenPage");
 const albertBrooksPortraitPage = () => _lazyPage("./data/beruehmte-en/teil18.js", "albertBrooksPortraitPage");
 const emilyBluntPortraitPage = () => _lazyPage("./data/beruehmte-en/teil7.js", "emilyBluntPortraitPage");
@@ -576,6 +578,7 @@ const mariaHasbolatPortraitPage = () => _lazyPage("./data/beruehmte-en/teil15.js
 const leonieBeneschPortraitPage = () => _lazyPage("./data/beruehmte-en/teil2.js", "leonieBeneschPortraitPage");
 const clausTheoGaertnerPortraitPage = () => _lazyPage("./data/beruehmte-en/teil15.js", "clausTheoGaertnerPortraitPage");
 const oliverReedPortraitPage = () => _lazyPage("./data/beruehmte-en/teil8.js", "oliverReedPortraitPage");
+const wolfgangVoelzPortraitPage = () => _lazyPage("./data/beruehmte-en/teil17.js", "wolfgangVoelzPortraitPage");
 const michaelFassbenderPortraitPage = () => _lazyPage("./data/beruehmte-en/teil7.js", "michaelFassbenderPortraitPage");
 const paulDanoPortraitPage = () => _lazyPage("./data/beruehmte-en/teil7.js", "paulDanoPortraitPage");
 const axelPrahlPortraitPage = () => _lazyPage("./data/beruehmte-en/teil13.js", "axelPrahlPortraitPage");
@@ -1953,6 +1956,10 @@ const BERUEHMT_PORTRAITS = [
     heading:"Claus Theo G\u00e4rtner \u2013 Self-Preservation Type 1",
     teaser:"SP1w9 \u00b7 b. 1943 in Berlin. Actor, 32 years \u2018Matula\u2019 in \u2018Ein Fall f\u00fcr zwei\u2019. The eagle that quietly looks closely. Animal correspondence: Eagle.",
     land:"Germany", tags:["Acting","Film"], gender:"m"},
+{ route:"beruehmte-wolfgang-voelz", name:"Wolfgang V\u00f6lz", added:"2026-11-26", subtyp:"SO8w7",
+    heading:"Wolfgang V\u00f6lz \u2013 Social Type 8",
+    teaser:"SO8w7 \u00b7 1930\u20132018. Actor and dubbing voice: K\u00e4pt\u2019n Blaub\u00e4r, Majestix, Mario de Monti in \u2018Raumpatrouille Orion\u2019, the German voice of Walter Matthau and Mel Brooks. The lion who, for all his gruffness, is there for his pride. Animal correspondence: Lion.",
+    land:"Germany", tags:["Acting","Film"], gender:"m"},
 { route:"beruehmte-oliver-reed", name:"Oliver Reed", added:"2026-11-12", subtyp:"SO8w9",
     heading:"Oliver Reed \u2013 Social Type 8",
     teaser:"SO8w9 \u00b7 1938\u20131999. Actor, \u2018hellraiser\u2019 with force and vulnerability: Bill Sikes in \u2018Oliver!\u2019, Gerald Crich in \u2018Women in Love\u2019, Proximo in \u2018Gladiator\u2019. The lion who held court in the round. Animal correspondence: Lion.",
@@ -1981,9 +1988,9 @@ const BERUEHMT_PORTRAITS = [
     heading:"Alexander Duda \u2013 Self-Preservation Type 2",
     teaser:"SP2w1 \u00b7 b. 1955 in Munich. Actor, theatre director and dubbing artist, Police Director Gert Achtziger in \u2018Die Rosenheim-Cops\u2019 since 2006. The hippopotamus that stays at its place. Animal correspondence: Hippopotamus.",
     land:"Germany", tags:["Acting","Television","Theatre"], gender:"m"},
-{ route:"beruehmte-max-mueller", name:"Max M\u00fcller", added:"2026-11-15", subtyp:"SO7w6",
-    heading:"Max M\u00fcller \u2013 Social Type 7",
-    teaser:"SO7w6 \u00b7 b. 1965 in Klagenfurt. Actor and baritone, Police Sergeant Michi Mohr in \u2018Die Rosenheim-Cops\u2019 since 2002. The beaver who serves the whole from the second row. Animal correspondence: Beaver.",
+{ route:"beruehmte-max-mueller", name:"Max M\u00fcller", added:"2026-11-15", subtyp:"SE6w7",
+    heading:"Max M\u00fcller \u2013 Self-Preservation Type 6",
+    teaser:"SE6w7 \u00b7 b. 1965 in Klagenfurt. Actor and baritone, Police Sergeant Michi Mohr in \u203aDie Rosenheim-Cops\u2039 since 2002. The rabbit that finds its footing in a familiar ensemble and gives others theirs. Animal correspondence: Rabbit.",
     land:"Austria", tags:["Acting","Television","Music"], gender:"m"},
 { route:"beruehmte-jan-josef-liefers", name:"Jan Josef Liefers", added:"2026-11-15", subtyp:"SO7w6",
     heading:"Jan Josef Liefers \u2013 Social Type 7",
@@ -2333,9 +2340,9 @@ const BERUEHMT_PORTRAITS = [
     heading:"RJ Mitte \u2013 Sexual Type 2",
     teaser:"SX2w3 \u00b7 1992\u20132026. American actor (Walter White Jr. in \u2018Breaking Bad\u2019), advocate for inclusion. The Camel who took on responsibility early and made disability visible without self-pity.",
     land:"USA", tags:["Schauspiel","Film"], gender:"m"},
-{ route:"beruehmte-sulli", name:"Sulli", added:"2026-10-26", subtyp:"SE3w2",
+{ route:"beruehmte-sulli", name:"Sulli", added:"2026-10-26", subtyp:"SE3w4",
     heading:"Sulli \u2013 Self-Preservation Type 3",
-    teaser:"SP3w2 \u00b7 1994\u20132019. South Korean singer and actress (f(x), \u2018Real\u2019, \u2018Goblin\u2019). The Raccoon who put the expected idol image at risk and wanted otherness to be visible.",
+    teaser:"SP3w4 \u00b7 1994\u20132019. South Korean singer and actress (f(x), \u2018Real\u2019, \u2018Goblin\u2019). The Raccoon who put the expected idol image at risk and wanted otherness to be visible.",
     land:"South Korea", tags:["Musik","Schauspiel"], gender:"f"},
 { route:"beruehmte-martha-graham", name:"Martha Graham", added:"2026-10-26", subtyp:"SO4w3",
     heading:"Martha Graham \u2013 Social Type 4",
@@ -6713,11 +6720,12 @@ text.nav = [
     { route: "beruhmte-komponisten", label: "Famous Composers" },
     { route: "beruhmte-philosophen", label: "Famous Philosophers" },
     { route: "grimms-maerchen-der-9-typen", label: "Grimm's Fairy Tales of the 9 Types" },
-    { route: "haiku-der-9-typen", label: "Haiku of the 9 Types" },
     { route: "humor-der-9-typen", label: "Humor of the 9 Types" },
-    { route: "limericks", label: "Limericks" },
     { route: "rumi-zitate", label: "Rumi Quotes" },
     { route: "schopenhauer-zitat", label: "Schopenhauer Quote" },
+    { heading: "Poems of the 9 Types" },
+    { route: "haiku-der-9-typen", label: "Haiku of the 9 Types" },
+    { route: "limericks", label: "Limericks" },
   ]},
   { route: "stille", label: "⏱ Silence" },
   { route: "musik",  label: "🎵 Relaxation & Healing Music" },
@@ -7526,7 +7534,7 @@ function inhaltsübersichtPage() {
             Everything in a Single App
           </p>
           <p style="font-size:0.86rem;color:var(--muted);margin:0 0 1.1rem;line-height:1.55;">
-            One-time purchase &middot; Access guaranteed for at least 5 years &middot; Constantly growing
+            One-time purchase &middot; Access guaranteed for at least 12 months &middot; Constantly growing
           </p>
           <button data-route="freischalt"
             style="background:var(--gold-dark);color:var(--copper);border:3px solid #8a5a1a;
@@ -7872,7 +7880,7 @@ function onboardingOverlay() {
             <div style="min-width:2rem;height:2rem;border-radius:50%;background:var(--gold,#c4a456);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:0.9rem;color:#1a1208;flex-shrink:0;">3</div>
             <div>
               <strong style="color:var(--ink);font-size:0.95rem;">Unlock full access</strong>
-              <p style="margin:0.2rem 0 0;font-size:0.84rem;color:var(--muted);line-height:1.5;">For all 27 subtype profiles · Remedies &amp; natural healing · Hundreds of charts · Portraits of famous personalities · Enneagram profiling · Music &amp; sound · Practical applications · regular expansion · access guaranteed for at least 5 years.</p>
+              <p style="margin:0.2rem 0 0;font-size:0.84rem;color:var(--muted);line-height:1.5;">For all 27 subtype profiles · Remedies &amp; natural healing · Hundreds of charts · Portraits of famous personalities · Enneagram profiling · Music &amp; sound · Practical applications · regular expansion · access guaranteed for at least 12 months.</p>
             </div>
           </div>
         </div>
@@ -8089,6 +8097,24 @@ window.translateReview = function(btn) {
   } catch(e) { btn.textContent = '🌐 Translate'; }
 };
 
+// Wetter oben auf der Startseite (Wetter-API des Verlagshauses; Standort grob aus der IP, keine Abfrage)
+function _wetterLaden() {
+  var el = document.getElementById('kompass-wetter');
+  if (!el || el.dataset.geladen) return;
+  el.dataset.geladen = '1';
+  var icon = function(c){ return c===0?'\u2600\ufe0f':c===1?'\ud83c\udf24\ufe0f':c===2?'\u26c5':c===3?'\u2601\ufe0f':(c===45||c===48)?'\ud83c\udf2b\ufe0f':(c>=51&&c<=55)?'\ud83c\udf26\ufe0f':(c>=61&&c<=65)?'\ud83c\udf27\ufe0f':((c>=66&&c<=77)||c===89)?'\ud83c\udf28\ufe0f':(c>=80&&c<=82)?'\ud83c\udf26\ufe0f':c>=95?'\u26c8\ufe0f':'\ud83c\udf25\ufe0f'; };
+  fetch('https://rathmer-wetter.9rathmer.workers.dev/api/biowetter?lang=en')
+    .then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(w){
+      if (!w || !w.ok) return;
+      var wd = function(x){ return new Date(x + 'T12:00:00').toLocaleDateString('en', { weekday: 'short' }); };
+      el.innerHTML = '<span><b style="font-size:1.05rem;color:var(--ink);">' + icon(w.code) + ' ' + w.temp + ' \u00b0C</b> \u00b7 ' + _escHtml(w.text) + '</span>'
+        + '<span>\ud83e\udded ' + w.druck + ' hPa</span>'
+        + w.tage.slice(1, 4).map(function(x){ return '<span>' + wd(x.d) + ' ' + icon(x.c) + ' ' + x.min + '\u2013' + x.max + '\u00b0</span>'; }).join('');
+      el.style.display = 'flex';
+    }).catch(function(){});
+}
+
 function _bewertungSterneInit() {
   // Freigegebene Bewertungen laden
   fetch(REVIEWS_API + '/freigegeben', { cache: 'no-store' })
@@ -8112,6 +8138,9 @@ function _bewertungSterneInit() {
           '<button onclick="translateReview(this)" data-translated="0" style="margin-top:0.5rem;background:none;border:none;color:var(--gold-dark,#a07830);font-size:0.75rem;cursor:pointer;padding:0;">🌐 Translate</button>' +
           '</div>';
       }).join('');
+      const _an = document.getElementById('community-anzahl'); if (_an) _an.textContent = ' (' + liste.length + ')';
+      const _dt = document.getElementById('community-details'), _hw = document.getElementById('community-hinweis');
+      if (_dt && _hw) _dt.addEventListener('toggle', function(){ _hw.textContent = _dt.open ? _hw.dataset.open : _hw.dataset.closed; });
       section.style.display = 'block';
     }).catch(function() {});
   const sterne = document.querySelectorAll('#bwrt-sterne span');
@@ -8188,11 +8217,11 @@ function updatesPage() {
   const entries = (typeof CHANGELOG !== "undefined" ? CHANGELOG : []);
   const rows = entries.map(e => {
     const dateStr = _formatEnglishDate(e.date);
-    if (unlocked) {
+    if (unlocked || e.open) {
       return `<li style="display:flex;gap:1rem;align-items:baseline;padding:0.9rem 0;border-bottom:1px solid var(--border);">
         <span style="flex-shrink:0;width:7.5rem;font-size:0.78rem;color:var(--muted);font-family:-apple-system,sans-serif;">${dateStr}</span>
         ${e.route
-          ? `<a href="#" onclick="event.preventDefault();go('${e.route}')" style="color:var(--ink);text-decoration:underline;text-decoration-color:var(--copper);text-underline-offset:2px;font-size:0.92rem;">${e.text_en || e.text}</a>`
+          ? `<a href="${e.href ? (e.href_en || e.href) : '#'}"${e.href ? ' target="_blank" rel="noopener"' : ''} onclick="${e.href ? '' : "event.preventDefault();go('" + e.route + "')"}" style="color:var(--ink);text-decoration:underline;text-decoration-color:var(--copper);text-underline-offset:2px;font-size:0.92rem;">${e.text_en || e.text}</a>`
           : `<span style="font-size:0.92rem;color:var(--ink);">${e.text_en || e.text}</span>`}
       </li>`;
     }
@@ -8229,11 +8258,11 @@ function neuigkeitenSection() {
   const latest = CHANGELOG.reduce((a, b) => a.date > b.date ? a : b).date;
   const unlocked = hasHeilwissen();
   const items = neu.map(e => {
-    if (unlocked) {
+    if (unlocked || e.open) {
       return `<li style="display:flex;align-items:baseline;gap:0.5rem;margin-bottom:0.35rem;">
       <span style="color:var(--copper,#b87830);flex-shrink:0;">✦</span>
       ${e.route
-        ? `<a href="#" onclick="event.preventDefault();go('${e.route}')" style="color:var(--ink,#2c2824);text-decoration:underline;text-decoration-color:var(--copper,#b87830);text-underline-offset:2px;">${e.text_en || e.text}</a>`
+        ? `<a href="${e.href ? (e.href_en || e.href) : '#'}"${e.href ? ' target="_blank" rel="noopener"' : ''} onclick="${e.href ? '' : "event.preventDefault();go('" + e.route + "')"}" style="color:var(--ink,#2c2824);text-decoration:underline;text-decoration-color:var(--copper,#b87830);text-underline-offset:2px;">${e.text_en || e.text}</a>`
         : `<span>${e.text_en || e.text}</span>`}
     </li>`;
     }
@@ -8256,6 +8285,29 @@ function neuigkeitenSection() {
       </div>
     </section>`;
 }
+
+// Startseite: Klappfaecher merken sich auf dem Geraet, ob sie offen sind
+function _fachOffen(id, standard) {
+  let v = null;
+  try { v = localStorage.getItem("kompass:fach-" + id); } catch (e) {}
+  if (v === "1") return "open";
+  if (v === "0") return "";
+  return standard ? "open" : "";
+}
+function _startHinweisGesehen() {
+  try { return !!localStorage.getItem("kompass:start-neu-gesehen"); } catch (e) { return true; }
+}
+document.addEventListener("click", (e) => {
+  const kopf = e.target.closest("summary");
+  const fach = kopf && kopf.parentElement;
+  if (fach && fach.dataset.fach) {
+    try { localStorage.setItem("kompass:fach-" + fach.dataset.fach, fach.open ? "0" : "1"); } catch (err) {}
+  }
+  if (e.target.closest(".start-hinweis__ok")) {
+    try { localStorage.setItem("kompass:start-neu-gesehen", "1"); } catch (err) {}
+    e.target.closest(".start-hinweis").remove();
+  }
+});
 
 function startPage() {
   const p = state.profile;
@@ -8288,13 +8340,15 @@ function startPage() {
   ` : `
     <button class="primary" data-route="profile">Choose my subtype →</button>
     <button class="secondary" data-route="leseprobe">View app sample</button>
-    <button class="secondary" data-route="kaufen" style="margin-top:.25rem;">Buy access · from $ 44 →</button>
+    <button class="ghost-link" data-route="kaufen">Buy access · from $ 44 →</button>
     <button class="ghost-link" data-route="freischalt" style="margin-top:.5rem;font-size:.85rem;">Already purchased? Activate access here →</button>
   `;
 
   return shell(`
     ${onboardingOverlay()}
+    <p id="kompass-wetter" class="mut" style="display:none;flex-wrap:wrap;gap:2px 14px;align-items:center;justify-content:center;margin:.6rem 1rem 0;font-size:.85rem;color:var(--muted);" title="Weather at your location (in Germany: central Germany). Sources: German Weather Service (DWD), Open-Meteo"></p>
     <div style="position:fixed;top:calc(0.6rem + env(safe-area-inset-top));right:calc(0.75rem + env(safe-area-inset-right));z-index:10000;"><a href="/" class="lang-switcher" title="Zur deutschen Version" aria-label="Zur deutschen Version" onclick="_switchLangVoice(event, this.href, 'sounds/lang/switch_to_de.mp3')">🇩🇪 DE</a></div>
+    <div class="start-suche"><button class="suche-bar-btn" data-route="suche" aria-label="Search" style="flex:1;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span>Search…</span></button></div>
     <section class="hero">
       <div class="hero__symbol">${compassMark()}</div>
       <p class="eyebrow">${text.meta.modelLine}</p>
@@ -8306,60 +8360,30 @@ function startPage() {
 
     <div style="text-align:center;margin:0 0 0.8rem;"><button data-route="impuls-heute" style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.5rem 1.1rem;border-radius:20px;border:1px solid var(--gold,#c4a456);background:transparent;color:var(--gold-dark,#8a6a1a);font-size:0.85rem;font-weight:700;cursor:pointer;letter-spacing:0.02em;">\u25c8 Today\u2019s impulse \u2013 read and listen with Detlef</button></div>
     <div style="text-align:center;margin:0 0 0.8rem;">${_gsLatestUpdateBadgeHTML()}</div>
-    ${neuigkeitenSection()}
+    ${firstVisit && !localStorage.getItem("kompass:changelog-seen") ? "" : neuigkeitenSection()}
 
-    <section style="max-width:680px;margin:0 auto 0;padding:0 1rem 0.8rem;">
-      <div style="text-align:center;margin-bottom:0.8rem;">
-        ${_wegweiserPremiumActive ? `
-        <button class="wegweiser-premium-open" style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.5rem 1.1rem;border-radius:20px;
-                  border:1px solid var(--copper,#a5652f);background:var(--copper,#a5652f);color:#fff;
-                  font-size:0.85rem;font-weight:700;cursor:pointer;letter-spacing:0.02em;">
-          ✨ Premium active – Go to the Guide
-        </button>` : `
-        <button data-route="wegweiser-premium" style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.5rem 1.1rem;border-radius:20px;
-                  border:1px solid var(--copper,#a5652f);background:transparent;color:var(--copper,#a5652f);
-                  font-size:0.85rem;font-weight:700;cursor:pointer;letter-spacing:0.02em;">
-          ✨ Wegweiser Premium – discover access to 40+ books
-        </button>`}
+    ${(!firstVisit && !_startHinweisGesehen()) ? `<div class="start-hinweis"><span>The start page has been rearranged. Everything is still there, much of it in the folders further down.</span><button type="button" class="start-hinweis__ok">Got it</button></div>` : ''}
+    <details class="start-fach start-fach--neu" data-fach="neu" ${_fachOffen("neu", firstVisit)}>
+      <summary>New here? How to begin</summary>
+      <div class="start-fach__innen">
+        <ol class="start-neu">
+          <li><button type="button" class="ghost-link" data-route="profile">Choose or find your type →</button></li>
+          <li>At first, read just one section of your profile</li>
+          <li><button type="button" class="ghost-link" data-route="impuls-heute">Look at today’s impulse →</button></li>
+        </ol>
+        <p><strong>Everything else can wait.</strong></p>
+        <a href="./vorstellung.html#video" target="_blank" rel="noopener" class="ghost-link">🎬 Watch the 2½-minute video</a>
       </div>
-      <div style="display:flex;gap:0.6rem;justify-content:center;flex-wrap:wrap;">
-        <a href="https://www.verlagshausrathmer.com" target="_blank" rel="noopener"
-           style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.45rem 1rem;border-radius:20px;
-                  border:1px solid var(--gold,#c4a456);background:transparent;color:var(--gold-dark,#8a6a1a);
-                  font-size:0.82rem;font-weight:600;text-decoration:none;letter-spacing:0.02em;">
-          📚 Verlagshaus Rathmer <span style="font-weight:400;opacity:.75;">(Publishing House)</span>
-        </a>
-        <a href="https://psychologische-homoeopathie.de" target="_blank" rel="noopener"
-           style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.45rem 1rem;border-radius:20px;
-                  border:1px solid var(--gold,#c4a456);background:transparent;color:var(--gold-dark,#8a6a1a);
-                  font-size:0.82rem;font-weight:600;text-decoration:none;letter-spacing:0.02em;">
-          🌿 Naturheilpraxis Rathmer <span style="font-weight:400;opacity:.75;">(Naturopathic Practice)</span>
-        </a>
-        <a href="https://enneascholars.de" target="_blank" rel="noopener"
-           style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.45rem 1rem;border-radius:20px;
-                  border:1px solid var(--gold,#c4a456);background:transparent;color:var(--gold-dark,#8a6a1a);
-                  font-size:0.82rem;font-weight:600;text-decoration:none;letter-spacing:0.02em;">
-          🎓 Ennea Scholars <span style="font-weight:400;opacity:.75;">(David L. Rathmer's work)</span>
-        </a>
-      </div>
-      <div style="text-align:center;margin-top:0.7rem;">
-        <button class="support-trigger-btn" style="background:none;border:none;color:var(--gold-dark,#8a6a1a);font-size:0.82rem;font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:0.3rem;">💛 Become a Project Supporter</button>
-      </div>
-    </section>
+    </details>
 
-    <section class="start-paths">
-      <div class="start-path start-path--known">
-        <div class="start-path__icon">◎</div>
-        <h2 class="start-path__title">I know my Subtype</h2>
-        <p class="start-path__body">Select your Subtype and explore Remedies, TCM assignments, childhood imprints, music, and personal development paths.</p>
-        <button class="start-path__btn" data-route="profile">Choose Subtype →</button>
-        <p style="font-size:0.78rem;color:var(--muted);margin:0.8rem 0 0;">Prefer a personal conversation? <a href="javascript:void(0)" data-route="gesichts-scan" style="color:var(--copper,#a5603d);">Book a type consultation with Detlef or David Rathmer →</a></p>
-      </div>
-      <div class="start-path start-path--unknown">
-        <div class="start-path__icon">◇</div>
-        <h2 class="start-path__title">I don't know my Type yet</h2>
-        <p class="start-path__body">For an accurate type determination, we recommend one of the following tests or a personal type consultation.</p>
-        <div class="start-path__actions">
+    <div class="start-tafeln">
+    <button type="button" class="start-tafel start-tafel--haupt" data-route="profile"><span class="start-tafel__icon" aria-hidden="true">◎</span><span class="start-tafel__titel">I know my subtype</span><span class="start-tafel__sub">Choose it and begin</span></button>
+    <details class="start-fach" data-fach="suche" ${_fachOffen("suche")}>
+      <summary class="start-tafel"><span class="start-tafel__icon" aria-hidden="true">◇</span><span class="start-tafel__titel">I am looking for my type</span><span class="start-tafel__sub">Short tests, some free</span></summary>
+      <div class="start-fach__innen">
+    <p class="start-path__body">For an accurate type determination, we recommend one of the following tests or a personal type consultation.</p>
+
+    <div class="start-path__actions">
           <div class="start-path__test-row">
             <button class="start-path__btn start-path__btn--test" style="background:var(--gold);border-color:var(--gold-dark,#A8872D);" data-route="tierquiz"><span class="start-path__test-label" style="color:var(--anthracite,#2c2c2c);">&#129471; Which Animal Am I?</span><span class="start-path__test-sub" style="color:var(--anthracite,#2c2c2c);">Quick Test &middot; 3 Questions &middot; 1 Minute</span></button>
             <button class="start-path__btn start-path__btn--test" data-route="motivations-schnelltest">
@@ -8370,6 +8394,8 @@ function startPage() {
               <span class="start-path__test-label">Finding my type</span>
               <span class="start-path__test-sub">Search &amp; rubrics &middot; collect statements &middot; no questionnaire</span>
             </button>
+            <details class="start-mehr" data-fach="tests" ${_fachOffen("tests")}><summary>More tests</summary>
+            <div class="start-path__test-row">
             <button class="start-path__btn start-path__btn--test start-path__btn--diag${hasHeilwissen() ? "" : " is-locked"}" data-route="${hasHeilwissen() ? "diagnosetest" : "freischalt/heilwissen"}">
               <span class="start-path__test-label">Diagnosis Test${hasHeilwissen() ? "" : " 🔒"}</span>
               <span class="start-path__test-sub">Quick start · 9 Profiles</span>
@@ -8386,44 +8412,13 @@ function startPage() {
               <span class="start-path__test-label">Consciousness Level Self-Test${hasHeilwissen() ? "" : " 🔒"}</span>
               <span class="start-path__test-sub">Where am I right now? · Mirror for Advanced Users</span>
             </button>
+            </div></details>
           </div>
-        </div>
-        <div class="start-path__berater">
-          <div class="start-path__berater-card">
-            <strong class="start-path__berater-name">Detlef Rathmer</strong>
-            <ul class="start-path__berater-list">
-              <li>Therapist</li>
-              <li>Enneagram Typing</li>
-              <li>Consciousness<br>Development</li>
-            </ul>
-            <a class="start-path__web" href="https://www.psychologische-homoeopathie.de" target="_blank" rel="noopener">Naturopathic Practice Detlef Rathmer → psychologische-homoeopathie.de</a>
-            <a class="start-path__btn" href="https://www.psychologische-homoeopathie.de/enneagramm-foto-typisierung.html" target="_blank" rel="noopener" style="display:block;margin:0.6rem 0;background:var(--gold,#c4a456);border-color:var(--gold-dark,#8a6a1a);color:var(--anthracite,#2c2c2c);font-weight:700;">📷 Book photo typing online – €119 (German page)</a>
-            <div class="start-path__berater-actions">
-              <a class="start-path__btn" href="mailto:detlefrathmer@t-online.de?subject=Request%20a%20Typing%20Consultation">✉ E-Mail</a>
-              <a class="start-path__btn start-path__btn--wa" href="https://wa.me/4915758786201?text=I%20would%20like%20to%20request%20a%20typing%20consultation." target="_blank" rel="noopener">WhatsApp</a>
-            </div>
-          </div>
-          <div class="start-path__berater-card">
-            <strong class="start-path__berater-name">David L. Rathmer</strong>
-            <ul class="start-path__berater-list">
-              <li>Enneagram Profiling</li>
-              <li>Enneagram Typing</li>
-              <li>Ennea Scholars</li>
-            </ul>
-            <a class="start-path__web" href="https://www.enneascholars.de" target="_blank" rel="noopener">Enneagram Profiling for Executives &amp; Organizations → enneascholars.de</a>
-            <div class="start-path__berater-actions">
-              <a class="start-path__btn" href="mailto:rathmer.david.business@gmail.com?subject=Request%20a%20Typing%20Consultation">✉ E-Mail</a>
-              <a class="start-path__btn start-path__btn--wa" href="https://wa.me/4915901902479?text=I%20would%20like%20to%20request%20a%20typing%20consultation." target="_blank" rel="noopener">WhatsApp</a>
-            </div>
-          </div>
-        </div>
-        <div style="text-align:center;margin-top:1.2rem;">
-          <button class="start-path__btn" data-route="gesichts-scan" style="background:var(--gold,#c4a456);border-color:var(--gold-dark,#8a6a1a);">📷 Optional: Prepare a Face Scan or Video for Your Consultation</button>
-          <p style="font-size:0.78rem;color:var(--muted);margin:0.5rem 0 0;">Voluntary – not required to book a consultation.</p>
-        </div>
       </div>
-    </section>
-
+    </details>
+    <details class="start-fach" data-fach="verstehen" ${_fachOffen("verstehen")}>
+      <summary class="start-tafel"><span class="start-tafel__icon" aria-hidden="true">📖</span><span class="start-tafel__titel">Understand and have it explained</span><span class="start-tafel__sub">Explanations and videos</span></summary>
+      <div class="start-fach__innen">
     <section style="max-width:680px;margin:0 auto;padding:2rem 1rem 0.5rem;">
       <details style="border:1px solid var(--border);border-radius:12px;overflow:hidden;">
         <summary style="display:flex;align-items:center;gap:0.75rem;padding:1rem 1.2rem;cursor:pointer;
@@ -8491,6 +8486,94 @@ function startPage() {
       </div>
     </section>
 
+    <section style="max-width:680px;margin:2rem auto 0;padding:0 1rem;">
+      <h2 style="font-size:1rem;font-weight:700;color:var(--ink);margin-bottom:0.8rem;">🎬 The Compass, explained in detail</h2>
+      <div style="position:relative;width:100%;padding-top:56.25%;border-radius:12px;overflow:hidden;background:#000;box-shadow:0 8px 24px rgba(0,0,0,0.18);">
+        <iframe src="https://www.youtube.com/embed/edYAaR6Un0I?playsinline=1" title="Enneagram Healing Compass – Detailed Walkthrough" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
+      </div>
+      <p style="font-size:0.82rem;color:var(--muted);margin-top:0.6rem;">10 minutes – a detailed tour through every area of the Compass.</p>
+    </section>
+      </div>
+    </details>
+    <details class="start-fach" data-fach="beratung" ${_fachOffen("beratung")}>
+      <summary class="start-tafel"><span class="start-tafel__icon" aria-hidden="true">💬</span><span class="start-tafel__titel">Personal consultation</span><span class="start-tafel__sub">With Detlef or David</span></summary>
+      <div class="start-fach__innen">
+    <p style="font-size:0.78rem;color:var(--muted);margin:0.8rem 0 0;">Prefer a personal conversation? <a href="javascript:void(0)" data-route="gesichts-scan" style="color:var(--copper,#a5603d);">Book a type consultation with Detlef or David Rathmer →</a></p>
+
+    <div class="start-beratung"><div class="start-path__berater">
+          <div class="start-path__berater-card">
+            <strong class="start-path__berater-name">Detlef Rathmer</strong>
+            <ul class="start-path__berater-list">
+              <li>Therapist</li>
+              <li>Enneagram Typing</li>
+              <li>Consciousness<br>Development</li>
+            </ul>
+            <a class="start-path__web" href="https://www.psychologische-homoeopathie.de" target="_blank" rel="noopener">Naturopathic Practice Detlef Rathmer → psychologische-homoeopathie.de</a>
+            <a class="start-path__btn" href="https://www.psychologische-homoeopathie.de/enneagramm-foto-typisierung.html" target="_blank" rel="noopener" style="display:block;margin:0.6rem 0;background:var(--gold,#c4a456);border-color:var(--gold-dark,#8a6a1a);color:var(--anthracite,#2c2c2c);font-weight:700;">📷 Book photo typing online – €119 (German page)</a>
+            <div class="start-path__berater-actions">
+              <a class="start-path__btn" href="mailto:detlefrathmer@t-online.de?subject=Request%20a%20Typing%20Consultation">✉ E-Mail</a>
+              <a class="start-path__btn start-path__btn--wa" href="https://wa.me/4915758786201?text=I%20would%20like%20to%20request%20a%20typing%20consultation." target="_blank" rel="noopener">WhatsApp</a>
+            </div>
+          </div>
+          <div class="start-path__berater-card">
+            <strong class="start-path__berater-name">David L. Rathmer</strong>
+            <ul class="start-path__berater-list">
+              <li>Enneagram Profiling</li>
+              <li>Enneagram Typing</li>
+              <li>Ennea Scholars</li>
+            </ul>
+            <a class="start-path__web" href="https://www.enneascholars.de" target="_blank" rel="noopener">Enneagram Profiling for Executives &amp; Organizations → enneascholars.de</a>
+            <div class="start-path__berater-actions">
+              <a class="start-path__btn" href="mailto:rathmer.david.business@gmail.com?subject=Request%20a%20Typing%20Consultation">✉ E-Mail</a>
+              <a class="start-path__btn start-path__btn--wa" href="https://wa.me/4915901902479?text=I%20would%20like%20to%20request%20a%20typing%20consultation." target="_blank" rel="noopener">WhatsApp</a>
+            </div>
+          </div>
+        </div>
+        <div style="text-align:center;margin-top:1.2rem;">
+          <button class="start-path__btn" data-route="gesichts-scan" style="background:var(--gold,#c4a456);border-color:var(--gold-dark,#8a6a1a);">📷 Optional: Prepare a Face Scan or Video for Your Consultation</button>
+          <p style="font-size:0.78rem;color:var(--muted);margin:0.5rem 0 0;">Voluntary – not required to book a consultation.</p></div>
+      </div>
+    </details>
+    <details class="start-fach" data-fach="apps" ${_fachOffen("apps")}>
+      <summary class="start-tafel"><span class="start-tafel__icon" aria-hidden="true">⚓</span><span class="start-tafel__titel">More apps and publishing house</span><span class="start-tafel__sub">Apps, publishing, practice</span></summary>
+      <div class="start-fach__innen">
+    <section id="begegnung-frei" style="max-width:680px;margin:2rem auto 0;padding:0 1rem;">
+      <a href="https://www.verlagshausrathmer.com/enneagram-encounter.html" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;border:2px solid var(--gold,#c4a456);border-radius:14px;padding:1.1rem 1.2rem;background:var(--ivory);">
+        <span style="display:inline-block;background:var(--gold,#c4a456);color:#10201d;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:2px 10px;border-radius:10px;font-size:.72rem;">Free</span>
+        <h2 style="font-size:1.05rem;font-weight:700;color:var(--ink);margin:.55rem 0 .4rem;">The Enneagram Encounter</h2>
+        <p style="font-size:.9rem;line-height:1.55;color:var(--ink);margin:0 0 .6rem;">Our second app is truly free: the Enneagram Encounter. It is for friendship, exchange and partnership, for people who know or want to learn about the Enneagram.</p>
+        <p style="font-size:.85rem;color:var(--muted);margin:0 0 .8rem;">No purchase needed. It is there for everyone, including everyone who uses the Compass.</p>
+        <span style="display:inline-block;background:var(--gold,#c4a456);color:var(--anthracite,#2c2c2c);font-weight:700;font-size:.9rem;padding:.6rem 1.2rem;border-radius:8px;">Open the Enneagram Encounter for free →</span>
+      </a>
+    </section>
+
+    <div style="margin-top:2.2rem;">${verlagsAppsSection({nofree:true})}</div>
+
+    <div style="display:flex;gap:0.6rem;justify-content:center;flex-wrap:wrap;">
+        <a href="https://www.verlagshausrathmer.com" target="_blank" rel="noopener"
+           style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.45rem 1rem;border-radius:20px;
+                  border:1px solid var(--gold,#c4a456);background:transparent;color:var(--gold-dark,#8a6a1a);
+                  font-size:0.82rem;font-weight:600;text-decoration:none;letter-spacing:0.02em;">
+          📚 Verlagshaus Rathmer <span style="font-weight:400;opacity:.75;">(Publishing House)</span>
+        </a>
+        <a href="https://psychologische-homoeopathie.de" target="_blank" rel="noopener"
+           style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.45rem 1rem;border-radius:20px;
+                  border:1px solid var(--gold,#c4a456);background:transparent;color:var(--gold-dark,#8a6a1a);
+                  font-size:0.82rem;font-weight:600;text-decoration:none;letter-spacing:0.02em;">
+          🌿 Naturheilpraxis Rathmer <span style="font-weight:400;opacity:.75;">(Naturopathic Practice)</span>
+        </a>
+        <a href="https://enneascholars.de" target="_blank" rel="noopener"
+           style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.45rem 1rem;border-radius:20px;
+                  border:1px solid var(--gold,#c4a456);background:transparent;color:var(--gold-dark,#8a6a1a);
+                  font-size:0.82rem;font-weight:600;text-decoration:none;letter-spacing:0.02em;">
+          🎓 Ennea Scholars <span style="font-weight:400;opacity:.75;">(David L. Rathmer's work)</span>
+        </a>
+      </div>
+      </div>
+    </details>
+    <details class="start-fach" data-fach="modell" ${_fachOffen("modell")}>
+      <summary class="start-tafel"><span class="start-tafel__icon" aria-hidden="true">✦</span><span class="start-tafel__titel">About the model, voices and tips</span><span class="start-tafel__sub">Background, reviews</span></summary>
+      <div class="start-fach__innen">
     <section class="model-credit">
       <p class="model-credit__label">Behind the Model</p>
       <p class="model-credit__text">The Enneagram Healing Compass is based on the jointly developed work of <strong>Detlef Rathmer</strong> (therapy &amp; healing) and <strong>David L. Rathmer</strong> (Enneagram Profiling for executives &amp; organizations).</p>
@@ -8536,17 +8619,35 @@ function startPage() {
     </section>` : ''}
 
     <section id="community-bewertungen" style="max-width:680px;margin:1.5rem auto 0;padding:0 1rem;display:none;">
-      <h2 style="font-size:1rem;font-weight:700;color:var(--ink);margin-bottom:1rem;">Community Voices</h2>
-      <div id="community-liste" style="display:flex;flex-direction:column;gap:0.8rem;"></div>
+      <details id="community-details" style="background:var(--ivory);border:1px solid var(--border);border-radius:12px;padding:0.2rem 1rem;">
+        <summary style="cursor:pointer;list-style:none;padding:0.8rem 0;font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:0.6rem;">
+          <span>Community Voices<span id="community-anzahl" style="font-weight:400;color:var(--muted);"></span></span>
+          <span id="community-hinweis" data-open="Hide ▴" data-closed="Show ▾" style="font-size:0.8rem;font-weight:600;color:var(--gold-dark,#a07830);white-space:nowrap;">Show ▾</span>
+        </summary>
+        <div id="community-liste" style="display:flex;flex-direction:column;gap:0.8rem;padding:0.2rem 0 1rem;"></div>
+      </details>
     </section>
 
-    <section style="max-width:680px;margin:2rem auto 0;padding:0 1rem;">
-      <h2 style="font-size:1rem;font-weight:700;color:var(--ink);margin-bottom:0.8rem;">🎬 The Compass, explained in detail</h2>
-      <div style="position:relative;width:100%;padding-top:56.25%;border-radius:12px;overflow:hidden;background:#000;box-shadow:0 8px 24px rgba(0,0,0,0.18);">
-        <iframe src="https://www.youtube.com/embed/edYAaR6Un0I?playsinline=1" title="Enneagram Healing Compass – Detailed Walkthrough" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
+    <div style="text-align:center;margin-top:0.7rem;">
+        <button class="support-trigger-btn" style="background:none;border:none;color:var(--gold-dark,#8a6a1a);font-size:0.82rem;font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:0.3rem;">💛 Become a Project Supporter</button>
       </div>
-      <p style="font-size:0.82rem;color:var(--muted);margin-top:0.6rem;">10 minutes – a detailed tour through every area of the Compass.</p>
-    </section>
+      </div>
+    </details>
+    </div>
+
+    <div class="start-wegweiser"><div style="text-align:center;margin-bottom:0.8rem;">
+        ${_wegweiserPremiumActive ? `
+        <button class="wegweiser-premium-open" style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.5rem 1.1rem;border-radius:20px;
+                  border:1px solid var(--copper,#a5652f);background:var(--copper,#a5652f);color:#fff;
+                  font-size:0.85rem;font-weight:700;cursor:pointer;letter-spacing:0.02em;">
+          ✨ Premium active – Go to the Guide
+        </button>` : `
+        <button data-route="wegweiser-premium" style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.5rem 1.1rem;border-radius:20px;
+                  border:1px solid var(--copper,#a5652f);background:transparent;color:var(--copper,#a5652f);
+                  font-size:0.85rem;font-weight:700;cursor:pointer;letter-spacing:0.02em;">
+          ✨ Wegweiser Premium – discover access to 40+ books
+        </button>`}
+      </div></div>
 
     ${legalFooter()}
   `);
@@ -9200,7 +9301,40 @@ const BOOK_EN_AMAZON = {
     title: "The Code of Your Personality",
   },
 };
-export function bookTip(buchId, teaser, title) {
+export const APP_BASE = "https://www.verlagshausrathmer.com/";
+const _A = (n, h, ne, he) => ({ de: { n: n, h: h }, en: ne ? { n: ne, h: he } : null });
+const _S = _A("Die verborgene Dynamik der 27 Subtypen", "die-verborgene-dynamik-der-27-subtypen-app.html", "The Hidden Dynamics of the 27 Subtypes", "the-hidden-dynamics-of-the-27-subtypes-app.html");
+const _C = _A("Der Code deiner Persönlichkeit", "code-persoenlichkeit-app.html", "The Code of Your Personality", "code-of-your-personality-app.html");
+const _B = _A("Die Sprache unserer Beziehungen", "die-sprache-unserer-beziehungen-app.html", "The Language of Our Relationships", "the-language-of-our-relationships-app.html");
+const _M = _A("Meta-Intelligenz", "meta-intelligenz-app.html", "Meta-Intelligence", "meta-intelligence-app.html");
+const _W = _A("Stille & Weite", "stille-und-weite.html", "Stillness & Space", "stille-and-space.html");
+const _Z = _A("Enneagramm-Zoo", "enneagramm-zoo-app.html", "Enneagram Zoo", "enneagram-zoo-app.html");
+const APP_ZU_BUCH = {
+  "enneagramm-zoo": _Z, "archetypen-der-tiere": _Z, "archetypen-der-tiere-im-enneagramm": _Z,
+  "die-verborgene-dynamik-der-27-subtypen": _S, "the-hidden-dynamics-of-the-27-subtypes": _S,
+  "der-code-deiner-persoenlichkeit": _C, "the-code-of-your-personality": _C,
+  "die-sprache-unserer-beziehungen": _B, "sprache-unserer-beziehungen": _B,
+  "die-sprache-unserer-sexualitaet": _A("Die Sprache unserer Sexualität", "die-sprache-unserer-sexualitaet-app.html", "The Language of Our Sexuality", "the-language-of-our-sexuality-app.html"),
+  "fuehrung-mit-fundament": _A("Führung mit Fundament", "fuehrung-mit-fundament-app.html", "Leadership with Foundation", "leadership-with-foundation-app.html"),
+  "meta-intelligenz": _M, "meta-intelligenz-das-hoerbuch": _M,
+  "in-der-tiefe-der-zeit": _A("In der Tiefe der Zeit (App-Hörbuch)", "in-der-tiefe-der-zeit-app.html", "In der Tiefe der Zeit (app audiobook)", "in-the-depth-of-time-audio-app.html"),
+  "wenn-die-stille-brennt": _A("Burnout – Wenn die Stille brennt", "burnout-wenn-die-stille-brennt-app.html", "Burnout – When Silence Burns", "burnout-when-silence-burns-app.html"),
+  "chrono-ennea-typ-ernaehrung-im-rhythmus-der-organe": _A("Chrono-Ennea-Typ", "chrono-ennea-typ-app.html", "Chrono Ennea Type", "chrono-ennea-type-app.html"),
+  "heilung-als-erinnerung": _A("Heilung verstehen", "heilung-verstehen-app.html", "Understanding Healing", "understanding-healing-app.html"),
+  "sei-still-und-wisse-ich-bin-gott": _W, "nichts-und-alles": _W, "der-raum-hinter-allem": _W,
+  "enneagramm-biochemie": _A("Enneagramm-Biochemie", "https://enneagramm-biochemie.9rathmer.workers.dev/start", "Enneagram Biochemistry", "https://enneagramm-biochemie.9rathmer.workers.dev/start-en"),
+  "die-enneagramm-aromatherapie": _A("Enneagramm-Aromatherapie", "https://aromatherapie-app.9rathmer.workers.dev/start", "Enneagram Aromatherapy", "https://aromatherapie-app.9rathmer.workers.dev/start-en"),
+  "rathmer-s-repertorium-gebundene-ausgabe": _A("Rathmer’s Repertorium", "repertorium.html", "Rathmer’s Repertory", "repertory.html"),
+  "rathmer-s-grosses-enneagramm-lexikon-von-a-z-taschenbuch": _A("Enneagramm-Lexikon", "enneagramm-lexikon-app.html", null, null),
+};
+function appTip(buchId, lg) {
+  const a = APP_ZU_BUCH[buchId], x = a && a[lg];
+  if (!x) return "";
+  const href = /^https?:/.test(x.h) ? x.h : APP_BASE + x.h;
+  return `<a class="book-tip-app" href="${href}" target="_blank" rel="noopener"><span>\ud83d\udcf1</span><span><strong>${lg === "en" ? "Also as an app:" : "Auch als App:"}</strong> ${x.n}</span><span>\u2192</span></a>`;
+}
+
+function bookTip(buchId, teaser, title) {
   const enBook = BOOK_EN_AMAZON[buchId];
   const href = enBook ? enBook.url : `${VERLAG_BASE}${buchId}`;
   const displayTitle = enBook ? enBook.title : title;
@@ -9213,7 +9347,7 @@ export function bookTip(buchId, teaser, title) {
       </div>
       <span class="book-tip__arrow">→</span>
     </a>
-  `;
+  ` + appTip(buchId, "en");
 }
 
 const ANIMAL_RESEARCHER_MATCHES = [
@@ -10048,6 +10182,8 @@ function praxistippsHeilpraktikerPage() {
     { slug:"gluck-keine-ankunft", titel:"Happiness Is Not an Arrival: Why ‘Once I Have …’ Does Not Hold", teaser:"The most common thinking error about happiness: tying it to a future condition. Why the brain plays along and how attention can be turned back to the present, with concrete gratitude and one simple question.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/gluck-keine-ankunft/gluck-keine-ankunft-1.jpg", kategorie:"geist" },
     { slug:"reize-fasten-ruhetag", titel:"Fasting from Stimulation: A Quiet Day as a Restart for Drive and Attention", teaser:"When everything feels flat and the phone is more exciting than your own goals: a quiet day with little stimulation, gentle activities and the order effort before reward, plus suggestions for everyday life.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/reize-fasten-ruhetag/reize-fasten-ruhetag-1-en.jpg", kategorie:"geist" },
     { slug:"gluecklich-drei-gewohnheiten", titel:"Happiness Grows in Small Things: Collect Wins, Savor Good Moments, Look Forward", teaser:"Why contentment is so hard to hold on to and how three small habits help: three small wins in the evening, holding good moments for 20 seconds, one thing to look forward to each week.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/gluecklich-drei-gewohnheiten/gluecklich-drei-gewohnheiten-1.jpg", kategorie:"geist" },
+    { slug:"zwei-wege-ego-selbsterkenntnis", titel:"Two Paths with the Enneagram: From Building the Ego to Self-Knowledge", teaser:"Why self-optimization with the Enneagram reaches its limits: the ego path of the first half of life, the turning point of midlife and the path of self-knowledge.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/zwei-wege-ego-selbsterkenntnis/zwei-wege-ego-selbsterkenntnis-1.jpg", kategorie:"geist" },
+    { slug:"acht-gewohnheiten-glueck", titel:"Eight Small Habits for More Joy – and What the Enneagram Adds", teaser:"From the first minute of the morning to sleep: eight habits and three quiet traps, taken further with the nine Enneagram types.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/acht-gewohnheiten-glueck/acht-gewohnheiten-glueck-1.jpg", kategorie:"geist" },
   ];
   const TIPP_KATEGORIEN = [
     { id:"koerper", label:"Body & Movement", icon:"🧭" },
@@ -10142,6 +10278,12 @@ function praxistippsHeilpraktikerPage() {
   }
   if (param === "gluecklich-drei-gewohnheiten") {
     return gluecklichDreiGewohnheitenPage();
+  }
+  if (param === "zwei-wege-ego-selbsterkenntnis") {
+    return zweiWegeEgoSelbsterkenntnisPage();
+  }
+  if (param === "acht-gewohnheiten-glueck") {
+    return achtGewohnheitenGlueckPage();
   }
   if (param === "das-ewige-ich-bin") {
     return dasEwigeIchBinPage();
@@ -11759,7 +11901,7 @@ function kaufenPage() {
         </ul>
         <h3>Who is this for?</h3>
         <p>For everyone who already knows their Enneagram type and wants to go deeper. For therapists, counsellors and coaches. For people who want to truly understand themselves — not superficially, but really.</p>
-        <h3>One-time purchase — access guaranteed for at least 5 years:</h3>
+        <h3>One-time purchase — access guaranteed for at least 12 months:</h3>
         <p>$ 89 — one-time, no subscription. All updates during the term included.</p>
  <p>There are two ways in: <strong>full access</strong> ($ 89) or, as an easy start, the <strong>Portrait Edition</strong> ($ 44, further down). Switching is possible at any time, your $ 44 is credited.</p>
       </div>
@@ -11798,7 +11940,7 @@ function kaufenPage() {
  <li>✓ Over ${(Math.floor((BERUEHMT_PORTRAITS.length + KRANKHEITS_PORTRAITS.length + KRIMINAL_PORTRAITS.length + ASTROLOGIE_PORTRAITS.length + BIBEL_PORTRAITS.length) / 100) * 100).toLocaleString("en-US")} portraits: famous personalities, criminal cases, illness, astrology and Bible portraits</li>
  <li>✓ Life, illness and crime pattern compasses</li>
  <li>✓ Enneagram Memory</li>
- <li>✓ Access guaranteed for at least 5 years, new portraits in that time included</li>
+ <li>✓ Access guaranteed for at least 12 months, new portraits in that time included</li>
  <li>✓ Upgrade to full access at any time, your $ 44 is credited</li>
  </ul>
  <p style="font-size:.88rem;color:var(--muted);line-height:1.5;margin:0 0 1.2rem;">Not included: the 27 subtype profiles, the remedies, the type tests, and the charts and tools. These come with full access.</p>
@@ -11823,7 +11965,7 @@ function wegweiserPremiumPage() {
       <p class="eyebrow">Wegweiser Premium</p>
       <h1 style="font-size:2rem;margin-bottom:.5rem;">More than 40 books, right in the conversation</h1>
       <p class="lead-small" style="margin-bottom:.8rem;">The Guide is the AI assistant built into the Enneagram Healing Compass. Normally it only searches the app's content – with Premium, it also draws on Detlef Rathmer's entire published body of work.</p>
-      <p style="font-size:.85rem;color:var(--muted,#886);background:var(--cream,#f9f6f0);border-radius:10px;padding:.7rem 1rem;margin-bottom:2rem;">ℹ️ This is an optional add-on subscription for the Guide's book expansion – your one-time app purchase ($89) is unaffected and stays valid, with access guaranteed for at least 5 years, with or without Premium.</p>
+      <p style="font-size:.85rem;color:var(--muted,#886);background:var(--cream,#f9f6f0);border-radius:10px;padding:.7rem 1rem;margin-bottom:2rem;">ℹ️ This is an optional add-on subscription for the Guide's book expansion – your one-time app purchase ($89) is unaffected and stays valid, with the minimum access term promised at purchase, with or without Premium.</p>
     </section>
     <section class="narrow" style="padding:0 1rem 1.5rem;">
       <div style="background:var(--cream,#f9f6f0);border-radius:16px;padding:1.5rem;margin-bottom:1.5rem;font-size:.97rem;line-height:1.7;">
@@ -12229,7 +12371,7 @@ function zahlenFaktenPage() {
 }
 
 // Apps des Verlagshauses (Bibliothek): zur Laufzeit aus der zentralen Liste, letzter Stand in localStorage
-function verlagsAppsSection() {
+function verlagsAppsSection(opts) {
   const KEY = "kompass_verlagsapps_v1", BASE = "https://www.verlagshausrathmer.com/";
   const EN = true;
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -12243,9 +12385,9 @@ function verlagsAppsSection() {
       const schild = EN ? (p.schild_en || p.schild || "") : (p.schild || "");
       const href = EN ? (p.href_en || p.href) : p.href;
       const icon = p.icon ? `<img src="${esc(BASE + p.icon)}" alt="" loading="lazy" width="48" height="48" style="width:48px;height:48px;flex-shrink:0;border-radius:10px;object-fit:contain;background:#f4efe3;padding:4px;box-sizing:border-box;" onerror="this.style.display='none'">` : "";
-      const link = (p.bald || !href)
+      const link = (!href)
         ? `<span class="deepen-link deepen-link--pending">coming soon</span>`
-        : `<a class="deepen-link" href="${esc(/^https?:/.test(href) ? href : BASE + href)}" target="_blank" rel="noopener">Open →</a>`;
+        : `<a class="deepen-link" href="${esc(/^https?:/.test(href) ? href : BASE + href)}" target="_blank" rel="noopener">${p.bald ? "Learn more, coming soon" : "Open"} →</a>`;
       return `<article style="display:flex;gap:.9rem;align-items:flex-start;min-width:0;overflow-wrap:anywhere;">${icon}<div style="min-width:0;"><h2 style="margin-top:0;font-size:1.05rem;">${esc(name)}${schild ? ` <small style="font-size:.6em;font-style:italic;font-weight:400;opacity:.75;white-space:nowrap;">⚓ ${esc(schild)}</small>` : ""}</h2><p>${esc(kurz)}</p>${link}</div></article>`;
     }).join("");
     const K = d.kostenlos;
@@ -12258,7 +12400,7 @@ function verlagsAppsSection() {
       const kicon = K.icon ? `<img src="${esc(BASE + K.icon)}" alt="" loading="lazy" width="56" height="56" style="width:56px;height:56px;flex-shrink:0;border-radius:12px;object-fit:contain;background:#f4efe3;padding:5px;box-sizing:border-box;" onerror="this.style.display='none'">` : "";
       if (kh) free = `<a href="${esc(/^https?:/.test(kh) ? kh : BASE + kh)}" target="_blank" rel="noopener" style="display:flex;gap:1rem;align-items:center;max-width:720px;margin:1.2rem auto;padding:1rem 1.2rem;border:2px solid #c9a227;border-radius:14px;color:inherit;text-decoration:none;background:rgba(201,162,39,.08);">${kicon}<div><span style="display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#c9a227;color:#fff;border-radius:999px;padding:.1rem .6rem;margin-bottom:.35rem;">Free · worldwide</span><h2 style="margin:.1rem 0;">${esc(kn)}${ks ? ` <small style="font-size:.6em;font-style:italic;font-weight:400;opacity:.75;white-space:nowrap;">⚓ ${esc(ks)}</small>` : ""}</h2><p style="margin:.2rem 0.4rem;">${esc(kk)}</p><span class="deepen-link">See it for free →</span></div></a>`;
     }
-    return `<div class="narrow centered" id="verlags-apps"><h2>The Publisher's Apps</h2><p class="lead-small">Verlagshaus Rathmer offers several apps on the Enneagram, self-knowledge and healing. Each is a tool of its own, grown out of a book. Tap an app to open it.</p></div>${free}<div class="narrow centered"><h3>Our apps on board</h3></div><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem;max-width:1100px;margin:0 auto;padding:0 1rem;">${cards}</div>`;
+    return `<div class="narrow centered" id="verlags-apps"><h2>The Publisher's Apps</h2><p class="lead-small">Verlagshaus Rathmer offers several apps on the Enneagram, self-knowledge and healing. Each is a tool of its own, grown out of a book. Tap an app to open it.</p></div>${(opts && opts.nofree) ? "" : free}<div class="narrow centered"><h3>Our apps on board</h3></div><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem;max-width:1100px;margin:0 auto;padding:0 1rem;">${cards}</div>`;
   };
   let cached = null;
   try { cached = JSON.parse(localStorage.getItem(KEY) || "null"); } catch (e) {}
@@ -29835,7 +29977,7 @@ function lebensmusterkompassPage() {
 
         <blockquote class="vb-blockquote" style="margin-bottom:1.8rem;">
           <p class="vb-intro">This section follows a simple goal: instead of offering only general character descriptions, it looks for <strong>concrete, recurring patterns in life stories</strong> &ndash; actions, decisions, surprising turning points &ndash; that show up similarly across several, independently typed people of the same subtype. These 'biographical fingerprints' are meant to help confirm a typing not only through the criteria usually applied so far (such as look quality or gut feeling), but additionally by checking and confirming it against concrete life-story threads. Within this compass, that is a new approach that has not existed in this form before: alongside central, often decisive criteria such as look quality, criteria emerge that run like a red thread through an entire life &ndash; and that only become visible once real time is taken for a person, the way it happens during a thorough initial analysis in Enneagram homeopathy.</p>
-          <p class="vb-intro"><strong>Important note on method:</strong> these patterns are not externally verified, scientific proof. They were drawn from the internal analysis of this compass's own case portraits &ndash; and those portraits were already written with a particular view of the respective subtype. That view is fed not only by the portrait texts themselves, but by over thirty years of practical experience working with people of the 27 subtypes &ndash; observations that have continuously flowed into the portraits. There is therefore a methodological circularity risk: the patterns could reflect existing assumptions instead of independently confirming them. Understand this section as an internal, continuously growing observation tool, fed by decades of practical experience &ndash; not as absolute, externally verified proof. All 27 subtypes have now been worked out &ndash; the section is updated continuously as new portraits appear.</p>
+          <p class="vb-intro"><strong>Note:</strong> The life patterns have grown out of this compass's case portraits and more than thirty years of practical experience with the 27 subtypes. They are observations for orientation and self-reflection, not a diagnosis. All 27 subtypes are now worked out &ndash; this section is updated continuously as new portraits appear.</p>
         </blockquote>
 
         <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:0.8rem;margin:2rem 0;">
@@ -39924,7 +40066,7 @@ function limericksPage() {
   return shell(`
     ${pageHeader("limericks")}
     <div style="max-width:680px;margin:0 auto;padding:0 1rem 3rem;">
-      <p class="eyebrow">Charts &middot; Interesting Insights</p>
+      <p class="eyebrow">Charts &middot; Poems</p>
       <h1 class="section-title">The 9 Enneagram Limericks</h1>
       <p class="psycho-intro">A limerick is a short, rhythmic five-line poem with a fixed rhyme scheme and usually a humorous or even transforming punchline &ndash; making it a surprisingly precise vessel for the nine types.</p>
       <img
@@ -39934,6 +40076,13 @@ function limericksPage() {
       />
 
       <p style="font-size:0.92rem;color:var(--gray-mid);line-height:1.7;margin-bottom:2rem;">The name most likely originates from the Irish city of Limerick. There, in the 18th and early 19th centuries, there was a social drinking and mocking-song game &ndash; after each improvised stanza, the circle sang a refrain: <em>&bdquo;Will you come up to Limerick?&ldquo;</em> From this, a poetic form developed. Here, it carries the nine types &ndash; each in five lines, each with a twist at the end.</p>
+
+      <h2 style="font-family:'EB Garamond',serif;font-size:1.4rem;color:var(--anthracite);margin:2rem 0 0.75rem;">How a limerick is built</h2>
+      <p style="font-size:0.95rem;line-height:1.75;color:var(--anthracite);margin:0 0 0.9rem;">Five lines, two rhymes: the first, second and fifth lines belong together, while the shorter third and fourth form a pair. This rhyme scheme is called AABBA.</p>
+      <p style="font-size:0.95rem;line-height:1.75;color:var(--anthracite);margin:0 0 0.9rem;">The first two lines usually introduce a character. Something happens in the two short lines, and the last line brings the turn. This path suits the Enneagram well: a pattern, a moment of pausing, a new step.</p>
+      <h2 style="font-family:'EB Garamond',serif;font-size:1.4rem;color:var(--anthracite);margin:2rem 0 0.75rem;">From Edward Lear to today</h2>
+      <p style="font-size:0.95rem;line-height:1.75;color:var(--anthracite);margin:0 0 0.9rem;">The form was made popular above all by the English painter and poet Edward Lear with his “Book of Nonsense” (1846). He did not yet use the name “limerick” for it. The name is only recorded towards the end of the 19th century, and its origin is still not certain.</p>
+      <h2 style="font-family:'EB Garamond',serif;font-size:1.4rem;color:var(--anthracite);margin:2rem 0 0.75rem;">The 9 limericks</h2>
 
       ${[
         ["1", "The Reformer", "There once was a man ruled by order,", "who policed every inch of his border.", "When he loosened his grip,", "and let warmth touch his lip,", "he found grace ruled better than order."],
@@ -39946,8 +40095,8 @@ function limericksPage() {
         ["8", "The Challenger", "There once was a force strong and clear,", "who guarded the weak, drawing near.", "When his heart came in view,", "his strength softened too —", "and power grew love, not just fear."],
         ["9", "The Peacemaker", "There once was a soul calm and wide,", "who rested where opposites collide.", "He found his own ground,", "awake and unbound —", "and peace bloomed the moment he ceased to hide."],
       ].map(([nr, titel, z1, z2, z3, z4, z5]) => `
-        <div style="background:var(--cream);border-left:3px solid var(--gold);border-radius:0 8px 8px 0;padding:1.25rem 1.5rem;margin-bottom:1.5rem;">
-          <p style="font-size:0.72rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--gold-dark);margin:0 0 0.3rem;">Type ${nr} &middot; ${titel}</p>
+        <div style="background:var(--cream);border-left:5px solid ${typeColor(nr)};border-radius:0 8px 8px 0;padding:1.25rem 1.5rem;margin-bottom:1.5rem;">
+          <p style="font-size:0.82rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:${typeColor(nr)};margin:0 0 0.3rem;">Type ${nr} &middot; ${titel}</p>
           <p style="font-family:'EB Garamond',serif;font-size:1.05rem;line-height:1.85;color:var(--anthracite);margin:0;font-style:italic;">
             ${z1}<br>${z2}<br>${z3}<br>${z4}<br>${z5}
           </p>
@@ -39956,6 +40105,7 @@ function limericksPage() {
 
       ${bookTip("wer-du-wirklich-bist-band-1", "The nine types in their entire depth &ndash; from passion to essence.", "Wer du wirklich bist")}
       ${relatedLinks([
+        {route:"haiku-der-9-typen", label:"Haiku of the 9 Types"},
         {route:"interessante-erkenntnisse", label:"Interesting Insights"},
         {route:"hunderassen", label:"The Enneagram Types Gone to the Dogs"},
         {route:"grundformel", label:"Core Formula of the Types"},
@@ -44477,7 +44627,7 @@ function freischaltPage() {
           <li><strong style="color:var(--ink);">Hundreds of charts</strong> – Enneagram, spirituality, philosophy, music & more</li>
           <li><strong style="color:var(--ink);">All 3 type tests</strong> – diagnosis, structure & motivation test with personal evaluation</li>
           <li><strong style="color:var(--ink);">Interactive learning games</strong> – Enneagram Memory, Flashcards, Compatibility Check & Growth Journal</li>
-          <li><strong style="color:var(--ink);">One-time purchase</strong> – access guaranteed for at least 5 years, constantly growing</li>
+          <li><strong style="color:var(--ink);">One-time purchase</strong> – access guaranteed for at least 12 months, constantly growing</li>
         </ul>
 
         <div class="freischalt-card__angebote" style="justify-content:center;">
@@ -44634,7 +44784,7 @@ function showTagesimpuls(force) {
       <p class="tagesimpuls-card__impuls"><em>${impuls.impuls}</em></p>
       <p class="tagesimpuls-card__autor">— Detlef Rathmer</p>
       <button class="tagesimpuls-card__share tagesimpuls-card__audio" hidden style="width:100%;margin-top:0.6rem;display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;font-size:1.02rem"><img src="../assets/detlef-rund2.jpg" alt="" width="40" height="40" style="width:40px;height:40px;border-radius:50%;object-fit:cover;border:1px solid currentColor;flex:none"><span class="tagesimpuls-card__lbl">Listen with Detlef</span></button>
-      <p class="tagesimpuls-card__voice" hidden style="font-size:0.78rem;opacity:0.7;margin:0.4rem 0 0">Read by Detlef Rathmer, digitally voiced, with the author's consent.</p>
+      <p class="tagesimpuls-card__voice" hidden style="font-size:0.78rem;opacity:0.7;margin:0.4rem 0 0">Read by Detlef Rathmer, digitally voiced, with the author's consent. Small slips in stress are possible; no claim to perfection.</p>
       <div class="tagesimpuls-card__actions">
         <button class="tagesimpuls-card__btn">Save This Impulse ✦</button>
         <button class="tagesimpuls-card__share">↗ Share</button>
@@ -48896,7 +49046,7 @@ function subtypeSchaubilderPage() {
       "beruehmte-pamela-reif": pamelaReifPortraitPage,
       "beruehmte-queen-elizabeth-ii": queenElizabethIIPortraitPage,
       "beruehmte-phil-collins": philCollinsPortraitPage,
-      "beruehmte-oliver-reed": oliverReedPortraitPage, "beruehmte-michael-fassbender": michaelFassbenderPortraitPage, "beruehmte-paul-dano": paulDanoPortraitPage, "beruehmte-axel-prahl": axelPrahlPortraitPage, "beruehmte-marisa-burger": marisaBurgerPortraitPage, "beruehmte-igor-jeftic": igorJefticPortraitPage, "beruehmte-alexander-duda": alexanderDudaPortraitPage, "beruehmte-max-mueller": maxMuellerPortraitPage, "beruehmte-jan-josef-liefers": janJosefLiefersPortraitPage, "beruehmte-anna-loos": annaLoosPortraitPage, "beruehmte-otto-waalkes": ottoWaalkesPortraitPage, "beruehmte-tim-cook": timCookPortraitPage, "beruehmte-hubert-aiwanger": hubertAiwangerPortraitPage, "beruehmte-lewis-capaldi": lewisCapaldiPortraitPage, "beruehmte-paul-ronzheimer": paulRonzheimerPortraitPage, "beruehmte-grandma-moses": grandmaMosesPortraitPage, "beruehmte-ilse-aigner": ilseAignerPortraitPage, "beruehmte-bruce-darnell": bruceDarnellPortraitPage, "beruehmte-lea-bosco": leaBoscoPortraitPage, "beruehmte-roland-trettl": rolandTrettlPortraitPage, "beruehmte-kida-khodr-ramadan": kidaKhodrRamadanPortraitPage, "beruehmte-maryam-zaree": maryamZareePortraitPage, "beruehmte-rauand-taleb": rauandTalebPortraitPage, "beruehmte-steven-krueger": stevenKruegerPortraitPage, "beruehmte-carmen-herrera": carmenHerreraPortraitPage, "beruehmte-harland-sanders": harlandSandersPortraitPage, "beruehmte-henri-rousseau": henriRousseauPortraitPage, "beruehmte-rainer-hunold": rainerHunoldPortraitPage, "beruehmte-heinz-erhardt": heinzErhardtPortraitPage, "beruehmte-claus-theo-gaertner": clausTheoGaertnerPortraitPage, "beruehmte-leonie-benesch": leonieBeneschPortraitPage, "beruehmte-maria-hasbolat": mariaHasbolatPortraitPage,
+      "beruehmte-wolfgang-voelz": wolfgangVoelzPortraitPage, "beruehmte-oliver-reed": oliverReedPortraitPage, "beruehmte-michael-fassbender": michaelFassbenderPortraitPage, "beruehmte-paul-dano": paulDanoPortraitPage, "beruehmte-axel-prahl": axelPrahlPortraitPage, "beruehmte-marisa-burger": marisaBurgerPortraitPage, "beruehmte-igor-jeftic": igorJefticPortraitPage, "beruehmte-alexander-duda": alexanderDudaPortraitPage, "beruehmte-max-mueller": maxMuellerPortraitPage, "beruehmte-jan-josef-liefers": janJosefLiefersPortraitPage, "beruehmte-anna-loos": annaLoosPortraitPage, "beruehmte-otto-waalkes": ottoWaalkesPortraitPage, "beruehmte-tim-cook": timCookPortraitPage, "beruehmte-hubert-aiwanger": hubertAiwangerPortraitPage, "beruehmte-lewis-capaldi": lewisCapaldiPortraitPage, "beruehmte-paul-ronzheimer": paulRonzheimerPortraitPage, "beruehmte-grandma-moses": grandmaMosesPortraitPage, "beruehmte-ilse-aigner": ilseAignerPortraitPage, "beruehmte-bruce-darnell": bruceDarnellPortraitPage, "beruehmte-lea-bosco": leaBoscoPortraitPage, "beruehmte-roland-trettl": rolandTrettlPortraitPage, "beruehmte-kida-khodr-ramadan": kidaKhodrRamadanPortraitPage, "beruehmte-maryam-zaree": maryamZareePortraitPage, "beruehmte-rauand-taleb": rauandTalebPortraitPage, "beruehmte-steven-krueger": stevenKruegerPortraitPage, "beruehmte-carmen-herrera": carmenHerreraPortraitPage, "beruehmte-harland-sanders": harlandSandersPortraitPage, "beruehmte-henri-rousseau": henriRousseauPortraitPage, "beruehmte-rainer-hunold": rainerHunoldPortraitPage, "beruehmte-heinz-erhardt": heinzErhardtPortraitPage, "beruehmte-claus-theo-gaertner": clausTheoGaertnerPortraitPage, "beruehmte-leonie-benesch": leonieBeneschPortraitPage, "beruehmte-maria-hasbolat": mariaHasbolatPortraitPage,
       "beruehmte-harald-v": haraldVPortraitPage,
       "beruehmte-carl-xvi-gustaf": carlXVIGustafPortraitPage,
       "beruehmte-johannes-paul-ii": johannesPaulIIPortraitPage,
@@ -49467,7 +49617,7 @@ function subtypeSchaubilderPage() {
     }
     }
     if (base === "admin") { adminPage(); requestAnimationFrame(() => requestAnimationFrame(() => { app.style.opacity = "1"; })); return; }
-    if (base === "start") requestAnimationFrame(_bewertungSterneInit);
+    if (base === "start") { requestAnimationFrame(_bewertungSterneInit); requestAnimationFrame(_wetterLaden); }
     if (base === "laenderzuordnungen") {
       requestAnimationFrame(window._llInitVideoObserver);
       setTimeout(function(){ requestAnimationFrame(window._llLazyLoadStep); }, 400);
@@ -50357,7 +50507,7 @@ document.addEventListener("click", async (e) => {
 let _pdfMod = null;
 function _pdfMount() {
   if (!document.querySelector('.krim-portrait-wrap:not([data-pdf])')) return;
-  (_pdfMod || (_pdfMod = import("../data/pdf-share.js?v=19"))).then(m => m.mountPdfButton("en")).catch(() => {});
+  (_pdfMod || (_pdfMod = import("../data/pdf-share.js?v=20"))).then(m => m.mountPdfButton("en")).catch(() => {});
 }
 let _sbMod = null;
 function _sbMount() {

@@ -69,7 +69,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" />
-    <link rel="stylesheet" href="styles.css?v=2026-11-17-b" />
+    <link rel="stylesheet" href="styles.css?v=2026-11-29-b" />
     <!-- Google Analytics 4 – nur auf Live-Domain aktiv -->
     <script>
       if (location.hostname !== "localhost" && location.hostname !== "127.0.0.1") {
@@ -135,16 +135,17 @@
         <li>Interaktive Lernspiele: Enneagramm-Memory, Flashcards, Kompatibilitäts-Check zweier Subtypen und Wachstumstagebuch mit Serien-Tracking</li>
         <li>Entspannungs- und Heilungsmusik, Stille-Übungen und Solfeggio-Frequenzen je Subtyp</li>
       </ul>
-      <p>Zwei Varianten, jeweils einmaliger Kauf mit mindestens 5 Jahren garantiertem Zugang: die Porträt-Edition (39 €) mit über 1200 Porträts, den drei Muster-Kompassen und dem Memory-Spiel, und der Vollzugang (79 €) mit allen 27 Subtyp-Profilen, Heilmitteln, Typentests und Schaubildern. Ein Wechsel ist jederzeit möglich, die 39 € werden angerechnet. Der Kompass wird laufend um neue Inhalte erweitert.</p>
+      <p>Zwei Varianten, jeweils einmaliger Kauf mit mindestens 12 Monaten garantiertem Zugang: die Porträt-Edition (39 €) mit über 1200 Porträts, den drei Muster-Kompassen und dem Memory-Spiel, und der Vollzugang (79 €) mit allen 27 Subtyp-Profilen, Heilmitteln, Typentests und Schaubildern. Ein Wechsel ist jederzeit möglich, die 39 € werden angerechnet. Der Kompass wird laufend um neue Inhalte erweitert.</p>
       <p><a href="#leseprobe">Kostenlose Leseprobe ansehen</a></p>
       <p>Lieber im persönlichen Gespräch? <a href="#gesichts-scan">Typberatung bei Detlef oder David Rathmer vereinbaren →</a></p>
     </main></div>
     <script src="data/quiz.js?v=2"></script>
     <script src="data/zitate.js?v=1"></script>
-    <script src="data/changelog.js?v=1730"></script>
+    <script src="data/changelog.js?v=1747"></script>
+    <script src="data/wochenhinweise.js?v=9"></script>
     <script src="fontsize-kompass.js?v=2"></script>
     <script src="a11y.js?v=4" defer></script>
-    <script type="module" src="bundle.js?v=inhalt-v3584"></script>
+    <script type="module" src="bundle.js?v=inhalt-v3614"></script>
     <script>
       if ("serviceWorker" in navigator) {
         // Nur neu laden wenn vorher schon ein SW aktiv war (nicht beim ersten Start nach Cache-Leerung)
@@ -212,6 +213,8 @@
         });
       }
     </script>
+    <!-- muss VOR dem Aktualisierungs-Prüfer stehen, sonst meldet er ständig eine neue Version -->
+    <script src="/titelbild.js?v=1"></script>
     <script>
       // Hinweis „Neue Version verfügbar“: erkennt während der Nutzung eine neu ausgelieferte Version und lädt
       // NIE von selbst neu (Songs, Videos, Eingaben bleiben unberührt). Der bestehende

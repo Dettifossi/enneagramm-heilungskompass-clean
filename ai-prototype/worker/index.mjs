@@ -109,23 +109,35 @@ async function askGemini(question, chunks, encyclopediaChunks, apiKey, lang) {
   ].join("\n\n");
 
   const systemInstruction = lang === "en" ? SYSTEM_INSTRUCTION_EN : SYSTEM_INSTRUCTION_DE;
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent?key=${apiKey}`;
   const body = {
     systemInstruction: { parts: [{ text: systemInstruction }] },
     contents: [{ role: "user", parts: [{ text: `Kontext:\n${context}\n\nFrage: ${question}` }] }],
   };
 
-  const res = await fetch(url, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(body),
-  });
-
-  if (!res.ok) {
-    throw new Error(`Gemini API Fehler ${res.status}: ${await res.text()}`);
+  // Bei Überlastung (429/500/503) kurz warten und erneut versuchen, danach auf ein zweites Modell ausweichen.
+  const MODELS = ["gemini-flash-lite-latest", "gemini-flash-latest"];
+  let last = "";
+  for (const model of MODELS) {
+    for (let attempt = 0; attempt < 2; attempt++) {
+      const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
+      const res = await fetch(url, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(body),
+      });
+      if (res.ok) {
+        const data = await res.json();
+        return data?.candidates?.[0]?.content?.parts?.[0]?.text || "(keine Antwort erhalten)";
+      }
+      last = `Gemini API Fehler ${res.status} (${model}): ${await res.text()}`;
+      if (![429, 500, 503].includes(res.status)) throw new Error(last);
+      console.error(last.slice(0, 300));
+      await new Promise((r) => setTimeout(r, 1500));
+    }
   }
-  const data = await res.json();
-  return data?.candidates?.[0]?.content?.parts?.[0]?.text || "(keine Antwort erhalten)";
+  const err = new Error(last);
+  err.overload = true;
+  throw err;
 }
 
 // ---------------------------------------------------------------------------
@@ -596,6 +608,10 @@ async function handleBillingPortal(request, env) {
 }
 
 const IGNORED_PAYMENT_LINKS = [
+  "plink_1Ug9c2HPQz587pegiBMpINwT", // Autogenes Training (eigene App)
+  "plink_1Uff5THPQz587pegOrnzIISv", // Heilung verstehen (eigene App)
+  "plink_1UfeNKHPQz587peg9FYsKTkW", // Enneagramm-Weltreise (eigene App)
+  "plink_1UfdrMHPQz587peg73qve71a", // Enneagramm-Lexikon (eigene App)
   "plink_1UZanpHPQz587pegdx6BaCOq", // Stille & Weite (eigene App)
   "plink_1Ua6OWHPQz587pegj5UFqzD2", // Neun Seelenblüten (eigene App)
   "plink_1UayRGHPQz587pegnK6C06hU", // Enneagramm Biochemie (eigene App)
@@ -608,6 +624,10 @@ const IGNORED_PAYMENT_LINKS = [
   "plink_1Ud5gTHPQz587peg3Ny0i1dC", // Die Sprache unserer Sexualität (eigene App)
   "plink_1Ud8DJHPQz587peg1C5ArjwL", // Die verborgene Dynamik der 27 Subtypen (eigene App)
   "plink_1UeJJYHPQz587pegDEExSJwA", // Burnout – Wenn die Stille brennt (eigene App)
+  "plink_1UfadlHPQz587pegoXixphSR", // Klangkompass (eigene App)
+  "plink_1UfcDhHPQz587pegQfH9a7Ut", // Enneagramm-Zoo (eigene App)
+  "plink_1UgswGHPQz587pegJHmvL7Jg", // Typenblick (eigene App)
+  "plink_1Uh8HoHPQz587pegnL9eVE3d", // Der Balken im Auge (eigene App)
 ];
 
 async function handleStripeWebhook(request, env) {
@@ -725,7 +745,7 @@ function corsHeaders(request) {
   return {
     "Access-Control-Allow-Origin": allowOrigin,
     "Access-Control-Allow-Methods": "POST, GET, OPTIONS",
-    "Access-Control-Allow-Headers": "Content-Type, X-Session-Token, X-Admin-Code",
+    "Access-Control-Allow-Headers": "Content-Type, X-Session-Token, X-Admin-Code, X-App-Token",
     Vary: "Origin",
   };
 }
@@ -999,6 +1019,9 @@ export default {
       // Details nur ins Worker-Log, nicht an den Besucher (kann Hinweise auf
       // Schnittstellen und Konfiguration enthalten).
       console.error("Worker-Fehler:", err && err.stack ? err.stack : err);
+      if (err && err.overload) {
+        return jsonResponse(request, { error: "Der Wegweiser ist gerade stark ausgelastet. Bitte in einer Minute noch einmal fragen. / The guide is very busy right now. Please ask again in a minute." }, 503);
+      }
       return jsonResponse(request, { error: "Interner Fehler. Bitte später erneut versuchen." }, 500);
     }
   },
