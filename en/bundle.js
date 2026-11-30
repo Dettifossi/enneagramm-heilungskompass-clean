@@ -11,7 +11,7 @@ _LAZY_DATA.beziehungen = { spec: "../data/beziehungspaarungen.js", assign: m => 
 import { DIFFERENZIERUNGEN } from "../data/differenzierungen.js?v=5";
 let SITUATIONSKOMPASS = null;
 _LAZY_DATA.situationskompass = { spec: "../data/situationskompass.js", assign: m => { SITUATIONSKOMPASS = m.SITUATIONSKOMPASS; } };
-import { registerEntries, registerEntriesEN } from "../data/register.js?v=527";
+import { registerEntries, registerEntriesEN } from "../data/register.js?v=528";
 import { psychogrammErklaerung, psychogrammDaten } from "../data/psychogramme-erklaerung.js?v=3";
 import { TIERENTSPRECHUNGEN_EN as TIERENTSPRECHUNGEN } from "../data/tierentsprechungen_en.js?v=1";
 import { VERHALTEN_EN as VERHALTEN } from "../data/verhalten_en.js?v=1";
@@ -201,6 +201,7 @@ const sonntagsgeschichtePage = () => _lazyPage("./data/sonntagsgeschichte-en.js"
 const stresslinienSymmetriePage = () => _lazyPage("./data/stresslinien-symmetrie-en.js", "stresslinienSymmetriePage");
 const reizeFastenRuhetagPage = () => _lazyPage("./data/praxistipps-en/reize-fasten-ruhetag.js", "reizeFastenRuhetagPage");
 const gluecklichDreiGewohnheitenPage = () => _lazyPage("./data/praxistipps-en/gluecklich-drei-gewohnheiten.js", "gluecklichDreiGewohnheitenPage");
+const tugendenAlchemistischerWegPage = () => _lazyPage("./data/praxistipps-en/tugenden-alchemistischer-weg.js", "tugendenAlchemistischerWegPage");
 const zweiWegeEgoSelbsterkenntnisPage = () => _lazyPage("./data/praxistipps-en/zwei-wege-ego-selbsterkenntnis.js", "zweiWegeEgoSelbsterkenntnisPage");
 const achtGewohnheitenGlueckPage = () => _lazyPage("./data/praxistipps-en/acht-gewohnheiten-glueck.js", "achtGewohnheitenGlueckPage");
  _lazyPage("./data/praxistipps-en/kino-erwachen.js", "kinoErwachenPage");
@@ -10184,6 +10185,7 @@ function praxistippsHeilpraktikerPage() {
     { slug:"gluecklich-drei-gewohnheiten", titel:"Happiness Grows in Small Things: Collect Wins, Savor Good Moments, Look Forward", teaser:"Why contentment is so hard to hold on to and how three small habits help: three small wins in the evening, holding good moments for 20 seconds, one thing to look forward to each week.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/gluecklich-drei-gewohnheiten/gluecklich-drei-gewohnheiten-1.jpg", kategorie:"geist" },
     { slug:"zwei-wege-ego-selbsterkenntnis", titel:"Two Paths with the Enneagram: From Building the Ego to Self-Knowledge", teaser:"Why self-optimization with the Enneagram reaches its limits: the ego path of the first half of life, the turning point of midlife and the path of self-knowledge.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/zwei-wege-ego-selbsterkenntnis/zwei-wege-ego-selbsterkenntnis-1.jpg", kategorie:"geist" },
     { slug:"acht-gewohnheiten-glueck", titel:"Eight Small Habits for More Joy – and What the Enneagram Adds", teaser:"From the first minute of the morning to sleep: eight habits and three quiet traps, taken further with the nine Enneagram types.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/acht-gewohnheiten-glueck/acht-gewohnheiten-glueck-1.jpg", kategorie:"geist" },
+    { slug:"tugenden-alchemistischer-weg", titel:"The Virtues of the Enneagram: An Alchemical Path Beyond the Flattening of Words", teaser:"Why serenity, humility and courage are more than moods: the nine virtues as inner alchemy, the transformation of each type&rsquo;s passion through observing, recognising and becoming aware, a path without a finish line.", img:"../assets/schaubilder/tugenden-alchemistischer-weg/tugenden-alchemistischer-weg.jpg", kategorie:"geist" },
   ];
   const TIPP_KATEGORIEN = [
     { id:"koerper", label:"Body & Movement", icon:"🧭" },
@@ -10278,6 +10280,9 @@ function praxistippsHeilpraktikerPage() {
   }
   if (param === "gluecklich-drei-gewohnheiten") {
     return gluecklichDreiGewohnheitenPage();
+  }
+  if (param === "tugenden-alchemistischer-weg") {
+    return tugendenAlchemistischerWegPage();
   }
   if (param === "zwei-wege-ego-selbsterkenntnis") {
     return zweiWegeEgoSelbsterkenntnisPage();
