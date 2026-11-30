@@ -41525,7 +41525,7 @@ function diagnosetestPage() {
         <div class="typentest-card typentest-card--result">
           <div class="diag-result__heading">
             <p class="eyebrow">Ihr Ergebnis</p>
-            <div class="diag-result__typ">Typ ${winner.typ} &ndash; ${winner.name}</div>
+            <div class="diag-result__typ" style="color:${typeColor(winner.typ)}">Typ ${winner.typ} &ndash; ${winner.name}</div>
             <p class="typentest-intro">Von ${winner.total} Aussagen haben Sie <strong>${winner.score}</strong> als zutreffend angekreuzt.</p>
             ${TYPKURZ[winner.typ] ? `<p style="font-size:0.95rem;line-height:1.6;color:var(--ink);margin:0.8rem 0 0;font-style:italic;">${TYPKURZ[winner.typ]}</p>` : ""}
           </div>

@@ -20327,7 +20327,7 @@ function diagnosetestPage() {
         <div class="typentest-card typentest-card--result">
           <div class="diag-result__heading">
             <p class="eyebrow">Your Result</p>
-            <div class="diag-result__typ">Type ${winner.typ} &ndash; ${winner.name}</div>
+            <div class="diag-result__typ" style="color:${typeColor(winner.typ)}">Type ${winner.typ} &ndash; ${winner.name}</div>
             <p class="typentest-intro">Out of ${winner.total} statements, you checked <strong>${winner.score}</strong> as accurate.</p>
             ${TYPKURZ[winner.typ] ? `<p style="font-size:0.95rem;line-height:1.6;color:var(--ink);margin:0.8rem 0 0;font-style:italic;">${TYPKURZ[winner.typ]}</p>` : ""}
           </div>
