@@ -3756,3 +3756,75 @@ export function saffronBurrowsPortraitPage() {
     </div>
   `);
 }
+
+export function reeveCollinsPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-reeve-collins-portrait.jpg" alt="Reeve Collins – Porträt" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Reeve Collins</p>
+        <p class="krim-portrait-typ">SO7w6 &middot; Sozialer Typ 7 mit Sechserflügel</p>
+        <p class="krim-portrait-subtitle">US-amerikanischer Internet- und Blockchain-Unternehmer, Mitgründer von Tether &ndash; Tierentsprechung: Biber</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Der Biber am digitalen Fluss</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Ein Biber findet fließendes Wasser und beginnt zu bauen. Aus Ästen und Schlamm entsteht ein Damm, hinter dem Wasser steht, auf das sich auch andere Tiere verlassen. Dieses Bild passt zu Reeve Collins. Sein Berufsweg führt durch mehrere Branchen, und in fast jeder taucht dieselbe Bewegung auf: Er sieht eine Stelle, an der etwas fehlt, und gründet dort etwas.</p>
+          <p class="vb-intro">Nach seiner eigenen Darstellung begann er 1997 als einer der ersten Mitarbeiter von Avenue A, einer frühen Agentur für Onlinewerbung. Im Jahr 2000 startete er Traffic Marketplace, ein frühes Netzwerk für digitale Anzeigen, und verkaufte es 2002 an Vivendi Universal. Es folgten eine Produktionsfirma für Musikvideos, Direct-Response-Fernsehen, ein Unternehmen, das für Marken Produkte beschaffte und herstellte, und 2007 RedLever, eine Produktionsfirma für digitale Markenunterhaltung. 2011 gründete er mit Kasey Thompson und der Pala Band of Mission Indians das Unternehmen Pala Interactive. Werbung, Video, Warenherstellung, Glücksspieltechnik und Kryptowährungen liegen weit auseinander. Wer das in weniger als zwanzig Jahren durchquert, hat offenbar keine Scheu vor dem nächsten fremden Gelände.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Die soziale Sieben: Begeisterung, die sich in den Dienst eines Netzes stellt</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Die soziale Sieben (SO7) gilt als Gegentyp unter den Siebenern. Sie sucht Möglichkeiten wie jede Sieben, bindet ihren Appetit aber an eine Idee, von der viele etwas haben sollen. Naranjo beschrieb bei ihr das Opfer des eigenen Vergnügens zugunsten eines größeren Ganzen. Bei Collins sind es in der Selbstdarstellung immer wieder Systeme, an denen andere teilnehmen: Werbenetzwerke, Plattformen, Währungen, digitale Güter. Seine Website spricht von einem ganzen „Universum von Unternehmen“, das Nutzer in der neuen Internetwelt belohnen und stärken soll.</p>
+          <p class="vb-intro">Ob hinter dieser Sprache Idealismus, Geschäftssinn oder beides steht, lässt sich von außen nicht sagen. Als Lesart passt zur SO7, dass die eigene Chance als gemeinsame Zukunft erzählt wird. Auf seiner Seite heißt es in Großbuchstaben, ein neues Zeitalter des Eigentums stehe bevor. Die Sieben denkt in dem, was kommt, und lädt andere dorthin ein.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Der Sechserflügel: Deckung und Partner</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Sechserflügel (w6) gibt der Sieben Bindung, Sinn für Absicherung und die Neigung, nicht allein loszugehen. Auffällig ist, wie häufig Collins mit anderen gründet. Pala Interactive entstand mit einem Partner und einem Stamm, dem die Gegend ihren Namen gibt. Realcoin, aus dem Tether wurde, gründete er mit Brock Pierce und Craig Sellars. Auch 2025 tritt er in Verbindungen auf: Zusammen mit einer Tochtergesellschaft von CC Capital erwarb er die Sponsorenanteile einer börsennotierten Mantelgesellschaft und wurde deren Geschäftsführer.</p>
+          <p class="vb-intro">Zum Sechserflügel gehört außerdem die Frage, worauf man sich verlassen kann. Ein Stablecoin ist im Kern die Antwort auf diese Frage: ein digitales Zahlungsmittel, das an den Dollar gebunden bleiben soll, während andere Kryptowährungen heftig schwanken. Das ist eine Deutung, kein Beweis für den Flügel. Sie macht aber verständlich, warum gerade diese Idee zu einem Menschen passen kann, der Neues will und zugleich festen Boden sucht.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Die Substanz: Was Collins kann</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Seine bekannteste Leistung ist Tether. Nach den zugänglichen Darstellungen beschreibt er den Ausgangspunkt als eine Lücke: Auf der Blockchain fehlte eine stabile Recheneinheit, mit der sich Geschäfte praktisch abwickeln ließen. Realcoin brachte eine an den Dollar gekoppelte Wertmarke auf das Omni-Protokoll, das auf Bitcoin aufsetzt. Im November 2014 wurde das Projekt in Tether umbenannt, mit Collins als Geschäftsführer; zugleich begann die Zusammenarbeit mit der Börse Bitfinex. Ein Jahr später kauften deren Betreiber das Unternehmen, wie Collins selbst öffentlich bestätigt hat. USDT wurde danach zum meistgenutzten Stablecoin.</p>
+          <p class="vb-intro">Seine Stärke liegt, soweit die Quellen reichen, weniger in einer einzelnen Technik als im Erkennen des Zeitpunkts und im Bündeln: ein Problem benennen, Partner gewinnen, ein Produkt auf den Markt bringen, eine verständliche Geschichte dazu erzählen. So ging er auch mit digitalen Sammelobjekten vor. Er gehörte zu den Mitgründern von BLOCKv, das nach eigenen Angaben 22 Millionen Dollar einwarb, um programmierbare NFTs zu ermöglichen, also digitale Einzelstücke mit eingebauten Funktionen. 2018 folgte nach seiner Darstellung SmartMedia Technologies, das diese Technik zu großen Marken bringen sollte. Pala Interactive wurde 2022 an Boyd Gaming verkauft.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Weiterbauen: Stablecoins der nächsten Stufe</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">2025 trat Collins wieder mit dem Thema auf, das ihn bekannt gemacht hat. Er ist als Mitgründer der Stablecoin-Plattform STBL und von WeFi vorgestellt worden und wurde als künftiger Vorsitzender von ReserveOne angekündigt. Die Grundidee bei STBL: Hinterlegte reale Werte werden in einen dollarnahen Coin und einen Anteil mit Ertrag aufgeteilt, sodass die Erträge bei denen ankommen, die die Sicherheiten stellen. Bei klassischen Anbietern bleiben sie beim Herausgeber. In einem Gespräch sagte er über die Branche: „Stablecoins are no longer an experiment.“ Sie würden zu einer Grundschicht der Finanzwelt. Als Bitcoin mehr als 40 Prozent vom Höchststand verloren hatte, antwortete er sinngemäß, Zyklen gehörten zu jeder neuen Technik. Man muss dabei im Blick behalten, dass er an diesem Markt selbst beteiligt ist.</p>
+          <p class="vb-intro">Die Sieben deutet einen Rückschlag gern als Zwischenstation. Das kann Mut sein, weil es handlungsfähig hält. Es kann auch dazu führen, dass Bedenken zu kurz kommen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallelen im selben Subtyp: Elon Musk und Paul Ronzheimer</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="#beruehmte-elon-musk">Elon Musk (SO7w6)</a> zeigt dieselbe Neigung, mehrere Vorhaben nebeneinander zu führen und jedes in ein großes Zukunftsbild zu stellen. Der Maßstab ist ein anderer, und Musk steht mit seiner Person weit stärker im Vordergrund. <a href="#beruehmte-paul-ronzheimer">Paul Ronzheimer (SO7w6)</a> arbeitet in einem ganz anderen Feld. Konkret verwandt ist der Sechserflügel im Alltag: Beide gehen ins Neue nicht als Einzelgänger, Ronzheimer mit seinem Team, Collins mit wechselnden Mitgründern.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Licht und Schatten</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Im Licht steht die Fähigkeit, früh zu sehen, was viele später brauchen, und es mit anderen zu bauen, statt nur darüber zu reden. Ein dollargebundenes Zahlungsmittel auf der Blockchain hat den Kryptomarkt verändert, was man auch von ihm hält.</p>
+          <p class="vb-intro">Der Schatten der Sieben liegt in der Weite: Der nächste Anfang lockt, während das Gebaute in anderen Händen weiterläuft. Zur Geschichte von Tether gehören spätere Vorwürfe und Strafen. 2021 verhängte die US-Aufsicht CFTC 41 Millionen Dollar wegen irreführender Angaben zu den Reserven; in Zeiträumen zwischen 2016 und 2018 deckten die Dollarreserven die umlaufenden Münzen demnach nicht vollständig. Im selben Jahr einigte sich die Muttergesellschaft mit der Generalstaatsanwaltschaft von New York auf 18,5 Millionen Dollar, ohne ein Fehlverhalten einzuräumen. Diese Zeiträume liegen nach dem Verkauf, von dem Collins spricht; eine persönliche Verantwortung folgt daraus nicht. Sichtbar wird nur, wie schwer ein Damm zu halten ist, auf den sich sehr viele verlassen.</p>
+          <p class="vb-intro">Als Entwicklungsweg läge für eine SO7 nahe, beim Gebauten zu bleiben, die unbequemen Fragen auszuhalten und den Wert eines Vorhabens nicht an der Größe der Erzählung zu messen. Ob und wie Collins diesen Weg geht, wissen wir nicht. Über sein Inneres hat er in den hier genutzten Quellen kaum gesprochen.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/so7", label:"SO7 – Der Biber: Subtyp-Profil"},
+        {route:"beruehmte-elon-musk", label:"Porträt: Elon Musk (SO7w6)"},
+        {route:"beruehmte-paul-ronzheimer", label:"Porträt: Paul Ronzheimer (SO7w6)"},
+        {route:"lebensmusterkompass/so7", label:"Lebensmusterkompass: SO7 – Biber"},
+      ])}
+    </div>
+  `);
+}

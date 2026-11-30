@@ -3714,3 +3714,75 @@ export function saffronBurrowsPortraitPage() {
     </div>
   `);
 }
+
+export function reeveCollinsPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Famous Personalities")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-reeve-collins-portrait.jpg" alt="Reeve Collins – Portrait" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Reeve Collins</p>
+        <p class="krim-portrait-typ">SO7w6 &middot; Social Type 7 with Six-wing</p>
+        <p class="krim-portrait-subtitle">American internet and blockchain entrepreneur, co-founder of Tether &ndash; Animal correspondence: Beaver</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. The beaver at the digital river</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">A beaver finds running water and starts to build. Branches and mud become a dam, and behind it lies water that other animals come to rely on. The image suits Reeve Collins. His working life crosses several industries, and in almost every one the same movement appears: he sees a place where something is missing and founds something there.</p>
+          <p class="vb-intro">By his own account he started in 1997 as one of the first employees of Avenue A, an early online advertising agency. In 2000 he launched Traffic Marketplace, an early digital ad network, and sold it to Vivendi Universal in 2002. Then came a music video production company, direct-response television, a business that sourced and made products for brands, and in 2007 RedLever, a studio for digital branded entertainment. In 2011 he co-founded Pala Interactive with Kasey Thompson and the Pala Band of Mission Indians. Advertising, video, manufacturing, gaming technology and cryptocurrency are far apart. Someone who crosses them in less than twenty years seems to have little fear of the next unfamiliar terrain.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. The social Seven: enthusiasm placed at the service of a network</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The social Seven (SO7) is considered the countertype among Sevens. It looks for possibilities like every Seven, but ties its appetite to an idea that is meant to benefit many. Naranjo described in this subtype a sacrifice of one's own pleasure for a larger whole. In Collins's self-presentation we keep meeting systems that others take part in: ad networks, platforms, currencies, digital goods. His website speaks of a whole "universe of companies" meant to reward and empower users in the new internet.</p>
+          <p class="vb-intro">Whether idealism, business sense or both lie behind this language cannot be judged from outside. As a reading, it fits the SO7 that one's own opportunity is told as a shared future. His site announces in capital letters that a new age of ownership is coming. The Seven thinks in what lies ahead and invites others there.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. The Six wing: cover and partners</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The Six wing (w6) gives the Seven attachment, a sense for security and a tendency not to set out alone. It is striking how often Collins founds things with others. Pala Interactive grew out of an alliance with a partner and a tribal nation. Realcoin, which became Tether, he founded with Brock Pierce and Craig Sellars. In 2025 he again appeared in an alliance: together with an affiliate of CC Capital he bought the sponsor interests of a listed shell company and became its chief executive.</p>
+          <p class="vb-intro">The Six wing also asks what one can rely on. A stablecoin is at heart an answer to that question: a digital means of payment meant to stay tied to the dollar while other cryptocurrencies swing violently. This is an interpretation, not proof of the wing. It does help explain why this particular idea might suit someone who wants the new and also looks for firm ground.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. The substance: what Collins can do</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">His best-known achievement is Tether. In the accounts available, he describes the starting point as a gap: the blockchain lacked a stable unit of account that would make business practical. Realcoin put a dollar-pegged token on the Omni protocol, which runs on top of Bitcoin. In November 2014 the project was renamed Tether, with Collins as chief executive, and cooperation with the Bitfinex exchange began at the same time. A year later Bitfinex's owners bought the company, as Collins has confirmed publicly. USDT later became the most widely used stablecoin.</p>
+          <p class="vb-intro">As far as the sources go, his strength lies less in a single technique than in sensing the moment and bringing things together: naming a problem, winning partners, getting a product to market and telling a story people can follow. He took a similar approach with digital collectibles. He co-founded BLOCKv, which by its own figures raised 22 million dollars to enable programmable NFTs, meaning unique digital items with built-in functions. According to his account, SmartMedia Technologies followed in 2018 to bring this technology to large brands. Pala Interactive was sold to Boyd Gaming in 2022.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Building on: the next stage of stablecoins</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">In 2025 Collins returned to the subject that made him known. He has been presented as co-founder of the stablecoin platform STBL and of WeFi, and was announced as incoming chairman of ReserveOne. The basic idea at STBL: real assets placed as collateral are split into a dollar-like coin and a yield-bearing share, so that the returns reach those who provide the collateral. With conventional issuers they stay with the issuer. In one conversation he said of the field: "Stablecoins are no longer an experiment." They were becoming a core layer of finance. When Bitcoin had fallen more than 40 percent from its peak, he replied, in substance, that cycles belong to every new technology. One should keep in mind that he has his own stake in this market.</p>
+          <p class="vb-intro">A Seven likes to read a setback as a stop along the way. That can be courage, because it keeps a person able to act. It can also mean that doubts get too little room.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallels in the same subtype: Elon Musk and Paul Ronzheimer</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="#beruehmte-elon-musk">Elon Musk (SO7w6)</a> shows the same tendency to run several ventures side by side and to set each within a large picture of the future. The scale is different, and Musk puts his own person far more in the foreground. <a href="#beruehmte-paul-ronzheimer">Paul Ronzheimer (SO7w6)</a> works in a completely different field. The concrete kinship lies in the Six wing at work: neither goes into new territory as a loner, Ronzheimer with his team, Collins with changing co-founders.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Light and shadow</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">On the light side is the ability to see early what many will need later, and to build it with others instead of only talking about it. A dollar-linked means of payment on the blockchain changed the crypto market, whatever one thinks of it.</p>
+          <p class="vb-intro">The Seven's shadow lies in its breadth: the next beginning beckons while what has been built runs on in other hands. Tether's history includes later allegations and penalties. In 2021 the US regulator CFTC imposed a 41 million dollar fine over misleading statements about reserves; for periods between 2016 and 2018, dollar reserves did not fully cover the coins in circulation. The same year the parent company agreed with the New York Attorney General to pay 18.5 million dollars without admitting wrongdoing. These periods fall after the sale Collins describes, and no personal responsibility follows from them. They only show how hard it is to maintain a dam that a great many people depend on.</p>
+          <p class="vb-intro">For an SO7, a path of development would be to stay with what has been built, to bear uncomfortable questions and not to measure a project's worth by the size of its story. Whether and how Collins takes this path we do not know. In the sources used here he says very little about his inner life.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "The nine types in depth &ndash; protective patterns, passions and the path to essence.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 subtypes: passions, protective strategies, and paths to healing from therapeutic practice.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 personalities, 27 inner logics &ndash; the handbook for precise self- and other-awareness in the Enneagram.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"All famous personalities"},
+        {route:"subtype/so7", label:"SO7 – The Beaver: Subtype Profile"},
+        {route:"beruehmte-elon-musk", label:"Portrait: Elon Musk (SO7w6)"},
+        {route:"beruehmte-paul-ronzheimer", label:"Portrait: Paul Ronzheimer (SO7w6)"},
+        {route:"lebensmusterkompass/so7", label:"Life Pattern Compass: SO7 – Beaver"},
+      ])}
+    </div>
+  `);
+}
