@@ -607,6 +607,19 @@ async function handleBillingPortal(request, env) {
   return jsonResponse(request, { url: data.url });
 }
 
+// Einmalzahlungen schalten den Wegweiser nur frei, wenn genau dieses Produkt gekauft wurde
+// (Wegweiser Jahreslizenz). Alle anderen Apps im selben Stripe-Konto lösen dann nichts aus,
+// auch wenn ihr Zahlungslink in IGNORED_PAYMENT_LINKS fehlt. Abos (mode "subscription") laufen getrennt.
+const WEGWEISER_JAHRES_PRODUKTE = ["prod_V9kPNhregnx7mL"];
+async function sessionProdukte(env, sessionId) {
+  const r = await fetch(`https://api.stripe.com/v1/checkout/sessions/${encodeURIComponent(sessionId)}/line_items?limit=20`, {
+    headers: { Authorization: `Bearer ${env.STRIPE_SECRET_KEY}` },
+  });
+  if (!r.ok) throw new Error("Stripe line_items " + r.status);
+  const j = await r.json();
+  return (j.data || []).map((li) => li.price && li.price.product).filter(Boolean);
+}
+
 const IGNORED_PAYMENT_LINKS = [
   "plink_1Ug9c2HPQz587pegiBMpINwT", // Autogenes Training (eigene App)
   "plink_1UhSFmHPQz587pegYfAJ00ES", // Enneagramm für Eltern (eigene App)
@@ -664,6 +677,14 @@ async function handleStripeWebhook(request, env) {
             stripeSubscriptionId: session.subscription,
           });
         } else {
+          let produkte;
+          try {
+            produkte = await sessionProdukte(env, session.id);
+          } catch (err) {
+            console.error(`Produktprüfung fehlgeschlagen für Sitzung ${session.id}:`, err.message);
+            return jsonResponse(request, { error: "Produktprüfung fehlgeschlagen." }, 500); // Stripe versucht es erneut
+          }
+          if (!produkte.some((x) => WEGWEISER_JAHRES_PRODUKTE.includes(x))) break;
           // Einmalige Zahlung (z.B. Jahreslizenz) - kein Stripe-Abo im
           // Hintergrund, das automatisch endet. Stattdessen läuft der
           // Zugang nach 365 Tagen ab, siehe isSubscriberActive().
