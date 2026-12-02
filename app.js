@@ -1,6 +1,6 @@
 // Register der nachladbaren Datenblöcke (muss vor den Einträgen in _LAZY_DATA stehen)
 const _LAZY_DATA = {};
-import { registerEntries, registerEntriesEN } from "./data/register.js?v=545";
+import { registerEntries, registerEntriesEN } from "./data/register.js?v=546";
 import { psychogrammErklaerung, psychogrammDaten } from "./data/psychogramme-erklaerung.js?v=3";
 
 // ── Porträt-Seiten werden erst beim Aufruf geladen (statt alle beim Start) ─────────
@@ -30009,9 +30009,9 @@ const BERUEHMT_PORTRAITS = [
     heading:"Gustav Mahler \u2013 Sozialer Typ 4",
     teaser:"SO4w5 \u00b7 1860\u20131911. \u00d6sterreichischer Komponist und Dirigent, Direktor der Wiener Hofoper. Sinfonien, Kindertotenlieder, Das Lied von der Erde. Das G\u00fcrteltier, das existenzielles Leid in monumentale, alles umfassende Klangwelten \u00fcbersetzte.",
     land:"Österreich", tags:["Musik"], gender:"m"},
-  { route:"beruehmte-reinhard-mey", name:"Reinhard Mey", added:"2026-08-25", subtyp:"SO4w5",
-    heading:"Reinhard Mey – Sozialer Typ 4",
-    teaser:"SO4w5 · geb. 1942. Deutscher Liedermacher, seit über fünf Jahrzehnten auf der Bühne. Außenseiter im Musikgeschäft, der mehrere Generationen erreichte, penible Vorbereitung und nie nachlassendes Lampenfieber, extrem geschütztes Privatleben, textlastige, ironisch-sanfte Lieder gegen Bürokratie und Krieg. Das Gürteltier mit Fünferflügel: harter Panzer, Empfindsamkeit darunter und genaue Vorbereitung.",
+  { route:"beruehmte-reinhard-mey", name:"Reinhard Mey", added:"2026-08-25", subtyp:"SO9w1",
+    heading:"Reinhard Mey – Sozialer Typ 9",
+    teaser:"SO9w1 · geb. 1942. Deutscher Liedermacher, seit über fünf Jahrzehnten auf der Bühne, mehr als 500 Lieder über Alltag, Familie und Behörden. Seit 1977 verheiratet, bis heute in Berlin-Frohnau. Pilot mit Instrumentenflugberechtigung, Pazifist, Vegetarier, engagiert für den Tierschutz. Der Büffel mit Einserflügel: sanft im Ton, fest in der Sache. Tierentsprechung: Büffel.",
     land:"Deutschland", tags:["Musik"], gender:"m"},
   { route:"beruehmte-marcel-proust", name:"Marcel Proust", added:"2026-08-09", subtyp:"SO4w5",
     heading:"Marcel Proust \u2013 Sozialer Typ 4",
