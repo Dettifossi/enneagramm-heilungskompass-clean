@@ -8618,10 +8618,10 @@ function startPage() {
     <section id="begegnung-frei" style="max-width:680px;margin:2rem auto 0;padding:0 1rem;">
       <a href="https://www.verlagshausrathmer.com/enneagram-encounter.html" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;border:2px solid var(--gold,#c4a456);border-radius:14px;padding:1.1rem 1.2rem;background:var(--ivory);">
         <span style="display:inline-block;background:var(--gold,#c4a456);color:#10201d;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:2px 10px;border-radius:10px;font-size:.72rem;">Free</span>
-        <h2 style="font-size:1.05rem;font-weight:700;color:var(--ink);margin:.55rem 0 .4rem;">The Enneagram Encounter</h2>
-        <p style="font-size:.9rem;line-height:1.55;color:var(--ink);margin:0 0 .6rem;">Our second app is truly free: the Enneagram Encounter. It is for friendship, exchange and partnership, for people who know or want to learn about the Enneagram.</p>
+        <h2 style="font-size:1.05rem;font-weight:700;color:var(--ink);margin:.55rem 0 .4rem;">The Enneagram Partner</h2>
+        <p style="font-size:.9rem;line-height:1.55;color:var(--ink);margin:0 0 .6rem;">Our second app is truly free: the Enneagram Partner. It is for friendship, exchange and partnership, for people who know or want to learn about the Enneagram.</p>
         <p style="font-size:.85rem;color:var(--muted);margin:0 0 .8rem;">No purchase needed. It is there for everyone, including everyone who uses the Compass.</p>
-        <span style="display:inline-block;background:var(--gold,#c4a456);color:var(--anthracite,#2c2c2c);font-weight:700;font-size:.9rem;padding:.6rem 1.2rem;border-radius:8px;">Open the Enneagram Encounter for free →</span>
+        <span style="display:inline-block;background:var(--gold,#c4a456);color:var(--anthracite,#2c2c2c);font-weight:700;font-size:.9rem;padding:.6rem 1.2rem;border-radius:8px;">Open the Enneagram Partner for free →</span>
       </a>
     </section>
 

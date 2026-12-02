@@ -33976,10 +33976,10 @@ function startPage() {
     <section id="begegnung-frei" style="max-width:680px;margin:2rem auto 0;padding:0 1rem;">
       <a href="https://www.verlagshausrathmer.com/enneagrammbegegnung.html" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;border:2px solid var(--gold,#c4a456);border-radius:14px;padding:1.1rem 1.2rem;background:var(--ivory);">
         <span style="display:inline-block;background:var(--gold,#c4a456);color:#10201d;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:2px 10px;border-radius:10px;font-size:.72rem;">Kostenlos</span>
-        <h2 style="font-size:1.05rem;font-weight:700;color:var(--ink);margin:.55rem 0 .4rem;">Die Enneagramm-Begegnung</h2>
-        <p style="font-size:.9rem;line-height:1.55;color:var(--ink);margin:0 0 .6rem;">Unsere zweite App ist wirklich kostenlos: die Enneagramm-Begegnung. Sie ist f\u00fcr Freundschaft, Austausch und Partnerschaft, f\u00fcr Menschen, die das Enneagramm kennen oder kennenlernen wollen.</p>
+        <h2 style="font-size:1.05rem;font-weight:700;color:var(--ink);margin:.55rem 0 .4rem;">Der Enneagramm-Partner</h2>
+        <p style="font-size:.9rem;line-height:1.55;color:var(--ink);margin:0 0 .6rem;">Unsere zweite App ist wirklich kostenlos: der Enneagramm-Partner. Er ist f\u00fcr Freundschaft, Austausch und Partnerschaft, f\u00fcr Menschen, die das Enneagramm kennen oder kennenlernen wollen.</p>
         <p style="font-size:.85rem;color:var(--muted);margin:0 0 .8rem;">Daf\u00fcr ist kein Kauf n\u00f6tig. Sie ist f\u00fcr alle da, auch f\u00fcr alle, die den Kompass nutzen.</p>
-        <span style="display:inline-block;background:var(--gold,#c4a456);color:var(--anthracite,#2c2c2c);font-weight:700;font-size:.9rem;padding:.6rem 1.2rem;border-radius:8px;">Enneagramm-Begegnung kostenlos \u00f6ffnen \u2192</span>
+        <span style="display:inline-block;background:var(--gold,#c4a456);color:var(--anthracite,#2c2c2c);font-weight:700;font-size:.9rem;padding:.6rem 1.2rem;border-radius:8px;">Enneagramm-Partner kostenlos \u00f6ffnen \u2192</span>
       </a>
     </section>
 
