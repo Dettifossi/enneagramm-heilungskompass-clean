@@ -3332,3 +3332,70 @@ export function maxMuellerPortraitPage() {
     </div>
   `);
 }
+
+export function michaelCainePortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-michael-caine-portrait.jpg" alt="Michael Caine – Porträt" class="krim-portrait-img" loading="lazy" onerror="this.onerror=null;this.src='/assets/portraits/beruehmte-michael-caine-portrait.jpg'" />
+        </div>
+        <p class="krim-portrait-name">Sir Michael Caine</p>
+        <p class="krim-portrait-typ">SX4w3 &middot; Sexueller Typ 4 mit Dreierflügel</p>
+        <p class="krim-portrait-subtitle">Britischer Schauspieler, 1933&ndash;2026 &ndash; &rsaquo;The Ipcress File&lsaquo;, &rsaquo;Alfie&lsaquo;, &rsaquo;Hannah and Her Sisters&lsaquo; &ndash; Tierentsprechung: Chihuahua</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Der Chihuahua aus Rotherhithe: das Arbeiterkind, das nicht klein bleiben wollte</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der <strong>Chihuahua</strong> ist klein, aber er tritt auf, als gehöre ihm der Raum. Michael Caine wurde am 14. März 1933 als Maurice Joseph Micklewhite im St Olave&rsquo;s Hospital in Rotherhithe im Osten Londons geboren. Sein Vater war Träger auf dem Fischmarkt, seine Mutter Putzfrau. Die Familie lebte in Armut im Süden der Stadt, im Krieg wurde das Kind aufs Land evakuiert. Beim Wehrdienst kam er in den Koreakrieg; danach stand er in der Provinz auf der Bühne. Den Künstlernamen, mit dem er berühmt wurde, nahm er von einem Kinoplakat des Films &rsaquo;The Caine Mutiny&lsaquo;, zuerst hatte er sich Michael Scott genannt, doch der Name war schon vergeben.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Die sexuelle Vier: der Kampf um den eigenen Platz</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Die Vier fühlt sich anders und sucht den Ausdruck, der dieses Anderssein sichtbar macht. Die <strong>sexuelle Vier (SX4)</strong> nannte Claudio Naranjo den Subtyp des ›Konkurrenzneids‹ (Competition): Sie vergleicht sich mit denen, die scheinbar mehr haben, und setzt dem eine Intensität entgegen, die keine Halbheiten kennt. Bei Caine ist das der Wille, in einer Branche zu bestehen, in der die Klasse über die Rolle entschied. Er kam als Cockney, als Sohn der Londoner Arbeiterviertel, in eine Welt vornehmer Akzente und behielt seine Sprache, bis sie zum Markenzeichen wurde.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Der Dreierflügel: Fleiß, Wirkung und Erfolg</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der <strong>Dreierflügel (w3)</strong> gibt der Vier Zielstrebigkeit und den Blick auf die Wirkung. Caine war kein Träumer der Außenseiterrolle: Er arbeitete, nach Berichten in rund 160 Filmen über sechs Jahrzehnte, und er sprach offen darüber, dass die Alternative zum Beruf für ihn die Fabrik gewesen wäre. Er schrieb Erinnerungsbücher, gab eine Lehrreihe über das Spiel vor der Kamera (›Acting in Film‹, ›Schauspielen im Film‹) und beteiligte sich 1976 mit Peter Langan an der Londoner Brasserie ›Langan&rsquo;s‹. Der Außenseiter wollte dazugehören, ohne sich zu verbiegen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Die Substanz: Zurückhaltung vor der Kamera</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Was Caine auszeichnet, ist die Kunst des Weglassens. In ›Zulu‹ (1964) spielte er den Leutnant Bromhead, in ›The Ipcress File‹ (1965) den Agenten Harry Palmer, einen Spion mit Brille und Arbeiterherkunft, der kocht und über die Bürokratie schimpft, ein Gegenentwurf zu James Bond. ›Alfie‹ (1966) machte ihn international bekannt: Er wendet sich als Frauenheld direkt an die Kamera und erzählt dem Publikum sein Leben, bis das Lachen im Hals stecken bleibt (Oscar-Nominierung). Es folgten der kalte Gangster in ›Get Carter‹ (1971), das Duell mit Laurence Olivier in ›Sleuth‹ (1972), ›The Man Who Would Be King‹ (1975) an der Seite von Sean Connery und der Lehrer in ›Educating Rita‹ (1983).</p>
+          <p class="vb-intro">Zweimal gewann er den Oscar als bester Nebendarsteller, für ›Hannah and Her Sisters‹ (1986) und ›The Cider House Rules‹ (1999); insgesamt wurde er sechsmal nominiert. In seiner späteren Laufbahn war er der Butler Alfred in Christopher Nolans ›Batman‹-Trilogie und ein verlässlicher Gast in Nolans Filmen wie ›The Prestige‹, ›Inception‹ und ›Interstellar‹. Sein bekannter Rat an junge Schauspieler, vor der Kamera nicht zu blinzeln und die Szene klein zu halten, fasst seine Technik zusammen: Die Wirkung entsteht durch Ruhe. Im Jahr 2000 wurde er zum Ritter geschlagen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Parallelen im selben Subtyp: Charlie Chaplin, James Dean und Prince</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Die engste Parallele ist <a href="javascript:void(0)" data-route="beruehmte-charlie-chaplin">Charlie Chaplin</a> (SX4w3): Auch er kam aus dem armen London und verwandelte die Herkunft in Wirkung. <a href="javascript:void(0)" data-route="beruehmte-james-dean">James Dean</a> (SX4w3) machte sein Anderssein zur Rebellenfigur, <a href="javascript:void(0)" data-route="beruehmte-prince-rogers-nelson">Prince</a> (SX4w3) setzte dem Konkurrenzdruck eine eigene Welt entgegen. Caine ist der Ruhigste dieser Reihe: Wo die anderen laut anders sind, macht er das Anderssein zur Beiläufigkeit.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Licht und Schatten der sexuellen Vier mit Dreierflügel</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Das Licht liegt im Humor, mit dem Caine über sich selbst und die eigene Herkunft sprach, und in der Treue: 1973 heiratete er Shakira Baksh, die Ehe hielt bis zu seinem Tod, über fünfzig Jahre. Aus einer ersten Ehe mit der Schauspielerin Patricia Haines stammt seine Tochter Dominique. Der Schatten der Vier ist das Gefühl, nicht dazuzugehören, und der Dreierflügel macht daraus Leistung. Sein Halbbruder David, der an Epilepsie litt, lebte jahrelang in einer Anstalt, was die Familie verschwieg; Caine hat das später öffentlich gemacht. Auch dass er in jungen Jahren stark rauchte und trank, hat er nicht verschwiegen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Tod und Einordnung</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Nach &rsaquo;The Great Escaper&lsaquo; (2023) erklärte Caine seinen Abschied vom Schauspielen. Sir Michael Caine starb am 1. Dezember 2026 im Alter von 93 Jahren zu Hause in London, nach der Mitteilung der Familie friedlich und im Beisein seiner Frau Shakira, seiner Kinder und Enkel. Der Junge aus Rotherhithe, der nicht klein bleiben wollte, hat seine Vier in Leistung verwandelt und dabei den Humor behalten.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/sx4", label:"SX4 – Der Chihuahua: Subtyp-Profil"},
+        {route:"lebensmusterkompass/sx4", label:"Lebensmusterkompass: SX4 – Chihuahua"},
+        {route:"beruehmte-charlie-chaplin", label:"Porträt: Charlie Chaplin (SX4w3)"},
+        {route:"beruehmte-james-dean", label:"Porträt: James Dean (SX4w3)"},
+        {route:"beruehmte-prince-rogers-nelson", label:"Porträt: Prince (SX4w3)"},
+      ])}
+    </div>
+  `);
+}

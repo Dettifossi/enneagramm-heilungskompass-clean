@@ -493,6 +493,8 @@ const ROUTES = [
   { hash: "en/#beruehmte-john-travolta", label: "Neues EN-Porträt: John Travolta" },
   { hash: "#beruehmte-jack-nicholson", label: "Neues Porträt: Jack Nicholson" },
   { hash: "en/#beruehmte-jack-nicholson", label: "Neues EN-Porträt: Jack Nicholson" },
+  { hash: "#beruehmte-michael-caine", label: "Neues Porträt: Michael Caine" },
+  { hash: "en/#beruehmte-michael-caine", label: "Neues EN-Porträt: Michael Caine" },
   { hash: "#beruehmte-victor-hugo", label: "Neues Porträt: Victor Hugo" },
   { hash: "en/#beruehmte-victor-hugo", label: "Neues EN-Porträt: Victor Hugo" },
   { hash: "#beruehmte-lisa-kauff", label: "Neues Porträt: Lisa Kauff" },

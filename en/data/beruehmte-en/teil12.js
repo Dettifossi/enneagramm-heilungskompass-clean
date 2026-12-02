@@ -3292,3 +3292,70 @@ export function maxMuellerPortraitPage() {
     </div>
   `);
 }
+
+export function michaelCainePortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Famous Personalities")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-michael-caine-portrait.jpg" alt="Michael Caine – Portrait" class="krim-portrait-img" loading="lazy" onerror="this.onerror=null;this.src='/assets/portraits/beruehmte-michael-caine-portrait.jpg'" />
+        </div>
+        <p class="krim-portrait-name">Sir Michael Caine</p>
+        <p class="krim-portrait-typ">SX4w3 &middot; Sexual Type 4 with a Three-Wing</p>
+        <p class="krim-portrait-subtitle">British actor, 1933&ndash;2026 &ndash; &lsquo;The Ipcress File&rsquo;, &lsquo;Alfie&rsquo;, &lsquo;Hannah and Her Sisters&rsquo; &ndash; Animal correspondence: Chihuahua</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. The Chihuahua from Rotherhithe: The Working-Class Boy Who Did Not Want to Stay Small</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The <strong>chihuahua</strong> is small, yet it walks in as if the room belonged to it. Michael Caine was born on 14 March 1933 as Maurice Joseph Micklewhite at St Olave&rsquo;s Hospital in Rotherhithe, in east London. His father was a porter at the fish market, his mother a charwoman. The family lived in poverty in the south of the city, and during the war the child was evacuated to the countryside. National service took him into the Korean War; afterwards he performed on stage in the provinces. The stage name that made him famous he took from a cinema poster for ›The Caine Mutiny‹; he had first called himself Michael Scott, but that name was already taken.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. The Sexual Four: The Fight for One&rsquo;s Own Place</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The Four feels different and seeks the expression that makes this difference visible. Claudio Naranjo called the <strong>sexual Four (SX4)</strong> the subtype of ›competition‹: it compares itself with those who seem to have more and answers with an intensity that knows no half measures. In Caine this is the will to hold his own in a profession where class decided the role. He came as a Cockney, a son of London&rsquo;s working-class districts, into a world of refined accents, and he kept his speech until it became a trademark.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. The Three-Wing: Diligence, Impact and Success</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The <strong>Three-wing (w3)</strong> gives the Four purposefulness and an eye for impact. Caine was no dreamer of the outsider role: he worked, according to reports in about 160 films over six decades, and he said openly that the alternative to his profession would have been the factory. He wrote memoirs, gave a teaching series on acting for the camera (›Acting in Film‹) and in 1976 became a partner with Peter Langan in the London brasserie ›Langan&rsquo;s‹. The outsider wanted to belong without bending himself out of shape.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. The Substance: Restraint in Front of the Camera</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">What sets Caine apart is the art of leaving things out. In ›Zulu‹ (1964) he played Lieutenant Bromhead, in ›The Ipcress File‹ (1965) the agent Harry Palmer, a spy with glasses and a working-class background who cooks and grumbles about bureaucracy, the counter-image to James Bond. ›Alfie‹ (1966) made him internationally known: as a womaniser he turns directly to the camera and tells the audience his life until the laughter sticks in the throat (Oscar nomination). Then came the cold gangster in ›Get Carter‹ (1971), the duel with Laurence Olivier in ›Sleuth‹ (1972), ›The Man Who Would Be King‹ (1975) alongside Sean Connery and the teacher in ›Educating Rita‹ (1983).</p>
+          <p class="vb-intro">Twice he won the Oscar as best supporting actor, for ›Hannah and Her Sisters‹ (1986) and ›The Cider House Rules‹ (1999); in all he was nominated six times. In his later career he was the butler Alfred in Christopher Nolan&rsquo;s ›Batman‹ trilogy and a regular in Nolan&rsquo;s films such as ›The Prestige‹, ›Inception‹ and ›Interstellar‹. His well-known advice to young actors, not to blink in front of the camera and to keep the scene small, sums up his technique: the effect comes from stillness. In 2000 he was knighted.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Parallels in the Same Subtype: Charlie Chaplin, James Dean and Prince</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The closest parallel is <a href="javascript:void(0)" data-route="beruehmte-charlie-chaplin">Charlie Chaplin</a> (SX4w3): he too came out of poor London and turned his origins into impact. <a href="javascript:void(0)" data-route="beruehmte-james-dean">James Dean</a> (SX4w3) made his otherness into a rebel figure, <a href="javascript:void(0)" data-route="beruehmte-prince-rogers-nelson">Prince</a> (SX4w3) set a world of his own against the pressure of competition. Caine is the quietest of this line: where the others are loudly different, he turns being different into casualness.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Light and Shadow of the Sexual Four with a Three-Wing</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The light lies in the humour with which Caine spoke about himself and his origins, and in loyalty: in 1973 he married Shakira Baksh, and the marriage lasted until his death, over fifty years. His daughter Dominique comes from a first marriage to the actress Patricia Haines. The shadow of the Four is the feeling of not belonging, and the Three-wing turns it into achievement. His half-brother David, who suffered from epilepsy, lived for years in an institution, which the family kept quiet; Caine later made this public. He also did not conceal that in his younger years he smoked and drank heavily.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Death and Assessment</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">After ›The Great Escaper‹ (2023) Caine announced his retirement from acting. Sir Michael Caine died on 1 December 2026 at the age of 93 at home in London, peacefully according to a statement from his family and surrounded by his wife Shakira, his children and grandchildren. The boy from Rotherhithe who did not want to stay small turned his Four into achievement and kept his humour on the way.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "The nine types in depth – protective patterns, passions, and the path to essence.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 subtypes: passions, protective strategies, and healing paths from therapeutic practice.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 character profiles compared – how the subtypes of the same type differ from one another.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"All Famous Personalities"},
+        {route:"subtype/sx4", label:"SX4 – The Chihuahua: Subtype Profile"},
+        {route:"lebensmusterkompass/sx4", label:"Life Pattern Compass: SX4 – Chihuahua"},
+        {route:"beruehmte-charlie-chaplin", label:"Portrait: Charlie Chaplin (SX4w3)"},
+        {route:"beruehmte-james-dean", label:"Portrait: James Dean (SX4w3)"},
+        {route:"beruehmte-prince-rogers-nelson", label:"Portrait: Prince (SX4w3)"},
+      ])}
+    </div>
+  `);
+}
