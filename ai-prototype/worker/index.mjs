@@ -128,7 +128,11 @@ async function askGemini(question, chunks, encyclopediaChunks, apiKey, lang) {
       });
       if (res.ok) {
         const data = await res.json();
-        return data?.candidates?.[0]?.content?.parts?.[0]?.text || "(keine Antwort erhalten)";
+        // Neuere Gemini-Modelle teilen eine Antwort oft in mehrere Teile (teils mit Denk-Teilen davor).
+        // Nur parts[0] zu nehmen schnitt Antworten mitten im Wort ab ("Hallo! Sehr gerne ze").
+        const parts = data?.candidates?.[0]?.content?.parts || [];
+        const text = parts.filter((p) => p && typeof p.text === "string" && !p.thought).map((p) => p.text).join("");
+        return text || "(keine Antwort erhalten)";
       }
       last = `Gemini API Fehler ${res.status} (${model}): ${await res.text()}`;
       if (![429, 500, 503].includes(res.status)) throw new Error(last);
