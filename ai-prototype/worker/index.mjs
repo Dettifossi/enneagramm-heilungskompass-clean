@@ -6,6 +6,7 @@
 import knowledgeDE from "./knowledge.json";
 import knowledgeEN from "./knowledge-en.json";
 import { retrieveRelevantChunks } from "../retrieval.mjs";
+import { verifyAppleJws } from "./apple-jws.mjs";
 
 const SYSTEM_INSTRUCTION_DE = `Du bist "Der Wegweiser", der Wissens-Assistent des Enneagramm-Heilungskompass von Detlef Rathmer.
 Beantworte Fragen AUSSCHLIESSLICH auf Basis der bereitgestellten Quellentexte.
@@ -291,9 +292,50 @@ async function resolvePremiumAccess(request, env) {
   if (!token) return null;
   const email = await env.AUTH_TOKENS.get(`session:${token}`);
   if (!email) return null;
+  if (email.startsWith("apple:")) {
+    // Kauf über die iOS-App (siehe handleApplePremium); liegt bewusst NICHT in SUBSCRIBERS,
+    // damit die Stripe-Erinnerungsmails diese Einträge nie anfassen.
+    const raw = await env.AUTH_TOKENS.get(email);
+    if (!raw) return null;
+    const rec = JSON.parse(raw);
+    if (!rec.expiresAt || new Date(rec.expiresAt) < new Date()) return null;
+    return { email };
+  }
   const sub = await getSubscriberStatus(env, email);
   if (!isSubscriberActive(sub)) return null;
   return { email };
+}
+
+// ---------------------------------------------------------------------------
+// Wegweiser-Premium über Apple (iOS-App „Enneagramm Heilungskompass“).
+// Die App schickt den StoreKit-2-Beleg (jwsRepresentation); geprüft werden Apples
+// Zertifikatskette und Signatur (apple-jws.mjs), App, Produkt und Erstattung.
+// Monats- und Jahresabo (automatisch verlängernd, wie im Web): Ablauf laut Apple (expiresDate).
+const APPLE_BUNDLE_ID = "com.verlagshausrathmer.heilungskompass";
+const APPLE_PREMIUM_PRODUCTS = {
+  "com.verlagshausrathmer.heilungskompass.wegweiser.monat": "abo",
+  "com.verlagshausrathmer.heilungskompass.wegweiser.jahr": "abo",
+};
+async function handleApplePremium(request, env) {
+  if (await isRateLimited(env, "AUTH_LIMITER", clientIp(request))) return tooManyRequests(request);
+  const { jws } = (await readJson(request)) || {};
+  let tx;
+  try { tx = await verifyAppleJws(jws); }
+  catch (e) { return jsonResponse(request, { error: "Kaufbeleg nicht gültig." }, 400); }
+  const art = APPLE_PREMIUM_PRODUCTS[tx.productId];
+  if (tx.bundleId !== APPLE_BUNDLE_ID || !art || !tx.originalTransactionId) {
+    return jsonResponse(request, { error: "Kaufbeleg passt nicht zum Wegweiser." }, 400);
+  }
+  if (tx.revocationDate) return jsonResponse(request, { error: "Kauf wurde erstattet." }, 403);
+  const expiresMs = art === "abo" ? Number(tx.expiresDate) : Number(tx.purchaseDate) + 365 * 24 * 60 * 60 * 1000;
+  if (!expiresMs || expiresMs < Date.now()) return jsonResponse(request, { error: "Zugang abgelaufen." }, 403);
+  const key = `apple:${tx.originalTransactionId}`;
+  const expiresAt = new Date(expiresMs).toISOString();
+  await env.AUTH_TOKENS.put(key, JSON.stringify({
+    productId: tx.productId, expiresAt, environment: tx.environment || "", updatedAt: new Date().toISOString(),
+  }), { expiration: Math.floor(expiresMs / 1000) + 7 * 24 * 60 * 60 });
+  const sessionToken = await issueSessionToken(env, key);
+  return jsonResponse(request, { sessionToken, expiresAt });
 }
 
 async function handleAuthRequestLink(request, env) {
@@ -1002,6 +1044,9 @@ export default {
       }
       if (url.pathname === "/auth/verify" && request.method === "GET") {
         return await handleAuthVerify(request, env);
+      }
+      if (url.pathname === "/apple/premium" && request.method === "POST") {
+        return await handleApplePremium(request, env);
       }
       if (url.pathname === "/auth/verify-code" && request.method === "POST") {
         return await handleAuthVerifyCode(request, env);
