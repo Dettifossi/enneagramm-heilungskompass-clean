@@ -2,9 +2,12 @@
 // Nicht eindeutig zuordenbare Personen fehlen absichtlich (dann kein PDF-Knopf). Neue Porträts: Route hier ergänzen, wenn die Person verstorben ist.
 export const VERSTORBEN = new Set([
   "beruehmte-ada-lovelace",
+  "beruehmte-michael-caine",
+  "beruehmte-victor-hugo",
   "beruehmte-adam-smith",
   "beruehmte-alain-delon",
   "beruehmte-alan-turing",
+  "beruehmte-anna-nicole-smith",
   "beruehmte-alan-watts",
   "beruehmte-albert-einstein",
   "beruehmte-albert-schweitzer",

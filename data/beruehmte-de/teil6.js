@@ -3139,26 +3139,26 @@ export function heinoPortraitPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-heino-portrait.jpg" alt="Heino – Porträt" class="krim-portrait-img" loading="lazy" />
         </div>
         <p class="krim-portrait-name">Heino</p>
-        <p class="krim-portrait-typ">SX3w2 &middot; Sexueller Typ 3 mit Zweierflügel</p>
-        <p class="krim-portrait-subtitle">Deutscher Sänger (Volkslieder und Schlager), geb. 1938 &ndash; ›Blau blüht der Enzian‹ &ndash; Tierentsprechung: Pfau</p>
+        <p class="krim-portrait-typ">SX7w8 &middot; Sexueller Typ 7 mit Achterflügel</p>
+        <p class="krim-portrait-subtitle">Deutscher Sänger (Volkslieder und Schlager), geb. 1938 &ndash; ›Blau blüht der Enzian‹ &ndash; Tierentsprechung: Schimpanse</p>
       </div>
       <div class="page-content">
 
-        <h2 class="vb-section">1. Der Pfau: der Bäckerlehrling aus Düsseldorf-Oberbilk</h2>
+        <h2 class="vb-section">1. Der Schimpanse: der Bäckerlehrling aus Düsseldorf-Oberbilk</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Der <strong>Pfau</strong> schlägt sein Rad nicht für sich allein, sondern dann, wenn jemand zusieht. Heino wurde am 13. Dezember 1938 in Düsseldorf-Oberbilk als Heinz Georg Kramm geboren. Sein Vater, der Zahnarzt Heinrich Fritz Kramm, fiel am 2. August 1941 im Krieg; seine Mutter Franziska zog ihn und seine Schwester auf. Die Familie lebte bis 1945 in Pommern, wohin sie evakuiert worden war, und kehrte nach Kriegsende nach Düsseldorf zurück.</p>
+          <p class="vb-intro">Der <strong>Schimpanse</strong> ist neugierig, beweglich und immer dort, wo gerade etwas geschieht, am liebsten mitten in einer Gruppe, die er mitreißt. Heino wurde am 13. Dezember 1938 in Düsseldorf-Oberbilk als Heinz Georg Kramm geboren. Sein Vater, der Zahnarzt Heinrich Fritz Kramm, fiel am 2. August 1941 im Krieg; seine Mutter Franziska zog ihn und seine Schwester auf. Die Familie lebte bis 1945 in Pommern, wohin sie evakuiert worden war, und kehrte nach Kriegsende nach Düsseldorf zurück.</p>
           <p class="vb-intro">Die Mutter kaufte ihm ein Akkordeon, bestand aber auf einer Berufsausbildung: Ab August 1952 machte er eine Lehre als Bäcker und Konditor, im Juni 1955 legte er die Gesellenprüfung ab. 1961 sang er im Trio ›OK Singers‹ mit nur mäßigem Erfolg. 1965 entdeckte ihn in Quakenbrück der Produzent Ralf Bendix, der ihn rund zwanzig Jahre lang betreute; die B-Seite seiner ersten Single, ›Jenseits des Tales‹, verkaufte sich über 100.000-mal.</p>
         </blockquote>
 
-        <h2 class="vb-section">2. Die sexuelle Drei: eine Darbietung, die für das Gegenüber gemacht ist</h2>
+        <h2 class="vb-section">2. Die sexuelle Sieben: Faszination, die ansteckt</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro"><a href="#beruehmte-claudio-naranjo">Dr. Claudio Naranjo (SO5w4)</a> fasst die sexuelle Drei als ›Charisma‹: die besondere Art, durch persönliche Ausstrahlung Bewunderung zu wecken. In der Enneagramm-Überlieferung wird sie bildhaft auch als der Star oder Movie Star beschrieben, der seine Wirkung ganz auf das Gegenüber richtet. Bei Heino lässt sich das mit der Kunstfigur verbinden, die er über Jahrzehnte aufrechterhalten hat: Aus dem Toupet macht er kein Geheimnis, und die dunkle Sonnenbrille trägt er seit den 1970er-Jahren, nach Berichten wegen hervortretender Augen durch Morbus Basedow. Selbst auf dem Personalausweis (Bad Münstereifel, 2009) trägt er sie.</p>
+          <p class="vb-intro">Die Sieben will Fülle und Bewegung statt Mangel und Stillstand. Die <strong>sexuelle Sieben (SX7)</strong> nannte <a href="#beruehmte-claudio-naranjo">Dr. Claudio Naranjo (SO5w4)</a> den Subtyp der ›Suggestibility‹ (Beeinflussbarkeit durch die Faszination des Augenblicks): Sie wirft sich so vollständig in eine Sache, dass die Anwesenden mitgerissen werden. Bei Heino zeigt sich das in der Kunstfigur, die er über Jahrzehnte mit voller Hingabe verkörpert hat: Aus dem Toupet macht er kein Geheimnis, und die dunkle Sonnenbrille trägt er seit den 1970er-Jahren, nach Berichten wegen hervortretender Augen durch Morbus Basedow. Selbst auf dem Personalausweis (Bad Münstereifel, 2009) trägt er sie. Die Figur ist keine Berechnung, sondern ein Lebensgefühl, in das er ganz hineingeht, und das Publikum geht mit.</p>
           <p class="vb-intro">Die Zeichnung zeigt dichtes, helles, zerzaust gelegtes Haar, eine hohe Stirn mit Querfalten und eine dunkle, eckige Brille mit getönten Gläsern, hinter denen große, wache Augen mit Fältchen und Tränensäcken zu sehen sind. Der Mund ist zu einem breiten Lächeln geöffnet, die Zähne sind sichtbar. Er trägt einen weißen Hemdkragen und ein dunkles Sakko. Der Blick geht gerade nach vorn und wirkt zugewandt.</p>
         </blockquote>
 
-        <h2 class="vb-section">3. Der Zweierflügel: Zuwendung an das Publikum</h2>
+        <h2 class="vb-section">3. Der Achterflügel: Standfestigkeit und Gradlinigkeit</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Der <strong>Zweierflügel (w2)</strong> gibt der Drei Zuwendung und Beziehungsfreude. Bei Heino zeigt sich das in einer höflichen, zugewandten Art, mit der er auf Menschen und sein Publikum zugeht. Er war über 40-mal in der ZDF-Hitparade zu Gast und hatte von 1977 bis 1979 die ZDF-Serie ›Sing mit Heino‹ (14 Folgen), die das Publikum zum Mitsingen einlud. Nach eigener Darstellung fühlt er sich der katholischen Kirche seit der Kindheit verbunden und zündet in jeder neuen Stadt zuerst in einer Kirche eine Kerze an. Im Januar 2026 empfing ihn Papst Leo XIV. zu einer Privataudienz; Heino sprach von einer ›Sternstunde seines Lebens‹.</p>
+          <p class="vb-intro">Der <strong>Achterflügel (w8)</strong> gibt der Sieben Gewicht, Direktheit und die Weigerung, sich etwas vorschreiben zu lassen. Bei Heino zeigt sich das in der Standfestigkeit, mit der er seine Linie über sechs Jahrzehnte gehalten hat, auch gegen Spott und Kritik, und in der Bereitschaft, offen zu sagen, was er denkt. Er war über 40-mal in der ZDF-Hitparade zu Gast und hatte von 1977 bis 1979 die ZDF-Serie ›Sing mit Heino‹ (14 Folgen), die das Publikum zum Mitsingen einlud. Nach eigener Darstellung fühlt er sich der katholischen Kirche seit der Kindheit verbunden und zündet in jeder neuen Stadt zuerst in einer Kirche eine Kerze an. Im Januar 2026 empfing ihn Papst Leo XIV. zu einer Privataudienz; Heino sprach von einer ›Sternstunde seines Lebens‹.</p>
           <p class="vb-intro">Seine dritte Frau, die Sängerin und Schauspielerin Hannelore Kramm, lernte er 1973 bei der Wahl zur Miss Austria in Kitzbühel kennen, wo beide in der Jury saßen. Sie heirateten im April 1979. Hannelore Kramm starb am 8. November 2023 in Kitzbühel; nach Presseberichten kehrte Heino bald danach auf die Bühne zurück.</p>
         </blockquote>
 
@@ -3168,15 +3168,15 @@ export function heinoPortraitPage() {
           <p class="vb-intro">Am 1. Februar 2013 erschien sein Coveralbum ›Mit freundlichen Grüßen‹ mit zwölf Fassungen von Pop-, Hip-Hop- und Rocksongs; es erreichte Platz 1 der deutschen Charts. Am 1. August 2013 trat er beim Wacken Open Air mit Rammstein auf (›Sonne‹), 2014 folgte ›Schwarz blüht der Enzian‹ mit Metal-Neuinterpretationen (Platz 11). Rap-Fassungen von ›Enzian‹ und ›Schwarzbraun ist die Haselnuss‹ hatte es schon 1989 gegeben. 2015 erhielt er den Karl-Valentin-Orden, 2019 wurde er Ehrenbürger von Bad Münstereifel.</p>
         </blockquote>
 
-        <h2 class="vb-section">5. Parallelen im selben Subtyp: Helene Fischer, Vicky Leandros und Dieter Bohlen</h2>
+        <h2 class="vb-section">5. Parallelen im selben Subtyp: Adriano Celentano, Shakira und John Travolta</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro"><a href="#beruehmte-helene-fischer">Helene Fischer (SX3w2)</a> teilt mit Heino Subtyp und Flügel: Beide richten die Wirkung auf den einen Moment mit dem Publikum, bei ihr als akrobatische Show, bei ihm als Kunstfigur mit Mitsing-Charakter. <a href="#beruehmte-vicky-leandros">Vicky Leandros (SX3w2)</a> ist ebenfalls Schlagersängerin mit Zweierflügel. <a href="#beruehmte-dieter-bohlen">Dieter Bohlen (SX3w4)</a> hat denselben Subtyp mit Viererflügel; bei ihm steht die Pose im Vordergrund, bei Heino die Höflichkeit.</p>
+          <p class="vb-intro"><a href="#beruehmte-adriano-celentano">Adriano Celentano (SX7w8)</a> ist der nächste Verwandte: ein Sänger, der mit einer unverwechselbaren Bühnenfigur ein ganzes Land mitriss und über Jahrzehnte nicht aufhörte. <a href="#beruehmte-shakira">Shakira (SX7w8)</a> verwandelt Musik in gemeinsamen Rausch, und <a href="#beruehmte-john-travolta">John Travolta (SX7w8)</a> steckt mit Bewegung an, wo Heino mit dem Lied ansteckt. Alle drei halten durch, wenn es hart wird, und alle drei finden ihr Publikum dort, wo die Gemeinschaft anfängt.</p>
         </blockquote>
 
         <h2 class="vb-section">6. Verlust und Weitermachen</h2>
         <blockquote class="vb-blockquote">
           <p class="vb-intro">Heino hatte eine Tochter, Petra, die 1968 außerhalb einer Ehe geboren wurde; nach Presseberichten erfuhr er erst Jahre nach ihrer Geburt von ihr. Im November 2003 nahm sich Petra im Alter von 35 Jahren das Leben. Die Nachricht erreichte ihn auf einer Mittelmeer-Kreuzfahrt an Bord der ›Costa Victoria‹, auf der er für Auftritte gebucht war. Er blieb an Bord und stand fünf Tage später wieder auf der Bühne. Er sagte, er habe den Auftritt durchgezogen, weil ihm nichts anderes übrig geblieben sei, und: ›Ich glaube, meine Tochter hätte auch gewollt, dass ich singe.‹ Kritik an diesem Schritt ließ er nach eigener Aussage an sich abprallen. Zum zehnten Todestag 2013 nannte er ihren Tod den schlimmsten Tag seines Lebens; in einer Dokumentation von 2026 spricht er ausführlich darüber.</p>
-          <p class="vb-intro">Dass er weitermachte, lässt sich mit dem Muster der Drei verbinden, die auch im Verlust handlungsfähig bleibt und den Auftritt vor das Gefühl stellt. Ob das Schutz oder Verdrängung war, kann ein Blick von außen nicht entscheiden; er selbst beschreibt es als Pflicht und als das, was seine Tochter gewollt hätte.</p>
+          <p class="vb-intro">Dass er weitermachte, passt zur Sieben mit Achterflügel: Die Sieben weicht dem Schmerz in die Bewegung aus, der Achterflügel verbietet das Zusammenbrechen. Der Auftritt wurde zum Halt, und Heino beschreibt ihn selbst als Pflicht und als das, was seine Tochter gewollt hätte.</p>
         </blockquote>
 
         <h2 class="vb-section">7. Reibung und Kontroversen</h2>
@@ -3188,7 +3188,7 @@ export function heinoPortraitPage() {
         <h2 class="vb-section">8. Stand und Einordnung</h2>
         <blockquote class="vb-blockquote">
           <p class="vb-intro">Heino ist mit 87 Jahren weiter aktiv: Die Tournee ›Made in Germany‹ umfasst rund 100 Auftritte in 2025 und 2026, eine Fortsetzung ist für 2027 geplant, dazu kommen Auftritte im Bierkönig auf Mallorca (Stand 28. Oktober 2026).</p>
-          <p class="vb-intro">Für die sexuelle Drei mit Zweierflügel liegt ein Entwicklungsweg darin, dass die Wirkung nicht allein an der Rolle hängt, sondern auch dort trägt, wo keine Bühne ist. Bei Heino lässt sich das mit zwei Einschnitten verbinden: 2003 stand er fünf Tage nach dem Tod seiner Tochter wieder auf der Bühne, 2023 kehrte er nach dem Tod seiner Frau bald zurück. Beide Male zeigt sich das Weitermachen, das zur Drei gehört: Die Hingabe an das Publikum trägt, und zugleich bleibt die Frage, was diese Hingabe trägt, wenn der Mensch hinter der Figur getroffen ist.</p>
+          <p class="vb-intro">Für die sexuelle Sieben mit Achterflügel liegt ein Entwicklungsweg darin, dass die Bewegung nicht länger vor dem Schmerz davonläuft, sondern ihm Raum gibt. Bei Heino lässt sich das mit zwei Einschnitten verbinden: 2003 stand er fünf Tage nach dem Tod seiner Tochter wieder auf der Bühne, 2023 kehrte er nach dem Tod seiner Frau bald zurück. Beide Male zeigt sich das Weitermachen, das zur Sieben gehört: Die Hingabe an den Moment trägt, und zugleich bleibt die Frage, was sie trägt, wenn der Mensch hinter der Figur getroffen ist.</p>
         </blockquote>
 
       </div>
@@ -3197,11 +3197,11 @@ export function heinoPortraitPage() {
       ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
       ${relatedLinks([
         {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
-        {route:"subtype/sx3", label:"SX3 – Der Pfau: Subtyp-Profil"},
-        {route:"beruehmte-helene-fischer", label:"Porträt: Helene Fischer (SX3w2)"},
-        {route:"beruehmte-vicky-leandros", label:"Porträt: Vicky Leandros (SX3w2)"},
-        {route:"beruehmte-dieter-bohlen", label:"Porträt: Dieter Bohlen (SX3w4)"},
-        {route:"lebensmusterkompass", label:"Lebensmusterkompass"},
+        {route:"subtype/sx7", label:"SX7 – Der Schimpanse: Subtyp-Profil"},
+        {route:"beruehmte-adriano-celentano", label:"Porträt: Adriano Celentano (SX7w8)"},
+        {route:"beruehmte-shakira", label:"Porträt: Shakira (SX7w8)"},
+        {route:"beruehmte-john-travolta", label:"Porträt: John Travolta (SX7w8)"},
+        {route:"lebensmusterkompass/sx7", label:"Lebensmusterkompass: SX7 – Schimpanse"},
       ])}
     </div>
   `);

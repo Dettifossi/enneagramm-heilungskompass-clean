@@ -11,7 +11,7 @@ _LAZY_DATA.beziehungen = { spec: "../data/beziehungspaarungen.js", assign: m => 
 import { DIFFERENZIERUNGEN } from "../data/differenzierungen.js?v=5";
 let SITUATIONSKOMPASS = null;
 _LAZY_DATA.situationskompass = { spec: "../data/situationskompass.js", assign: m => { SITUATIONSKOMPASS = m.SITUATIONSKOMPASS; } };
-import { registerEntries, registerEntriesEN } from "../data/register.js?v=527";
+import { registerEntries, registerEntriesEN } from "../data/register.js?v=542";
 import { psychogrammErklaerung, psychogrammDaten } from "../data/psychogramme-erklaerung.js?v=3";
 import { TIERENTSPRECHUNGEN_EN as TIERENTSPRECHUNGEN } from "../data/tierentsprechungen_en.js?v=1";
 import { VERHALTEN_EN as VERHALTEN } from "../data/verhalten_en.js?v=1";
@@ -147,6 +147,14 @@ const mohammedPortraitPage = () => _lazyPage("./data/beruehmte-en/teil1.js", "mo
 const natalieDormerPortraitPage = () => _lazyPage("./data/beruehmte-en/teil1.js", "natalieDormerPortraitPage");
 const ninaChubaPortraitPage = () => _lazyPage("./data/beruehmte-en/teil1.js", "ninaChubaPortraitPage");
 const pierceBrosnanPortraitPage = () => _lazyPage("./data/beruehmte-en/teil1.js", "pierceBrosnanPortraitPage");
+const stefanLoiblPortraitPage = () => _lazyPage("./data/beruehmte-en/teil17.js", "stefanLoiblPortraitPage");
+const paulinaKrasaPortraitPage = () => _lazyPage("./data/beruehmte-en/teil17.js", "paulinaKrasaPortraitPage");
+const edYardeniPortraitPage = () => _lazyPage("./data/beruehmte-en/teil17.js", "edYardeniPortraitPage");
+const reeveCollinsPortraitPage = () => _lazyPage("./data/beruehmte-en/teil17.js", "reeveCollinsPortraitPage");
+const saffronBurrowsPortraitPage = () => _lazyPage("./data/beruehmte-en/teil17.js", "saffronBurrowsPortraitPage");
+const lisaMariaPotthoffPortraitPage = () => _lazyPage("./data/beruehmte-en/teil17.js", "lisaMariaPotthoffPortraitPage");
+const rianneVanRompaeyPortraitPage = () => _lazyPage("./data/beruehmte-en/teil17.js", "rianneVanRompaeyPortraitPage");
+const laisRibeiroPortraitPage = () => _lazyPage("./data/beruehmte-en/teil17.js", "laisRibeiroPortraitPage");
 const jeanMaraisPortraitPage = () => _lazyPage("./data/beruehmte-en/teil17.js", "jeanMaraisPortraitPage");
 const martinaGedeckPortraitPage = () => _lazyPage("./data/beruehmte-en/teil10.js", "martinaGedeckPortraitPage");
 const joeVitalePortraitPage = () => _lazyPage("./data/beruehmte-en/teil2.js", "joeVitalePortraitPage");
@@ -201,9 +209,10 @@ const sonntagsgeschichtePage = () => _lazyPage("./data/sonntagsgeschichte-en.js"
 const stresslinienSymmetriePage = () => _lazyPage("./data/stresslinien-symmetrie-en.js", "stresslinienSymmetriePage");
 const reizeFastenRuhetagPage = () => _lazyPage("./data/praxistipps-en/reize-fasten-ruhetag.js", "reizeFastenRuhetagPage");
 const gluecklichDreiGewohnheitenPage = () => _lazyPage("./data/praxistipps-en/gluecklich-drei-gewohnheiten.js", "gluecklichDreiGewohnheitenPage");
+const tugendenAlchemistischerWegPage = () => _lazyPage("./data/praxistipps-en/tugenden-alchemistischer-weg.js", "tugendenAlchemistischerWegPage");
 const zweiWegeEgoSelbsterkenntnisPage = () => _lazyPage("./data/praxistipps-en/zwei-wege-ego-selbsterkenntnis.js", "zweiWegeEgoSelbsterkenntnisPage");
 const achtGewohnheitenGlueckPage = () => _lazyPage("./data/praxistipps-en/acht-gewohnheiten-glueck.js", "achtGewohnheitenGlueckPage");
- _lazyPage("./data/praxistipps-en/kino-erwachen.js", "kinoErwachenPage");
+const kinoErwachenPage = () => _lazyPage("./data/praxistipps-en/kino-erwachen.js", "kinoErwachenPage");
 const albertBrooksPortraitPage = () => _lazyPage("./data/beruehmte-en/teil18.js", "albertBrooksPortraitPage");
 const emilyBluntPortraitPage = () => _lazyPage("./data/beruehmte-en/teil7.js", "emilyBluntPortraitPage");
 const rjMittePortraitPage = () => _lazyPage("./data/beruehmte-en/teil13.js", "rjMittePortraitPage");
@@ -578,6 +587,7 @@ const mariaHasbolatPortraitPage = () => _lazyPage("./data/beruehmte-en/teil15.js
 const leonieBeneschPortraitPage = () => _lazyPage("./data/beruehmte-en/teil2.js", "leonieBeneschPortraitPage");
 const clausTheoGaertnerPortraitPage = () => _lazyPage("./data/beruehmte-en/teil15.js", "clausTheoGaertnerPortraitPage");
 const oliverReedPortraitPage = () => _lazyPage("./data/beruehmte-en/teil8.js", "oliverReedPortraitPage");
+const annaNicoleSmithPortraitPage = () => _lazyPage("./data/beruehmte-en/teil17.js", "annaNicoleSmithPortraitPage");
 const wolfgangVoelzPortraitPage = () => _lazyPage("./data/beruehmte-en/teil17.js", "wolfgangVoelzPortraitPage");
 const michaelFassbenderPortraitPage = () => _lazyPage("./data/beruehmte-en/teil7.js", "michaelFassbenderPortraitPage");
 const paulDanoPortraitPage = () => _lazyPage("./data/beruehmte-en/teil7.js", "paulDanoPortraitPage");
@@ -635,6 +645,10 @@ const milanPeschelPortraitPage = () => _lazyPage("./data/beruehmte-en/teil10.js"
 const thomasSchmelzerPortraitPage = () => _lazyPage("./data/beruehmte-en/teil3.js", "thomasSchmelzerPortraitPage");
 const michaelGregerPortraitPage = () => _lazyPage("./data/beruehmte-en/teil15.js", "michaelGregerPortraitPage");
 const johnTravoltaPortraitPage = () => _lazyPage("./data/beruehmte-en/teil11.js", "johnTravoltaPortraitPage");
+const jackNicholsonPortraitPage = () => _lazyPage("./data/beruehmte-en/teil5.js", "jackNicholsonPortraitPage");
+const michaelCainePortraitPage = () => _lazyPage("./data/beruehmte-en/teil12.js", "michaelCainePortraitPage");
+const lewisHowesPortraitPage = () => _lazyPage("./data/beruehmte-en/teil15.js", "lewisHowesPortraitPage");
+const abdulHayyHoldijkPortraitPage = () => _lazyPage("./data/beruehmte-en/teil3.js", "abdulHayyHoldijkPortraitPage");
 const wietskeVanTongerenPortraitPage = () => _lazyPage("./data/beruehmte-en/teil12.js", "wietskeVanTongerenPortraitPage");
 const heleneSpillingOedegaardPortraitPage = () => _lazyPage("./data/beruehmte-en/teil8.js", "heleneSpillingOedegaardPortraitPage");
 const duncanHaldanePortraitPage = () => _lazyPage("./data/beruehmte-en/teil9.js", "duncanHaldanePortraitPage");
@@ -1956,6 +1970,42 @@ const BERUEHMT_PORTRAITS = [
     heading:"Claus Theo G\u00e4rtner \u2013 Self-Preservation Type 1",
     teaser:"SP1w9 \u00b7 b. 1943 in Berlin. Actor, 32 years \u2018Matula\u2019 in \u2018Ein Fall f\u00fcr zwei\u2019. The eagle that quietly looks closely. Animal correspondence: Eagle.",
     land:"Germany", tags:["Acting","Film"], gender:"m"},
+{ route:"beruehmte-anna-nicole-smith", name:"Anna Nicole Smith", added:"2026-11-30", subtyp:"SX6w7",
+    heading:"Anna Nicole Smith – Sexual Type 6",
+    teaser:"SX6w7 · 1967–2007. American model and television personality: Playmate of the Year 1993, face of the Guess campaign, ‘The Anna Nicole Show’. The wolf who wanted to be noticed. Animal correspondence: Wolf.",
+    land:"USA", tags:["Fashion","Film"], gender:"f"},
+{ route:"beruehmte-lais-ribeiro", name:"Laís Ribeiro", added:"2026-11-30", subtyp:"SO3w4",
+    heading:"Laís Ribeiro – Social Type 3",
+    teaser:"SO3w4 · born 1989. Brazilian model from Piauí, from nursing student to a fixture on international runways. The cheetah who proves herself where it counts. Animal correspondence: Cheetah.",
+    land:"Brazil", tags:["Fashion"], gender:"f"},
+{ route:"beruehmte-rianne-van-rompaey", name:"Rianne van Rompaey", added:"2026-11-30", subtyp:"SO4w3",
+    heading:"Rianne van Rompaey – Social Type 4",
+    teaser:"SO4w3 · born 1996. Dutch model and actress: from schoolgirl in Wageningen to the top of fashion, then the way toward a worth that does not depend on the last shoot. Animal correspondence: Armadillo.",
+    land:"Netherlands", tags:["Fashion"], gender:"f"},
+{ route:"beruehmte-lisa-maria-potthoff", name:"Lisa Maria Potthoff", added:"2026-11-30", subtyp:"SX6w7",
+    heading:"Lisa Maria Potthoff – Sexual Type 6",
+    teaser:"SX6w7 · born 1978. German actress, the endearing Susi as well as an investigator who can strike back. A she-wolf without a hero's pose. Animal correspondence: Wolf.",
+    land:"Germany", tags:["Acting","Film"], gender:"f"},
+{ route:"beruehmte-saffron-burrows", name:"Saffron Burrows", added:"2026-11-30", subtyp:"SX6w7",
+    heading:"Saffron Burrows – Sexual Type 6",
+    teaser:"SX6w7 · born 1972. British-American actress and former model: at eleven in an anti-racism group, at eleven in acting classes. The she-wolf from Stoke Newington. Animal correspondence: Wolf.",
+    land:"United Kingdom", tags:["Acting","Film"], gender:"f"},
+{ route:"beruehmte-reeve-collins", name:"Reeve Collins", added:"2026-11-30", subtyp:"SO7w6",
+    heading:"Reeve Collins – Social Type 7",
+    teaser:"SO7w6 · American internet and blockchain entrepreneur, co-founder of Tether. He helped put the US dollar on the blockchain and has been building one company after another ever since. The beaver of digital waters. Animal correspondence: Beaver.",
+    land:"USA", tags:["Business","Technology"], gender:"m"},
+{ route:"beruehmte-ed-yardeni", name:"Ed Yardeni", added:"2026-11-30", subtyp:"SO5w6",
+    heading:"Ed Yardeni – Social Type 5",
+    teaser:"SO5w6 · born 1950. American economist and market strategist: he gave the ‘bond vigilantes’ their name and has spent decades making sense of markets for others. The octopus by a sea of data. Animal correspondence: Octopus.",
+    land:"USA", tags:["Business"], gender:"m"},
+{ route:"beruehmte-paulina-krasa", name:"Paulina Krasa", added:"2026-11-30", subtyp:"SO1w2",
+    heading:"Paulina Krasa – Social Type 1",
+    teaser:"SO1w2 · German journalist, podcaster (‘Mordlust’) and presenter. She tells stories of crime and asks how it came about, what happens afterwards and whether those affected are heard. The goose that points out the gap. Animal correspondence: Goose.",
+    land:"Germany", tags:["Media"], gender:"f"},
+{ route:"beruehmte-stefan-loibl", name:"Stefan Loibl", added:"2026-11-30", subtyp:"SX5w6",
+    heading:"Stefan Loibl – Sexual Type 5",
+    teaser:"SX5w6 · Entrepreneur, author and podcaster, co-founder of immocation. A business informatics graduate works through his doubts about property with numbers and turns what he learns into a learning platform. The hedgehog that does the sums first. Animal correspondence: Hedgehog.",
+    land:"Germany", tags:["Business","Media"], gender:"m"},
 { route:"beruehmte-wolfgang-voelz", name:"Wolfgang V\u00f6lz", added:"2026-11-26", subtyp:"SO8w7",
     heading:"Wolfgang V\u00f6lz \u2013 Social Type 8",
     teaser:"SO8w7 \u00b7 1930\u20132018. Actor and dubbing voice: K\u00e4pt\u2019n Blaub\u00e4r, Majestix, Mario de Monti in \u2018Raumpatrouille Orion\u2019, the German voice of Walter Matthau and Mel Brooks. The lion who, for all his gruffness, is there for his pride. Animal correspondence: Lion.",
@@ -2256,9 +2306,9 @@ const BERUEHMT_PORTRAITS = [
     heading:"Michael Douglas – Social Type 1",
     teaser:"SO1w9 · b. 1944 in New Brunswick. American actor and producer (‘Wall Street’, ‘One Flew Over the Cuckoo's Nest’), UN Messenger of Peace since 1998. The goose that put stories about institutions and conscience on the screen.",
     land:"USA", tags:["Schauspiel","Film"], gender:"m"},
-{ route:"beruehmte-heino", name:"Heino", added:"2026-10-28", subtyp:"SX3w2",
-    heading:"Heino – Sexual Type 3",
-    teaser:"SX3w2 · b. 1938 in Düsseldorf. German singer (‘Blau blüht der Enzian’), over 55 million records, a stage persona with sunglasses. The peacock who invites his audience to sing along and is still on tour at 87.",
+{ route:"beruehmte-heino", name:"Heino", added:"2026-10-28", subtyp:"SX7w8",
+    heading:"Heino – Sexual Type 7",
+    teaser:"SX7w8 · b. 1938 in Düsseldorf. German singer (‘Blau blüht der Enzian’), over 55 million records, a stage persona with sunglasses. The chimpanzee who invites his audience to sing along and is still on tour at 87.",
     land:"Deutschland", tags:["Musik"], gender:"m"},
 { route:"beruehmte-john-brown", name:"John Brown", added:"2026-10-28", subtyp:"SX1w9",
     heading:"John Brown – Sexual Type 1",
@@ -2655,6 +2705,34 @@ const BERUEHMT_PORTRAITS = [
     heading:"John Travolta \u2013 Sexual Type 7",
     teaser:"SX7w8 \u00b7 b. 1954. American actor, dancer and pilot (\u2018Saturday Night Fever\u2019, \u2018Grease\u2019, \u2018Pulp Fiction\u2019). The Chimpanzee whose dance infects and who keeps going after the crash.",
     land:"USA", tags:["Schauspiel","Film","Musik"], gender:"m"},
+{ route:"beruehmte-victor-hugo", name:"Victor Hugo", added:"2026-11-30", subtyp:"SE1w9",
+    heading:"Victor Hugo \u2013 Self-Preservation Type 1",
+    teaser:"SE1w9 \u00b7 1802\u20131885. French poet, novelist and politician (\u2018Les Mis\u00e9rables\u2019). The Eagle who turns constant worry into accusation and duty. Animal correspondence: Eagle.",
+    land:"Frankreich", tags:["Literatur","Politik","Geschichte"], gender:"m"},
+{ route:"beruehmte-lisa-kauff", name:"Lisa Kauff", added:"2026-11-30", subtyp:"SE1w2",
+    heading:"Lisa Kauff \u2013 Self-Preservation Type 1",
+    teaser:"SE1w2 \u00b7 Founder of Monkey Yoga, yoga teacher and entrepreneur from Nagold in the Black Forest. The Eagle who turns worry into structure. Animal correspondence: Eagle.",
+    land:"Deutschland", tags:["Sport","Unternehmen"], gender:"w"},
+{ route:"beruehmte-lewis-howes", name:"Lewis Howes", added:"2026-11-30", subtyp:"SO2w3",
+    heading:"Lewis Howes \u2013 Social Type 2",
+    teaser:"SO2w3 \u00b7 b. 1980 in Ohio. Entrepreneur and podcaster. The Golden Retriever who wants to call a whole community together. Animal correspondence: Golden Retriever.",
+    land:"USA", tags:["Medien","Coaching","Sport"], gender:"m"},
+{ route:"beruehmte-abdul-hayy-holdijk", name:"Abdul Hayy Holdijk", added:"2026-11-30", subtyp:"SO5w4",
+    heading:"Abdul Hayy Holdijk \u2013 Social Type 5",
+    teaser:"SO5w4 \u00b7 Dutch Sufi sheikh, homeopath and Enneagram teacher. The Octopus who networks traditions of knowledge. Animal correspondence: Octopus.",
+    land:"Niederlande", tags:["Spiritualit\u00e4t","Medizin","Religion"], gender:"m"},
+{ route:"beruehmte-joerg-kachelmann", name:"J\u00f6rg Kachelmann", added:"2026-11-30", subtyp:"SO9w1",
+    heading:"J\u00f6rg Kachelmann \u2013 Social Type 9",
+    teaser:"SO9w1 \u00b7 b. 1958 in L\u00f6rrach. Swiss meteorologist and broadcaster. The Buffalo who explains the weather in the herd and speaks up. Animal correspondence: Buffalo.",
+    land:"Schweiz", tags:["Medien","Wissenschaft","Fernsehen"], gender:"m"},
+{ route:"beruehmte-michael-caine", name:"Sir Michael Caine", added:"2026-12-02", subtyp:"SX4w3",
+    heading:"Sir Michael Caine \u2013 Sexual Type 4",
+    teaser:"SX4w3 \u00b7 1933\u20132026. British actor (\u2018The Ipcress File\u2019, \u2018Alfie\u2019, \u2018Hannah and Her Sisters\u2019), two Oscars. The Chihuahua from Rotherhithe who as a working-class boy did not want to stay small. Animal correspondence: Chihuahua.",
+    land:"Gro\u00dfbritannien", tags:["Schauspiel","Film"], gender:"m"},
+{ route:"beruehmte-jack-nicholson", name:"Jack Nicholson", added:"2026-11-30", subtyp:"SX7w8",
+    heading:"Jack Nicholson \u2013 Sexual Type 7",
+    teaser:"SX7w8 \u00b7 b. 1937 in Neptune, New Jersey. American actor (\u2018Easy Rider\u2019, \u2018Chinatown\u2019, \u2018One Flew Over the Cuckoo\u2019s Nest\u2019, \u2018The Shining\u2019), twelve Oscar nominations. The Chimpanzee who disappears into his characters and holds charm and danger in one face. Animal correspondence: Chimpanzee.",
+    land:"USA", tags:["Schauspiel","Film","Regie"], gender:"m"},
 { route:"beruehmte-michael-greger", name:"Michael Greger", added:"2026-10-22", subtyp:"SE6w5",
     heading:"Michael Greger \u2013 Self-Preservation Type 6",
     teaser:"SP6w5 \u00b7 b. 1972. American physician and author (\u2018How Not to Die\u2019, NutritionFacts.org). The Rabbit who turns the fear of loss into a system of prevention and documented knowledge.",
@@ -8540,10 +8618,10 @@ function startPage() {
     <section id="begegnung-frei" style="max-width:680px;margin:2rem auto 0;padding:0 1rem;">
       <a href="https://www.verlagshausrathmer.com/enneagram-encounter.html" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;border:2px solid var(--gold,#c4a456);border-radius:14px;padding:1.1rem 1.2rem;background:var(--ivory);">
         <span style="display:inline-block;background:var(--gold,#c4a456);color:#10201d;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:2px 10px;border-radius:10px;font-size:.72rem;">Free</span>
-        <h2 style="font-size:1.05rem;font-weight:700;color:var(--ink);margin:.55rem 0 .4rem;">The Enneagram Encounter</h2>
-        <p style="font-size:.9rem;line-height:1.55;color:var(--ink);margin:0 0 .6rem;">Our second app is truly free: the Enneagram Encounter. It is for friendship, exchange and partnership, for people who know or want to learn about the Enneagram.</p>
+        <h2 style="font-size:1.05rem;font-weight:700;color:var(--ink);margin:.55rem 0 .4rem;">The Enneagram Partner</h2>
+        <p style="font-size:.9rem;line-height:1.55;color:var(--ink);margin:0 0 .6rem;">Our second app is truly free: the Enneagram Partner. It is for friendship, exchange and partnership, for people who know or want to learn about the Enneagram.</p>
         <p style="font-size:.85rem;color:var(--muted);margin:0 0 .8rem;">No purchase needed. It is there for everyone, including everyone who uses the Compass.</p>
-        <span style="display:inline-block;background:var(--gold,#c4a456);color:var(--anthracite,#2c2c2c);font-weight:700;font-size:.9rem;padding:.6rem 1.2rem;border-radius:8px;">Open the Enneagram Encounter for free →</span>
+        <span style="display:inline-block;background:var(--gold,#c4a456);color:var(--anthracite,#2c2c2c);font-weight:700;font-size:.9rem;padding:.6rem 1.2rem;border-radius:8px;">Open the Enneagram Partner for free →</span>
       </a>
     </section>
 
@@ -10184,6 +10262,7 @@ function praxistippsHeilpraktikerPage() {
     { slug:"gluecklich-drei-gewohnheiten", titel:"Happiness Grows in Small Things: Collect Wins, Savor Good Moments, Look Forward", teaser:"Why contentment is so hard to hold on to and how three small habits help: three small wins in the evening, holding good moments for 20 seconds, one thing to look forward to each week.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/gluecklich-drei-gewohnheiten/gluecklich-drei-gewohnheiten-1.jpg", kategorie:"geist" },
     { slug:"zwei-wege-ego-selbsterkenntnis", titel:"Two Paths with the Enneagram: From Building the Ego to Self-Knowledge", teaser:"Why self-optimization with the Enneagram reaches its limits: the ego path of the first half of life, the turning point of midlife and the path of self-knowledge.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/zwei-wege-ego-selbsterkenntnis/zwei-wege-ego-selbsterkenntnis-1.jpg", kategorie:"geist" },
     { slug:"acht-gewohnheiten-glueck", titel:"Eight Small Habits for More Joy – and What the Enneagram Adds", teaser:"From the first minute of the morning to sleep: eight habits and three quiet traps, taken further with the nine Enneagram types.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/acht-gewohnheiten-glueck/acht-gewohnheiten-glueck-1.jpg", kategorie:"geist" },
+    { slug:"tugenden-alchemistischer-weg", titel:"The Virtues of the Enneagram: An Alchemical Path Beyond the Flattening of Words", teaser:"Why serenity, humility and courage are more than moods: the nine virtues as inner alchemy, the transformation of each type&rsquo;s passion through observing, recognising and becoming aware, a path without a finish line.", img:"../assets/schaubilder/tugenden-alchemistischer-weg/tugenden-alchemistischer-weg.jpg", kategorie:"geist" },
   ];
   const TIPP_KATEGORIEN = [
     { id:"koerper", label:"Body & Movement", icon:"🧭" },
@@ -10278,6 +10357,9 @@ function praxistippsHeilpraktikerPage() {
   }
   if (param === "gluecklich-drei-gewohnheiten") {
     return gluecklichDreiGewohnheitenPage();
+  }
+  if (param === "tugenden-alchemistischer-weg") {
+    return tugendenAlchemistischerWegPage();
   }
   if (param === "zwei-wege-ego-selbsterkenntnis") {
     return zweiWegeEgoSelbsterkenntnisPage();
@@ -16649,7 +16731,7 @@ const DYNAMIK_TYPE_NAMES = {
 };
 
 function dynamikDerTypenPage() {
-  const typeColors = ["","#7B7B52","#6B8E6B","#8B5E3C","#4A6670","#5A6E8C","#8B7355","#6B8E8C","#8B3A3A","#5A7A5A"];
+  const typeColors = ["","#5f5f5f","#7a2fa8","#1fa688","#3cbf1f","#124fcc","#8a5222","#d4a800","#a00802","#cc6e00"];
   const cards = Object.entries(DYNAMIK_VIDEOS).map(([num, vid]) => {
     const n = parseInt(num);
     const col = typeColors[n] || "var(--copper)";
@@ -19870,8 +19952,8 @@ function typentestMotivationalPage() {
     const top3 = sorted.slice(0, 3);
 
     const typColors = {
-      1:"#7d593d",2:"#a5603d",3:"#30483d",4:"#5a4070",
-      5:"#243948",6:"#607468",7:"#d4900a",8:"#8b2020",9:"#556b2f"
+      1:"#5f5f5f",2:"#7a2fa8",3:"#1fa688",4:"#3cbf1f",
+      5:"#124fcc",6:"#8a5222",7:"#d4a800",8:"#a00802",9:"#cc6e00"
     };
     const typColor = typColors[topType] || "var(--copper)";
 
@@ -20322,7 +20404,7 @@ function diagnosetestPage() {
         <div class="typentest-card typentest-card--result">
           <div class="diag-result__heading">
             <p class="eyebrow">Your Result</p>
-            <div class="diag-result__typ">Type ${winner.typ} &ndash; ${winner.name}</div>
+            <div class="diag-result__typ" style="color:${typeColor(winner.typ)}">Type ${winner.typ} &ndash; ${winner.name}</div>
             <p class="typentest-intro">Out of ${winner.total} statements, you checked <strong>${winner.score}</strong> as accurate.</p>
             ${TYPKURZ[winner.typ] ? `<p style="font-size:0.95rem;line-height:1.6;color:var(--ink);margin:0.8rem 0 0;font-style:italic;">${TYPKURZ[winner.typ]}</p>` : ""}
           </div>
@@ -41107,7 +41189,7 @@ function differenzierungPage() {
 
 
 function krisenkompassPage() {
-  const typeColors = {"1":"#8b6f47","2":"#7a2d90","3":"#c8860a","4":"#5b4fa0","5":"#2e7d6e","6":"#4a6fa5","7":"#b5870a","8":"#8b2014","9":"#5a7a3a"};
+  const typeColors = {"1":"#5f5f5f","2":"#7a2fa8","3":"#1fa688","4":"#3cbf1f","5":"#124fcc","6":"#8a5222","7":"#d4a800","8":"#a00802","9":"#cc6e00"};
   const typeNames = {"1":"The Reformer","2":"The Helper","3":"The Achiever","4":"The Individualist","5":"The Observer","6":"The Loyalist","7":"The Enthusiast","8":"The Challenger","9":"The Peacemaker"};
 
   const KRISEN = {
@@ -41815,48 +41897,48 @@ function tugendenEnneagrammPage() {
         <div class="tug-intro"><h2>What is a virtue in the Enneagram?</h2><ul><li>It is <strong>not</strong> the moral counterpart of the passion but a <strong>quality of being</strong> that arises by itself through inner work and awareness.</li><li>It is the <strong>transformed energy</strong> of the respective passion or fixation.</li><li>The descriptions of <strong>Claudio Naranjo</strong>, the author's Enneagram teacher, give the passions vivid images and so make the way to virtue clearer.</li></ul></div>
         <h2 class="vb-section tug-h2">Nine passions, nine virtues</h2>
         <div class="tug-grid">
-          <article class="tug-card" style="--tc:#607468;">
+          <article class="tug-card" style="--tc:#5f5f5f;">
             <div class="tug-card__top"><span class="tug-card__num">1</span><span class="tug-card__role">The Reformer</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Anger">Anger, resentment</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Serenity · Composure</span></div>
             <p class="tug-card__text">Being at peace with oneself even when irritation and the drive for perfection are present, without constantly fighting them.</p>
           </article>
-          <article class="tug-card" style="--tc:#c47f6b;">
+          <article class="tug-card" style="--tc:#7a2fa8;">
             <div class="tug-card__top"><span class="tug-card__num">2</span><span class="tug-card__role">The Helper</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Pride">Pride, arrogance</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Humility</span></div>
             <p class="tug-card__text">Giving love without noticing it and without being compared: a wise letting go of the need to be loved oneself.</p>
           </article>
-          <article class="tug-card" style="--tc:#c9a84c;">
-            <div class="tug-card__top"><span class="tug-card__num">3</span><span class="tug-card__role">The Achiever</span></div>
+          <article class="tug-card" style="--tc:#1fa688;">
+            <div class="tug-card__top"><span class="tug-card__num" style="color:#1c1c1c;">3</span><span class="tug-card__role">The Achiever</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Vanity">Vanity, self-deception</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Truthfulness · Authenticity</span></div>
             <p class="tug-card__text">Taking off the mask and living who one is, beyond image, gestures of success and attributions.</p>
           </article>
-          <article class="tug-card" style="--tc:#7a5c8a;">
-            <div class="tug-card__top"><span class="tug-card__num">4</span><span class="tug-card__role">The Individualist</span></div>
+          <article class="tug-card" style="--tc:#3cbf1f;">
+            <div class="tug-card__top"><span class="tug-card__num" style="color:#1c1c1c;">4</span><span class="tug-card__role">The Individualist</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Envy">Envy, begrudging</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Equanimity</span></div>
             <p class="tug-card__text">Being able to feel deeply without being flooded. This is not indifference but freedom from the tyranny of moods and from the illusion that something essential is missing in me.</p>
           </article>
-          <article class="tug-card" style="--tc:#4a7f91;">
+          <article class="tug-card" style="--tc:#124fcc;">
             <div class="tug-card__top"><span class="tug-card__num">5</span><span class="tug-card__role">The Observer</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Avarice">Avarice, greed</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Non-attachment · Detachment</span></div>
             <p class="tug-card__text">Observing with inner spaciousness without dwelling in thoughts: being in knowing without losing oneself in the world of concepts.</p>
           </article>
-          <article class="tug-card" style="--tc:#8a6a3f;">
+          <article class="tug-card" style="--tc:#8a5222;">
             <div class="tug-card__top"><span class="tug-card__num">6</span><span class="tug-card__role">The Loyalist</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Fear">Fear, doubt, mistrust</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Courage</span></div>
             <p class="tug-card__text">Courage is not the absence of fear but the ability to take the next step despite fear, trusting oneself and life.</p>
           </article>
-          <article class="tug-card" style="--tc:#d98c3a;">
-            <div class="tug-card__top"><span class="tug-card__num">7</span><span class="tug-card__role">The Enthusiast</span></div>
+          <article class="tug-card" style="--tc:#d4a800;">
+            <div class="tug-card__top"><span class="tug-card__num" style="color:#1c1c1c;">7</span><span class="tug-card__role">The Enthusiast</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Gluttony">Gluttony, excess</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Sobriety · Temperance</span></div>
             <p class="tug-card__text">Experiencing the moment calmly without fleeing. In this way life can be enjoyed without being lost in it.</p>
           </article>
-          <article class="tug-card" style="--tc:#a5433a;">
+          <article class="tug-card" style="--tc:#a00802;">
             <div class="tug-card__top"><span class="tug-card__num">8</span><span class="tug-card__role">The Challenger</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Lust">Lust, greed, control</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Innocence · Purity of heart</span></div>
             <p class="tug-card__text">Being powerful without dominating others: a strong heart that stays rooted in compassion.</p>
           </article>
-          <article class="tug-card" style="--tc:#6b8f5a;">
-            <div class="tug-card__top"><span class="tug-card__num">9</span><span class="tug-card__role">The Peacemaker</span></div>
+          <article class="tug-card" style="--tc:#cc6e00;">
+            <div class="tug-card__top"><span class="tug-card__num" style="color:#1c1c1c;">9</span><span class="tug-card__role">The Peacemaker</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Sloth">Sloth, self-forgetting</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Right action · Drive</span></div>
             <p class="tug-card__text">Acting consciously from inner presence: rising up, without pause, in encounter, without losing one's own center.</p>
           </article>
@@ -41875,7 +41957,7 @@ function tugendenEnneagrammPage() {
         <h2 class="vb-section tug-h2">Pausing in everyday life: nine examples</h2>
         <p style="font-size:0.98rem;line-height:1.75;margin:0 0 0.9rem;">The focus is on the moment of pausing in which a type recognizes its fixation, does not react automatically and thereby opens the way into virtue. Tap a type to open the example.</p>
         <div class="tug-ex-grid">
-          <details class="tug-ex" style="--tc:#607468;">
+          <details class="tug-ex" style="--tc:#5f5f5f;">
             <summary><span class="tug-card__num">1</span><span class="tug-ex__title">The Reformer<small>Virtue: Serenity · Composure</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixation:</strong> Perfectionism, self-righteousness, suppressed anger</p>
@@ -41884,7 +41966,7 @@ function tugendenEnneagrammPage() {
               <p><strong>Effect:</strong> Suddenly there is peace. You stop imposing your inner rulebook on the world.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#c47f6b;">
+          <details class="tug-ex" style="--tc:#7a2fa8;">
             <summary><span class="tug-card__num">2</span><span class="tug-ex__title">The Helper<small>Virtue: Humility</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixation:</strong> Neediness, helper syndrome, pride</p>
@@ -41893,8 +41975,8 @@ function tugendenEnneagrammPage() {
               <p><strong>Effect:</strong> You accept your neediness without condemning yourself for it. You help or you don't, but free of hidden expectations.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#c9a84c;">
-            <summary><span class="tug-card__num">3</span><span class="tug-ex__title">The Achiever<small>Virtue: Truthfulness · Authenticity</small></span></summary>
+          <details class="tug-ex" style="--tc:#1fa688;">
+            <summary><span class="tug-card__num" style="color:#1c1c1c;">3</span><span class="tug-ex__title">The Achiever<small>Virtue: Truthfulness · Authenticity</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixation:</strong> Image, success, adaptation</p>
               <p><strong>Example:</strong> In a group you talk about a professional success and notice you are exaggerating a little. You act cooler than you are.</p>
@@ -41902,8 +41984,8 @@ function tugendenEnneagrammPage() {
               <p><strong>Effect:</strong> You are ready to show yourself as you are, weaknesses included. It feels more real, and closer.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#7a5c8a;">
-            <summary><span class="tug-card__num">4</span><span class="tug-ex__title">The Individualist<small>Virtue: Equanimity</small></span></summary>
+          <details class="tug-ex" style="--tc:#3cbf1f;">
+            <summary><span class="tug-card__num" style="color:#1c1c1c;">4</span><span class="tug-ex__title">The Individualist<small>Virtue: Equanimity</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixation:</strong> Envy, sense of lack, self-staging</p>
               <p><strong>Example:</strong> You scroll through Instagram, see a colleague on a reading tour and think: “Great. She gets everything. And me? Left behind again.”</p>
@@ -41911,7 +41993,7 @@ function tugendenEnneagrammPage() {
               <p><strong>Effect:</strong> You feel the pull in the heart but do not go into it; you stay conscious. And you notice: you are complete. Now.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#4a7f91;">
+          <details class="tug-ex" style="--tc:#124fcc;">
             <summary><span class="tug-card__num">5</span><span class="tug-ex__title">The Observer<small>Virtue: Non-attachment · Detachment</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixation:</strong> Withdrawal, stinginess with energy, isolation</p>
@@ -41920,7 +42002,7 @@ function tugendenEnneagrammPage() {
               <p><strong>Effect:</strong> You notice the inner defense. Perhaps you call back, perhaps not, but you decide freely and not out of reflex.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#8a6a3f;">
+          <details class="tug-ex" style="--tc:#8a5222;">
             <summary><span class="tug-card__num">6</span><span class="tug-ex__title">The Loyalist<small>Virtue: Courage</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixation:</strong> Fear, doubt, control</p>
@@ -41929,8 +42011,8 @@ function tugendenEnneagrammPage() {
               <p><strong>Effect:</strong> Courage is there, quiet but there. You feel the fear and go on anyway. No security, but clarity.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#d98c3a;">
-            <summary><span class="tug-card__num">7</span><span class="tug-ex__title">The Enthusiast<small>Virtue: Sobriety · Temperance</small></span></summary>
+          <details class="tug-ex" style="--tc:#d4a800;">
+            <summary><span class="tug-card__num" style="color:#1c1c1c;">7</span><span class="tug-ex__title">The Enthusiast<small>Virtue: Sobriety · Temperance</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixation:</strong> Distraction, planning, avoidance of pain</p>
               <p><strong>Example:</strong> You received an unpleasant message. Your impulse: plan something nice, distract, Netflix, chat, book a trip.</p>
@@ -41938,7 +42020,7 @@ function tugendenEnneagrammPage() {
               <p><strong>Effect:</strong> You stay. It hurts, and it passes. No escape route, but inner space arises.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#a5433a;">
+          <details class="tug-ex" style="--tc:#a00802;">
             <summary><span class="tug-card__num">8</span><span class="tug-ex__title">The Challenger<small>Virtue: Innocence · Purity of heart</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixation:</strong> Control, hardness, dominance</p>
@@ -41947,8 +42029,8 @@ function tugendenEnneagrammPage() {
               <p><strong>Effect:</strong> You stay strong but soft. You don't have to fight, you can connect. You lose nothing, you gain closeness.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#6b8f5a;">
-            <summary><span class="tug-card__num">9</span><span class="tug-ex__title">The Peacemaker<small>Virtue: Right action · Drive</small></span></summary>
+          <details class="tug-ex" style="--tc:#cc6e00;">
+            <summary><span class="tug-card__num" style="color:#1c1c1c;">9</span><span class="tug-ex__title">The Peacemaker<small>Virtue: Right action · Drive</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixation:</strong> Self-forgetting, sloth, avoidance of conflict</p>
               <p><strong>Example:</strong> You notice you have again been absorbed in the internet for hours. Your tasks pile up. You think: “Oh, later …”</p>
@@ -42793,14 +42875,14 @@ function mikroimpresionenPage() {
       sx:"Soft, but with an underlying attraction. The gaze seeks connection, draws you in without demanding. Body language is inviting, charmingly passive. Those who look closer discover a calm yet genuine intensity underneath." },
   ];
 
-  const farben = { 1:"#8b5e3c", 2:"#9e4a6a", 3:"#7a6a30", 4:"#5a7058", 5:"#3a6b8a", 6:"#6a5a8a", 7:"#8a6a2a", 8:"#7a3a3a", 9:"#4a7a6a" };
+  const farben = { 1:"#5f5f5f", 2:"#7a2fa8", 3:"#1fa688", 4:"#3cbf1f", 5:"#124fcc", 6:"#8a5222", 7:"#d4a800", 8:"#a00802", 9:"#cc6e00" };
 
   const cards = typen.map(t => {
     const col = farben[t.nr] || "var(--copper)";
     return `
       <div style="margin-bottom:3rem;">
         <div style="display:flex;align-items:center;gap:.7rem;margin-bottom:1rem;">
-          <span style="display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;border-radius:50%;background:${col};color:#fff;font-weight:800;font-size:.9rem;flex-shrink:0;">${t.nr}</span>
+          <span style="display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;border-radius:50%;background:${col};color:${[3,4,7,9].includes(t.nr)?"#1c1c1c":"#fff"};font-weight:800;font-size:.9rem;flex-shrink:0;">${t.nr}</span>
           <h2 style="font-size:1.1rem;font-weight:700;color:var(--ink);margin:0;">Type&nbsp;${t.nr} &ndash; ${t.name}</h2>
         </div>
         <img src="${CDN}assets/mikroimpressionen-${t.nr}.jpg"
@@ -45387,10 +45469,7 @@ function bundeslaenderPage() {
     },
   ];
 
-  const typenFarben = {
-    1: "#c0392b", 2: "#e67e22", 3: "#f1c40f", 4: "#27ae60",
-    5: "#2980b9", 6: "#8e44ad", 7: "#16a085", 8: "#d35400", 9: "#7f8c8d"
-  };
+  const typenFarben = TYPE_COLORS;
 
   const kartenHtml = `
     <div class="bl-karte-wrap">
@@ -48447,7 +48526,7 @@ function subtypeSchaubilderPage() {
       "beruehmte-martha-graham": marthaGrahamPortraitPage,
       "beruehmte-violet-jessop": violetJessopPortraitPage, "beruehmte-christoph-waltz": christophWaltzPortraitPage,
       "beruehmte-alain-delon": alainDelonPortraitPage,
-      "beruehmte-katharina-koenig": katharinaKoenigPortraitPage, "beruehmte-hong-chau": hongChauPortraitPage, "beruehmte-lance-oppenheim": lanceOppenheimPortraitPage, "beruehmte-darren-aronofsky": darrenAronofskyPortraitPage, "beruehmte-robert-mccollum": robertMcCollumPortraitPage, "beruehmte-sheila-de-liz": sheilaDeLizPortraitPage, "beruehmte-wolfgang-niedecken": wolfgangNiedeckenPortraitPage, "beruehmte-johann-lechner": johannLechnerPortraitPage, "beruehmte-hagen-rether": hagenRetherPortraitPage, "beruehmte-thylane-blondeau": thylaneBlondeauPortraitPage, "beruehmte-vitali-klitschko": vitaliKlitschkoPortraitPage, "beruehmte-wladimir-klitschko": wladimirKlitschkoPortraitPage, "beruehmte-henry-maske": henryMaskePortraitPage, "beruehmte-patrick-stewart": patrickStewartPortraitPage, "beruehmte-mike-tyson": mikeTysonPortraitPage, "beruehmte-max-schmeling": maxSchmelingPortraitPage, "beruehmte-julia-koschitz": juliaKoschitzPortraitPage, "beruehmte-dominik-krause": dominikKrausePortraitPage, "beruehmte-curtis-yarvin": curtisYarvinPortraitPage, "beruehmte-peter-thiel": peterThielPortraitPage, "beruehmte-karolina-lodyga": karolinaLodygaPortraitPage, "beruehmte-christiane-hoerbiger": christianeHoerbigerPortraitPage, "beruehmte-danielle-vasinova": danielleVasinovaPortraitPage, "beruehmte-franziska-van-almsick": franziskaVanAlmsickPortraitPage, "beruehmte-johannes-b-kerner": johannesBKernerPortraitPage, "beruehmte-joerg-pilawa": joergPilawaPortraitPage, "beruehmte-sven-platte": svenPlattePortraitPage, "beruehmte-bruce-lee": bruceLeePortraitPage, "beruehmte-falco": falcoPortraitPage, "beruehmte-sarah-paulson": sarahPaulsonPortraitPage, "beruehmte-romina-palm": rominaPalmPortraitPage, "beruehmte-roger-akelius": rogerAkeliusPortraitPage, "beruehmte-larry-sanger": larrySangerPortraitPage, "beruehmte-jimmy-wales": jimmyWalesPortraitPage, "beruehmte-juliane-koepcke": julianeKoepckePortraitPage, "beruehmte-simone-menne": simoneMennePortraitPage, "beruehmte-bradley-cooper": bradleyCooperPortraitPage, "beruehmte-richy-mueller": richyMuellerPortraitPage, "beruehmte-dagi-bee": dagiBeePortraitPage, "beruehmte-viggo-mortensen": viggoMortensenPortraitPage, "beruehmte-jon-erik-hexum": jonErikHexumPortraitPage, "beruehmte-sidney-lumet": sidneyLumetPortraitPage, "beruehmte-vicky-leandros": vickyLeandrosPortraitPage, "beruehmte-christina-plate": christinaPlatePortraitPage, "beruehmte-rolf-zuckowski": rolfZuckowskiPortraitPage, "beruehmte-atze-schroeder": atzeSchroederPortraitPage, "beruehmte-heinz-rudolf-kunze": heinzRudolfKunzePortraitPage, "beruehmte-joshua-richards": joshuaRichardsPortraitPage, "beruehmte-knossi": knossiPortraitPage, "beruehmte-rudi-carrell": rudiCarrellPortraitPage, "beruehmte-johannes-heesters": johannesHeestersPortraitPage, "beruehmte-volker-rosin": volkerRosinPortraitPage, "beruehmte-christian-kohlund": christianKohlundPortraitPage, "beruehmte-isabell-gerschke": isabellGerschkePortraitPage, "beruehmte-ulrich-selz": ulrichSelzPortraitPage, "beruehmte-andreas-gruber": andreasGruberPortraitPage, "beruehmte-duncan-haldane": duncanHaldanePortraitPage, "beruehmte-helene-spilling-odegaard": heleneSpillingOedegaardPortraitPage, "beruehmte-wietske-van-tongeren": wietskeVanTongerenPortraitPage, "beruehmte-john-travolta": johnTravoltaPortraitPage, "beruehmte-michael-greger": michaelGregerPortraitPage, "beruehmte-thomas-schmelzer": thomasSchmelzerPortraitPage, "beruehmte-milan-peschel": milanPeschelPortraitPage, "beruehmte-carlo-masala": carloMasalaPortraitPage, "beruehmte-kevin-kuehnert": kevinKuehnertPortraitPage, "beruehmte-gerald-hoerhan": geraldHoerhanPortraitPage, "beruehmte-heiko-maas": heikoMaasPortraitPage, "beruehmte-fabrice-luchini": fabriceLuchiniPortraitPage, "beruehmte-catherine-deneuve": catherineDeneuvePortraitPage, "beruehmte-6ix9ine": sixNinePortraitPage, "beruehmte-hans-sigl": hansSiglPortraitPage, "beruehmte-don-king": donKingPortraitPage, "beruehmte-arnold-schwarzenegger": arnoldSchwarzeneggerPortraitPage, "beruehmte-russell-means": russellMeansPortraitPage, "beruehmte-nick-nolte": nickNoltePortraitPage, "beruehmte-dietrich-mateschitz": dietrichMateschitzPortraitPage, "beruehmte-wolfgang-grupp": wolfgangGruppPortraitPage, "beruehmte-dany-boon": danyBoonPortraitPage, "beruehmte-wayne-dyer": wayneDyerPortraitPage, "beruehmte-auguste-rodin": augusteRodinPortraitPage, "beruehmte-harry-houdini": harryHoudiniPortraitPage, "beruehmte-ada-lovelace": adaLovelacePortraitPage, "beruehmte-camille-claudel": camilleClaudelPortraitPage, "beruehmte-charlie-chaplin": charlieChaplinPortraitPage, "beruehmte-franz-peter-tebartz-van-elst": franzPeterTebartzVanElstPortraitPage, "beruehmte-john-cusack": johnCusackPortraitPage, "beruehmte-matt-damon": mattDamonPortraitPage, "beruehmte-tom-hardy": tomHardyPortraitPage, "beruehmte-laura-abla": lauraAblaPortraitPage, "beruehmte-katy-obrian": katyOBrianPortraitPage, "beruehmte-sigourney-weaver": sigourneyWeaverPortraitPage, "beruehmte-jessica-biel": jessicaBielPortraitPage, "beruehmte-justin-timberlake": justinTimberlakePortraitPage, "beruehmte-nico-rosberg": nicoRosbergPortraitPage, "beruehmte-lewis-hamilton": lewisHamiltonPortraitPage, "beruehmte-niki-lauda": nikiLaudaPortraitPage, "beruehmte-johannes-gutenberg": johannesGutenbergPortraitPage, "beruehmte-konrad-zuse": konradZusePortraitPage, "beruehmte-javier-tebas": javierTebasPortraitPage, "beruehmte-philippe-sands": philippeSandsPortraitPage, "beruehmte-sean-sherman": seanShermanPortraitPage, "beruehmte-billie-lourd": billieLourdPortraitPage, "beruehmte-ruby-true": rubyTruePortraitPage, "beruehmte-caroline-wozniacki": carolineWozniackiPortraitPage, "beruehmte-kennerly-kitt": kennerlyKittPortraitPage, "beruehmte-camille-kitt": camilleKittPortraitPage, "beruehmte-werner-ablass": wernerAblassPortraitPage, "beruehmte-hubert-benoit": hubertBenoitPortraitPage, "beruehmte-eleanor-roosevelt": eleanorRooseveltPortraitPage, "beruehmte-bruno-groening": brunoGroeningPortraitPage, "beruehmte-joel-goldsmith": joelGoldsmithPortraitPage, "beruehmte-maria-treben": mariaTrebenPortraitPage, "beruehmte-susan-polgar": susanPolgarPortraitPage, "beruehmte-jens-riewa": jensRiewaPortraitPage, "beruehmte-marleen-lohse": marleenLohsePortraitPage, "beruehmte-andrea-sawatzki": andreaSawatzkiPortraitPage, "beruehmte-senta-berger": sentaBergerPortraitPage, "beruehmte-robert-greene": robertGreenePortraitPage, "beruehmte-sofia-polgar": sofiaPolgarPortraitPage, "beruehmte-dieter-thomas-heck": dieterThomasHeckPortraitPage, "beruehmte-ramana-maharshi": ramanaMaharshiPortraitPage, "beruehmte-luke-nichols": lukeNicholsPortraitPage, "beruehmte-matthias-reim": matthiasReimPortraitPage, "beruehmte-prince-rogers-nelson": princeRogersNelsonPortraitPage, "beruehmte-gert-postel": gertPostelPortraitPage,
+      "beruehmte-katharina-koenig": katharinaKoenigPortraitPage, "beruehmte-hong-chau": hongChauPortraitPage, "beruehmte-lance-oppenheim": lanceOppenheimPortraitPage, "beruehmte-darren-aronofsky": darrenAronofskyPortraitPage, "beruehmte-robert-mccollum": robertMcCollumPortraitPage, "beruehmte-sheila-de-liz": sheilaDeLizPortraitPage, "beruehmte-wolfgang-niedecken": wolfgangNiedeckenPortraitPage, "beruehmte-johann-lechner": johannLechnerPortraitPage, "beruehmte-hagen-rether": hagenRetherPortraitPage, "beruehmte-thylane-blondeau": thylaneBlondeauPortraitPage, "beruehmte-vitali-klitschko": vitaliKlitschkoPortraitPage, "beruehmte-wladimir-klitschko": wladimirKlitschkoPortraitPage, "beruehmte-henry-maske": henryMaskePortraitPage, "beruehmte-patrick-stewart": patrickStewartPortraitPage, "beruehmte-mike-tyson": mikeTysonPortraitPage, "beruehmte-max-schmeling": maxSchmelingPortraitPage, "beruehmte-julia-koschitz": juliaKoschitzPortraitPage, "beruehmte-dominik-krause": dominikKrausePortraitPage, "beruehmte-curtis-yarvin": curtisYarvinPortraitPage, "beruehmte-peter-thiel": peterThielPortraitPage, "beruehmte-karolina-lodyga": karolinaLodygaPortraitPage, "beruehmte-christiane-hoerbiger": christianeHoerbigerPortraitPage, "beruehmte-danielle-vasinova": danielleVasinovaPortraitPage, "beruehmte-franziska-van-almsick": franziskaVanAlmsickPortraitPage, "beruehmte-johannes-b-kerner": johannesBKernerPortraitPage, "beruehmte-joerg-pilawa": joergPilawaPortraitPage, "beruehmte-sven-platte": svenPlattePortraitPage, "beruehmte-bruce-lee": bruceLeePortraitPage, "beruehmte-falco": falcoPortraitPage, "beruehmte-sarah-paulson": sarahPaulsonPortraitPage, "beruehmte-romina-palm": rominaPalmPortraitPage, "beruehmte-roger-akelius": rogerAkeliusPortraitPage, "beruehmte-larry-sanger": larrySangerPortraitPage, "beruehmte-jimmy-wales": jimmyWalesPortraitPage, "beruehmte-juliane-koepcke": julianeKoepckePortraitPage, "beruehmte-simone-menne": simoneMennePortraitPage, "beruehmte-bradley-cooper": bradleyCooperPortraitPage, "beruehmte-richy-mueller": richyMuellerPortraitPage, "beruehmte-dagi-bee": dagiBeePortraitPage, "beruehmte-viggo-mortensen": viggoMortensenPortraitPage, "beruehmte-jon-erik-hexum": jonErikHexumPortraitPage, "beruehmte-sidney-lumet": sidneyLumetPortraitPage, "beruehmte-vicky-leandros": vickyLeandrosPortraitPage, "beruehmte-christina-plate": christinaPlatePortraitPage, "beruehmte-rolf-zuckowski": rolfZuckowskiPortraitPage, "beruehmte-atze-schroeder": atzeSchroederPortraitPage, "beruehmte-heinz-rudolf-kunze": heinzRudolfKunzePortraitPage, "beruehmte-joshua-richards": joshuaRichardsPortraitPage, "beruehmte-knossi": knossiPortraitPage, "beruehmte-rudi-carrell": rudiCarrellPortraitPage, "beruehmte-johannes-heesters": johannesHeestersPortraitPage, "beruehmte-volker-rosin": volkerRosinPortraitPage, "beruehmte-christian-kohlund": christianKohlundPortraitPage, "beruehmte-isabell-gerschke": isabellGerschkePortraitPage, "beruehmte-ulrich-selz": ulrichSelzPortraitPage, "beruehmte-andreas-gruber": andreasGruberPortraitPage, "beruehmte-duncan-haldane": duncanHaldanePortraitPage, "beruehmte-helene-spilling-odegaard": heleneSpillingOedegaardPortraitPage, "beruehmte-wietske-van-tongeren": wietskeVanTongerenPortraitPage, "beruehmte-john-travolta": johnTravoltaPortraitPage, "beruehmte-jack-nicholson": jackNicholsonPortraitPage, "beruehmte-michael-caine": michaelCainePortraitPage, "beruehmte-victor-hugo": victorHugoPortraitPage, "beruehmte-lisa-kauff": lisaKauffPortraitPage, "beruehmte-lewis-howes": lewisHowesPortraitPage, "beruehmte-abdul-hayy-holdijk": abdulHayyHoldijkPortraitPage, "beruehmte-joerg-kachelmann": joergKachelmannPortraitPage, "beruehmte-michael-greger": michaelGregerPortraitPage, "beruehmte-thomas-schmelzer": thomasSchmelzerPortraitPage, "beruehmte-milan-peschel": milanPeschelPortraitPage, "beruehmte-carlo-masala": carloMasalaPortraitPage, "beruehmte-kevin-kuehnert": kevinKuehnertPortraitPage, "beruehmte-gerald-hoerhan": geraldHoerhanPortraitPage, "beruehmte-heiko-maas": heikoMaasPortraitPage, "beruehmte-fabrice-luchini": fabriceLuchiniPortraitPage, "beruehmte-catherine-deneuve": catherineDeneuvePortraitPage, "beruehmte-6ix9ine": sixNinePortraitPage, "beruehmte-hans-sigl": hansSiglPortraitPage, "beruehmte-don-king": donKingPortraitPage, "beruehmte-arnold-schwarzenegger": arnoldSchwarzeneggerPortraitPage, "beruehmte-russell-means": russellMeansPortraitPage, "beruehmte-nick-nolte": nickNoltePortraitPage, "beruehmte-dietrich-mateschitz": dietrichMateschitzPortraitPage, "beruehmte-wolfgang-grupp": wolfgangGruppPortraitPage, "beruehmte-dany-boon": danyBoonPortraitPage, "beruehmte-wayne-dyer": wayneDyerPortraitPage, "beruehmte-auguste-rodin": augusteRodinPortraitPage, "beruehmte-harry-houdini": harryHoudiniPortraitPage, "beruehmte-ada-lovelace": adaLovelacePortraitPage, "beruehmte-camille-claudel": camilleClaudelPortraitPage, "beruehmte-charlie-chaplin": charlieChaplinPortraitPage, "beruehmte-franz-peter-tebartz-van-elst": franzPeterTebartzVanElstPortraitPage, "beruehmte-john-cusack": johnCusackPortraitPage, "beruehmte-matt-damon": mattDamonPortraitPage, "beruehmte-tom-hardy": tomHardyPortraitPage, "beruehmte-laura-abla": lauraAblaPortraitPage, "beruehmte-katy-obrian": katyOBrianPortraitPage, "beruehmte-sigourney-weaver": sigourneyWeaverPortraitPage, "beruehmte-jessica-biel": jessicaBielPortraitPage, "beruehmte-justin-timberlake": justinTimberlakePortraitPage, "beruehmte-nico-rosberg": nicoRosbergPortraitPage, "beruehmte-lewis-hamilton": lewisHamiltonPortraitPage, "beruehmte-niki-lauda": nikiLaudaPortraitPage, "beruehmte-johannes-gutenberg": johannesGutenbergPortraitPage, "beruehmte-konrad-zuse": konradZusePortraitPage, "beruehmte-javier-tebas": javierTebasPortraitPage, "beruehmte-philippe-sands": philippeSandsPortraitPage, "beruehmte-sean-sherman": seanShermanPortraitPage, "beruehmte-billie-lourd": billieLourdPortraitPage, "beruehmte-ruby-true": rubyTruePortraitPage, "beruehmte-caroline-wozniacki": carolineWozniackiPortraitPage, "beruehmte-kennerly-kitt": kennerlyKittPortraitPage, "beruehmte-camille-kitt": camilleKittPortraitPage, "beruehmte-werner-ablass": wernerAblassPortraitPage, "beruehmte-hubert-benoit": hubertBenoitPortraitPage, "beruehmte-eleanor-roosevelt": eleanorRooseveltPortraitPage, "beruehmte-bruno-groening": brunoGroeningPortraitPage, "beruehmte-joel-goldsmith": joelGoldsmithPortraitPage, "beruehmte-maria-treben": mariaTrebenPortraitPage, "beruehmte-susan-polgar": susanPolgarPortraitPage, "beruehmte-jens-riewa": jensRiewaPortraitPage, "beruehmte-marleen-lohse": marleenLohsePortraitPage, "beruehmte-andrea-sawatzki": andreaSawatzkiPortraitPage, "beruehmte-senta-berger": sentaBergerPortraitPage, "beruehmte-robert-greene": robertGreenePortraitPage, "beruehmte-sofia-polgar": sofiaPolgarPortraitPage, "beruehmte-dieter-thomas-heck": dieterThomasHeckPortraitPage, "beruehmte-ramana-maharshi": ramanaMaharshiPortraitPage, "beruehmte-luke-nichols": lukeNicholsPortraitPage, "beruehmte-matthias-reim": matthiasReimPortraitPage, "beruehmte-prince-rogers-nelson": princeRogersNelsonPortraitPage, "beruehmte-gert-postel": gertPostelPortraitPage,
       "beruehmte-guenther-krabbenhoeft": guentherKrabbenhoeftPortraitPage,
       "beruehmte-dan-brown": danBrownPortraitPage,
       "beruehmte-gianna-nannini": giannaNanniniPortraitPage,
@@ -49046,7 +49125,7 @@ function subtypeSchaubilderPage() {
       "beruehmte-pamela-reif": pamelaReifPortraitPage,
       "beruehmte-queen-elizabeth-ii": queenElizabethIIPortraitPage,
       "beruehmte-phil-collins": philCollinsPortraitPage,
-      "beruehmte-wolfgang-voelz": wolfgangVoelzPortraitPage, "beruehmte-oliver-reed": oliverReedPortraitPage, "beruehmte-michael-fassbender": michaelFassbenderPortraitPage, "beruehmte-paul-dano": paulDanoPortraitPage, "beruehmte-axel-prahl": axelPrahlPortraitPage, "beruehmte-marisa-burger": marisaBurgerPortraitPage, "beruehmte-igor-jeftic": igorJefticPortraitPage, "beruehmte-alexander-duda": alexanderDudaPortraitPage, "beruehmte-max-mueller": maxMuellerPortraitPage, "beruehmte-jan-josef-liefers": janJosefLiefersPortraitPage, "beruehmte-anna-loos": annaLoosPortraitPage, "beruehmte-otto-waalkes": ottoWaalkesPortraitPage, "beruehmte-tim-cook": timCookPortraitPage, "beruehmte-hubert-aiwanger": hubertAiwangerPortraitPage, "beruehmte-lewis-capaldi": lewisCapaldiPortraitPage, "beruehmte-paul-ronzheimer": paulRonzheimerPortraitPage, "beruehmte-grandma-moses": grandmaMosesPortraitPage, "beruehmte-ilse-aigner": ilseAignerPortraitPage, "beruehmte-bruce-darnell": bruceDarnellPortraitPage, "beruehmte-lea-bosco": leaBoscoPortraitPage, "beruehmte-roland-trettl": rolandTrettlPortraitPage, "beruehmte-kida-khodr-ramadan": kidaKhodrRamadanPortraitPage, "beruehmte-maryam-zaree": maryamZareePortraitPage, "beruehmte-rauand-taleb": rauandTalebPortraitPage, "beruehmte-steven-krueger": stevenKruegerPortraitPage, "beruehmte-carmen-herrera": carmenHerreraPortraitPage, "beruehmte-harland-sanders": harlandSandersPortraitPage, "beruehmte-henri-rousseau": henriRousseauPortraitPage, "beruehmte-rainer-hunold": rainerHunoldPortraitPage, "beruehmte-heinz-erhardt": heinzErhardtPortraitPage, "beruehmte-claus-theo-gaertner": clausTheoGaertnerPortraitPage, "beruehmte-leonie-benesch": leonieBeneschPortraitPage, "beruehmte-maria-hasbolat": mariaHasbolatPortraitPage,
+      "beruehmte-anna-nicole-smith": annaNicoleSmithPortraitPage, "beruehmte-lais-ribeiro": laisRibeiroPortraitPage, "beruehmte-rianne-van-rompaey": rianneVanRompaeyPortraitPage, "beruehmte-lisa-maria-potthoff": lisaMariaPotthoffPortraitPage, "beruehmte-saffron-burrows": saffronBurrowsPortraitPage, "beruehmte-reeve-collins": reeveCollinsPortraitPage, "beruehmte-ed-yardeni": edYardeniPortraitPage, "beruehmte-paulina-krasa": paulinaKrasaPortraitPage, "beruehmte-stefan-loibl": stefanLoiblPortraitPage, "beruehmte-wolfgang-voelz": wolfgangVoelzPortraitPage, "beruehmte-oliver-reed": oliverReedPortraitPage, "beruehmte-michael-fassbender": michaelFassbenderPortraitPage, "beruehmte-paul-dano": paulDanoPortraitPage, "beruehmte-axel-prahl": axelPrahlPortraitPage, "beruehmte-marisa-burger": marisaBurgerPortraitPage, "beruehmte-igor-jeftic": igorJefticPortraitPage, "beruehmte-alexander-duda": alexanderDudaPortraitPage, "beruehmte-max-mueller": maxMuellerPortraitPage, "beruehmte-jan-josef-liefers": janJosefLiefersPortraitPage, "beruehmte-anna-loos": annaLoosPortraitPage, "beruehmte-otto-waalkes": ottoWaalkesPortraitPage, "beruehmte-tim-cook": timCookPortraitPage, "beruehmte-hubert-aiwanger": hubertAiwangerPortraitPage, "beruehmte-lewis-capaldi": lewisCapaldiPortraitPage, "beruehmte-paul-ronzheimer": paulRonzheimerPortraitPage, "beruehmte-grandma-moses": grandmaMosesPortraitPage, "beruehmte-ilse-aigner": ilseAignerPortraitPage, "beruehmte-bruce-darnell": bruceDarnellPortraitPage, "beruehmte-lea-bosco": leaBoscoPortraitPage, "beruehmte-roland-trettl": rolandTrettlPortraitPage, "beruehmte-kida-khodr-ramadan": kidaKhodrRamadanPortraitPage, "beruehmte-maryam-zaree": maryamZareePortraitPage, "beruehmte-rauand-taleb": rauandTalebPortraitPage, "beruehmte-steven-krueger": stevenKruegerPortraitPage, "beruehmte-carmen-herrera": carmenHerreraPortraitPage, "beruehmte-harland-sanders": harlandSandersPortraitPage, "beruehmte-henri-rousseau": henriRousseauPortraitPage, "beruehmte-rainer-hunold": rainerHunoldPortraitPage, "beruehmte-heinz-erhardt": heinzErhardtPortraitPage, "beruehmte-claus-theo-gaertner": clausTheoGaertnerPortraitPage, "beruehmte-leonie-benesch": leonieBeneschPortraitPage, "beruehmte-maria-hasbolat": mariaHasbolatPortraitPage,
       "beruehmte-harald-v": haraldVPortraitPage,
       "beruehmte-carl-xvi-gustaf": carlXVIGustafPortraitPage,
       "beruehmte-johannes-paul-ii": johannesPaulIIPortraitPage,
@@ -50507,7 +50586,7 @@ document.addEventListener("click", async (e) => {
 let _pdfMod = null;
 function _pdfMount() {
   if (!document.querySelector('.krim-portrait-wrap:not([data-pdf])')) return;
-  (_pdfMod || (_pdfMod = import("../data/pdf-share.js?v=20"))).then(m => m.mountPdfButton("en")).catch(() => {});
+  (_pdfMod || (_pdfMod = import("../data/pdf-share.js?v=32"))).then(m => m.mountPdfButton("en")).catch(() => {});
 }
 let _sbMod = null;
 function _sbMount() {
