@@ -667,6 +667,8 @@ async function sessionProdukte(env, sessionId) {
 }
 
 const IGNORED_PAYMENT_LINKS = [
+  "plink_1UkqOBHPQz587pegA7mpncYc", // Schlaf gut (eigene App)
+  "plink_1UkOKKHPQz587pegWxLwwT5e", // Die ewige Gegenwart (eigene App)
   "plink_1Ug9c2HPQz587pegiBMpINwT", // Autogenes Training (eigene App)
   "plink_1UhSFmHPQz587pegYfAJ00ES", // Enneagramm für Eltern (eigene App)
   "plink_1Uht5vHPQz587pegGbDS4MCe", // Tritypen des Enneagramms (eigene App)
