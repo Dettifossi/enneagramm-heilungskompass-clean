@@ -2792,9 +2792,9 @@ export function heinzRudolfKunzePortraitPage() {
           <p class="vb-intro">Dazu kommt die Arbeit am deutschen Wort für andere: Er übertrug die Musicals ›Les Misérables‹ (›Die Elenden‹, 1987), ›Miss Saigon‹ (1994), ›Joseph and the Amazing Technicolor Dreamcoat‹ (1996) und ›RENT‹ (1999) ins Deutsche und schrieb mit Heiner Lürig Libretti für Shakespeare-Bearbeitungen, darunter ›Ein Sommernachtstraum‹ (2003 bis 2014 in Hannover-Herrenhausen). 2007 lehrte er zwei Semester Songtexte an der Hochschule Osnabrück. Wer so genau auf Sprache achtet, ist ein Handwerker des Textes, und dazu passt die Eins, die an ihrem Handwerk nicht nachlässt.</p>
         </blockquote>
 
-        <h2 class="vb-section">6. Parallele im selben Subtyp: Phil Collins und Ludwig Wittgenstein</h2>
+        <h2 class="vb-section">6. Parallelen: Phil Collins im selben Subtyp, Ludwig Wittgenstein im selben Typ</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Auch unter den SE1w9ern dieses Kompasses stehen Menschen, die ihr Handwerk mit innerer Strenge betreiben. <a href="#beruehmte-phil-collins">Phil Collins (SE1w9)</a> ist wie Kunze ein Musiker, dessen Wirkung aus akribischer Arbeit kommt, im Studio wie auf der Bühne. <a href="#beruehmte-ludwig-wittgenstein">Ludwig Wittgenstein (SE1w9)</a> rang als Philosoph um die Genauigkeit der Sprache.</p>
+          <p class="vb-intro">Auch unter den SE1w9ern dieses Kompasses stehen Menschen, die ihr Handwerk mit innerer Strenge betreiben. <a href="#beruehmte-phil-collins">Phil Collins (SE1w9)</a> ist wie Kunze ein Musiker, dessen Wirkung aus akribischer Arbeit kommt, im Studio wie auf der Bühne. <a href="#beruehmte-ludwig-wittgenstein">Ludwig Wittgenstein (SX1w9)</a> ist ebenfalls Typ 1, aber sexuelle Eins: Auch er rang als Philosoph um die Genauigkeit der Sprache, doch bei ihm bricht die Strenge als Inbrunst nach außen, während sie bei Kunze Handwerk bleibt.</p>
           <p class="vb-intro">Der Unterschied: Collins arbeitet am Klang, Wittgenstein am Gedanken, Kunze am Wort. Gemeinsam ist der innere Maßstab, den sie zuerst an sich selbst anlegen, und ein Neunerflügel, der die Strenge mit Ruhe oder Humor mildert.</p>
         </blockquote>
 
@@ -2819,7 +2819,6 @@ export function heinzRudolfKunzePortraitPage() {
         {route:"subtype/se1", label:"SE1 – Der Besorgte: Subtyp-Profil"},
         {route:"lebensmusterkompass/se1", label:"Lebensmusterkompass: SE1 – Adler"},
         {route:"beruehmte-phil-collins", label:"Porträt: Phil Collins (SE1w9)"},
-        {route:"beruehmte-ludwig-wittgenstein", label:"Porträt: Ludwig Wittgenstein (SE1w9)"},
       ])}
     </div>
   `);

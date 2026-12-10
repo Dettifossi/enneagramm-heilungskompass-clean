@@ -1944,29 +1944,29 @@ export function ludwigWittgensteinKrankheitsportraetPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-ludwig-wittgenstein-portrait.jpg" alt="Ludwig Wittgenstein" class="krim-portrait-img" loading="lazy" />
         </div>
         <p class="krim-portrait-name">Ludwig Wittgenstein</p>
-        <p class="krim-portrait-typ">SE1w9 · Selbsterhaltender Typ 1 mit Neunerflügel · 1889–1951</p>
+        <p class="krim-portrait-typ">SX1w9 · Sexueller Typ 1 mit Neunerflügel · 1889–1951</p>
         <p class="krim-portrait-subtitle" style="display:flex;align-items:center;justify-content:center;gap:0.5rem;">
-          <span>Tierentsprechung: Adler</span>
+          <span>Tierentsprechung: Schwarze Mamba</span>
           <span style="position:relative;width:32px;height:32px;border-radius:50%;overflow:hidden;flex-shrink:0;box-shadow:0 0 0 2px var(--gold);display:inline-block;">
-            <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/tier-avatar-120/se1.jpg" alt="Tierentsprechung: Adler" loading="lazy" style="position:absolute;top:${tierAvatarTop("SE1")};left:${tierAvatarLeft("SE1")};width:140%;height:140%;object-fit:cover;" onerror="this.parentElement.style.display='none'" />
+            <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/tier-avatar-120/sx1.jpg" alt="Tierentsprechung: Schwarze Mamba" loading="lazy" style="position:absolute;top:${tierAvatarTop("SX1")};left:${tierAvatarLeft("SX1")};width:140%;height:140%;object-fit:cover;" onerror="this.parentElement.style.display='none'" />
           </span>
         </p>
       </div>
       <p class="psycho-intro">
         <strong>Ludwig Wittgenstein</strong> ist bereits als
         <a href="javascript:void(0)" data-route="beruehmte-ludwig-wittgenstein">Porträt unter Berühmte Persönlichkeiten</a>
-        in diesem Kompass vertreten – dort geht es um sein Lebenswerk, den Adler als Tiermotiv und
+        in diesem Kompass vertreten – dort geht es um sein Lebenswerk, die Schwarze Mamba als Tiermotiv und
         seine Typstruktur im Allgemeinen. Dieses Porträt widmet sich einem Kapitel, das dort nur
         gestreift wird: der Prostatakrebs-Diagnose vom Dezember 1949, den Monaten unklarer
         Erschöpfung davor, und den letzten anderthalb Jahren bis zu seinem Tod 1951.
       </p>
       <div class="vb-section" style="background:rgba(180,120,0,0.07);border-left:3px solid var(--gold);padding:1rem 1.2rem;border-radius:8px;margin-bottom:2rem;max-width:100%;">
         <p style="margin:0;font-size:0.95rem;color:var(--ink);"><strong>Typzuordnung:</strong>
-        <strong>Wittgenstein</strong> ist der <strong>selbsterhaltenden Eins mit Neunerflügel</strong>
-        zugeordnet. Die SE1 misst sich unablässig an einem inneren Maßstab von Integrität und
-        Vollständigkeit – Krankheit ist für diesen Subtyp nicht einfach ein körperliches Ereignis,
-        sondern eine Art Beweis der eigenen Unvollkommenheit, dem mit Disziplin und möglichst
-        wenig öffentlicher Klage begegnet wird.</p>
+        <strong>Wittgenstein</strong> ist der <strong>sexuellen Eins mit Neunerflügel</strong>
+zugeordnet. Die SX1 lebt aus Inbrunst und Intensität – Krankheit trifft sie nicht nur als
+körperliches Ereignis, sondern als Störung des Antriebs, mit dem sie ihre Wahrheit
+verwirklicht. Der Neunerflügel dämpft das Klagen: Schwäche wird eher in Zurückgezogenheit
+verarbeitet als zur Schau gestellt.</p>
       </div>
 
       <div class="vb-section" style="max-width:100%;">
@@ -2005,7 +2005,7 @@ export function ludwigWittgensteinKrankheitsportraetPage() {
         <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">3. Wesentliche Eigenschaften</h3>
         <p class="vb-intro"><strong>a) Keine öffentliche Klage:</strong>
         Wittgenstein sprach auch im Angesicht der unheilbaren Diagnose kaum öffentlich über sein
-        Leiden – ganz im Einklang mit dem SE1w9-Muster, Schwäche nicht zur Schau zu stellen,
+        Leiden – ganz im Einklang mit dem Rückzugszug seines Neunerflügels (SX1w9), Schwäche nicht zur Schau zu stellen,
         sondern in Zurückgezogenheit zu verarbeiten.</p>
         <p class="vb-intro"><strong>b) Reisen zwischen Wien, Oxford und Cambridge:</strong>
         Die letzten beiden Lebensjahre verbrachte er wechselnd zwischen Wien, Oxford und Cambridge
@@ -2022,8 +2022,8 @@ export function ludwigWittgensteinKrankheitsportraetPage() {
         <p class="vb-intro"><strong>a) Rückzug zu seinem Arzt:</strong>
         In seinen letzten Wochen zog Wittgenstein, der zuvor jahrzehntelang selbst kaum ein
         eigenes Zuhause im herkömmlichen Sinn unterhielt, in das Haus seines Arztes Dr. Edward
-        Bevan in Cambridge – eine seltene Geste des Sich-Anvertrauens für einen Mann, der Nähe
-        selten zuließ.</p>
+Bevan in Cambridge – eine seltene Geste des Sich-Anvertrauens für einen Mann, der Nähe nur
+in wenigen, dafür sehr intensiven Beziehungen zuließ.</p>
         <p class="vb-intro"><strong>b) Ein bewusstes letztes Fest:</strong>
         Kurz vor seinem Tod bat er Mrs. Bevan, sein bevorstehendes Ende noch nicht mit ihm zu
         besprechen, und feierte, soweit möglich, seinen zweiundsechzigsten Geburtstag im April
@@ -2036,21 +2036,22 @@ export function ludwigWittgensteinKrankheitsportraetPage() {
 
       <div class="vb-section" style="background:color-mix(in srgb, #4a7f91 8%, var(--paper));border:1.5px solid #4a7f91;border-radius:10px;padding:1.3rem 1.4rem;max-width:100%;">
         <h3 style="font-size:1.1rem;font-weight:700;margin:0 0 1rem;color:#2e5a68;">5. Die Krankheit als roter Faden</h3>
-        <p class="vb-intro"><strong>a) Parallele im selben Subtyp – Robert De Niro (SE1w9):</strong>
-        Wie bei <a href="javascript:void(0)" data-route="krankheitsportraets-robert-de-niro">Robert
-        De Niro</a>, ebenfalls SE1w9, war es dieselbe Krankheit – Prostatakrebs –, die hier auf
-        zwei gegensätzliche Weisen verarbeitet wurde. De Niro ließ seine 2003 diagnostizierte
-        Erkrankung zügig und diskret behandeln und überlebte; bei Wittgenstein wurde die Diagnose
-        deutlich später gestellt, zu einem Zeitpunkt, an dem Heilung nicht mehr möglich war – zwei
-        Varianten derselben SE1-Grundhaltung, körperliche Warnsignale möglichst lange nicht zum
-        zentralen Thema zu machen, nur mit unterschiedlichem Ausgang.</p>
+        <p class="vb-intro"><strong>a) Parallele beim selben Typ – Robert De Niro (SE1w9):</strong>
+Wie bei <a href="javascript:void(0)" data-route="krankheitsportraets-robert-de-niro">Robert
+De Niro</a>, ebenfalls Typ 1 (dort als selbsterhaltende Eins), war es dieselbe Krankheit –
+Prostatakrebs –, die hier auf zwei gegensätzliche Weisen verarbeitet wurde. De Niro ließ
+seine 2003 diagnostizierte Erkrankung zügig und diskret behandeln und überlebte; bei
+Wittgenstein wurde die Diagnose deutlich später gestellt, zu einem Zeitpunkt, an dem
+Heilung nicht mehr möglich war – zwei Varianten derselben Eins-Grundhaltung, körperliche
+Warnsignale möglichst lange nicht zum zentralen Thema zu machen, nur mit unterschiedlichem
+Ausgang.</p>
         <p class="vb-intro"><strong>b) Gesundheit als weiteres Feld des eigenen Anspruchs:</strong>
-        Für eine SE1 ist der eigene Körper kein neutraler Schauplatz, sondern ein weiteres Feld, auf
-        dem sich der innere Anspruch an Integrität und Vollständigkeit misst. Eine Krankheit, die
-        sich nicht kontrollieren oder durch Disziplin abwenden lässt, stellt diesen Anspruch auf
-        eine Weise infrage, die für die SE1 kaum erträglich ist – und genau deshalb oft lange
-        verdrängt oder heruntergespielt wird, bis eine eindeutige Diagnose keine Ausflucht mehr
-        zulässt.</p>
+        Für eine SX1 ist der eigene Körper kein neutraler Schauplatz, sondern das Instrument ihres
+Antriebs: Er soll die Inbrunst tragen, mit der sie ihre Sache verfolgt. Eine Krankheit, die
+sich nicht durch Willen und Disziplin abwenden lässt, stellt diesen Antrieb auf eine Weise
+infrage, die für die SX1 kaum erträglich ist – und genau deshalb wird sie oft lange
+verdrängt oder heruntergespielt, bis eine eindeutige Diagnose keine Ausflucht mehr
+zulässt.</p>
         <p class="vb-intro"><strong>c) Warum ausgerechnet der Verlust der Denkfähigkeit?</strong>
         Für einen Mann, dessen gesamtes Selbstverständnis auf der Schärfe des eigenen Denkens
         beruhte, liegt eine Deutung nahe: Die Hormonbehandlung traf ausgerechnet das Werkzeug, mit
@@ -2058,13 +2059,13 @@ export function ludwigWittgensteinKrankheitsportraetPage() {
         verwirklicht hatte. Diese Deutung ist eine plausible Interpretation, kein belegter
         historischer Kausalzusammenhang.</p>
         <p class="vb-intro"><strong>d) Einordnung ohne Determinismus:</strong>
-        Das heißt nicht, dass das Muster der selbsterhaltenden Eins zwangsläufig zu Krebserkrankungen führt. <strong>Jeder Mensch kann jede Krankheit bekommen, gleich welcher Subtyp.</strong>
+        Das heißt nicht, dass das Muster der sexuellen Eins zwangsläufig zu Krebserkrankungen führt. <strong>Jeder Mensch kann jede Krankheit bekommen, gleich welcher Subtyp.</strong>
         Was sich an Wittgensteins Fall erkennen lässt, ist ein Muster im Umgang mit unklaren
-        körperlichen Warnsignalen, das bei einer ausgeprägten selbsterhaltenden Eins immer wieder
+        körperlichen Warnsignalen, das bei einer ausgeprägten sexuellen Eins mit Neunerflügel immer wieder
         auffällt – eine von vielen möglichen Erklärungen, kein Urteil.</p>
         <p class="vb-intro" style="margin-bottom:0;"><strong>e) Die unbewusste Fixierung als eigener Faktor:</strong>
         Wittgenstein kannte sein eigenes Enneagramm-Muster nicht – das Konzept existierte zu seinen
-        Lebzeiten noch nicht. Die SE1-Neigung, Schwäche nicht zum zentralen Thema zu machen, kannte
+        Lebzeiten noch nicht. Die Neigung der SX1w9, Schwäche nicht zum zentralen Thema zu machen, kannte
         für ihn keinen eingebauten Warnmechanismus, der ihn zu einer früheren, gründlicheren
         Abklärung der monatelangen Erschöpfung hätte bewegen können. Wer das eigene Muster, Klagen
         möglichst zu vermeiden, nicht kennt, kann es auch nicht rechtzeitig durchbrechen – bei
@@ -2075,19 +2076,19 @@ export function ludwigWittgensteinKrankheitsportraetPage() {
       <div class="vb-section" style="background:rgba(180,120,0,0.07);border-left:3px solid var(--gold);padding:1rem 1.2rem;border-radius:8px;max-width:100%;margin-top:2rem;">
         <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 0.75rem;color:var(--ink);">6. Fazit</h3>
         <p class="vb-intro" style="margin-bottom:0;">
-        Auch am Krankheitsverlauf lässt sich <strong>Wittgensteins</strong> selbsterhaltende Eins
-        mit Neunerflügel noch einmal ablesen: monatelang heruntergespielte Erschöpfung, eine späte,
+        Auch am Krankheitsverlauf lässt sich <strong>Wittgensteins</strong> sexuelle Eins
+mit Neunerflügel noch einmal ablesen: monatelang heruntergespielte Erschöpfung, eine späte,
         unheilbare Diagnose, und eine letzte Lebensphase, die trotz allem von Arbeit, Bewegung und
         einem bewusst gewählten, würdevollen Abschied geprägt war – bis hin zu den eigenen, sorgsam
-        gewählten letzten Worten. Der Adler, der bis zuletzt allein seine Kreise zog, selbst als der
-        eigene Körper längst nicht mehr mithalten konnte.</p>
+        gewählten letzten Worten. Die Schwarze Mamba, die bis zuletzt auf ihr eines Ziel
+konzentriert blieb, selbst als der eigene Körper längst nicht mehr mithalten konnte.</p>
       </div>
 
       ${relatedLinks([
         {route:"krankheitsportraets", label:"Alle Krankheitsporträts"},
-        {route:"beruehmte-ludwig-wittgenstein", label:"Porträt: Ludwig Wittgenstein (SE1w9) – Lebenswerk"},
-        {route:"krankheitsportraets-robert-de-niro", label:"Krankheitsporträt: Robert De Niro (SE1w9) – gleicher Subtyp, gleiche Krankheit"},
-        {route:"subtype/se1", label:"Subtyp-Profil SE1"},
+        {route:"beruehmte-ludwig-wittgenstein", label:"Porträt: Ludwig Wittgenstein (SX1w9) – Lebenswerk"},
+        {route:"krankheitsportraets-robert-de-niro", label:"Krankheitsporträt: Robert De Niro (SE1w9) – gleiche Krankheit, anderer Subtyp"},
+        {route:"subtype/sx1", label:"Subtyp-Profil SX1"},
       ])}
     </div>
   `);
@@ -2790,7 +2791,7 @@ export function robertDeNiroKrankheitsportraetPage() {
         {route:"beruehmte-robert-de-niro", label:"Porträt: Robert De Niro (SE1w9)"},
         {route:"krankheitsportraets-konrad-adenauer", label:"Krankheitsporträt: Konrad Adenauer (SE1w9) – gleicher Subtyp"},
         {route:"krankheitsportraets-astrid-lindgren", label:"Krankheitsporträt: Astrid Lindgren (SE1w9) – gleicher Subtyp"},
-        {route:"krankheitsportraets-ludwig-wittgenstein", label:"Krankheitsporträt: Ludwig Wittgenstein (SE1w9) – gleicher Subtyp, gleiche Krankheit"},
+        {route:"krankheitsportraets-ludwig-wittgenstein", label:"Krankheitsporträt: Ludwig Wittgenstein (SX1w9) – gleiche Krankheit, anderer Subtyp"},
         {route:"krankheitsportraets-johannes-paul-ii", label:"Johannes Paul II. (SE1w9) – Krankheitsporträt"},
         {route:"krankheitsportraets-phil-collins", label:"Phil Collins (SE1w9) – Krankheitsporträt"},
         {route:"psychosomatik", label:"Psychosomatik-Register"},

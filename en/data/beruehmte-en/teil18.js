@@ -1023,45 +1023,45 @@ export function ludwigWittgensteinPortraitPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-ludwig-wittgenstein-portrait.jpg" alt="Ludwig Wittgenstein – portrait" class="krim-portrait-img" loading="lazy" />
         </div>
         <p class="krim-portrait-name">Ludwig Wittgenstein</p>
-        <p class="krim-portrait-typ">SP1w9 &middot; Self-Preservation Type 1 with Nine-wing</p>
-        <p class="krim-portrait-subtitle">Philosopher, 1889–1951 – Animal correspondence: Eagle</p>
+        <p class="krim-portrait-typ">SX1w9 &middot; Sexual Type 1 with Nine-wing &middot; Counter-type of the One</p>
+        <p class="krim-portrait-subtitle">Philosopher, 1889–1951 – Animal correspondence: Black Mamba</p>
       </div>
       <div class="page-content">
 
-        <h2 class="vb-section">1. The Eagle</h2>
+        <h2 class="vb-section">1. The Black Mamba in the Thinker's Room</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>Eagle</strong> is the animal of the Self-Preservation One—a loner who circles at great height, far above what others consider sufficient. It needs no audience. It needs only the certainty of living up to its own, unforgiving standard.</p>
-          <p class="vb-intro">Ludwig Wittgenstein, born in Vienna in 1889 as the youngest of eight children of the steel magnate Karl Wittgenstein, grew up in a household where brilliance was assumed and weakness was quietly but relentlessly punished. Three of his four brothers took their own lives—Hans in 1902, likely by drowning himself in Chesapeake Bay; Rudi in 1904 with cyanide in a Berlin bar; Kurt in 1918 by his own hand as his troops deserted at the end of the war. Ludwig himself carried suicidal thoughts throughout his life. Out of this family inheritance grew not a retreat into despair, but an even sharper, inward-directed demand: there had to be something to which one could submit with absolute rigor.</p>
+          <p class="vb-intro">The <strong>Black Mamba</strong> is the animal of the Sexual One – fast, precise and uncompromising once it has committed to a target. It does not hunt out of habit but with full concentration on the one point that counts. Wittgenstein, who published only a single philosophical book in his lifetime, thought exactly this way: with an intensity that tolerated neither half-measures nor spectators.</p>
+          <p class="vb-intro">Ludwig Wittgenstein, born in Vienna in 1889 as the youngest of eight children of the steel magnate Karl Wittgenstein, grew up in a household where brilliance was assumed and weakness was quietly but relentlessly punished. Three of his four brothers took their own lives – Hans in 1902, likely in Chesapeake Bay; Rudi in 1904 with cyanide in a Berlin bar; Kurt in 1918, when his unit disintegrated at the end of the war. Ludwig himself carried suicidal thoughts throughout his life. From this family legacy grew no retreat into despair but an even sharper demand: there had to be something to which one could devote oneself with absolute consistency.</p>
         </blockquote>
 
-        <h2 class="vb-section">2. The Self-Preservation One: Asceticism as Self-Examination</h2>
+        <h2 class="vb-section">2. The Sexual One: Zeal in Thought and in Friendship</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>Self-Preservation One (SP1)</strong> carries its demand for perfection not outward, but inward. Naranjo called this subtype <em>Worry</em>—the constant inner examination of whether one truly lives up to one's own standard. This worry is not directed at others, but mercilessly at one's own thinking, one's own behavior, one's own character.</p>
-          <p class="vb-intro">Wittgenstein lived out this pattern in a form that is extraordinary even for an SP1. In 1913 he inherited a fortune that made him one of the wealthiest young men in Europe. After the First World War, during a period of deep personal crisis, he gave away this entire fortune to his siblings—not out of generosity in the ordinary sense, but out of the conviction that wealth corrupts one's character. He later lived in the sparest possible conditions: a deck chair instead of an armchair, a room almost without furniture. The SP1 does not renounce in order to suffer. It renounces because any comfort one has not truly earned feels like a moral flaw.</p>
+          <p class="vb-intro">The <strong>Sexual One (SX1)</strong> is the counter-type of the One – the subtype that looks least like controlled adherence to principle and lives it out most intensely. Naranjo called it <em>Zeal</em>: a burning desire to stand up for one's own truth, less filtered than in the other One subtypes and often directed at a single person or a single cause.</p>
+          <p class="vb-intro">Both show in Wittgenstein. He wrote the <em>Tractatus Logico-Philosophicus</em> convinced he had solved the problems of philosophy at their core, and presented it with a resolve that allowed no contradiction. The book is dedicated to his close friend David Pinsent, who died in a flying accident in May 1918. The SX1 seeks intensity in the individual, not in the crowd: Wittgenstein kept only a few, very close and demanding friendships, in which he required honesty to the point of imposition – from others and from himself.</p>
         </blockquote>
 
         <h2 class="vb-section">3. The Nine-Wing: Retreat into Simplicity</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>Nine-wing (w9)</strong> gives the Self-Preservation One a longing for simplicity, anonymity, and withdrawal from the busyness of the world. It seeks not the stage, but the silence in which its own demand can be fulfilled undisturbed.</p>
-          <p class="vb-intro">In Wittgenstein this wing showed itself in a series of radical exits. After publishing the <em>Tractatus Logico-Philosophicus</em> in 1921—which he initially believed to be the complete, final solution to all philosophical problems—he withdrew from academic life and worked from 1920 to 1926 as a primary school teacher in Austrian mountain villages such as Trattenbach. Later, after this teaching period ended, he worked for a time as a gardener at a monastery near Vienna. No prestige, no public visibility—only simple physical labor and the chance to remain true to his own standard in seclusion.</p>
+          <p class="vb-intro">The <strong>Nine-wing (w9)</strong> gives the Sexual One a quiet counterweight to its zeal: a longing for simplicity, anonymity and withdrawal from the busyness of the world. It seeks not the stage but the silence in which its own demand can be fulfilled undisturbed.</p>
+          <p class="vb-intro">In 1913 Wittgenstein inherited a fortune that made him one of the wealthiest young men in Europe, and later gave it to his siblings – convinced that wealth corrupts character. He lived in the barest conditions: a camp chair instead of an armchair, a room almost without furniture. After the <em>Tractatus</em> he withdrew from academic life and worked from 1920 to 1926 as a primary school teacher in Austrian mountain villages such as Trattenbach, later for a time as a gardener at a monastery near Vienna. No prestige, no public – only simple, physical work.</p>
         </blockquote>
 
-        <h2 class="vb-section">4. The Passion: Wrath That Mostly Turns Inward</h2>
+        <h2 class="vb-section">4. The Actual Achievement: The Limits of Language and the End of Doctrinal Systems</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The passion of the One is called <strong>wrath</strong>—in the SP1w9 it almost always turns against the self: as merciless self-criticism, as the constant feeling of not yet having met one's own standard. Wittgenstein's entire philosophical work—from the uncompromising <em>Tractatus</em> to the never-finished <em>Philosophical Investigations</em>—bears the trace of this inward wrath: no sentence that was not discarded and rewritten again and again until it satisfied his own, almost unattainable demand for clarity.</p>
-          <p class="vb-intro">As a teacher at Cambridge in the 1930s and 1940s, he shaped an entire generation of philosophers—his lectures were not lectures but shared, often agonizingly slow thinking in front of his students, in which he himself wrestled for the right formulation. Whoever wanted to hold their own with him had to bring the same uncompromising honesty toward themselves that he demanded of himself.</p>
+          <p class="vb-intro">The <em>Tractatus</em> is a book of numbered propositions that opens with »The world is all that is the case« and ends with »Whereof one cannot speak, thereof one must be silent.« Its core thesis: the limits of language set the limits of what can meaningfully be said. The book shaped the Vienna Circle and the whole of twentieth-century analytic philosophy.</p>
+          <p class="vb-intro">The real achievement is that Wittgenstein later rejected his own masterpiece. In the <em>Philosophical Investigations</em>, published after his death in 1953, he no longer describes language as a picture of the world but as a web of »language games«: the meaning of a word lies in its use. A thinker who tears down his own solution because it no longer holds is rare – and this very unconditionality is the zeal of the SX1, here turned on thinking itself.</p>
         </blockquote>
 
-        <h2 class="vb-section">5. The Crisis as Mirror: The Village Teaching Years in Lower Austria</h2>
+        <h2 class="vb-section">5. Light and Shadow: When Zeal Breaks Outward</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The SP1w9 has a weak point: inward-directed wrath can, when outer pressure grows too great, break outward without warning. As a primary school teacher in the Lower Austrian villages of Trattenbach, Puchberg, and Otterthal, Wittgenstein was, for stretches, an ardent conveyor of mathematics, natural science, and Latin to his pupils—but he was also known for harsh, at times violent disciplinary measures, including slapping and hair-pulling of pupils who fell short of his standard.</p>
-          <p class="vb-intro">In 1926, a pupil collapsed after Wittgenstein struck him, leading to an official investigation and his resignation from teaching. From an Enneagram perspective, this is not a contradiction of his otherwise controlled image, but the reverse side of the same pattern: whoever directs their own wrath inward for years can, in moments of overload, discharge that very wrath outward unfiltered—against those who could not meet his standard, because they were children.</p>
+          <p class="vb-intro">The core pattern of the One is <strong>wrath</strong> – in the Sexual One the least filtered. As a primary school teacher in the Lower Austrian villages of Trattenbach, Puchberg and Otterthal, Wittgenstein was, for stretches, an ardent conveyor of mathematics, natural science and Latin – but also known for harsh, at times violent discipline, including slaps and hair-pulling for pupils who did not meet his demands.</p>
+          <p class="vb-intro">In 1926 a pupil collapsed after Wittgenstein struck him, leading to an official investigation and his resignation from teaching. Later he sought out some of his former pupils to apologize. In Cambridge, too, his intensity remained palpable: accounts conflict about a clash with Karl Popper in October 1946, in which he is said to have held a poker. What is certain is the pattern behind it: whoever burns this unfiltered for their own truth hurts those who cannot or will not follow – and afterwards suffers from their own sharpness.</p>
         </blockquote>
 
-        <h2 class="vb-section">6. The Gift: Radical Honesty in Thought</h2>
+        <h2 class="vb-section">6. The Path of Healing: From Unconditionality to Mildness</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">What Wittgenstein left philosophy is an uncompromising rigor that remains unmatched to this day: the refusal to settle for a formulation as long as it is not truly correct. The eagle that would rather think entirely alone and entirely precisely than settle for half-clarity.</p>
-          <p class="vb-intro">How his final years intertwined with an incurable cancer diagnosis is explored in depth in the dedicated <a href="javascript:void(0)" data-route="krankheitsportraets-ludwig-wittgenstein">Illness Portrait of Wittgenstein</a>. He died on April 29, 1951 in Cambridge of prostate cancer. His last words, as recorded by his physician: <em>"Tell them I've had a wonderful life."</em> A sentence that strikes many as surprising, given a life full of self-denial, inner hardness, and family tragedy—and yet it shows exactly the SP1w9 he had been throughout his life: fulfillment not through enjoyment, but through the certainty of having remained true to his own, unforgiving standard.</p>
+          <p class="vb-intro">The One's path of healing leads from the conviction <em>Only the absolutely right counts</em> to the insight <em>I may be imperfect and still good.</em> In Wittgenstein this movement shows in his readiness to correct himself, in the apologies to former pupils, and in a late work that questions the early one. How his final years intertwined with an incurable cancer diagnosis is explored in depth in the dedicated <a href="javascript:void(0)" data-route="krankheitsportraets-ludwig-wittgenstein">Illness Portrait of Wittgenstein</a>. He died on April 29, 1951 in Cambridge of prostate cancer. His last words, as recorded by his physician: <em>"Tell them I've had a wonderful life."</em> A sentence that surprises given a life of self-denial, inner severity and family tragedy – and yet shows the SX1w9 he always was: fulfilment not through pleasure but through the certainty of having followed his own truth to the end.</p>
+          <p class="vb-intro">An instructive comparison within the same subtype is <a href="javascript:void(0)" data-route="beruehmte-michel-foucault">Michel Foucault</a> (SX1w9): the same uncompromising zeal in defending one's own truth against established orders – a philosopher like Wittgenstein, only with the archive instead of logic as his tool.</p>
         </blockquote>
 
       </div>
@@ -1070,11 +1070,10 @@ export function ludwigWittgensteinPortraitPage() {
       ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 character profiles in comparison – how the subtypes of the same type differ from one another.", "Die 27 Persönlichkeiten des Enneagramms")}
       ${relatedLinks([
         {route:"beruehmte-persoenlichkeiten", label:"All famous personalities"},
-        {route:"subtype/se1", label:"SP1 – The Eagle: Subtype Profile"},
-        {route:"beruehmte-queen-elizabeth-ii", label:"Portrait: Queen Elizabeth II. (SP1w9)"},
-        {route:"beruehmte-sting", label:"Portrait: Sting (SP1w9)"},
-        {route:"krankheitsportraets-ludwig-wittgenstein", label:"Illness Portrait: Ludwig Wittgenstein (SP1w9)"},
-        {route:"bibel-josef-von-arimathaea", label:"Bible Portrait: Joseph of Arimathea (SP1w9)"},
+        {route:"subtype/sx1", label:"SX1 – The Black Mamba: Subtype Profile"},
+        {route:"beruehmte-michel-foucault", label:"Portrait: Michel Foucault (SX1w9)"},
+        {route:"beruehmte-joseph-beuys", label:"Portrait: Joseph Beuys (SX1w9)"},
+        {route:"krankheitsportraets-ludwig-wittgenstein", label:"Illness Portrait: Ludwig Wittgenstein (SX1w9)"},
       ])}
     </div>
   `);

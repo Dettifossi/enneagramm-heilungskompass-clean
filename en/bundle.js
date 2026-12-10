@@ -11,7 +11,7 @@ _LAZY_DATA.beziehungen = { spec: "../data/beziehungspaarungen.js", assign: m => 
 import { DIFFERENZIERUNGEN } from "../data/differenzierungen.js?v=5";
 let SITUATIONSKOMPASS = null;
 _LAZY_DATA.situationskompass = { spec: "../data/situationskompass.js", assign: m => { SITUATIONSKOMPASS = m.SITUATIONSKOMPASS; } };
-import { registerEntries, registerEntriesEN } from "../data/register.js?v=542";
+import { registerEntries, registerEntriesEN } from "../data/register.js?v=543";
 import { psychogrammErklaerung, psychogrammDaten } from "../data/psychogramme-erklaerung.js?v=3";
 import { TIERENTSPRECHUNGEN_EN as TIERENTSPRECHUNGEN } from "../data/tierentsprechungen_en.js?v=1";
 import { VERHALTEN_EN as VERHALTEN } from "../data/verhalten_en.js?v=1";
@@ -1860,7 +1860,7 @@ const KRANKHEITS_PORTRAITS = [
   { route:"krankheitsportraets-sean-connery", name:"Sean Connery", subtyp:"SO3w4", heading:"Sean Connery – Social Type 3", krankheit:"Dementia, publicly confirmed only after his death", teaser:"SO3w4 – actor, 1930–2020. Dementia in his final years, kept from the public for years, confirmed only after his death in 2020 by his son." , land:"United Kingdom", gender:"m", jahre:"1930–2020"},
   { route:"krankheitsportraets-ashton-kutcher", name:"Ashton Kutcher", subtyp:"SO2w3", heading:"Ashton Kutcher – Social Type 2", krankheit:"Rare autoimmune disease (vasculitis) with temporary loss of sight, hearing, and mobility", teaser:"SO2w3 – actor and entrepreneur, b. 1978. Rare autoimmune vasculitis with temporary loss of sight, hearing, and mobility, kept private for two years, made public in 2023." , land:"USA", gender:"m", jahre:"b. 1978"},
   { route:"krankheitsportraets-robert-de-niro", name:"Robert De Niro", subtyp:"SE1w9", heading:"Robert De Niro – Self-Preservation Type 1", krankheit:"Prostate cancer, diagnosed in 2003, treated successfully and largely in private", teaser:"SP1w9 – actor and producer, b. 1943. Prostate cancer diagnosed in 2003, treated promptly and discreetly, only occasional public mentions since, mostly encouraging early screening." , land:"USA", gender:"m", jahre:"b. 1943"},
-  { route:"krankheitsportraets-ludwig-wittgenstein", name:"Ludwig Wittgenstein", subtyp:"SE1w9", heading:"Ludwig Wittgenstein – Self-Preservation Type 1", krankheit:"Prostate cancer with spinal metastases, diagnosed December 1949, incurable", teaser:"SP1w9 – philosopher, 1889–1951. Months of exhaustion misread as anemia, identified as prostate cancer with secondary deposits in December 1949. Hormone treatment robbed him of the ability to think for over a year. Died April 29, 1951 in Cambridge." , land:"Austria/United Kingdom", gender:"m", jahre:"1889–1951"},
+  { route:"krankheitsportraets-ludwig-wittgenstein", name:"Ludwig Wittgenstein", subtyp:"SX1w9", heading:"Ludwig Wittgenstein – Sexual Type 1", krankheit:"Prostate cancer with spinal metastases, diagnosed December 1949, incurable", teaser:"SX1w9 – philosopher, 1889–1951. Months of exhaustion misread as anemia, identified as prostate cancer with secondary deposits in December 1949. Hormone treatment robbed him of the ability to think for over a year. Died April 29, 1951 in Cambridge." , land:"Austria/United Kingdom", gender:"m", jahre:"1889–1951"},
   { route:"krankheitsportraets-elon-musk", name:"Elon Musk", subtyp:"SO7w6", heading:"Elon Musk – Social Type 7", krankheit:"Asperger's syndrome, publicly disclosed in 2021", teaser:"SO7w6 – entrepreneur, b. 1971. Asperger's syndrome publicly disclosed live on 'Saturday Night Live' on 8 May 2021, no formal diagnosis for decades before." , land:"USA", gender:"m", jahre:"b. 1971"},
   { route:"krankheitsportraets-dmitri-hvorostovsky", name:"Dmitri Hvorostovsky", subtyp:"SO3w2", heading:"Dmitri Hvorostovsky – Social Type 3", krankheit:"Glioblastoma (brain tumor)", teaser:"SO3w2 – operatic baritone, 1962–2017. Diagnosed in June 2015, returned to the Met already in September that year, made a surprise stage appearance at the 2017 Met gala. Died at 55, two and a half years after diagnosis, without ever announcing a formal farewell to the stage." , land:"Russia", gender:"m", jahre:"1962–2017"},
   { route:"krankheitsportraets-ludwig-xiv", name:"Louis XIV", subtyp:"SO3w2", heading:"Louis XIV – Social Type 3", krankheit:"Chronic gout, anal fistula, fatal gangrene", teaser:"SP3w2 – the Sun King, 1638–1715. Decades of gout, an anal fistula operated on under strictest secrecy in 1686, fatal gangrene in the leg. Died on September 1, 1715, in Versailles after 72 years on the throne, at age 76." , land:"France", gender:"m", jahre:"1638–1715"},
@@ -2166,9 +2166,9 @@ const BERUEHMT_PORTRAITS = [
     heading:"Sting – Self-Preservation Type 1",
     teaser:"SP1w9 · “The Eagle”, born 1951. Singer, bassist, composer. The Police and an unparalleled solo career – from jazz to lute, from Shakespeare to the Rainforest Foundation. Craft as conscience, stillness as second nature. Animal correspondence: Eagle.",
     land:"United Kingdom", tags:["Musik"], gender:"m"},
-{ route:"beruehmte-ludwig-wittgenstein", name:"Ludwig Wittgenstein", added:"2026-08-28", subtyp:"SE1w9",
-    heading:"Ludwig Wittgenstein – Self-Preservation Type 1",
-    teaser:"SP1w9 · 1889–1951. Philosopher, author of the Tractatus Logico-Philosophicus and the Philosophical Investigations. Gave away his entire fortune, lived ascetically, worked at times as a village schoolteacher and monastery gardener. Animal correspondence: Eagle.",
+{ route:"beruehmte-ludwig-wittgenstein", name:"Ludwig Wittgenstein", added:"2026-08-28", subtyp:"SX1w9",
+    heading:"Ludwig Wittgenstein – Sexual Type 1",
+    teaser:"SX1w9 · 1889–1951. Philosopher, author of the Tractatus Logico-Philosophicus and the Philosophical Investigations. Gave away his entire fortune, lived ascetically, worked at times as a village schoolteacher and monastery gardener. Animal correspondence: Black Mamba.",
     land:"Austria/United Kingdom", tags:["Philosophy","Science"], gender:"m"},
 { route:"beruehmte-gianna-nannini", name:"Gianna Nannini", added:"2026-08-29", subtyp:"SE1w9",
     heading:"Gianna Nannini – Self-Preservation Type 1",
@@ -29436,7 +29436,7 @@ const KRANKHEITSMUSTERKOMPASS = {
   SE1: {
     tier: "Eagle",
     kernthema: "The body as the last place where what the will can no longer control shows itself – often after decades of outward discipline.",
-    beispiele: ["Konrad Adenauer", "Anthony Hopkins", "Astrid Lindgren", "Robert De Niro", "Ludwig Wittgenstein", "Phil Collins", "Alain Delon", "Arnold Schwarzenegger", "John Paul II", "Michael Schumacher"],
+    beispiele: ["Konrad Adenauer", "Anthony Hopkins", "Astrid Lindgren", "Robert De Niro", "Phil Collins", "Alain Delon", "Arnold Schwarzenegger", "John Paul II", "Michael Schumacher"],
     fingerabdruecke: [
       {
         titel: "When the one bold leap and the controlled facade become a deadly staging (shadow form)",
@@ -29446,7 +29446,7 @@ const KRANKHEITSMUSTERKOMPASS = {
       {
         titel: "Loss of control at a point willpower cannot reach",
         beschreibung: "The self-preservation One maintains a high level of self-discipline throughout life – illness often strikes exactly where that control is objectively impossible: eyesight, cell growth, addiction.",
-        beleg: "Astrid Lindgren, who went nearly completely blind in old age – a gradual loss no discipline could halt; Anthony Hopkins, who only got his alcoholism under control through a radical, never-since-interrupted retreat into total abstinence starting in 1975; Ludwig Wittgenstein, whose prostate cancer with spinal metastases was diagnosed as incurable in 1949, after which he worked on his final philosophical notes until the end.; Phil Collins, whose nerve damage in the hands ended his drumming in 2007, and whose 2015 spinal injury left him temporarily unable to walk – of all things, the physical tools of his disciplined precision failed him.; John Paul II, whose progressive Parkinson's disease took exactly the faculties his entire effect as preacher and world traveler rested on – voice, expression, free movement – and who nonetheless stayed in office down to a silent gesture at the hospital window rather than resign.; Michael Schumacher, whose entire career rested on an exceptionally precise, highly trained mind, and who, of all things, severely injured exactly that organ in a 2013 skiing fall – a single, abrupt break rather than a gradual loss, unique among the SE1 cases in this Compass.; Alain Delon, whose 2019 stroke and later leukemia diagnosis attacked exactly the physical mastery his entire public image rested on – he responded by withdrawing to his estate rather than complaining publicly; Konrad Adenauer, whose face a severe 1917 car accident permanently changed, and who, even at 91 in spring 1967, suffered two heart attacks without ever publicly questioning his office beforehand; Robert De Niro, who had his 2003 prostate cancer diagnosis – the same diagnosis as his fellow SE1w9 Ludwig Wittgenstein – treated largely privately and only briefly commented on it publicly.; Arnold Schwarzenegger, who underwent three open-heart surgeries (1997, 2018, 2020) for a congenital heart valve defect and got a pacemaker in 2024 – at every procedure he consistently chose the least restrictive option, until a planned minimally invasive procedure turned into emergency surgery in 2018."
+        beleg: "Astrid Lindgren, who went nearly completely blind in old age – a gradual loss no discipline could halt; Anthony Hopkins, who only got his alcoholism under control through a radical, never-since-interrupted retreat into total abstinence starting in 1975; Phil Collins, whose nerve damage in the hands ended his drumming in 2007, and whose 2015 spinal injury left him temporarily unable to walk – of all things, the physical tools of his disciplined precision failed him.; John Paul II, whose progressive Parkinson's disease took exactly the faculties his entire effect as preacher and world traveler rested on – voice, expression, free movement – and who nonetheless stayed in office down to a silent gesture at the hospital window rather than resign.; Michael Schumacher, whose entire career rested on an exceptionally precise, highly trained mind, and who, of all things, severely injured exactly that organ in a 2013 skiing fall – a single, abrupt break rather than a gradual loss, unique among the SE1 cases in this Compass.; Alain Delon, whose 2019 stroke and later leukemia diagnosis attacked exactly the physical mastery his entire public image rested on – he responded by withdrawing to his estate rather than complaining publicly; Konrad Adenauer, whose face a severe 1917 car accident permanently changed, and who, even at 91 in spring 1967, suffered two heart attacks without ever publicly questioning his office beforehand; Robert De Niro, who had his 2003 prostate cancer diagnosis – the same diagnosis as his fellow SE1w9 Ludwig Wittgenstein – treated largely privately and only briefly commented on it publicly.; Arnold Schwarzenegger, who underwent three open-heart surgeries (1997, 2018, 2020) for a congenital heart valve defect and got a pacemaker in 2024 – at every procedure he consistently chose the least restrictive option, until a planned minimally invasive procedure turned into emergency surgery in 2018."
       }
     ]
   },
@@ -29470,7 +29470,7 @@ const KRANKHEITSMUSTERKOMPASS = {
   SX1: {
     tier: "Black Mamba",
     kernthema: "Suppressed tension that mostly discharges psychologically rather than physically – recurring depression, addiction, and psychological crises dominate this group, alongside a smaller group of purely physical illnesses met with the same relentless persistence.",
-    beispiele: ["Johann Sebastian Bach", "Martin Luther", "Robbie Williams", "Jamie Lee Curtis", "Klaus Kinski", "Gunther von Hagens"],
+    beispiele: ["Johann Sebastian Bach", "Martin Luther", "Robbie Williams", "Jamie Lee Curtis", "Klaus Kinski", "Gunther von Hagens", "Ludwig Wittgenstein"],
     fingerabdruecke: [
       {
         titel: "Inner pressure that discharges psychologically rather than physically",
@@ -32036,7 +32036,6 @@ function josefVonArimathaeaPage() {
         {route:"enneagramm-bibel", label:"All Bible Portraits"},
         {route:"subtype/se1", label:"SE1 – The Eagle: Subtype Profile"},
         {route:"beruehmte-queen-elizabeth-ii", label:"Portrait: Queen Elizabeth II. (SE1w9)"},
-        {route:"beruehmte-ludwig-wittgenstein", label:"Portrait: Ludwig Wittgenstein (SE1w9)"},
         {route:"bibel-ruben-schriftgelehrter", label:"Bible Portrait: Reuben the Scribe (SO1w2)"},
       ])}
     </div>
