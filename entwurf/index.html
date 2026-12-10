@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naturkalender Entwurf</title>
+<meta name="claude:search" content="Entwurf für eine Kalender-App mit 365 Tagen: Bauernregeln, Mondphasen, Jahreszeiten, Heilpflanzen und Hausmittel mit ehrlicher Einordnung der Verlässlichkeit. Textseite zum Lesen auf dem Handy, ruhige grüne Gestaltung, auch Naturkalender oder Bauernkalender genannt.">
+<style>
+:root{--bg:#f6f3ea;--fg:#23301f;--muted:#5d6b57;--card:#fff;--line:#d9d4c3;--accent:#3f7d3a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161c14;--fg:#e8eadf;--muted:#a3ae9c;--card:#1f271c;--line:#34402f;--accent:#8cc57f}}
+:root[data-theme="dark"]{--bg:#161c14;--fg:#e8eadf;--muted:#a3ae9c;--card:#1f271c;--line:#34402f;--accent:#8cc57f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 Georgia,"Times New Roman",serif}
+main{max-width:720px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.9rem;line-height:1.2;margin:.2em 0}
+h2{font-size:1.25rem;margin:0 0 .5em;color:var(--accent)}
+.sub{color:var(--muted);margin:0 0 1.5em}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:14px 0}
+ul{margin:.3em 0;padding-left:1.2em}li{margin:.3em 0}
+.tag{display:inline-block;font:600 .75rem system-ui,sans-serif;border:1px solid var(--accent);color:var(--accent);border-radius:99px;padding:1px 8px;margin-right:4px}
+</style>
+</head>
+<body>
+<main>
+<h1>Naturkalender (Arbeitstitel)</h1>
+<p class="sub">Entwurf vom 10.12.2026 · wartet auf deine Freigabe</p>
+
+<section><h2>Worum es geht</h2>
+<p>Eine App für das ganze Jahr: 365 Tage mit Bauernregeln, Mondphase, Jahreszeit, Naturzyklen, Heilpflanzen, Hausmitteln und Ritualen. Der Nutzer soll ein Gefühl für die Natur bekommen. Das Besondere: <strong>jede Regel wird ehrlich eingeordnet</strong> – Herkunft, ob sie sich bestätigt hat, wie verlässlich sie ist.</p></section>
+
+<section><h2>Kopfleiste auf einen Blick</h2>
+<ul><li>Datum, Jahreszeit und alter Monatsname (z. B. Hornung)</li>
+<li>Wetter am Standort</li>
+<li>Mondphase und Mondzeichen</li>
+<li>Sonnenauf- und -untergang, Tageslänge wächst/schrumpft</li>
+<li>Lostag oder Heiligenname</li>
+<li>Natur-Jahreszeit („Vorfrühling, Haselblüte“)</li></ul></section>
+
+<section><h2>Inhalte pro Tag</h2>
+<ul><li>Bauernregeln mit Hintergrund</li>
+<li>Naturzyklen weltweit: Lostage, Murmeltiertag, Vogelzug, Blühzeiten, Sterne, Rauhnächte</li>
+<li>Heilpflanze und Tee mit Sammelzeit und Vorsicht</li>
+<li>Tierweisheit, z. B. Tiere, die sich mit Arnika selbst heilen</li>
+<li>Hausmittel „von Oma“, z. B. Wadenwickel</li>
+<li>Rituale passend zum Jahreskreis, Garten- und Küchentipps</li></ul>
+<p><span class="tag">bewährt</span><span class="tag">teils bestätigt</span><span class="tag">Brauchtum</span><span class="tag">widerlegt</span><br>Jeder Eintrag bekommt eine Verlässlichkeits-Anzeige. Medizinische Hinweise haben immer einen Sicherheitsvermerk.</p></section>
+
+<section><h2>Bauweg</h2>
+<p>Erst die <strong>Web-App</strong> (läuft offline, aufs iPhone legbar). Wenn sie ganz fertig und gut ist, wird sie wie bei deinen bisherigen Apps in eine <strong>iPhone-App für den App Store</strong> umgewandelt.</p></section>
+
+<section><h2>Nicht dabei (erste Version)</h2>
+<ul><li>Kein Konto, kein Server, keine Werbung, kein Tracking</li>
+<li>Keine Heilversprechen</li>
+<li>Keine Live-Daten zu Vogelzug und Blüte, nur typische Zeiträume</li></ul></section>
+
+<section><h2>Meine Entscheidungen – bitte prüfen</h2>
+<ul>
+<li><strong>Technik:</strong> Vite und TypeScript, Inhalte als JSON-Dateien.</li>
+<li><strong>Wetter:</strong> Open-Meteo. Für den App Store ist ein bezahlter Tarif nötig; Alternative sind die offenen DWD-Daten. Das klären wir vor der Veröffentlichung.</li>
+<li><strong>Mond und Sonne:</strong> rechnet die App selbst, auch offline.</li>
+<li><strong>Inhalt zuerst:</strong> Gerüst plus rund 30 ausgearbeitete Beispieltage (z. B. Februar mit Lichtmess und Murmeltiertag), die übrigen Tage in Etappen.</li>
+<li><strong>Fachprüfung:</strong> Texte sind Entwürfe mit Quellen. Du prüfst vor der Veröffentlichung besonders Heilpflanzen und Hausmittel.</li>
+<li><strong>Standort:</strong> nur für Wetter und Sonnenzeiten, bleibt auf dem Gerät.</li>
+<li><strong>Name:</strong> offen, „Naturkalender“ ist nur Platzhalter.</li>
+<li><strong>Apple-Zugang:</strong> trägst du selbst ein, veröffentlichen tue ich nichts.</li>
+</ul></section>
+
+<section><h2>Noch offen</h2>
+<p>Name · Wetteranbieter für den Store · Reihenfolge der Etappen für die 365 Tage · Bilder und deren Rechte.</p></section>
+</main>
+</body>
+</html>
