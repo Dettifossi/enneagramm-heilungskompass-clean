@@ -2267,45 +2267,45 @@ export function vincenzoCalifanoPortraitPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-vincenzo-califano-portrait.jpg" alt="Vincenzo Califano" class="krim-portrait-img" loading="lazy" />
         </div>
         <p class="krim-portrait-name">Vincenzo Califano</p>
-        <p class="krim-portrait-typ">SP3w2 &middot; Self-Preservation Type 3 with Two-wing</p>
-        <p class="krim-portrait-subtitle">Spiritual teacher (Advaita/Direct Path), b. unknown, Zurich &ndash; Animal correspondence: Raccoon</p>
+        <p class="krim-portrait-typ">SO3w2 &middot; Social Type 3 with Two-wing</p>
+        <p class="krim-portrait-subtitle">Spiritual teacher (Advaita/Direct Path), b. unknown, Zurich &ndash; Animal correspondence: Cheetah</p>
       </div>
       <div class="page-content">
 
-        <h2 class="vb-section">1. The Raccoon Who Built a Business Into a Teaching</h2>
+        <h2 class="vb-section">1. The Cheetah Who Went From Entrepreneur to Teacher</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Vincenzo Califano lives and teaches in Zurich. By his own account, he had an experience in his youth "for which there was no explanation" – a sudden break in ordinary experience. In parallel, he lived a completely ordinary life for years: he worked, took on responsibility, ran a business. Only after years of intensive seeking – meditation, studying various methods – came the actual turning point: not an event brought about by effort, but the sudden falling away of the seeker itself.</p>
-          <p class="vb-intro">The <strong>raccoon</strong> is the animal counterpart of the self-preservation Three – an animal that works patiently and thoroughly out of sight before it shows itself. That fits Califano's path: years of quiet seeking were followed by a sudden turning point, and out of the sober entrepreneurial biography grew a teaching practice built step by step – satsangs in several cities, a weekly YouTube channel, his own book, fixed programs for one-on-one guidance.</p>
+          <p class="vb-intro">Vincenzo Califano lives and teaches in Zurich. By his own account, he had an experience in his youth "for which there was no explanation" – a sudden break in ordinary experience. For years he also lived a completely ordinary life: he worked, took on responsibility, ran a business. Then came years of intensive seeking, with meditation and the study of various methods. In his words, the turning point did not come through effort: the seeker itself suddenly fell away.</p>
+          <p class="vb-intro">The <strong>cheetah</strong> is the animal of the social Three. It acts out of stillness, and its appearance is decided in a few moments. In Califano's life one such moment changed the direction. Afterwards he took what he had experienced into the public: satsangs in several cities, a weekly YouTube channel, his own book and fixed programs for one-on-one guidance.</p>
         </blockquote>
 
-        <h2 class="vb-section">2. The Self-Preservation Three: Security Through a Sustainable Offering</h2>
+        <h2 class="vb-section">2. The Social Three: Impact in Front of People</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>self-preservation Three (SP3)</strong> is the countertype of the Three: it seeks security not through glamour but through demonstrable, reliable competence, and Claudio Naranjo called this subtype <em>Security</em>. Califano answers by putting his teaching on a sustainable foundation: he regularly holds satsangs, is listed in directories such as Jetzt-TV and builds step by step what gives him lasting ground. His offering is clearly structured: an "8-week 1:1 accompaniment," individual sessions, a fixed membership ("Inner Circle"), bookable day events with a specific date and countdown on his own website.</p>
-          <p class="vb-intro">This shows the self-preservation Three in a field that traditionally resists structure: even the teaching of the radical dissolution of the seeking self gets translated by Califano into a reliable, repeatable system lived in a community of participants – competence and consistency as the foundation, not the performance as the goal.</p>
+          <p class="vb-intro">Claudio Naranjo called the <strong>social Three (SO3)</strong> the subtype of <em>Prestige</em>: it wants standing in the community, earns it through achievement and watches its own image. Unlike the self-preservation Three, the countertype, it does not stay in the background. Califano stands in front of people: he holds regular satsangs, is listed in directories such as Jetzt-TV and appears on YouTube week after week.</p>
+          <p class="vb-intro">The form fits too. His offering is clearly structured and easy to see: an "8-week 1:1 accompaniment," individual sessions, a fixed membership ("Inner Circle"), bookable day events with a date and countdown on his own website. Even the teaching of the dissolution of the seeking self gets a frame in which a community of participants comes together.</p>
         </blockquote>
 
-        <h2 class="vb-section">3. The Two-Wing: Accompaniment as the Actual Drive</h2>
+        <h2 class="vb-section">3. The Two-Wing: Attention to the Individual</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>Two-wing (w2)</strong> gives the self-preservation Three its genuine impulse toward personal warmth. Califano describes his current work explicitly in this language: "I accompany people who are at a similar point… I open a space." This isn't detached lecturing on abstract concepts, but deliberately personal accompaniment – reinforced by regular live chats and Q&A formats in which he responds directly to individual people and their concrete questions.</p>
-          <p class="vb-intro">This same warmth explains why he's listed in the German-speaking nondual-teacher scene alongside established names like Gangaji, Mooji, or Byron Katie, even though his reach is considerably smaller: it isn't scale that makes the difference, but the palpable, direct attention to the individual within a space deliberately opened for that purpose.</p>
+          <p class="vb-intro">The <strong>Two-wing (w2)</strong> turns the wish for impact toward people. Califano describes his current work in this language: "I accompany people who are at a similar point… I open a space." He does not give detached lectures on abstract concepts. In live chats and Q&A formats he responds directly to individual people and their concrete questions.</p>
+          <p class="vb-intro">In the German-speaking scene of nondual teachers he is listed alongside well-known names such as Gangaji, Mooji or Byron Katie, although his reach is considerably smaller. Attention to the individual and a good name among teachers go together here.</p>
         </blockquote>
 
-        <h2 class="vb-section">4. The Actual Achievement: An Entrepreneurial Biography Translated Into a Sustainable Teaching Practice</h2>
+        <h2 class="vb-section">4. The Actual Achievement: Making a Personal Experience Understandable</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">What distinguishes Califano from many other teachers in the same field is the consistency with which he applies his earlier entrepreneurial experience to his own teaching practice. Since at least 2021 he has regularly held satsangs (including in Munich and Cologne), publishes new content weekly on YouTube, and is listed in established directories of the German-speaking spirituality scene such as Jetzt-TV – alongside teachers who have been established in the field for decades.</p>
-          <p class="vb-intro">In his book ›Vom einfachen Finden des Glücks – Über den Sinn des Lebens‹ (›On Simply Finding Happiness – On the Meaning of Life‹), he translates his own experience into accessible, everyday language – without the esoteric jargon typical of many teachers in the field. This translation work, from an abstract awakening experience into a concrete, bookable format, is the actual professional achievement: clarity and structure as a deliberate choice, not a compromise.</p>
+          <p class="vb-intro">Califano applies his entrepreneurial experience to his teaching. Since at least 2021 he has held regular satsangs, including in Munich and Cologne, published new content weekly on YouTube and been listed in established directories of the German-speaking spirituality scene such as Jetzt-TV – alongside teachers who have been in the field for decades.</p>
+          <p class="vb-intro">In his book ›Vom einfachen Finden des Glücks – Über den Sinn des Lebens‹ (›On Simply Finding Happiness – On the Meaning of Life‹) he writes about his experience in accessible, everyday language, without esoteric jargon. This is where his actual achievement lies: he makes something hard to grasp so understandable that people can engage with it.</p>
         </blockquote>
 
-        <h2 class="vb-section">5. Light and Shadow of the Self-Preservation Three with Two-Wing</h2>
+        <h2 class="vb-section">5. Light and Shadow of the Social Three with Two-Wing</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The light of the SP3w2 shows in the fact that Califano turns complex, often inaccessibly worded nondual teachings into a concrete, reliable offering that people can actually reach and use – structure in service of genuine care, not as an end in itself.</p>
-          <p class="vb-intro">The Three's fatal flaw is <strong>vanity / deceit</strong> – in the self-preservation Three it shows more quietly, as a countertype: in the claim to have a reliable, sustainable offering behind which the vanity hardly stands out: the message "There is nothing to find, no one who needs to arrive" itself becomes a marketable, paid product – individual sessions, a membership, ticketed day events. This tension between a radical message of non-necessity and a clearly structured business built around exactly that message is not unique to Califano in this scene, but deserves particular attention here because it is so unmistakably entrepreneurially organized.</p>
+          <p class="vb-intro">The strength of the SO3w2 shows in the way Califano turns nondual teachings, often worded inaccessibly, into a concrete, reliable offering. His presence and clear language reach people, and the structure serves his care for them.</p>
+          <p class="vb-intro">At the centre of the Three is <strong>vanity / deceit</strong>. In the social Three it attaches to standing: self-worth can bind itself to the image others see. For a teacher this creates a particular tension. The message "There is nothing to find, no one who needs to arrive" is presented before an audience and run as a paid offering. This tension is common in the scene; with Califano it stands out because he organises his offering in such an entrepreneurial way.</p>
         </blockquote>
 
-        <h2 class="vb-section">6. The Healing Path: From Building to Being</h2>
+        <h2 class="vb-section">6. The Healing Path: From Image to Being</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The Three's healing path leads from the question <em>What have I achieved?</em> to the insight <em>I am – beyond all achievement.</em> Califano teaches exactly this as the core of his own message: "It's not about creating a better life. It's about recognizing what is already complete." Notably, he himself states that identification with the seeking itself was the actual obstacle – a very direct, almost literal description of what the Three's healing path is meant to lead away from: fixation on achievement.</p>
-          <p class="vb-intro">A revealing comparison is <a href="javascript:void(0)" data-route="beruehmte-sadhguru">Sadhguru</a> (SP3w2), who lives the same subtype with the same Two-wing: in him the construction of a spiritual institution grew into a worldwide movement, in Califano it remains a manageable teaching practice with personal accompaniment. More in the <a href="javascript:void(0)" data-route="beruehmte-sadhguru">portrait of Sadhguru</a>. By contrast, <a href="javascript:void(0)" data-route="beruehmte-christiane-hoerbiger">Christiane Hörbiger (SO3w2)</a> lives the same Two-wing as a social Three: there the warmth moves into the spotlight of a broad audience.</p>
+          <p class="vb-intro">The Three's healing path leads from the question <em>What have I achieved?</em> to the insight <em>I am – beyond all achievement.</em> For the social Three this also means: one's own worth needs no audience. Califano teaches this as the core of his message: "It's not about creating a better life. It's about recognizing what is already complete." He himself calls identification with the seeking the actual obstacle.</p>
+          <p class="vb-intro">Two people with the same subtype and wing show the range: <a href="javascript:void(0)" data-route="beruehmte-christiane-hoerbiger">Christiane Hörbiger (SO3w2)</a> held her standing for decades before a large television audience, <a href="javascript:void(0)" data-route="beruehmte-christiaan-barnard">Dr. Christiaan Barnard (SO3w2)</a> became world-famous with the first heart transplant. Califano's stage is far smaller: a room for satsang, a channel, a one-on-one accompaniment.</p>
         </blockquote>
 
       </div>
@@ -2314,11 +2314,11 @@ export function vincenzoCalifanoPortraitPage() {
       ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 character profiles compared – how subtypes of the same type differ from one another.", "The 27 Personalities of the Enneagram")}
       ${relatedLinks([
         {route:"beruehmte-persoenlichkeiten", label:"All famous personalities"},
-        {route:"subtype/se3", label:"SP3 – The Raccoon: Subtype Profile"},
-        {route:"lebensmusterkompass/se3", label:"Life Pattern Compass: SP3 – Raccoon"},
-        {route:"beruehmte-susan-link", label:"Portrait: Susan Link (SP3w2)"},
-        {route:"beruehmte-lang-lang", label:"Portrait: Lang Lang (SP3w2)"},
-        {route:"beruehmte-sadhguru", label:"Portrait: Sadhguru (SP3w2)"},
+        {route:"subtype/so3", label:"SO3 – The Cheetah: Subtype Profile"},
+        {route:"lebensmusterkompass/so3", label:"Life Pattern Compass: SO3 – Cheetah"},
+        {route:"beruehmte-christiane-hoerbiger", label:"Portrait: Christiane Hörbiger (SO3w2)"},
+        {route:"beruehmte-zoe-kravitz", label:"Portrait: Zoë Kravitz (SO3w2)"},
+        {route:"beruehmte-christiaan-barnard", label:"Portrait: Dr. Christiaan Barnard (SO3w2)"},
       ])}
     </div>
   `);
