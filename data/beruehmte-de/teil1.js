@@ -2526,7 +2526,7 @@ export function russellMeansPortraitPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-russell-means-portrait.jpg" alt="Russell Means – Porträt" class="krim-portrait-img" loading="lazy" />
         </div>
         <p class="krim-portrait-name">Russell Means</p>
-        <p class="krim-portrait-typ">SE3w4 · Selbsterhaltender Typ 3 mit Vierer-Flügel</p>
+        <p class="krim-portrait-typ">SE3w4 · Selbsterhaltender Typ 3 mit Viererflügel</p>
         <p class="krim-portrait-subtitle">Aktivist, Schauspieler und Autor, 1939–2012 – Sprecher der American Indian Movement – Tierentsprechung: Waschbär</p>
       </div>
       <div class="page-content">
@@ -2549,9 +2549,9 @@ export function russellMeansPortraitPage() {
           <p class="vb-intro">Den Höhepunkt bildete 1973 Wounded Knee: 71 Tage Belagerung durch das FBI und weitere Behörden, bei der Means als Sprecher auftrat und zwei Besetzer getötet wurden. Das anschließende Verfahren gegen ihn und Dennis Banks endete im September 1974 mit der Einstellung durch den Richter wegen Fehlverhaltens der Regierung, nachdem die Jury sich bereits für einen Freispruch bei der Verschwörungsanklage ausgesprochen hatte; das Berufungsgericht bestätigte die Einstellung. Daneben stehen Aufbauleistungen jenseits der Bühne: Ende der 1970er Jahre arbeitete er am International Indian Treaty Council mit, das 1977 Büros bei den Vereinten Nationen eröffnete, und half bei der Gründung des Radiosenders KILI und der Porcupine Health Clinic in der Reservation. 1987 bewarb er sich um die Präsidentschaftskandidatur der Libertarian Party und erreichte beim Parteitag 31,4 Prozent, hinter Ron Paul.</p>
         </blockquote>
 
-        <h2 class="vb-section">4. Der Vierer-Flügel: Selbstbild, Stil und künstlerischer Ausdruck</h2>
+        <h2 class="vb-section">4. Der Viererflügel: Selbstbild, Stil und künstlerischer Ausdruck</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Der <strong>Vierer-Flügel (w4)</strong> kommt bei Means in einem ausgeprägten Sinn für Identität und Ausdruck zum Vorschein: die langen Zöpfe, der Schmuck, ein Auftreten, das bewusst Bilder erzeugte. Andy Warhol malte 1976 achtzehn Porträts von ihm für die Serie ›American Indian Series‹. In den 1990er Jahren wandte er sich dem Film zu: Er spielte Chingachgook in ›The Last of the Mohicans‹ (1992), war in ›Natural Born Killers‹ (1994) zu sehen, verkörperte Sitting Bull in ›Buffalo Girls‹ (1995) und lieh dem Häuptling Powhatan in Disneys ›Pocahontas‹ (1995) die Stimme.</p>
+          <p class="vb-intro">Der <strong>Viererflügel (w4)</strong> kommt bei Means in einem ausgeprägten Sinn für Identität und Ausdruck zum Vorschein: die langen Zöpfe, der Schmuck, ein Auftreten, das bewusst Bilder erzeugte. Andy Warhol malte 1976 achtzehn Porträts von ihm für die Serie ›American Indian Series‹. In den 1990er Jahren wandte er sich dem Film zu: Er spielte Chingachgook in ›The Last of the Mohicans‹ (1992), war in ›Natural Born Killers‹ (1994) zu sehen, verkörperte Sitting Bull in ›Buffalo Girls‹ (1995) und lieh dem Häuptling Powhatan in Disneys ›Pocahontas‹ (1995) die Stimme.</p>
           <p class="vb-intro">Dazu kamen Bücher und Musik: 1995 erschien seine Autobiografie ›Where White Men Fear to Tread‹, geschrieben mit Marvin J. Wolf, mit gemischten Kritiken. Er nahm Alben auf, darunter ›Electric Warrior‹ (1993) und ›The Radical‹ (2007). Die Vierer-Färbung zeigt sich hier in dem Bedürfnis, die eigene Geschichte in eigener Form zu erzählen, statt sie anderen zu überlassen.</p>
         </blockquote>
 

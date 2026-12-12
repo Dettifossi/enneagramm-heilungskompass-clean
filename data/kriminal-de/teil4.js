@@ -4865,14 +4865,14 @@ export function lindsayClancyPortraitPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/kriminalpsychologie-lindsay-clancy-portrait.jpg" alt="Lindsay Clancy – Portrait" class="krim-portrait-img" loading="lazy" />
         </div>
         <p class="krim-portrait-name">Lindsay Clancy</p>
-        <p class="krim-portrait-typ">SO3w4 · Sozialer Typ 3 mit Vierer-Flügel</p>
+        <p class="krim-portrait-typ">SO3w4 · Sozialer Typ 3 mit Viererflügel</p>
       </div>
       <p class="psycho-intro">
         <strong>Lindsay Clancy</strong>, geboren am 11. August 1990, arbeitete als Krankenschwester in der Geburtshilfe am Massachusetts General Hospital in Boston und lebte mit ihrem Mann Patrick und drei Kindern in Duxbury, Massachusetts. Am 24. Januar 2023 starben ihre Kinder Cora (5 Jahre), Dawson (3 Jahre) und Callan (8 Monate). Nach den Ermittlungen wurden sie von ihr erdrosselt. Sie ist wegen dreifachen Mordes ersten Grades angeklagt. Sie bestreitet nicht, die Kinder getötet zu haben, macht aber geltend, aufgrund einer postpartalen Psychose nicht strafrechtlich verantwortlich gewesen zu sein. Der Prozess im Sommer 2026 endete am 4. September 2026 ohne Urteil, die Geschworenen konnten sich nicht einigen. Das Verfahren ist offen.
       </p>
       <div class="vb-section" style="background:rgba(139,0,0,0.06);border-left:3px solid #8b0000;padding:1rem 1.2rem;border-radius:8px;margin-bottom:2rem;max-width:100%;">
         <p style="margin:0;font-size:0.95rem;color:var(--ink);"><strong>Typzuordnung:</strong>
-        <strong>Lindsay Clancy</strong> lässt sich dem <strong>sozialen Typ 3 mit Vierer-Flügel</strong> im Enneagramm zuordnen. Die soziale Drei findet ihre Sicherheit in einer Rolle, in der sie anerkannt wird und in der Gruppe als tüchtig gilt. Der Vierer-Flügel bringt Gefühlstiefe und eine empfindliche Wahrnehmung für Scham und Unzulänglichkeit mit. Dieses Kriminalporträt beschreibt die Vorgeschichte, die Tat, das Verfahren und die Belegbarkeit. Es behauptet nicht, dass ein Subtyp zu Gewalt neige, sondern hält fest, welche Form eine Entgleisung in diesem einen Fall annahm. Das Verfahren ist nicht abgeschlossen; es liegt kein Urteil vor.</p>
+        <strong>Lindsay Clancy</strong> lässt sich dem <strong>sozialen Typ 3 mit Viererflügel</strong> im Enneagramm zuordnen. Die soziale Drei findet ihre Sicherheit in einer Rolle, in der sie anerkannt wird und in der Gruppe als tüchtig gilt. Der Viererflügel bringt Gefühlstiefe und eine empfindliche Wahrnehmung für Scham und Unzulänglichkeit mit. Dieses Kriminalporträt beschreibt die Vorgeschichte, die Tat, das Verfahren und die Belegbarkeit. Es behauptet nicht, dass ein Subtyp zu Gewalt neige, sondern hält fest, welche Form eine Entgleisung in diesem einen Fall annahm. Das Verfahren ist nicht abgeschlossen; es liegt kein Urteil vor.</p>
       </div>
 
       <div class="vb-section" style="max-width:100%;">
@@ -4913,7 +4913,7 @@ export function lindsayClancyPortraitPage() {
 
       <div class="vb-section" style="max-width:100%;">
         <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">7. Einordnung</h3>
-        <p class="vb-intro">Das Muster der sozialen Drei, das sich in diesem Fall erkennen lässt, ist das einer Frau, deren Selbstbild an der Rolle der tüchtigen, liebevollen Mutter und Fachfrau hing. Eine Notiz vom November 2022 lautete: ›I am a great mom. I love my kids.‹ (›Ich bin eine großartige Mutter. Ich liebe meine Kinder.‹). Der Vierer-Flügel lässt sich mit der Empfindlichkeit für Unzulänglichkeit und Scham in Verbindung bringen, die in einer Erkrankung nach der Geburt eines Kindes besonders schmerzen kann. Dass sie mehrfach Hilfe suchte, in Notaufnahmen und in einer Klinik, spricht dafür, dass sie ihre Not nicht verbarg.</p>
+        <p class="vb-intro">Das Muster der sozialen Drei, das sich in diesem Fall erkennen lässt, ist das einer Frau, deren Selbstbild an der Rolle der tüchtigen, liebevollen Mutter und Fachfrau hing. Eine Notiz vom November 2022 lautete: ›I am a great mom. I love my kids.‹ (›Ich bin eine großartige Mutter. Ich liebe meine Kinder.‹). Der Viererflügel lässt sich mit der Empfindlichkeit für Unzulänglichkeit und Scham in Verbindung bringen, die in einer Erkrankung nach der Geburt eines Kindes besonders schmerzen kann. Dass sie mehrfach Hilfe suchte, in Notaufnahmen und in einer Klinik, spricht dafür, dass sie ihre Not nicht verbarg.</p>
         <p class="vb-intro">Ob die Tat Ausdruck einer Psychose war, wie die Verteidigung vertritt, oder eine überlegte Handlung, wie die Anklage meint, kann das Enneagramm nicht entscheiden. Wenn die Verteidigung recht hat, beschreibt der Subtyp nicht die Ursache, sondern die Persönlichkeit, in der sich die Erkrankung ausbreitete. Das ist eine Frage für Gutachter und Gericht.</p>
       </div>
 

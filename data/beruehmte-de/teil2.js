@@ -1370,9 +1370,9 @@ export function ingoZimmermannPortraitPage() {
           <p class="vb-intro">Auch seine Lehrmethode zeigt dieses Muster: Statt Ablenkung im Hörsaal zu verbieten, lenkt er sie gezielt um &ndash; "Die Studierenden sind durch die Eule abgelenkt und gleichzeitig zentrierter", sagt er selbst. Kein lautes Durchgreifen, sondern eine stille, indirekte Steuerung über ein sorgfältig gewähltes Mittel: reine Fünfer-Energie.</p>
         </blockquote>
 
-        <h2 class="vb-section">3. Der Vierer-Flügel: Das Geheimnisvolle, Naturverbundene, Eigenwillige</h2>
+        <h2 class="vb-section">3. Der Viererflügel: Das Geheimnisvolle, Naturverbundene, Eigenwillige</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Der <strong>Vierer-Flügel (w4)</strong> verleiht der Fünf eine Note von Individualität, Tiefe und einem Faible für das Seelisch-Geheimnisvolle jenseits der reinen Sachanalyse. Zimmermann verbindet strenge akademische Soziale Arbeit mit systemischer Therapie, Waldachtsamkeit und einer ausgeprägten Naturverbundenheit &ndash; eine Mischung, die weit über den nüchternen Fachexperten hinausgeht und stattdessen eine fast künstlerische, unverwechselbare Handschrift trägt.</p>
+          <p class="vb-intro">Der <strong>Viererflügel (w4)</strong> verleiht der Fünf eine Note von Individualität, Tiefe und einem Faible für das Seelisch-Geheimnisvolle jenseits der reinen Sachanalyse. Zimmermann verbindet strenge akademische Soziale Arbeit mit systemischer Therapie, Waldachtsamkeit und einer ausgeprägten Naturverbundenheit &ndash; eine Mischung, die weit über den nüchternen Fachexperten hinausgeht und stattdessen eine fast künstlerische, unverwechselbare Handschrift trägt.</p>
           <p class="vb-intro">Genau darin unterscheidet er sich vom stärker sicherheits- und systemorientierten Sechserflügel: Eine Eule als lebendiges, hochgradig individuelles Statement mit in den Hörsaal zu nehmen, ist kein Verwalten bestehender Strukturen, sondern ein persönlicher, fast poetischer Ausdruck dessen, wer er ist. Die Kombination aus zurückgezogenem Fünfer-Kern und diesem eigenwillig-tiefgründigen Ausdruck ist im akademischen Betrieb schlicht einzigartig.</p>
         </blockquote>
 

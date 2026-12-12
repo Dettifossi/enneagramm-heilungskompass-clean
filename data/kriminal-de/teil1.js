@@ -4919,14 +4919,14 @@ export function rodneyAlcalaPortraitPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/kriminalpsychologie-rodney-alcala-portrait.jpg" alt="Rodney Alcala – Portrait" class="krim-portrait-img" loading="lazy" />
         </div>
         <p class="krim-portrait-name">Rodney Alcala</p>
-        <p class="krim-portrait-typ">SO3w4 · Sozialer Typ 3 mit Vierer-Flügel</p>
+        <p class="krim-portrait-typ">SO3w4 · Sozialer Typ 3 mit Viererflügel</p>
       </div>
       <p class="psycho-intro">
         <strong>Rodney Alcala</strong>, geboren am 23. August 1943 in San Antonio, Texas, trat in den 1970er-Jahren in Kalifornien und New York als Fotograf auf und nahm 1978 an der Fernsehshow ›The Dating Game‹ (›Das Rendezvous-Spiel‹) teil. Er wurde wegen sieben Morden an Frauen und einem Mädchen verurteilt: fünf davon in Kalifornien (Urteil 2010) und zwei in New York (Schuldeingeständnis 2012). Sein Fall ist der eines Mannes, dessen öffentliches Auftreten als charmanter, kreativer Künstler und dessen Taten weit auseinanderliegen. Er starb am 24. Juli 2021 im Alter von 77 Jahren in Haft. Die Zahl seiner Opfer ist nicht bekannt.
       </p>
       <div class="vb-section" style="background:rgba(139,0,0,0.06);border-left:3px solid #8b0000;padding:1rem 1.2rem;border-radius:8px;margin-bottom:2rem;max-width:100%;">
         <p style="margin:0;font-size:0.95rem;color:var(--ink);"><strong>Typzuordnung:</strong>
-        <strong>Rodney Alcala</strong> lässt sich dem <strong>sozialen Typ 3 mit Vierer-Flügel</strong> im Enneagramm zuordnen. Die soziale Drei sucht Sicherheit im Ansehen der Gruppe und pflegt ein Bild, das ankommt. Der Vierer-Flügel fügt den Anspruch auf Besonderheit und ein künstlerisches Selbstbild hinzu. Dieses Kriminalporträt beschreibt die Vorgeschichte, die Taten, die Verfahren und die Belegbarkeit. Es behauptet nicht, dass ein Subtyp zu Gewalt neige, und es erklärt die Taten nicht. Ein Militärpsychiater diagnostizierte 1964 eine antisoziale Persönlichkeitsstörung. Das Enneagramm beschreibt hier nur die Oberfläche, die Alcala nach außen zeigte, und die Art, wie er sie einsetzte.</p>
+        <strong>Rodney Alcala</strong> lässt sich dem <strong>sozialen Typ 3 mit Viererflügel</strong> im Enneagramm zuordnen. Die soziale Drei sucht Sicherheit im Ansehen der Gruppe und pflegt ein Bild, das ankommt. Der Viererflügel fügt den Anspruch auf Besonderheit und ein künstlerisches Selbstbild hinzu. Dieses Kriminalporträt beschreibt die Vorgeschichte, die Taten, die Verfahren und die Belegbarkeit. Es behauptet nicht, dass ein Subtyp zu Gewalt neige, und es erklärt die Taten nicht. Ein Militärpsychiater diagnostizierte 1964 eine antisoziale Persönlichkeitsstörung. Das Enneagramm beschreibt hier nur die Oberfläche, die Alcala nach außen zeigte, und die Art, wie er sie einsetzte.</p>
       </div>
 
       <div class="vb-section" style="max-width:100%;">
@@ -4969,7 +4969,7 @@ export function rodneyAlcalaPortraitPage() {
 
       <div class="vb-section" style="max-width:100%;">
         <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">7. Einordnung</h3>
-        <p class="vb-intro">Das Muster der sozialen Drei lässt sich in der Art erkennen, wie Alcala sein Auftreten gestaltete: der Fotograf mit Decknamen, der Frauen und Mädchen mit dem Angebot ansprach, sie aufzunehmen, und der in einer Fernsehshow um die Gunst des Publikums warb. Der Vierer-Flügel passt zu dem künstlerischen Selbstbild und zu dem Anspruch, einen besonderen Blick zu haben, den er mit der Kamera inszenierte. Die Fotografie diente ihm dabei als Zugang zu Menschen.</p>
+        <p class="vb-intro">Das Muster der sozialen Drei lässt sich in der Art erkennen, wie Alcala sein Auftreten gestaltete: der Fotograf mit Decknamen, der Frauen und Mädchen mit dem Angebot ansprach, sie aufzunehmen, und der in einer Fernsehshow um die Gunst des Publikums warb. Der Viererflügel passt zu dem künstlerischen Selbstbild und zu dem Anspruch, einen besonderen Blick zu haben, den er mit der Kamera inszenierte. Die Fotografie diente ihm dabei als Zugang zu Menschen.</p>
         <p class="vb-intro">Hier endet die Aussagekraft des Subtyps. Eine soziale Drei will gesehen und gemocht werden, und die weit überwiegende Zahl solcher Menschen geht damit nicht gewalttätig um. Was Alcala tat, erklärt weder das Enneagramm noch ein Subtyp, es lässt sich nur mit schweren Persönlichkeitsstörungen und einer Täterbiografie beschreiben, die in diesem Rahmen nicht ausgeleuchtet werden kann. Der Fall zeigt vor allem, wie eine sympathische Außenwirkung mit schweren Taten zusammengehen kann, und warum sie für sich genommen nichts über einen Menschen sagt.</p>
       </div>
 

@@ -1424,7 +1424,7 @@ export function reinhardMeyPortraitPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-reinhard-mey-v2-portrait.jpg" alt="Reinhard Mey" class="krim-portrait-img" loading="lazy" />
         </div>
         <p class="krim-portrait-name">Reinhard Mey</p>
-        <p class="krim-portrait-typ">SX5w4 &middot; Sexueller Typ 5 mit Vierflügel</p>
+        <p class="krim-portrait-typ">SX5w4 &middot; Sexueller Typ 5 mit Viererflügel</p>
         <p class="krim-portrait-subtitle">Deutscher Liedermacher, geb. 1942 in Berlin &ndash; Tierentsprechung: Igel</p>
       </div>
       <div class="page-content">
@@ -1441,10 +1441,10 @@ export function reinhardMeyPortraitPage() {
           <p class="vb-intro">Sein Protestlied &sbquo;Nein, meine Söhne geb&lsquo; ich nicht&lsquo; (1986) ist keine Parole für die Menge, sondern ein sehr persönliches Bekenntnis: Der Schutz der eigenen Kinder vor Krieg und staatlichem Zugriff. Gegenüber Obrigkeit und Behörde nimmt er trockene Distanz ein, etwa im &sbquo;Antrag auf Erteilung eines Antragsformulars&lsquo;. Die Stacheln gelten dem Apparat, die Fürsorge dem engsten Kreis.</p>
         </blockquote>
 
-        <h2 class="vb-section">3. Der Vierflügel: Tiefe, Gefühl und Ausdruck</h2>
+        <h2 class="vb-section">3. Der Viererflügel: Tiefe, Gefühl und Ausdruck</h2>
         <blockquote class="vb-blockquote">
           <p class="vb-intro">Die Fünf will eine Sache durchdringen und beherrschen, bevor sie nach außen geht. Bei Mey lässt sich damit seine Arbeitsweise in Verbindung bringen: Er erscheint rund fünf Stunden vor einem großen Auftritt in der Halle, macht einen gründlichen Soundcheck und spielt danach allein das gesamte Konzertprogramm einmal durch. Vor das Publikum tritt er erst, wenn alles geprüft ist. Auch das Fliegen, das ihn zu &sbquo;Über den Wolken&lsquo; trug, ist bei ihm keine bloße Schwärmerei: 1973 erwarb er die Privatpilotenlizenz, drei Jahre später die Instrumentenflugberechtigung, also die Fähigkeit, nach Instrumenten und Regeln zu navigieren.</p>
-          <p class="vb-intro">Der <strong>Vierflügel</strong> gibt dieser Genauigkeit Gefühl und Ausdruck. Meys Texte haben oft lange Zeilen, spielen mit Sprache und bleiben dabei persönlich; die Chanson-Anfänge in Frankreich passen dazu. Dazu gehört auch das Lampenfieber: &sbquo;Es ist jeden Abend da. Es ist der Motor, der mich antreibt … der Wettkampf mit mir selbst, der freie Fall, der Triumph über die Angst.&lsquo;</p>
+          <p class="vb-intro">Der <strong>Viererflügel</strong> gibt dieser Genauigkeit Gefühl und Ausdruck. Meys Texte haben oft lange Zeilen, spielen mit Sprache und bleiben dabei persönlich; die Chanson-Anfänge in Frankreich passen dazu. Dazu gehört auch das Lampenfieber: &sbquo;Es ist jeden Abend da. Es ist der Motor, der mich antreibt … der Wettkampf mit mir selbst, der freie Fall, der Triumph über die Angst.&lsquo;</p>
         </blockquote>
 
         <h2 class="vb-section">4. Der Verlust des Sohnes: Was hinter dem Panzer bleibt</h2>
@@ -1456,7 +1456,7 @@ export function reinhardMeyPortraitPage() {
         <h2 class="vb-section">5. Nähe und Rückzug</h2>
         <blockquote class="vb-blockquote">
           <p class="vb-intro">Hell ist bei Mey die Verbindung von Tiefe und Reichweite: &sbquo;Gute Nacht, Freunde&lsquo;, &sbquo;Über den Wolken&lsquo; und viele weitere wurden fester Bestandteil des deutschsprachigen Liedguts, weil in ihnen echtes Gefühl und sorgfältige Arbeit zusammenkommen.</p>
-          <p class="vb-intro">Die Anspannung dahinter ist der andere Teil: Auch nach Tausenden Konzerten bleibt das Lampenfieber unverändert stark, und der Anspruch, vor sich selbst zu bestehen, muss vor jedem Auftritt neu eingelöst werden. Der Wunsch, mit den Liedern gehört zu werden, und der Schutz des Privaten stehen dabei nebeneinander, wie es bei einem sexuellen Fünfer mit Vierflügel zu erwarten ist.</p>
+          <p class="vb-intro">Die Anspannung dahinter ist der andere Teil: Auch nach Tausenden Konzerten bleibt das Lampenfieber unverändert stark, und der Anspruch, vor sich selbst zu bestehen, muss vor jedem Auftritt neu eingelöst werden. Der Wunsch, mit den Liedern gehört zu werden, und der Schutz des Privaten stehen dabei nebeneinander, wie es bei einem sexuellen Fünfer mit Viererflügel zu erwarten ist.</p>
         </blockquote>
 
         <h2 class="vb-section">6. Verwandte Porträts</h2>
