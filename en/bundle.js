@@ -1359,16 +1359,18 @@ const FB_CONFIG = {
 };
 let fbAuth = null;
 let fbSignIn = null;
+let fbSignInToken = null;
 let fbSignOut = null;
 
 (async () => {
   try {
     const { initializeApp } = await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js");
-    const { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged } =
+    const { getAuth, signInWithEmailAndPassword, signInWithCustomToken, signOut, onAuthStateChanged } =
       await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js");
     const fbApp = initializeApp(FB_CONFIG);
     fbAuth = getAuth(fbApp);
     fbSignIn = signInWithEmailAndPassword;
+    fbSignInToken = signInWithCustomToken;
     fbSignOut = signOut;
     onAuthStateChanged(fbAuth, async (user) => {
       if (!user) return;
@@ -19462,6 +19464,32 @@ function bindEvents() {
   }
 
   // Firebase E-Mail-Login
+  // After successful sign-in (password or code)
+  const finishFbLogin = async (cred) => {
+      setTier(await tierForUser(cred.user, false));
+      setLizenzName(cred.user.displayName || cred.user.email);
+      playPurchaseWelcome();
+      const card = document.querySelector(".freischalt-card");
+      if (card) {
+        card.innerHTML = `
+          <div style="text-align:center;padding:1rem 0 .5rem;">
+            <div style="font-size:2.5rem;margin-bottom:.75rem;">✅</div>
+            <h2 style="font-size:1.4rem;font-weight:700;color:var(--gold);margin-bottom:.5rem;">Welcome!</h2>
+            <p style="font-size:1rem;line-height:1.7;margin-bottom:1.5rem;">Your access has been successfully activated.</p>
+          </div>
+          <div style="background:var(--surface,#f9f6f0);border-radius:12px;padding:1.1rem 1.2rem;margin-bottom:1.25rem;text-align:left;">
+            <p style="font-weight:700;font-size:.95rem;margin-bottom:.6rem;color:var(--ink);">📱 Add the app to your home screen</p>
+            <p style="font-size:.88rem;line-height:1.65;margin-bottom:.7rem;color:var(--ink);"><strong>iPhone / iPad (Safari):</strong><br>Share icon ⬆ → <em>&bdquo;Add to Home Screen&ldquo;</em></p>
+            <p style="font-size:.88rem;line-height:1.65;margin:0;color:var(--ink);"><strong>Android (Chrome):</strong><br>Menu ⋮ → <em>&bdquo;Add to Home Screen&ldquo;</em></p>
+          </div>
+          <button class="primary" style="width:100%;font-size:1rem;" id="unlockNext">Get Started →</button>
+        `;
+        document.querySelector("#unlockNext").addEventListener("click", () => go(_afterUnlockRoute()));
+      } else {
+        go(_afterUnlockRoute());
+      }
+  };
+
   const fbLoginBtn = document.querySelector("#fbLoginBtn");
   if (fbLoginBtn) {
     const doFbLogin = async () => {
@@ -19473,28 +19501,7 @@ function bindEvents() {
       msg.textContent = "Signing in..."; msg.style.color = "var(--muted)";
       try {
         const cred = await fbSignIn(fbAuth, email, pass);
-        setTier(await tierForUser(cred.user, false));
-        setLizenzName(cred.user.displayName || cred.user.email);
-        playPurchaseWelcome();
-        const card = document.querySelector(".freischalt-card");
-        if (card) {
-          card.innerHTML = `
-            <div style="text-align:center;padding:1rem 0 .5rem;">
-              <div style="font-size:2.5rem;margin-bottom:.75rem;">✅</div>
-              <h2 style="font-size:1.4rem;font-weight:700;color:var(--gold);margin-bottom:.5rem;">Welcome!</h2>
-              <p style="font-size:1rem;line-height:1.7;margin-bottom:1.5rem;">Your access has been successfully activated.</p>
-            </div>
-            <div style="background:var(--surface,#f9f6f0);border-radius:12px;padding:1.1rem 1.2rem;margin-bottom:1.25rem;text-align:left;">
-              <p style="font-weight:700;font-size:.95rem;margin-bottom:.6rem;color:var(--ink);">📱 Add the app to your home screen</p>
-              <p style="font-size:.88rem;line-height:1.65;margin-bottom:.7rem;color:var(--ink);"><strong>iPhone / iPad (Safari):</strong><br>Share icon ⬆ → <em>&bdquo;Add to Home Screen&ldquo;</em></p>
-              <p style="font-size:.88rem;line-height:1.65;margin:0;color:var(--ink);"><strong>Android (Chrome):</strong><br>Menu ⋮ → <em>&bdquo;Add to Home Screen&ldquo;</em></p>
-            </div>
-            <button class="primary" style="width:100%;font-size:1rem;" id="unlockNext">Get Started →</button>
-          `;
-          document.querySelector("#unlockNext").addEventListener("click", () => go(_afterUnlockRoute()));
-        } else {
-          go(_afterUnlockRoute());
-        }
+        await finishFbLogin(cred);
       } catch (e) {
         const map = {
           "auth/invalid-credential": "Incorrect email or password.",
@@ -19509,6 +19516,44 @@ function bindEvents() {
     };
     fbLoginBtn.addEventListener("click", doFbLogin);
     document.querySelector("#fbPass").addEventListener("keydown", (e) => { if (e.key === "Enter") doFbLogin(); });
+  }
+
+  // Sign in with a code from the email (no password)
+  const toggleMailCode = document.querySelector("#toggleMailCode");
+  if (toggleMailCode) {
+    const KOMPASS_API = "https://enneagramm-heilungskompass.vercel.app/api/code-login";
+    let ticket = "";
+    const mmsg = document.querySelector("#mailCodeMsg");
+    const say = (text, bad) => { mmsg.textContent = text; mmsg.style.color = bad ? "var(--copper)" : "var(--muted)"; };
+    const post = async body => { const r = await fetch(KOMPASS_API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...body, lang: "en" }) }); return { s: r.status, j: await r.json().catch(() => ({})) }; };
+    toggleMailCode.addEventListener("click", () => {
+      const p = document.querySelector("#panelMailCode");
+      p.style.display = p.style.display === "none" ? "" : "none";
+    });
+    document.querySelector("#mailCodeSend").addEventListener("click", async () => {
+      const email = (document.querySelector("#fbEmail").value || "").trim();
+      if (!email) { say("Please enter your email address above.", true); return; }
+      say("Sending code...");
+      try {
+        const { s, j } = await post({ action: "request", email });
+        if (s !== 200 || !j.ticket) { say("That did not work. Please try again.", true); return; }
+        ticket = j.ticket;
+        document.querySelector("#mailCodeStep2").style.display = "";
+        say("If there is an account for this address, we have sent you a code. Please also check your spam folder.");
+        document.querySelector("#mailCodeInput").focus();
+      } catch (e) { say("No internet connection.", true); }
+    });
+    document.querySelector("#mailCodeGo").addEventListener("click", async () => {
+      const email = (document.querySelector("#fbEmail").value || "").trim();
+      const code = document.querySelector("#mailCodeInput").value || "";
+      if (!fbAuth || !fbSignInToken) { say("Connecting, please wait a moment...", true); return; }
+      say("Signing in...");
+      try {
+        const { s, j } = await post({ action: "verify", email, ticket, code });
+        if (s !== 200 || !j.customToken) { say(s === 429 ? "Too many attempts. Please request a new code." : "Code invalid or expired.", true); return; }
+        await finishFbLogin(await fbSignInToken(fbAuth, j.customToken));
+      } catch (e) { console.warn("Code login:", e); say("Sign-in failed.", true); }
+    });
   }
 
   // Sign out-Button im Footer
@@ -44731,6 +44776,18 @@ function freischaltPage() {
             style="width:100%;box-sizing:border-box;padding:0.7rem 1rem;border:1px solid #ddd;border-radius:8px;font-size:1rem;font-family:inherit;margin-bottom:0.75rem;" />
           <button id="fbLoginBtn" class="primary" style="width:100%;">Sign in</button>
           <p id="fbMsg" class="freischalt-card__msg"></p>
+          <div style="text-align:center;margin-top:.4rem;">
+            <button id="toggleMailCode" type="button" style="background:none;border:none;color:var(--muted);font-size:.9rem;cursor:pointer;text-decoration:underline;font-family:inherit;">Forgot your password? Email me a code</button>
+          </div>
+          <div id="panelMailCode" style="display:none;margin-top:.6rem;">
+            <button id="mailCodeSend" type="button" class="primary" style="width:100%;">Send a code to this email address</button>
+            <div id="mailCodeStep2" style="display:none;margin-top:.6rem;">
+              <input id="mailCodeInput" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="9" placeholder="8-digit code from the email" spellcheck="false"
+                style="width:100%;box-sizing:border-box;padding:0.7rem 1rem;border:1px solid #ddd;border-radius:8px;font-size:1.1rem;font-family:inherit;margin-bottom:0.5rem;letter-spacing:.15em;" />
+              <button id="mailCodeGo" type="button" class="primary" style="width:100%;">Sign in with code</button>
+            </div>
+            <p id="mailCodeMsg" class="freischalt-card__msg"></p>
+          </div>
         </div>
 
         <!-- Zugangscode (alte Kunden, ausklappbar) -->

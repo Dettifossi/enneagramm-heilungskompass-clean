@@ -19,17 +19,18 @@ export function codeFor(secret, payload) {
 }
 const same = (a, b) => { const x = Buffer.from(a), y = Buffer.from(b); return x.length === y.length && crypto.timingSafeEqual(x, y); };
 
-async function resendMail(to, code) {
+async function resendMail(to, code, lang) {
+  const en = lang === "en";
   const r = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, "Content-Type": "application/json" },
     body: JSON.stringify({
       from: "Enneagramm-Heilungskompass <noreply@verlagshausrathmer.com>",
-      to, subject: "Ihr Anmeldecode für den Enneagramm-Heilungskompass",
+      to, subject: en ? "Your sign-in code for the Enneagram Healing Compass" : "Ihr Anmeldecode für den Enneagramm-Heilungskompass",
       html: `<div style="font-family:Georgia,serif;max-width:560px;margin:0 auto;padding:1.5rem;background:#faf8f4;">
-<p>Ihr Code für den Enneagramm-Heilungskompass (10 Minuten gültig):</p>
+<p>${en ? "Your code for the Enneagram Healing Compass (valid for 10 minutes):" : "Ihr Code für den Enneagramm-Heilungskompass (10 Minuten gültig):"}</p>
 <p style="font-size:2rem;font-weight:700;letter-spacing:.2em;color:#8a6a1a">${code.slice(0, 4)} ${code.slice(4)}</p>
-<p style="color:#666;font-size:.9rem">Wenn Sie den Code nicht angefordert haben, können Sie diese Mail löschen.</p></div>`,
+<p style="color:#666;font-size:.9rem">${en ? "If you did not request this code, you can delete this email." : "Wenn Sie den Code nicht angefordert haben, können Sie diese Mail löschen."}</p></div>`,
     }),
   });
   if (!r.ok) throw new Error("Resend " + r.status);
@@ -78,7 +79,7 @@ export function makeHandler(deps = {}) {
         const auth = await getAuthFn();
         let exists = true;
         try { await auth.getUserByEmail(email); } catch (e) { if (e && e.code === "auth/user-not-found") exists = false; else throw e; }
-        if (exists) await sendMail(email, codeFor(secret, payload));
+        if (exists) await sendMail(email, codeFor(secret, payload), b.lang === "en" ? "en" : "de");
       } catch (e) {
         sent.delete(key);
         console.error("code-login request:", e && e.message);
