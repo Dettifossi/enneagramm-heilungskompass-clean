@@ -1388,6 +1388,14 @@ let fbSignOut = null;
         }
       }
     });
+    // Einstieg aus dem App-Regal: kurzlebiges Anmelde-Token in der Adresse (?ct=), sofort wieder entfernen
+    try {
+      const ct = new URLSearchParams(location.search).get("ct");
+      if (ct) {
+        history.replaceState(null, "", location.pathname + location.hash);
+        await signInWithCustomToken(fbAuth, ct);
+      }
+    } catch (e) { console.warn("Regal-Login:", e); }
   } catch (e) { console.warn("Firebase init:", e); }
 })();
 // ── Ende Firebase ─────────────────────────────────────────────────────────────

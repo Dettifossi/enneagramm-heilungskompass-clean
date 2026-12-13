@@ -88,6 +88,26 @@ export function makeHandler(deps = {}) {
       return res.status(200).json({ ok: true, ticket });
     }
 
+    // Vom App-Regal aus: Das Regal hat die E-Mail schon per Code bestätigt und beweist das mit einer Signatur
+    // (HMAC mit dem gemeinsamen Schlüssel REGAL_SECRET, 2 Minuten gültig). Antwort: Firebase-Token oder "kein Konto".
+    if (b.action === "regal") {
+      const rs = deps.regalSecret || process.env.REGAL_SECRET;
+      const ts = Number(b.ts);
+      if (!rs || !(Math.abs(now() - ts) < 120000)) return res.status(401).json({ error: "Nicht erlaubt." });
+      const want = crypto.createHmac("sha256", rs).update(`regal|${email}|${ts}`).digest("hex");
+      if (!same(String(b.sig || ""), want)) return res.status(401).json({ error: "Nicht erlaubt." });
+      try {
+        const auth = await getAuthFn();
+        const user = await auth.getUserByEmail(email);
+        if (b.probe) return res.status(200).json({ konto: true });
+        return res.status(200).json({ konto: true, customToken: await auth.createCustomToken(user.uid, user.customClaims || {}) });
+      } catch (e) {
+        if (e && e.code === "auth/user-not-found") return res.status(200).json({ konto: false });
+        console.error("code-login regal:", e && e.message);
+        return res.status(502).json({ error: "Fehler." });
+      }
+    }
+
     if (b.action === "verify") {
       let payload;
       try { payload = unb64(String(b.ticket || "")); } catch { payload = ""; }

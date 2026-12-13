@@ -27,3 +27,17 @@ let a = await call({ action: "request", email: "kunde@example.com" }), c2 = awai
 assert.equal(a[1].ticket, c2[1].ticket); assert.equal(mails.length, 1);
 [s] = await call({ action: "verify", email: "kunde@example.com", ticket: c2[1].ticket, code: mails[0][1] }); assert.equal(s, 200);
 console.log("Mehrfachklick ok");
+
+// Regal-Weg
+import crypto from "node:crypto";
+const h2 = makeHandler({ getAuth: async () => auth, sendMail: async () => {}, now: () => t, secret: "geheim", regalSecret: "regal-geheim" });
+const call2 = body => new Promise(r => { const res = { setHeader() {}, status(s) { this.s = s; return this; }, json(o) { r([this.s, o]); }, send(o) { r([this.s, o]); }, end() { r([this.s]); } }; h2({ method: "POST", body }, res); });
+const sig = (e, ts, k = "regal-geheim") => crypto.createHmac("sha256", k).update(`regal|${e}|${ts}`).digest("hex");
+t = 9000000;
+[s, o] = await call2({ action: "regal", email: "kunde@example.com", ts: t, sig: sig("kunde@example.com", t) });
+assert.equal(s, 200); assert.equal(o.customToken, "TOKEN");
+[s] = await call2({ action: "regal", email: "kunde@example.com", ts: t, sig: sig("kunde@example.com", t, "falsch") }); assert.equal(s, 401);
+[s] = await call2({ action: "regal", email: "kunde@example.com", ts: t - 200000, sig: sig("kunde@example.com", t - 200000) }); assert.equal(s, 401, "zu alt");
+[s] = await call2({ action: "regal", email: "kunde@example.com", ts: t, sig: sig("andere@example.com", t) }); assert.equal(s, 401);
+[s, o] = await call2({ action: "regal", email: "fremd@example.com", ts: t, sig: sig("fremd@example.com", t) }); assert.equal(o.konto, false);
+console.log("Regal-Weg ok");
