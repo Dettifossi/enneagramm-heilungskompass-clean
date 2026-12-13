@@ -99,7 +99,7 @@ export function makeHandler(deps = {}) {
       try {
         const auth = await getAuthFn();
         const user = await auth.getUserByEmail(email);
-        if (b.probe) return res.status(200).json({ konto: true });
+        if (b.probe) return res.status(200).json({ konto: true, edition: (user.customClaims && user.customClaims.edition) || null });
         return res.status(200).json({ konto: true, customToken: await auth.createCustomToken(user.uid, user.customClaims || {}) });
       } catch (e) {
         if (e && e.code === "auth/user-not-found") return res.status(200).json({ konto: false });
