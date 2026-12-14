@@ -13,6 +13,9 @@ const KOMPASS_PRICE_IDS = new Set([
   "price_1Ty9u1HPQz587pegOiWLEECk", // App EN
   "price_1TrkeLHPQz587pegIhPuS95m", // Akademie-Sonderpreis 49,00 €
   "price_1Tu9hvHPQz587pegYTeLUuJs", // 0,00 €-Zugang
+  "price_1UmB7FHPQz587pegQOintIZS", // Enneagramm-Paket 249 € (Verlags-Pakete, Dez 2026)
+  "price_1UmBtUHPQz587pegkxp8wGuC", // Alles-Paket 379 €
+  "price_1UmB7fHPQz587pegVPdUYHbR", // Alles-Paket 359 € (alter Preis, inaktiv)
 ]);
 
 async function getRawBody(req) {

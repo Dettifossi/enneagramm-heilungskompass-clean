@@ -3419,7 +3419,7 @@ export function kidaKhodrRamadanPortraitPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-kida-khodr-ramadan-portrait.jpg" alt="Kida Khodr Ramadan – Porträt" class="krim-portrait-img" loading="lazy" onerror="this.onerror=null;this.src='/assets/portraits/beruehmte-kida-khodr-ramadan-portrait.jpg'" />
         </div>
         <p class="krim-portrait-name">Kida Khodr Ramadan</p>
-        <p class="krim-portrait-typ">SE3w4 &middot; Selbsterhaltender Typ 3 mit Vierflügel</p>
+        <p class="krim-portrait-typ">SE3w4 &middot; Selbsterhaltender Typ 3 mit Viererflügel</p>
         <p class="krim-portrait-subtitle">Schauspieler und Regisseur, geboren 1976 in Beirut, aufgewachsen in Berlin &ndash; Tierentsprechung: Waschbär</p>
       </div>
       <div class="page-content">
@@ -3436,9 +3436,9 @@ export function kidaKhodrRamadanPortraitPage() {
           <p class="vb-intro">Als Darsteller wirkt er nach einer Kritik des <em>Tagesspiegel</em> vor allem durch Präsenz und Mimik, weniger durch Dialog. Das ist die Wirkung eines Menschen, der nicht erklärt, sondern da ist.</p>
         </blockquote>
 
-        <h2 class="vb-section">3. Der Vierflügel: Schwere, Tiefe, Eigenart</h2>
+        <h2 class="vb-section">3. Der Viererflügel: Schwere, Tiefe, Eigenart</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Der <strong>Vierflügel (w4)</strong> bringt Tiefe, Schwermut und den Anspruch, etwas Eigenes zu zeigen. Er zeigt sich bei Ramadan in der Rollenwahl und in seiner Regiearbeit: Sein erster eigener Film als Regisseur, <em>In Berlin wächst kein Orangenbaum</em> (Premiere im Juli 2020 beim Filmfest München, Drehbuch gemeinsam mit Juri Sternburg), handelt von einem todkranken verurteilten Mörder, der nach seiner Begnadigung alte Schuld und eine Tochter aufarbeiten muss. Das ist kein Gangsterfilm, sondern ein Schuld- und Versöhnungsstoff. Dazu passt das Buch <em>Zusammen sind wir Könige</em> (2018), das er gemeinsam mit seinem Schauspielkollegen Frederick Lau schrieb.</p>
+          <p class="vb-intro">Der <strong>Viererflügel (w4)</strong> bringt Tiefe, Schwermut und den Anspruch, etwas Eigenes zu zeigen. Er zeigt sich bei Ramadan in der Rollenwahl und in seiner Regiearbeit: Sein erster eigener Film als Regisseur, <em>In Berlin wächst kein Orangenbaum</em> (Premiere im Juli 2020 beim Filmfest München, Drehbuch gemeinsam mit Juri Sternburg), handelt von einem todkranken verurteilten Mörder, der nach seiner Begnadigung alte Schuld und eine Tochter aufarbeiten muss. Das ist kein Gangsterfilm, sondern ein Schuld- und Versöhnungsstoff. Dazu passt das Buch <em>Zusammen sind wir Könige</em> (2018), das er gemeinsam mit seinem Schauspielkollegen Frederick Lau schrieb.</p>
         </blockquote>
 
         <h2 class="vb-section">4. Die Substanz: ›4 Blocks‹ und die Wucht einer Rolle</h2>
@@ -3522,7 +3522,7 @@ export function maryamZareePortraitPage() {
 
         <h2 class="vb-section">6. Parallelen im selben Subtyp und Flügel</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro"><a href="#beruehmte-hong-chau">Hong Chau (SE3w2)</a> ist eine Schauspielerin, die als Kind vietnamesischer Flüchtlinge in den USA aufwuchs und ihre Laufbahn über genaue Nebenrollen aufbaute, ein ähnlicher Weg vom Rand zur Substanz. Auch <a href="#beruehmte-roland-trettl">Roland Trettl (SE3w2)</a> bringt Können vor Auftritt. Mit <a href="#beruehmte-kida-khodr-ramadan">Kida Khodr Ramadan (SE3w4)</a> stand Zaree in <em>4 Blocks</em> vor der Kamera: zwei Menschen mit Fluchtgeschichte und demselben Subtyp, aber anderem Flügel, Ramadan mit der Schwere des Vierflügels, Zaree mit der Zuwendung des Zweierflügels.</p>
+          <p class="vb-intro"><a href="#beruehmte-hong-chau">Hong Chau (SE3w2)</a> ist eine Schauspielerin, die als Kind vietnamesischer Flüchtlinge in den USA aufwuchs und ihre Laufbahn über genaue Nebenrollen aufbaute, ein ähnlicher Weg vom Rand zur Substanz. Auch <a href="#beruehmte-roland-trettl">Roland Trettl (SE3w2)</a> bringt Können vor Auftritt. Mit <a href="#beruehmte-kida-khodr-ramadan">Kida Khodr Ramadan (SE3w4)</a> stand Zaree in <em>4 Blocks</em> vor der Kamera: zwei Menschen mit Fluchtgeschichte und demselben Subtyp, aber anderem Flügel, Ramadan mit der Schwere des Viererflügels, Zaree mit der Zuwendung des Zweierflügels.</p>
         </blockquote>
 
         <h2 class="vb-section">7. Von Evin auf die Berlinale und weiter</h2>

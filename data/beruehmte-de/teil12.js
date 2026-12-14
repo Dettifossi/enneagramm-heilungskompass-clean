@@ -2331,45 +2331,45 @@ export function vincenzoCalifanoPortraitPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-vincenzo-califano-portrait.jpg" alt="Vincenzo Califano" class="krim-portrait-img" loading="lazy" />
         </div>
         <p class="krim-portrait-name">Vincenzo Califano</p>
-        <p class="krim-portrait-typ">SE3w2 · Selbsterhaltender Typ 3 mit Zweierflügel</p>
-        <p class="krim-portrait-subtitle">Spiritueller Lehrer (Advaita/Direkter Weg), geb. unbekannt, Zürich – Tierentsprechung: Waschbär</p>
+        <p class="krim-portrait-typ">SO3w2 · Sozialer Typ 3 mit Zweierflügel</p>
+        <p class="krim-portrait-subtitle">Spiritueller Lehrer (Advaita/Direkter Weg), geb. unbekannt, Zürich – Tierentsprechung: Gepard</p>
       </div>
       <div class="page-content">
 
-        <h2 class="vb-section">1. Der Waschbär, der aus einem Unternehmen eine Lehre baute</h2>
+        <h2 class="vb-section">1. Der Gepard, der vom Unternehmer zum Lehrer wurde</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Vincenzo Califano lebt und lehrt in Zürich. Nach eigener Schilderung machte er in jungen Jahren eine Erfahrung, „für die es keine Erklärung gab" – ein plötzlicher Bruch im gewohnten Erleben. Parallel dazu führte er über Jahre ein ganz normales Leben: Er arbeitete, übernahm Verantwortung, leitete ein Unternehmen. Erst nach Jahren intensiver Suche – Meditation, Studium verschiedener Methoden – kam der eigentliche Wendepunkt: kein Ereignis durch Anstrengung, sondern das plötzliche Wegfallen des Suchenden selbst.</p>
-          <p class="vb-intro">Der <strong>Waschbär</strong> ist das Tier der selbsterhaltenden Drei – ein Tier, das geduldig und gründlich im Verborgenen arbeitet, bevor es sich zeigt. Das passt zu Califanos Weg: Auf Jahre der stillen Suche folgte ein plötzlicher Wendepunkt, und aus der nüchternen unternehmerischen Biografie entstand eine Lehrtätigkeit, die Schritt für Schritt aufgebaut wurde – Satsangs in mehreren Städten, ein wöchentlicher YouTube-Kanal, ein eigenes Buch, feste Programme für Einzelbegleitung.</p>
+          <p class="vb-intro">Vincenzo Califano lebt und lehrt in Zürich. Nach eigener Schilderung machte er in jungen Jahren eine Erfahrung, „für die es keine Erklärung gab“ – ein plötzlicher Bruch im gewohnten Erleben. Über Jahre führte er daneben ein ganz normales Leben: Er arbeitete, übernahm Verantwortung, leitete ein Unternehmen. Dann folgten Jahre intensiver Suche mit Meditation und dem Studium verschiedener Methoden. Der Wendepunkt kam nach seinen Worten nicht durch Anstrengung: Der Suchende selbst fiel plötzlich weg.</p>
+          <p class="vb-intro">Der <strong>Gepard</strong> ist das Tier der sozialen Drei. Er wirkt aus der Ruhe heraus, und sein Auftritt entscheidet sich in wenigen Augenblicken. Bei Califano hat ein solcher Augenblick die Richtung geändert. Danach trat er mit dem, was er erfahren hatte, in die Öffentlichkeit: mit Satsangs in mehreren Städten, einem wöchentlichen YouTube-Kanal, einem eigenen Buch und festen Programmen für die Einzelbegleitung.</p>
         </blockquote>
 
-        <h2 class="vb-section">2. Die selbsterhaltende Drei: Sicherheit durch ein tragfähiges Angebot</h2>
+        <h2 class="vb-section">2. Die soziale Drei: Wirkung vor Menschen</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Die <strong>selbsterhaltende Drei (SE3)</strong> ist der Kontratyp der Drei: Sie sucht Sicherheit nicht über Glanz, sondern über nachweisbare, verlässliche Kompetenz, und Claudio Naranjo nannte diesen Subtyp <em>Sicherheit</em>. Califano antwortet darauf damit, dass er seine Lehre auf ein tragfähiges Fundament stellt: Er hält regelmäßig Satsangs, ist in Verzeichnissen wie Jetzt-TV gelistet und baut Schritt für Schritt auf, was ihm Bestand gibt. Sein Angebot ist klar gegliedert: eine „8 Wochen Begleitung 1:1", Einzelsitzungen, eine feste Mitgliedschaft („Inner Circle"), buchbare Tagesevents mit konkretem Datum und Countdown auf der eigenen Website.</p>
-          <p class="vb-intro">Hier zeigt sich die selbsterhaltende Drei in einem Feld, das sich traditionell eher gegen Struktur sträubt: Selbst die Lehre von der radikalen Auflösung des suchenden Selbst wird bei Califano in ein verlässliches, wiederholbares System übersetzt, das in einer Gemeinschaft von Teilnehmenden gelebt wird – Kompetenz und Verbindlichkeit als Fundament, nicht der Auftritt als Ziel.</p>
+          <p class="vb-intro">Claudio Naranjo nannte die <strong>soziale Drei (SO3)</strong> den Subtyp des <em>Prestiges</em>: Sie will in der Gemeinschaft Ansehen, gewinnt es durch Leistung und achtet auf das eigene Bild. Anders als die selbsterhaltende Drei, der Kontratyp, bleibt sie nicht im Hintergrund. Califano steht vor Menschen: Er hält regelmäßig Satsangs, ist in Verzeichnissen wie Jetzt-TV gelistet und zeigt sich Woche für Woche auf YouTube.</p>
+          <p class="vb-intro">Auch die Form passt dazu. Sein Angebot ist klar gegliedert und gut sichtbar: eine „8 Wochen Begleitung 1:1“, Einzelsitzungen, eine feste Mitgliedschaft („Inner Circle“), buchbare Tagesevents mit Datum und Countdown auf der eigenen Website. Selbst die Lehre von der Auflösung des suchenden Selbst bekommt bei ihm einen Rahmen, in dem eine Gemeinschaft von Teilnehmenden zusammenkommt.</p>
         </blockquote>
 
-        <h2 class="vb-section">3. Der Zweierflügel: Begleitung als eigentlicher Antrieb</h2>
+        <h2 class="vb-section">3. Der Zweierflügel: die Zuwendung zum Einzelnen</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Der <strong>Zweierflügel (w2)</strong> verleiht der selbsterhaltenden Drei den echten Impuls zur persönlichen Zuwendung. Califano beschreibt sein heutiges Wirken explizit in dieser Sprache: „Ich begleite Menschen, die an einem ähnlichen Punkt stehen… Ich öffne einen Raum." Das ist kein distanziertes Vortragen abstrakter Konzepte, sondern eine bewusst persönlich gehaltene Begleitung – verstärkt durch regelmäßige Live-Chats und Frage-Antwort-Formate, in denen er direkt auf einzelne Menschen und ihre konkreten Fragen eingeht.</p>
-          <p class="vb-intro">Dieselbe Zugewandtheit erklärt, warum er in der deutschsprachigen Szene der nichtdualistischen Lehrer neben etablierten Namen wie Gangaji, Mooji oder Byron Katie geführt wird, obwohl sein Wirkungskreis deutlich kleiner ist: Nicht die Reichweite macht den Unterschied, sondern die spürbare, direkte Zuwendung zum Einzelnen in einem eigens dafür geöffneten Raum.</p>
+          <p class="vb-intro">Der <strong>Zweierflügel (w2)</strong> lenkt den Wunsch nach Wirkung zu den Menschen hin. Califano beschreibt sein heutiges Wirken in dieser Sprache: „Ich begleite Menschen, die an einem ähnlichen Punkt stehen… Ich öffne einen Raum.“ Er hält keine distanzierten Vorträge über abstrakte Konzepte. In Live-Chats und Frage-Antwort-Formaten geht er direkt auf einzelne Menschen und ihre konkreten Fragen ein.</p>
+          <p class="vb-intro">In der deutschsprachigen Szene der nichtdualistischen Lehrer wird er neben bekannten Namen wie Gangaji, Mooji oder Byron Katie geführt, obwohl sein Wirkungskreis deutlich kleiner ist. Die Zuwendung zum Einzelnen und der gute Ruf im Kreis der Lehrer gehen hier zusammen.</p>
         </blockquote>
 
-        <h2 class="vb-section">4. Die tatsächliche Leistung: eine unternehmerische Biografie in eine tragfähige Lehrpraxis übersetzt</h2>
+        <h2 class="vb-section">4. Die tatsächliche Leistung: eine eigene Erfahrung verständlich machen</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Was Califano von vielen anderen Lehrern desselben Feldes unterscheidet, ist die Konsequenz, mit der er seine frühere unternehmerische Erfahrung auf die eigene Lehrtätigkeit überträgt. Seit mindestens 2021 hält er regelmäßig Satsangs (unter anderem in München und Köln), veröffentlicht wöchentlich neue Inhalte auf YouTube und ist in etablierten Verzeichnissen der deutschsprachigen Spiritualitätsszene wie Jetzt-TV gelistet – neben Lehrern, die seit Jahrzehnten im Feld etabliert sind.</p>
-          <p class="vb-intro">In seinem Buch ›Vom einfachen Finden des Glücks – Über den Sinn des Lebens‹ übersetzt er seine eigene Erfahrung in eine zugängliche, alltagstaugliche Sprache – ohne die für viele Lehrer typische esoterische Fachterminologie. Genau diese Übersetzungsarbeit vom abstrakten Erwachens-Erlebnis in ein konkretes, buchbares Format ist die eigentliche fachliche Leistung: Verständlichkeit und Struktur als bewusste Entscheidung, nicht als Kompromiss.</p>
+          <p class="vb-intro">Califano überträgt seine unternehmerische Erfahrung auf die Lehrtätigkeit. Seit mindestens 2021 hält er regelmäßig Satsangs, unter anderem in München und Köln, veröffentlicht wöchentlich neue Inhalte auf YouTube und ist in etablierten Verzeichnissen der deutschsprachigen Spiritualitätsszene wie Jetzt-TV gelistet – neben Lehrern, die seit Jahrzehnten im Feld stehen.</p>
+          <p class="vb-intro">In seinem Buch ›Vom einfachen Finden des Glücks – Über den Sinn des Lebens‹ erzählt er von seiner Erfahrung in einer zugänglichen, alltagstauglichen Sprache, ohne esoterische Fachbegriffe. Darin liegt seine eigentliche Leistung: Er macht etwas schwer Fassbares so verständlich, dass Menschen sich darauf einlassen können.</p>
         </blockquote>
 
-        <h2 class="vb-section">5. Licht und Schatten der selbsterhaltenden Drei mit Zweierflügel</h2>
+        <h2 class="vb-section">5. Licht und Schatten der sozialen Drei mit Zweierflügel</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Die Stärke der SE3w2 zeigt sich darin, dass Califano komplexe, oft unzugänglich formulierte nichtduale Lehren in ein konkretes, verlässliches Angebot verwandelt, das Menschen tatsächlich erreichen und nutzen können – Struktur im Dienst echter Zuwendung, nicht als Selbstzweck.</p>
-          <p class="vb-intro">Im Zentrum der Drei steht <strong>Eitelkeit / Täuschung</strong> – bei der selbsterhaltenden Drei zeigt es sich leiser, als Kontratyp: im Anspruch, ein verlässliches, tragfähiges Angebot zu haben, hinter dem die Eitelkeit kaum auffällt: Die Botschaft „Es gibt nichts zu finden, niemanden, der ankommen müsste" wird selbst zu einem vermarktbaren, kostenpflichtigen Produkt – Einzelsitzungen, eine Mitgliedschaft, ticketpflichtige Tagesevents. Diese Spannung zwischen radikaler Botschaft der Nicht-Notwendigkeit und einer klar strukturierten Geschäftstätigkeit rund um genau diese Botschaft ist kein Einzelfall in dieser Szene, verdient bei Califano aber besondere Aufmerksamkeit, weil sie so unverkennbar unternehmerisch organisiert ist.</p>
+          <p class="vb-intro">Die Stärke der SO3w2 zeigt sich darin, dass Califano oft unzugänglich formulierte nichtduale Lehren in ein konkretes, verlässliches Angebot verwandelt. Seine Präsenz und die klare Sprache erreichen Menschen, und die Struktur steht im Dienst der Zuwendung.</p>
+          <p class="vb-intro">Im Zentrum der Drei steht <strong>Eitelkeit / Täuschung</strong>. Bei der sozialen Drei hängt sie am Ansehen: Der Selbstwert kann sich an das Bild binden, das andere sehen. Für einen Lehrer entsteht daraus eine besondere Spannung. Die Botschaft „Es gibt nichts zu finden, niemanden, der ankommen müsste“ wird vor Publikum vertreten und als kostenpflichtiges Angebot geführt. Diese Spannung gibt es in der Szene öfter, bei Califano fällt sie auf, weil er sein Angebot so unternehmerisch ordnet.</p>
         </blockquote>
 
-        <h2 class="vb-section">6. Der Heilungsweg: Vom Aufbauen zum Sein</h2>
+        <h2 class="vb-section">6. Der Heilungsweg: vom Bild zum Sein</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Für die Drei führt der Heilungsweg von der Frage <em>Was habe ich geleistet?</em> zur Erkenntnis <em>Ich bin – jenseits aller Leistung.</em> Califano lehrt genau das als Kern seiner eigenen Botschaft: „Es geht nicht darum, ein besseres Leben zu erschaffen. Es geht darum, zu erkennen, was schon vollständig ist." Bemerkenswert ist, dass er selbst formuliert, die Identifikation mit der Suche sei das eigentliche Hindernis gewesen – eine sehr direkte, fast wörtliche Beschreibung dessen, was der Heilungsweg der Drei von der Leistungsfixierung wegführen soll.</p>
-          <p class="vb-intro">Ein aufschlussreicher Vergleich ist <a href="javascript:void(0)" data-route="beruehmte-sadhguru">Sadhguru</a> (SE3w2), der denselben Subtyp mit demselben Zweierflügel lebt: Bei ihm wuchs der Aufbau einer spirituellen Institution zu einer weltweiten Bewegung, bei Califano bleibt es bei einer überschaubaren Lehrpraxis mit persönlicher Begleitung. Ausführlicher steht das im <a href="javascript:void(0)" data-route="beruehmte-sadhguru">Porträt zu Sadhguru</a>. Im Kontrast dazu lebt <a href="javascript:void(0)" data-route="beruehmte-christiane-hoerbiger">Christiane Hörbiger (SO3w2)</a> denselben Zweierflügel als soziale Drei: Dort geht die Zugewandtheit ins Rampenlicht eines breiten Publikums.</p>
+          <p class="vb-intro">Für die Drei führt der Heilungsweg von der Frage <em>Was habe ich geleistet?</em> zur Erkenntnis <em>Ich bin – jenseits aller Leistung.</em> Bei der sozialen Drei heißt das auch: Der eigene Wert braucht kein Publikum. Califano lehrt das als Kern seiner Botschaft: „Es geht nicht darum, ein besseres Leben zu erschaffen. Es geht darum, zu erkennen, was schon vollständig ist.“ Die Identifikation mit der Suche nennt er selbst das eigentliche Hindernis.</p>
+          <p class="vb-intro">Ein Blick auf zwei Menschen mit demselben Subtyp und demselben Flügel zeigt die Spannweite: <a href="javascript:void(0)" data-route="beruehmte-christiane-hoerbiger">Christiane Hörbiger (SO3w2)</a> trug ihr Ansehen über Jahrzehnte vor einem großen Fernsehpublikum, <a href="javascript:void(0)" data-route="beruehmte-christiaan-barnard">Dr. Christiaan Barnard (SO3w2)</a> wurde mit der ersten Herztransplantation weltbekannt. Califanos Bühne ist weit kleiner: ein Raum für Satsang, ein Kanal, eine Begleitung zu zweit.</p>
         </blockquote>
 
       </div>
@@ -2378,11 +2378,11 @@ export function vincenzoCalifanoPortraitPage() {
       ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
       ${relatedLinks([
         {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
-        {route:"subtype/se3", label:"SE3 – Der Waschbär: Subtyp-Profil"},
-        {route:"lebensmusterkompass/se3", label:"Lebensmusterkompass: SE3 – Waschbär"},
-        {route:"beruehmte-susan-link", label:"Porträt: Susan Link (SE3w2)"},
-        {route:"beruehmte-lang-lang", label:"Porträt: Lang Lang (SE3w2)"},
-        {route:"beruehmte-sadhguru", label:"Porträt: Sadhguru (SE3w2)"},
+        {route:"subtype/so3", label:"SO3 – Der Gepard: Subtyp-Profil"},
+        {route:"lebensmusterkompass/so3", label:"Lebensmusterkompass: SO3 – Gepard"},
+        {route:"beruehmte-christiane-hoerbiger", label:"Porträt: Christiane Hörbiger (SO3w2)"},
+        {route:"beruehmte-zoe-kravitz", label:"Porträt: Zoë Kravitz (SO3w2)"},
+        {route:"beruehmte-christiaan-barnard", label:"Porträt: Dr. Christiaan Barnard (SO3w2)"},
       ])}
     </div>
   `);

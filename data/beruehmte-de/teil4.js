@@ -1448,7 +1448,6 @@ export function queenElizabethIIPortraitPage() {
         {route:"subtype/se1", label:"SE1 \u2013 Der Adler: Subtyp-Profil"},
         {route:"beruehmte-sting", label:"Portr\u00e4t: Sting (SE1w9)"},
         {route:"beruehmte-christoph-waltz", label:"Portr\u00e4t: Christoph Waltz (SE1w2)"},
-        {route:"beruehmte-ludwig-wittgenstein", label:"Porträt: Ludwig Wittgenstein (SE1w9)"},
         {route:"beruehmte-harald-v", label:"Porträt: König Harald V. (SE1w9)"},
         {route:"beruehmte-alain-delon", label:"Porträt: Alain Delon (SE1w2)"},
         {route:"beruehmte-carl-xvi-gustaf", label:"Porträt: Carl XVI. Gustaf (SE1w9)"},
