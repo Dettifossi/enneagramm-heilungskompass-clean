@@ -2,7 +2,7 @@ export const LEBENSMUSTERKOMPASS = {
   SO9: {
     tier: "Büffel",
     kernthema: "Identität durch Zugehörigkeit zu einer Gemeinschaft, nicht durch die einzelne Person (Naranjo: Teilhabe)",
-    beispiele: ["Amelia Earhart", "Sandra Hüller", "Kevin Costner", "Peter Falk", "Steffi Graf", "Julian Assange", "Ronald Reagan", "Wilma Mankiller", "Willy Brandt", "Nick Leeson", "Leslie Van Houten", "Hans Sigl", "Dr. Alan McElligott", "Barabbas", "Tom Hanks", "Bastian Schweinsteiger", "Carlo Ancelotti", "Sergio Bambarén", "Dalai Lama XIV.", "Joe Dispenza", "Jürgen von der Lippe", "Eleanor Roosevelt", "Maria Treben", "Jens Riewa", "Dieter Thomas Heck", "Ramana Maharshi", "Halla Tómasdóttir", "Jörg Kachelmann"],
+    beispiele: ["Amelia Earhart", "Sandra Hüller", "Kevin Costner", "Peter Falk", "Steffi Graf", "Julian Assange", "Ronald Reagan", "Wilma Mankiller", "Willy Brandt", "Nick Leeson", "Leslie Van Houten", "Hans Sigl", "Dr. Alan McElligott", "Barabbas", "Tom Hanks", "Bastian Schweinsteiger", "Carlo Ancelotti", "Sergio Bambarén", "Dalai Lama XIV.", "Joe Dispenza", "Jürgen von der Lippe", "Eleanor Roosevelt", "Maria Treben", "Jens Riewa", "Dieter Thomas Heck", "Ramana Maharshi", "Halla Tómasdóttir", "Jörg Kachelmann", "Reinhard Mey"],
     fingerabdruecke: [
       {
         titel: "Identität durch Zugehörigkeit zu einer Sache oder Gemeinschaft, nicht durch die einzelne Person",
@@ -287,7 +287,7 @@ export const LEBENSMUSTERKOMPASS = {
   SX5: {
     tier: "Igel",
     kernthema: "Stacheln nach außen, Weichheit innen – Vertrauen als exklusiver, geschützter Raum",
-    beispiele: ["Stefan Loibl", "Frédéric Chopin", "Taylor Swift", "Tilda Swinton", "Friedrich Nietzsche", "Greta Garbo", "Mark Zuckerberg", "Edward Snowden", "Jodie Foster", "Jeffrey Dahmer", "Joel Rifkin", "Hugh Warwick", "Der Mann von Gerasa", "Alan Turing", "Blaise Pascal", "Jean-Jacques Rousseau", "Bryan Johnson", "Archimedes", "Andy Warhol", "Roman Polanski", "Louis Klamroth", "Reinhard Mey"],
+    beispiele: ["Stefan Loibl", "Frédéric Chopin", "Taylor Swift", "Tilda Swinton", "Friedrich Nietzsche", "Greta Garbo", "Mark Zuckerberg", "Edward Snowden", "Jodie Foster", "Jeffrey Dahmer", "Joel Rifkin", "Hugh Warwick", "Der Mann von Gerasa", "Alan Turing", "Blaise Pascal", "Jean-Jacques Rousseau", "Bryan Johnson", "Archimedes", "Andy Warhol", "Roman Polanski", "Louis Klamroth"],
     fingerabdruecke: [
       {
         titel: "Stacheln nach außen, außergewöhnliche Weichheit darunter – nur für sehr wenige zugänglich",

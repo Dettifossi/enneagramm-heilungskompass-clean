@@ -1343,45 +1343,45 @@ export function reinhardMeyPortraitPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-reinhard-mey-v2-portrait.jpg" alt="Reinhard Mey" class="krim-portrait-img" loading="lazy" />
         </div>
         <p class="krim-portrait-name">Reinhard Mey</p>
-        <p class="krim-portrait-typ">SX5w4 &middot; Sexual Type 5 with Four-Wing</p>
-        <p class="krim-portrait-subtitle">German singer-songwriter, b. 1942 in Berlin &ndash; Animal correspondence: Hedgehog</p>
+        <p class="krim-portrait-typ">SO9w1 &middot; Social Type 9 with One-Wing</p>
+        <p class="krim-portrait-subtitle">German singer-songwriter, b. 1942 in Berlin &ndash; Animal correspondence: Buffalo</p>
       </div>
       <div class="page-content">
 
-        <h2 class="vb-section">1. The Hedgehog with a Guitar</h2>
+        <h2 class="vb-section">1. The Buffalo with a Guitar</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>hedgehog</strong> is the animal of the sexual Five: spines outward, softness within, trust reserved for a few. Reinhard Mey fits this image: for over five decades one of the most successful German singer-songwriters, he nevertheless keeps his private life tightly protected, while his songs are very personal.</p>
+          <p class="vb-intro">The <strong>buffalo</strong> is the animal of the social Nine: a herd animal that finds footing in the community and fills its place calmly and reliably. Reinhard Mey fits this image in an unassuming way: for over five decades one of the most successful German singer-songwriters, his songs have become shared property for many people, while his private life stayed protected.</p>
           <p class="vb-intro">Reinhard Mey was born on 21 December 1942 in Berlin and attended the French Gymnasium (a secondary school with French as its language of instruction). In the 1960s he first sang chansons, appeared in France as Frédérik Mey and only from there found his way back to German lyrics. In the early 1970s success took hold, with songs such as "Mein Achtel Lorbeerblatt" (1972) and "Über den Wolken" (1974), which ranked fourth in a ZDF poll of the best songs of the century. He wrote more than 500 songs and is regarded as a lone figure among German singer-songwriters.</p>
         </blockquote>
 
-        <h2 class="vb-section">2. The Sexual Five: Few People, but Wholly</h2>
+        <h2 class="vb-section">2. The Social Nine: For the Community Rather Than for Himself</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">For the <strong>sexual Five (SX5)</strong>, closeness is not common property but a protected space for very few people. The rest of the world gets distance and spines, the inner circle all the more attention. In Mey this shows in the separation of stage and private life: the public knows his songs, while his family and everyday life remain deliberately shielded.</p>
-          <p class="vb-intro">His protest song "Nein, meine Söhne geb' ich nicht" ("No, I Won't Give Up My Sons," 1986) is not a slogan for the crowd but a very personal statement: protecting his own children from war and the state's grasp. Towards authority and officialdom he keeps a dry distance, for instance in "Antrag auf Erteilung eines Antragsformulars" ("Application for the Issue of an Application Form"). The spines are for the apparatus, the care for the innermost circle.</p>
+          <p class="vb-intro">The <strong>social Nine (SO9)</strong> seeks its peace in belonging. As the counter-type among the Nines it turns its inertia outward: it works steadily for the community and puts its own person behind the shared. In Mey this shows in the way the song comes first and not the star: "Gute Nacht, Freunde" ("Good Night, Friends") and "Über den Wolken" became fixtures of the German-language song repertoire because many people find themselves in them. That he shields what is private suits someone who does not want to push himself into the centre.</p>
+          <p class="vb-intro">His protest song "Nein, meine Söhne geb' ich nicht" ("No, I Won't Give Up My Sons," 1986) does not put itself at the head of a movement but says aloud what many feel: protecting one's own children from war and the state's grasp. Towards authority and officialdom he stays dry and humorous, for instance in "Antrag auf Erteilung eines Antragsformulars" ("Application for the Issue of an Application Form"). The mockery is for the apparatus, the warmth for people.</p>
         </blockquote>
 
-        <h2 class="vb-section">3. The Four-Wing: Depth, Feeling and Expression</h2>
+        <h2 class="vb-section">3. The One-Wing: Conscientiousness as Quiet Obligation</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The Five wants to penetrate and master a matter before it goes outward. Mey's way of working can be linked with this: he arrives about five hours before a big performance, does a thorough soundcheck and then plays the entire concert programme through once, alone. He steps in front of the audience only when everything has been checked. Flying, which carried him to "Über den Wolken," is likewise no mere daydream for him: in 1973 he acquired a private pilot's licence, three years later the instrument rating, that is, the ability to navigate by instruments and rules.</p>
-          <p class="vb-intro">The <strong>Four-wing</strong> gives this precision feeling and expression. Mey's lyrics often have long lines, play with language and stay personal; the chanson beginnings in France fit this. Stage fright belongs here too: "It is there every evening. It is the engine that drives me … the contest with myself, the free fall, the triumph over fear."</p>
+          <p class="vb-intro">The <strong>One-wing (w1)</strong> gives the Nine an inner obligation to do things properly, not as loud insistence on being right but as quiet conscientiousness. In Mey this can be linked with his way of working: he arrives about five hours before a big performance, does a thorough soundcheck and then plays the entire concert programme through once, alone. He steps in front of the audience only when everything has been checked. Flying, which carried him to "Über den Wolken," is likewise no mere daydream for him: in 1973 he acquired a private pilot's licence, three years later the instrument rating, that is, the ability to navigate by instruments and rules.</p>
+          <p class="vb-intro">This care also shows in the lyrics: Mey's lines are often long, play with language and stay personal; the chanson beginnings in France fit this. Behind the calm there is tension, as he describes it himself: "It is there every evening. It is the engine that drives me … the contest with myself, the free fall, the triumph over fear."</p>
         </blockquote>
 
-        <h2 class="vb-section">4. The Loss of a Son: What Remains Behind the Shell</h2>
+        <h2 class="vb-section">4. The Loss of a Son: What Remains Behind the Calm</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">In 2009, Mey's son Maximilian suffered severe pneumonia that left him in a coma; he died in 2014 at age 32, never having regained consciousness. Mey never made the loss a recurring public topic but processed it in the song "Du bist ein Riese, Max!" ("You Are a Giant, Max!"), also with the thought of how parents often let their children become small rather than great through upbringing. What was deeply personal stayed protected; in art it was allowed to become visible.</p>
-          <p class="vb-intro">His stated parenting principle of leaving his sons plenty of freedom and "letting them be" suits a Five who guards his own territory and grants the same to others.</p>
+          <p class="vb-intro">In 2009, Mey's son Maximilian suffered severe pneumonia that left him in a coma; he died in 2014 at age 32, never having regained consciousness. Mey never made the loss a recurring public topic but processed it in the song "Du bist ein Riese, Max!" ("You Are a Giant, Max!"), also with the thought of how parents often let their children become small rather than great through upbringing. What was deeply personal stayed protected; in art it was allowed to become visible and could speak there for other parents too.</p>
+          <p class="vb-intro">His stated parenting principle of leaving his sons plenty of freedom and "letting them be" suits a Nine who lets others be rather than shaping them.</p>
         </blockquote>
 
-        <h2 class="vb-section">5. Closeness and Withdrawal</h2>
+        <h2 class="vb-section">5. Connection and Withdrawal</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The bright side in Mey is the union of depth and reach: "Gute Nacht, Freunde" ("Good Night, Friends"), "Über den Wolken" and many more became fixtures of the German-language song repertoire because real feeling and careful work meet in them.</p>
-          <p class="vb-intro">The tension behind it is the other part: even after thousands of concerts the stage fright remains as strong as ever, and the demand to measure up in his own eyes must be met anew before every performance. The wish to be heard through the songs and the protection of the private stand side by side, as is to be expected of a sexual Five with a Four-wing.</p>
+          <p class="vb-intro">The bright side in Mey is the union of depth and reach: "Gute Nacht, Freunde" ("Good Night, Friends"), "Über den Wolken" and many more reached many people because real feeling and careful work meet in them.</p>
+          <p class="vb-intro">The tension behind it is the other part: even after thousands of concerts the stage fright remains as strong as ever, and the demand to measure up in his own eyes must be met anew before every performance. The wish to be heard through the songs and the protection of the private stand side by side, as is to be expected of a social Nine with a One-wing: attentive, conscientious and without the need to stand in the centre himself.</p>
         </blockquote>
 
         <h2 class="vb-section">6. Related Portraits</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-frederic-chopin">Frédéric Chopin</a> (SX5w4) is the musician in the same subtype: with him too it is about a very personal body of work that takes effect out of seclusion.</p>
-          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-leonard-cohen">Leonard Cohen</a> (SO4w5) forms an instructive counterpart: likewise a singer-songwriter for whom the text stands at the centre and who kept his distance from the business. With Cohen, as a social Four, the struggle for his own place in the community comes first; with Mey, the protection of the narrow, private circle.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-tom-hanks">Tom Hanks</a> (SO9w1) is, in the same subtype, an artist whose reputation is shaped by reliability, professionalism and an attentive attitude towards everyone involved.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-leonard-cohen">Leonard Cohen</a> (SO4w5) forms an instructive counterpart: likewise a singer-songwriter for whom the text stands at the centre and who kept his distance from the business. With Cohen, as a social Four, the struggle for his own place in the community comes first; with Mey, the quiet merging into the shared song repertoire and the conscientious craft.</p>
         </blockquote>
 
       </div>
@@ -1390,8 +1390,8 @@ export function reinhardMeyPortraitPage() {
       ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 personalities, 27 inner logics &ndash; the handbook for precise self- and other-awareness in the Enneagram.", "Die 27 Persönlichkeiten des Enneagramms")}
       ${relatedLinks([
         {route:"beruehmte-persoenlichkeiten", label:"All Famous Personalities"},
-        {route:"subtype/sx5", label:"SX5 – The Hedgehog: Subtype Profile"},
-        {route:"beruehmte-frederic-chopin", label:"Portrait: Frédéric Chopin (SX5w4) – same subtype"},
+        {route:"subtype/so9", label:"SO9 – The Buffalo: subtype profile"},
+        {route:"beruehmte-tom-hanks", label:"Portrait: Tom Hanks (SO9w1) – same subtype"},
         {route:"beruehmte-leonard-cohen", label:"Portrait: Leonard Cohen (SO4w5)"},
       ])}
     </div>

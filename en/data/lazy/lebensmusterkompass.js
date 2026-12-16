@@ -2,7 +2,7 @@ export const LEBENSMUSTERKOMPASS = {
   SO9: {
     tier: "Buffalo",
     kernthema: "Identity through belonging to a community, not through the individual person (Naranjo: Participation)",
-    beispiele: ["Amelia Earhart", "Sandra Hüller", "Kevin Costner", "Peter Falk", "Steffi Graf", "Julian Assange", "Ronald Reagan", "Wilma Mankiller", "Willy Brandt", "Nick Leeson", "Leslie Van Houten", "Hans Sigl", "Dr. Alan McElligott", "Barabbas", "Tom Hanks", "Bastian Schweinsteiger", "Carlo Ancelotti", "Sergio Bambarén", "Dalai Lama XIV.", "Joe Dispenza", "Jürgen von der Lippe", "Eleanor Roosevelt", "Maria Treben", "Jens Riewa", "Dieter Thomas Heck", "Ramana Maharshi", "Halla Tómasdóttir", "Jörg Kachelmann"],
+    beispiele: ["Amelia Earhart", "Sandra Hüller", "Kevin Costner", "Peter Falk", "Steffi Graf", "Julian Assange", "Ronald Reagan", "Wilma Mankiller", "Willy Brandt", "Nick Leeson", "Leslie Van Houten", "Hans Sigl", "Dr. Alan McElligott", "Barabbas", "Tom Hanks", "Bastian Schweinsteiger", "Carlo Ancelotti", "Sergio Bambarén", "Dalai Lama XIV.", "Joe Dispenza", "Jürgen von der Lippe", "Eleanor Roosevelt", "Maria Treben", "Jens Riewa", "Dieter Thomas Heck", "Ramana Maharshi", "Halla Tómasdóttir", "Jörg Kachelmann", "Reinhard Mey"],
     fingerabdruecke: [
       {
         titel: "Identity through belonging to a cause or community, not through the individual person",
@@ -287,7 +287,7 @@ export const LEBENSMUSTERKOMPASS = {
   SX5: {
     tier: "Hedgehog",
     kernthema: "Spikes on the outside, softness within – trust as an exclusive, protected space",
-    beispiele: ["Stefan Loibl", "Frédéric Chopin", "Taylor Swift", "Tilda Swinton", "Friedrich Nietzsche", "Greta Garbo", "Mark Zuckerberg", "Edward Snowden", "Jodie Foster", "Jeffrey Dahmer", "Joel Rifkin", "Hugh Warwick", "The Man of Gerasa", "Alan Turing", "Blaise Pascal", "Jean-Jacques Rousseau", "Bryan Johnson", "Archimedes", "Andy Warhol", "Roman Polanski", "Louis Klamroth", "Reinhard Mey"],
+    beispiele: ["Stefan Loibl", "Frédéric Chopin", "Taylor Swift", "Tilda Swinton", "Friedrich Nietzsche", "Greta Garbo", "Mark Zuckerberg", "Edward Snowden", "Jodie Foster", "Jeffrey Dahmer", "Joel Rifkin", "Hugh Warwick", "The Man of Gerasa", "Alan Turing", "Blaise Pascal", "Jean-Jacques Rousseau", "Bryan Johnson", "Archimedes", "Andy Warhol", "Roman Polanski", "Louis Klamroth"],
     fingerabdruecke: [
       {
         titel: "Spikes on the outside, extraordinary softness underneath – accessible only to very few",
