@@ -30012,7 +30012,7 @@ const BERUEHMT_PORTRAITS = [
     land:"Österreich", tags:["Musik"], gender:"m"},
   { route:"beruehmte-reinhard-mey", name:"Reinhard Mey", added:"2026-08-25", subtyp:"SO9w1",
     heading:"Reinhard Mey – Sozialer Typ 9",
-    teaser:"SO9w1 · geb. 1942. Deutscher Liedermacher, seit über fünf Jahrzehnten auf der Bühne. Lieder, die mehrere Generationen erreichten und vielen zum gemeinsamen Liedgut wurden, gewissenhafte Vorbereitung und nie nachlassendes Lampenfieber, geschütztes Privatleben, ironisch-sanfte Lieder gegen Bürokratie und Krieg. Der Büffel mit Einserflügel: zugewandt, verlässlich, ohne sich in den Mittelpunkt zu drängen.",
+    teaser:"SO9w1 · geb. 1942. Deutscher Liedermacher, seit über fünf Jahrzehnten auf der Bühne, mehr als 500 Lieder über Alltag, Familie und Behörden. Seit 1977 verheiratet, bis heute in Berlin-Frohnau. Pilot mit Instrumentenflugberechtigung, Pazifist, Vegetarier, engagiert für den Tierschutz. Der Büffel mit Einserflügel: sanft im Ton, fest in der Sache.",
     land:"Deutschland", tags:["Musik"], gender:"m"},
   { route:"beruehmte-marcel-proust", name:"Marcel Proust", added:"2026-08-09", subtyp:"SO4w5",
     heading:"Marcel Proust \u2013 Sozialer Typ 4",

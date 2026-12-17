@@ -1350,38 +1350,39 @@ export function reinhardMeyPortraitPage() {
 
         <h2 class="vb-section">1. The Buffalo with a Guitar</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>buffalo</strong> is the animal of the social Nine: a herd animal that finds footing in the community and fills its place calmly and reliably. Reinhard Mey fits this image in an unassuming way: for over five decades one of the most successful German singer-songwriters, his songs have become shared property for many people, while his private life stayed protected.</p>
-          <p class="vb-intro">Reinhard Mey was born on 21 December 1942 in Berlin and attended the French Gymnasium (a secondary school with French as its language of instruction). In the 1960s he first sang chansons, appeared in France as Frédérik Mey and only from there found his way back to German lyrics. In the early 1970s success took hold, with songs such as "Mein Achtel Lorbeerblatt" (1972) and "Über den Wolken" (1974), which ranked fourth in a ZDF poll of the best songs of the century. He wrote more than 500 songs and is regarded as a lone figure among German singer-songwriters.</p>
+          <p class="vb-intro">The <strong>buffalo</strong> is the animal of the social Nine: it works through steadiness within the herd, not through standing out. Reinhard Mey has stood on stage with his guitar for over five decades, without show and without grand gestures. His songs are about things many people know: everyday life and family, trouble with officialdom, and the farewell after an evening together.</p>
+          <p class="vb-intro">Reinhard Mey was born on 21 December 1942 in Berlin and in 1963 passed both the Abitur and the Baccalauréat at the French Gymnasium (a secondary school with French as its language of instruction). In France he performed as Frédérik Mey and recorded several albums there. In Germany his breakthrough came in 1971 with a live record and the song "Der Mörder ist immer der Gärtner" ("The Murderer Is Always the Gardener"). "Über den Wolken" (1974) ranked fourth in the 2005 ZDF poll of the best songs of the century. In all he wrote more than 500 songs.</p>
         </blockquote>
 
-        <h2 class="vb-section">2. The Social Nine: For the Community Rather Than for Himself</h2>
+        <h2 class="vb-section">2. The Social Nine: Songs About What Many People Share</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>social Nine (SO9)</strong> seeks its peace in belonging. As the counter-type among the Nines it turns its inertia outward: it works steadily for the community and puts its own person behind the shared. In Mey this shows in the way the song comes first and not the star: "Gute Nacht, Freunde" ("Good Night, Friends") and "Über den Wolken" became fixtures of the German-language song repertoire because many people find themselves in them. That he shields what is private suits someone who does not want to push himself into the centre.</p>
-          <p class="vb-intro">His protest song "Nein, meine Söhne geb' ich nicht" ("No, I Won't Give Up My Sons," 1986) does not put itself at the head of a movement but says aloud what many feel: protecting one's own children from war and the state's grasp. Towards authority and officialdom he stays dry and humorous, for instance in "Antrag auf Erteilung eines Antragsformulars" ("Application for the Issue of an Application Form"). The mockery is for the apparatus, the warmth for people.</p>
+          <p class="vb-intro">Dr. Claudio Naranjo described the social Nine (SO9) with the keyword participation: the self steps back, and the person finds their place in what connects them with others. In Mey this shows in his choice of subjects. He rarely sings about himself as an artist. He sings about experiences his listeners know from their own lives: report-card day, the paper war in "Antrag auf Erteilung eines Antragformulars" ("Application for the Issue of an Application Form"), the farewell in "Gute Nacht, Freunde" ("Good Night, Friends," 1972).</p>
+          <p class="vb-intro">In 1977 he married Hella Mey. From then until the early 1990s, children and family were at the centre of his songs. The couple still lives in Berlin-Frohnau. This constancy in marriage, home and work suits the social Nine, who feels part of a community and stays with it.</p>
         </blockquote>
 
-        <h2 class="vb-section">3. The One-Wing: Conscientiousness as Quiet Obligation</h2>
+        <h2 class="vb-section">3. The One-Wing: Precision and a Firm Standard</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>One-wing (w1)</strong> gives the Nine an inner obligation to do things properly, not as loud insistence on being right but as quiet conscientiousness. In Mey this can be linked with his way of working: he arrives about five hours before a big performance, does a thorough soundcheck and then plays the entire concert programme through once, alone. He steps in front of the audience only when everything has been checked. Flying, which carried him to "Über den Wolken," is likewise no mere daydream for him: in 1973 he acquired a private pilot's licence, three years later the instrument rating, that is, the ability to navigate by instruments and rules.</p>
-          <p class="vb-intro">This care also shows in the lyrics: Mey's lines are often long, play with language and stay personal; the chanson beginnings in France fit this. Behind the calm there is tension, as he describes it himself: "It is there every evening. It is the engine that drives me … the contest with myself, the free fall, the triumph over fear."</p>
+          <p class="vb-intro">The <strong>One-wing</strong> gives the Nine an inner standard of right and wrong and the wish to do a thing properly. In Mey this can be read from flying, which led him to "Über den Wolken": in 1973 he acquired a private pilot's licence, three years later the instrument rating, in 1982 the helicopter licence and in 1984 the aerobatics rating. Instrument flying requires following fixed procedures and rules exactly.</p>
+          <p class="vb-intro">His concert preparation fits this. According to recordings of him, he arrives about five hours before a big performance, does a thorough soundcheck and then plays the whole programme through once, alone. He describes stage fright as a driving force: "It is there every evening. It is the engine that drives me … the contest with myself, the free fall, the triumph over fear."</p>
+          <p class="vb-intro">The same standard shows in his convictions. Pacifist songs such as "Nein, meine Söhne geb' ich nicht" ("No, I Won't Give Up My Sons") run through his work, more and more often since the 1990s. He lives vegetarian, campaigns for animal welfare and wrote songs such as "Die Würde des Schweins ist unantastbar" ("The Dignity of the Pig Is Inviolable"). With "Die Kinder von Izieu" ("The Children of Izieu") he remembers children who were victims of Nazi crimes.</p>
         </blockquote>
 
-        <h2 class="vb-section">4. The Loss of a Son: What Remains Behind the Calm</h2>
+        <h2 class="vb-section">4. Gentle in Tone, Firm in Substance</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">In 2009, Mey's son Maximilian suffered severe pneumonia that left him in a coma; he died in 2014 at age 32, never having regained consciousness. Mey never made the loss a recurring public topic but processed it in the song "Du bist ein Riese, Max!" ("You Are a Giant, Max!"), also with the thought of how parents often let their children become small rather than great through upbringing. What was deeply personal stayed protected; in art it was allowed to become visible and could speak there for other parents too.</p>
-          <p class="vb-intro">His stated parenting principle of leaving his sons plenty of freedom and "letting them be" suits a Nine who lets others be rather than shaping them.</p>
+          <p class="vb-intro">The Nine avoids open conflict. Mey answered criticism with a song. After his gold record in 1971 some considered him commercial, and left-wing critics called him a "Rückzugslyriker" (a poet of withdrawal). In 1972 he wrote "Mein Achtel Lorbeerblatt" ("My Eighth of a Bay Leaf"). He delivers even his mockery of tradesmen, experimental theatre and politicians with quiet irony.</p>
+          <p class="vb-intro">Where his standard is touched, he does not give way. With his song "Sei wachsam" ("Be Vigilant") he did not cut a controversial line and for that reason withdrew for several years as host of "Songs an einem Sommerabend" ("Songs on a Summer Evening"). This is how the social Nine with a One-wing works: accommodating outwardly, firm inside about what it holds to be right.</p>
         </blockquote>
 
-        <h2 class="vb-section">5. Connection and Withdrawal</h2>
+        <h2 class="vb-section">5. The Loss of a Son</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The bright side in Mey is the union of depth and reach: "Gute Nacht, Freunde" ("Good Night, Friends"), "Über den Wolken" and many more reached many people because real feeling and careful work meet in them.</p>
-          <p class="vb-intro">The tension behind it is the other part: even after thousands of concerts the stage fright remains as strong as ever, and the demand to measure up in his own eyes must be met anew before every performance. The wish to be heard through the songs and the protection of the private stand side by side, as is to be expected of a social Nine with a One-wing: attentive, conscientious and without the need to stand in the centre himself.</p>
+          <p class="vb-intro">Mey's son Maximilian, born in 1982, lay in a coma for about five years and died in May 2014 at age 32. In 2010 Mey released the album "Mairegen" ("May Rain") without any promotion because of his son's illness. In doing so he gave up what is customary in the music business and put the family before the public.</p>
+          <p class="vb-intro">Here shows a side of the social Nine that is easily overlooked: it carries a burden for a long time and quietly, without complaint to the outside. Mey kept performing in those years and released the album "dann mach's gut" ("Then Take Care") in 2013.</p>
         </blockquote>
 
-        <h2 class="vb-section">6. Related Portraits</h2>
+        <h2 class="vb-section">6. Parallels in the Same Subtype</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-tom-hanks">Tom Hanks</a> (SO9w1) is, in the same subtype, an artist whose reputation is shaped by reliability, professionalism and an attentive attitude towards everyone involved.</p>
-          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-leonard-cohen">Leonard Cohen</a> (SO4w5) forms an instructive counterpart: likewise a singer-songwriter for whom the text stands at the centre and who kept his distance from the business. With Cohen, as a social Four, the struggle for his own place in the community comes first; with Mey, the quiet merging into the shared song repertoire and the conscientious craft.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-sandra-hueller">Sandra Hüller</a> (SO9w1) shares with Mey a loyalty to her own place: despite international fame she stayed attached to her theatre in Leipzig, while he has lived in Berlin-Frohnau for decades. In both, the One-wing shows as a high standard for their own work.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-peter-falk">Peter Falk</a> (SO9w1) played Columbo without a weapon and without loud tones, with the same attention for every person in the room. Mey's songs have a similar gaze: on the tradesman, the official, the child on report-card day.</p>
         </blockquote>
 
       </div>
@@ -1391,7 +1392,8 @@ export function reinhardMeyPortraitPage() {
       ${relatedLinks([
         {route:"beruehmte-persoenlichkeiten", label:"All Famous Personalities"},
         {route:"subtype/so9", label:"SO9 – The Buffalo: subtype profile"},
-        {route:"beruehmte-tom-hanks", label:"Portrait: Tom Hanks (SO9w1) – same subtype"},
+        {route:"beruehmte-sandra-hueller", label:"Portrait: Sandra Hüller (SO9w1) – same subtype"},
+        {route:"beruehmte-peter-falk", label:"Portrait: Peter Falk (SO9w1)"},
         {route:"beruehmte-leonard-cohen", label:"Portrait: Leonard Cohen (SO4w5)"},
       ])}
     </div>
@@ -1454,6 +1456,7 @@ export function sandraHuellerPortraitPage() {
 
         ${relatedLinks([
         {route:"beruehmte-steffi-graf", label:"Portrait: Steffi Graf (SO9w1)"},
+        {route:"beruehmte-reinhard-mey", label:"Portrait: Reinhard Mey (SO9w1)"},
         {route:"beruehmte-peter-falk", label:"Portrait: Peter Falk (SO9w1)"},
         {route:"beruehmte-tom-hanks", label:"Portrait: Tom Hanks (SO9w1)"},
         {route:"beruehmte-alan-mcelligott", label:"Portrait: Dr. Alan McElligott (SO9w1)"},

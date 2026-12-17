@@ -4209,7 +4209,7 @@ const BERUEHMT_PORTRAITS = [
     land:"Austria", tags:["Music"], gender:"m"},
 { route:"beruehmte-reinhard-mey", name:"Reinhard Mey", added:"2026-08-25", subtyp:"SO9w1",
     heading:"Reinhard Mey – Social Type 9",
-    teaser:"SO9w1 · born 1942. German singer-songwriter, on stage for over five decades. Songs that reached several generations and became shared repertoire for many, conscientious preparation and never-fading stage fright, a protected private life, gently ironic songs against bureaucracy and war. The buffalo with a One-wing: attentive and reliable, without pushing into the centre.",
+    teaser:"SO9w1 · born 1942. German singer-songwriter, on stage for over five decades, more than 500 songs about everyday life, family and officialdom. Married since 1977, still living in Berlin-Frohnau. Pilot with an instrument rating, pacifist, vegetarian, committed to animal welfare. The buffalo with a One-wing: gentle in tone, firm in substance.",
     land:"Germany", tags:["Music"], gender:"m"},
 { route:"beruehmte-marcel-proust", name:"Marcel Proust", added:"2026-08-09", subtyp:"SO4w5",
     heading:"Marcel Proust – Social Type 4",

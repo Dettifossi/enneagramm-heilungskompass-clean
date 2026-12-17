@@ -1431,38 +1431,39 @@ export function reinhardMeyPortraitPage() {
 
         <h2 class="vb-section">1. Der Büffel mit der Gitarre</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Der <strong>Büffel</strong> ist das Tier der sozialen Neun: ein Herdentier, das in der Gemeinschaft Halt findet und seinen Platz ruhig und verlässlich ausfüllt. Reinhard Mey passt zu diesem Bild auf eine unauffällige Weise: Er ist seit über fünf Jahrzehnten einer der erfolgreichsten deutschen Liedermacher, und seine Lieder sind für viele Menschen zu einem gemeinsamen Besitz geworden, während sein Privatleben geschützt blieb.</p>
-          <p class="vb-intro">Reinhard Mey wurde am 21. Dezember 1942 in Berlin geboren und besuchte das Französische Gymnasium. In den 1960er-Jahren sang er zunächst Chansons, trat in Frankreich als Frédérik Mey auf und kam erst von dort zurück zu deutschen Texten. Anfang der 1970er-Jahre setzte sich der Erfolg durch, mit Liedern wie &sbquo;Mein Achtel Lorbeerblatt&lsquo; (1972) und &sbquo;Über den Wolken&lsquo; (1974), das in einer ZDF-Wahl auf Platz vier der besten Lieder des Jahrhunderts kam. Er schrieb mehr als 500 Lieder und gilt als Alleingänger unter den deutschen Liedermachern.</p>
+          <p class="vb-intro">Der <strong>Büffel</strong> ist das Tier der sozialen Neun: Er wirkt durch seine Beständigkeit in der Herde, nicht durch Auffallen. Reinhard Mey steht seit über fünf Jahrzehnten mit seiner Gitarre auf der Bühne, ohne Show und ohne große Gesten. Seine Lieder handeln von Dingen, die viele Menschen kennen: vom Alltag und der Familie, vom Ärger mit Behörden und vom Abschied nach einem gemeinsamen Abend.</p>
+          <p class="vb-intro">Reinhard Mey wurde am 21. Dezember 1942 in Berlin geboren und legte 1963 am Französischen Gymnasium Abitur und Baccalauréat ab. In Frankreich trat er als Frédérik Mey auf und nahm dort mehrere Alben auf. In Deutschland gelang ihm 1971 der Durchbruch mit einer Live-Platte und dem Lied &sbquo;Der Mörder ist immer der Gärtner&lsquo;. &sbquo;Über den Wolken&lsquo; (1974) kam 2005 bei der ZDF-Wahl der besten Lieder des Jahrhunderts auf Platz vier. Insgesamt schrieb er mehr als 500 Lieder.</p>
         </blockquote>
 
-        <h2 class="vb-section">2. Die soziale Neun: Für die Gemeinschaft statt für sich</h2>
+        <h2 class="vb-section">2. Die soziale Neun: Lieder über das, was viele teilen</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Die <strong>soziale Neun (SO9)</strong> sucht ihren Frieden in der Zugehörigkeit. Als Kontratyp unter den Neunern wendet sie ihre Trägheit nach außen: Sie arbeitet beharrlich für die Gemeinschaft und stellt die eigene Person hinter das Gemeinsame zurück. Bei Mey zeigt sich das darin, dass bei ihm das Lied im Vordergrund steht und nicht der Star: &sbquo;Gute Nacht, Freunde&lsquo; und &sbquo;Über den Wolken&lsquo; sind fester Bestandteil des deutschsprachigen Liedguts geworden, weil viele sich darin wiederfinden. Dass er Privates abschirmt, passt zu einem Menschen, der sich nicht in den Mittelpunkt drängen will.</p>
-          <p class="vb-intro">Sein Protestlied &sbquo;Nein, meine Söhne geb&lsquo; ich nicht&lsquo; (1986) stellt sich nicht an die Spitze einer Bewegung, sondern spricht aus, was viele empfinden: der Schutz der eigenen Kinder vor Krieg und staatlichem Zugriff. Gegenüber Obrigkeit und Behörde bleibt er trocken und humorvoll, etwa im &sbquo;Antrag auf Erteilung eines Antragsformulars&lsquo;. Der Spott gilt dem Apparat, die Wärme den Menschen.</p>
+          <p class="vb-intro">Dr. Claudio Naranjo beschrieb die soziale Neun (SO9) mit dem Stichwort Teilhabe: Das eigene Ich tritt zurück, und der Mensch findet seinen Platz in dem, was ihn mit anderen verbindet. Bei Mey zeigt sich das in der Wahl seiner Themen. Er singt selten über sich als Künstler. Er singt über Erfahrungen, die seine Zuhörer aus dem eigenen Leben kennen: den Zeugnistag, den Papierkrieg im &sbquo;Antrag auf Erteilung eines Antragformulars&lsquo;, den Abschied in &sbquo;Gute Nacht, Freunde&lsquo; (1972).</p>
+          <p class="vb-intro">1977 heiratete er Hella Mey. Von da an standen Kinder und Familie bis in die frühen 1990er-Jahre im Mittelpunkt seiner Lieder. Das Paar lebt bis heute in Berlin-Frohnau. Diese Beständigkeit in Ehe, Wohnort und Arbeit passt zur sozialen Neun, die sich einer Gemeinschaft zugehörig fühlt und bei ihr bleibt.</p>
         </blockquote>
 
-        <h2 class="vb-section">3. Der Einserflügel: Gewissenhaftigkeit als stille Verpflichtung</h2>
+        <h2 class="vb-section">3. Der Einserflügel: Genauigkeit und ein fester Maßstab</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Der <strong>Einserflügel (w1)</strong> verleiht der Neun eine innere Verpflichtung, die Dinge richtig zu machen, nicht als lautes Rechthaben, sondern als stille Gewissenhaftigkeit. Bei Mey lässt sich das mit seiner Arbeitsweise in Verbindung bringen: Er erscheint rund fünf Stunden vor einem großen Auftritt in der Halle, macht einen gründlichen Soundcheck und spielt danach allein das gesamte Konzertprogramm einmal durch. Vor das Publikum tritt er erst, wenn alles geprüft ist. Auch das Fliegen, das ihn zu &sbquo;Über den Wolken&lsquo; trug, ist bei ihm keine bloße Schwärmerei: 1973 erwarb er die Privatpilotenlizenz, drei Jahre später die Instrumentenflugberechtigung, also die Fähigkeit, nach Instrumenten und Regeln zu navigieren.</p>
-          <p class="vb-intro">Diese Sorgfalt zeigt sich auch in den Texten: Meys Zeilen sind oft lang, spielen mit Sprache und bleiben dabei persönlich; die Chanson-Anfänge in Frankreich passen dazu. Hinter der Gelassenheit steht Anspannung, wie er sie selbst beschreibt: &sbquo;Es ist jeden Abend da. Es ist der Motor, der mich antreibt … der Wettkampf mit mir selbst, der freie Fall, der Triumph über die Angst.&lsquo;</p>
+          <p class="vb-intro">Der <strong>Einserflügel</strong> gibt der Neun einen inneren Maßstab für Richtig und Falsch und den Anspruch, eine Sache ordentlich zu machen. Bei Mey lässt sich das am Fliegen ablesen, das ihn zu &sbquo;Über den Wolken&lsquo; brachte: 1973 erwarb er die Privatpilotenlizenz, drei Jahre später die Instrumentenflugberechtigung, 1982 die Lizenz für Hubschrauber und 1984 die Berechtigung zum Kunstflug. Instrumentenflug verlangt, festen Verfahren und Regeln genau zu folgen.</p>
+          <p class="vb-intro">Dazu passt seine Vorbereitung auf Konzerte. Nach Aufzeichnungen von ihm erscheint er rund fünf Stunden vor einem großen Auftritt in der Halle, macht einen gründlichen Soundcheck und spielt das gesamte Programm einmal allein durch. Das Lampenfieber beschreibt er als Antrieb: &sbquo;Es ist jeden Abend da. Es ist der Motor, der mich antreibt … der Wettkampf mit mir selbst, der freie Fall, der Triumph über die Angst.&lsquo;</p>
+          <p class="vb-intro">Derselbe Maßstab zeigt sich in seinen Haltungen. Pazifistische Lieder wie &sbquo;Nein, meine Söhne geb&lsquo; ich nicht&lsquo; ziehen sich durch sein Werk, seit den 1990er-Jahren immer häufiger. Er lebt vegetarisch, setzt sich für den Tierschutz ein und schrieb Lieder wie &sbquo;Die Würde des Schweins ist unantastbar&lsquo;. Mit &sbquo;Die Kinder von Izieu&lsquo; erinnert er an Kinder, die Opfer der NS-Verbrechen wurden.</p>
         </blockquote>
 
-        <h2 class="vb-section">4. Der Verlust des Sohnes: Was hinter der Ruhe bleibt</h2>
+        <h2 class="vb-section">4. Sanft im Ton, fest in der Sache</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">2009 erlitt Meys Sohn Maximilian eine schwere Lungenentzündung, die ihn ins Koma versetzte; er starb 2014 im Alter von 32 Jahren, ohne das Bewusstsein wiedererlangt zu haben. Mey machte den Verlust nie zum öffentlichen Dauerthema, verarbeitete ihn aber in dem Lied &sbquo;Du bist ein Riese, Max!&lsquo;, auch mit dem Gedanken, wie Eltern ihre Kinder durch Erziehung oft klein statt groß werden lassen. Das zutiefst Persönliche blieb geschützt, in der Kunst durfte es sichtbar werden und konnte dort auch für andere Eltern sprechen.</p>
-          <p class="vb-intro">Sein erklärtes erzieherisches Prinzip, den Söhnen viel Freiraum zu lassen und sie &sbquo;sein zu lassen&lsquo;, passt zu einer Neun, die andere gelten lässt, statt sie zu formen.</p>
+          <p class="vb-intro">Die Neun meidet den offenen Streit. Mey antwortete auf Kritik mit einem Lied. Nach seiner Goldenen Schallplatte 1971 galt er manchen als kommerziell, linke Kritiker nannten ihn einen &sbquo;Rückzugslyriker&lsquo;. Er schrieb 1972 &sbquo;Mein Achtel Lorbeerblatt&lsquo;. Auch seinen Spott über Handwerker, Regietheater und Politiker trägt er mit leiser Ironie vor.</p>
+          <p class="vb-intro">Wo sein Maßstab berührt ist, gibt er nicht nach. Bei seinem Lied &sbquo;Sei wachsam&lsquo; strich er eine umstrittene Zeile nicht und zog sich deshalb für mehrere Jahre als Moderator von &sbquo;Songs an einem Sommerabend&lsquo; zurück. So wirkt die soziale Neun mit Einserflügel: nach außen verbindlich, innen fest bei dem, was sie für richtig hält.</p>
         </blockquote>
 
-        <h2 class="vb-section">5. Verbundenheit und Rückzug</h2>
+        <h2 class="vb-section">5. Der Verlust des Sohnes</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Hell ist bei Mey die Verbindung von Tiefe und Reichweite: &sbquo;Gute Nacht, Freunde&lsquo;, &sbquo;Über den Wolken&lsquo; und viele weitere erreichten viele Menschen, weil in ihnen echtes Gefühl und sorgfältige Arbeit zusammenkommen.</p>
-          <p class="vb-intro">Die Anspannung dahinter ist der andere Teil: Auch nach Tausenden Konzerten bleibt das Lampenfieber unverändert stark, und der Anspruch, vor sich selbst zu bestehen, muss vor jedem Auftritt neu eingelöst werden. Der Wunsch, mit den Liedern gehört zu werden, und der Schutz des Privaten stehen dabei nebeneinander, wie es bei einer sozialen Neun mit Einserflügel zu erwarten ist: zugewandt, gewissenhaft und ohne das Bedürfnis, selbst im Mittelpunkt zu stehen.</p>
+          <p class="vb-intro">Meys Sohn Maximilian, geboren 1982, lag rund fünf Jahre im Wachkoma und starb im Mai 2014 mit 32 Jahren. Das Album &sbquo;Mairegen&lsquo; brachte Mey 2010 wegen der Krankheit seines Sohnes ohne jede Werbung heraus. Er verzichtete damit auf das, was im Musikgeschäft üblich ist, und stellte die Familie vor die Öffentlichkeit.</p>
+          <p class="vb-intro">Hier zeigt sich eine Seite der sozialen Neun, die man leicht übersieht: Sie trägt eine Last lange und still, ohne Klage nach außen. Mey stand in diesen Jahren weiter auf der Bühne und veröffentlichte 2013 das Album &sbquo;dann mach&lsquo;s gut&lsquo;.</p>
         </blockquote>
 
-        <h2 class="vb-section">6. Verwandte Porträts</h2>
+        <h2 class="vb-section">6. Parallelen im selben Subtyp</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-tom-hanks">Tom Hanks</a> (SO9w1) ist im selben Subtyp ein Künstler, bei dem Verlässlichkeit, Professionalität und eine zugewandte Haltung gegenüber allen Beteiligten den Ruf prägen.</p>
-          <p class="vb-intro">Einen aufschlussreichen Gegenpol bildet <a href="javascript:void(0)" data-route="beruehmte-leonard-cohen">Leonard Cohen</a> (SO4w5): ebenfalls ein Liedermacher, bei dem der Text im Mittelpunkt steht und der Abstand zum Betrieb hielt. Bei Cohen steht als sozialer Vier jedoch das Ringen um den eigenen Platz in der Gemeinschaft im Vordergrund, bei Mey das ruhige Aufgehen im gemeinsamen Liedgut und das gewissenhafte Handwerk.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-sandra-hueller">Sandra Hüller</a> (SO9w1) teilt mit Mey die Treue zum eigenen Ort: Sie blieb trotz internationalem Ruhm ihrem Theater in Leipzig verbunden, er lebt seit Jahrzehnten in Berlin-Frohnau. Bei beiden zeigt sich der Einserflügel als hoher Anspruch an die eigene Arbeit.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-peter-falk">Peter Falk</a> (SO9w1) spielte den Columbo ohne Waffe und ohne laute Töne, mit derselben Aufmerksamkeit für jeden Menschen im Raum. Meys Lieder haben einen ähnlichen Blick: auf den Handwerker, den Beamten, das Kind am Zeugnistag.</p>
         </blockquote>
 
       </div>
@@ -1472,7 +1473,8 @@ export function reinhardMeyPortraitPage() {
       ${relatedLinks([
         {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
         {route:"subtype/so9", label:"SO9 – Der Büffel: Subtyp-Profil"},
-        {route:"beruehmte-tom-hanks", label:"Porträt: Tom Hanks (SO9w1) – derselbe Subtyp"},
+        {route:"beruehmte-sandra-hueller", label:"Porträt: Sandra Hüller (SO9w1) – derselbe Subtyp"},
+        {route:"beruehmte-peter-falk", label:"Porträt: Peter Falk (SO9w1)"},
         {route:"beruehmte-leonard-cohen", label:"Porträt: Leonard Cohen (SO4w5)"},
       ])}
     </div>
@@ -1535,6 +1537,7 @@ export function sandraHuellerPortraitPage() {
 
         ${relatedLinks([
           {route:"beruehmte-steffi-graf", label:"Portr\xe4t: Steffi Graf (SO9w1)"},
+          {route:"beruehmte-reinhard-mey", label:"Porträt: Reinhard Mey (SO9w1)"},
           {route:"beruehmte-peter-falk", label:"Portr\xe4t: Peter Falk (SO9w1)"},
           {route:"beruehmte-tom-hanks", label:"Portr\xe4t: Tom Hanks (SO9w1)"},
           {route:"beruehmte-alan-mcelligott", label:"Porträt: Dr. Alan McElligott (SO9w1)"},
