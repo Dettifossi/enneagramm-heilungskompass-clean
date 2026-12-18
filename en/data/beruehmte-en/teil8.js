@@ -1343,46 +1343,46 @@ export function reinhardMeyPortraitPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-reinhard-mey-v2-portrait.jpg" alt="Reinhard Mey" class="krim-portrait-img" loading="lazy" />
         </div>
         <p class="krim-portrait-name">Reinhard Mey</p>
-        <p class="krim-portrait-typ">SO9w1 &middot; Social Type 9 with One-Wing</p>
-        <p class="krim-portrait-subtitle">German singer-songwriter, b. 1942 in Berlin &ndash; Animal correspondence: Buffalo</p>
+        <p class="krim-portrait-typ">SO2w1 &middot; Social Type 2 with One-Wing</p>
+        <p class="krim-portrait-subtitle">German singer-songwriter, b. 1942 in Berlin &ndash; Animal correspondence: Golden Retriever</p>
       </div>
       <div class="page-content">
 
-        <h2 class="vb-section">1. The Buffalo with a Guitar</h2>
+        <h2 class="vb-section">1. The Golden Retriever with a Guitar</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>buffalo</strong> is the animal of the social Nine: it works through steadiness within the herd, not through standing out. Reinhard Mey has stood on stage with his guitar for over five decades, without show and without grand gestures. His songs are about things many people know: everyday life and family, trouble with officialdom, and the farewell after an evening together.</p>
+          <p class="vb-intro">The <strong>golden retriever</strong> is the animal of the social Two: it turns not to one individual but to everyone within reach. Reinhard Mey has stood on stage with his guitar for over five decades, without show and without grand gestures. His songs are about things many people know: everyday life and family, trouble with officialdom, and the farewell after an evening together.</p>
           <p class="vb-intro">Reinhard Mey was born on 21 December 1942 in Berlin and in 1963 passed both the Abitur and the Baccalauréat at the French Gymnasium (a secondary school with French as its language of instruction). In France he performed as Frédérik Mey and recorded several albums there. In Germany his breakthrough came in 1971 with a live record and the song "Der Mörder ist immer der Gärtner" ("The Murderer Is Always the Gardener"). "Über den Wolken" (1974) ranked fourth in the 2005 ZDF poll of the best songs of the century. In all he wrote more than 500 songs.</p>
         </blockquote>
 
-        <h2 class="vb-section">2. The Social Nine: Songs About What Many People Share</h2>
+        <h2 class="vb-section">2. The Social Two: Attention Given to a Whole Audience</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Dr. Claudio Naranjo described the social Nine (SO9) with the keyword participation: the self steps back, and the person finds their place in what connects them with others. In Mey this shows in his choice of subjects. He rarely sings about himself as an artist. He sings about experiences his listeners know from their own lives: report-card day, the paper war in "Antrag auf Erteilung eines Antragformulars" ("Application for the Issue of an Application Form"), the farewell in "Gute Nacht, Freunde" ("Good Night, Friends," 1972).</p>
-          <p class="vb-intro">In 1977 he married Hella Mey. From then until the early 1990s, children and family were at the centre of his songs. The couple still lives in Berlin-Frohnau. This constancy in marriage, home and work suits the social Nine, who feels part of a community and stays with it.</p>
+          <p class="vb-intro">Dr. Claudio Naranjo called the social Two (SO2) the subtype of ambition: the attention goes not to a single relationship but to a community, and standing grows out of it. In Mey this shows in the direction of his songs. He sings to his listeners: report-card day, the paper war in "Antrag auf Erteilung eines Antragformulars" ("Application for the Issue of an Application Form"), the farewell in "Gute Nacht, Freunde" ("Good Night, Friends," 1972), addressed to the audience in the hall. He tells of experiences his listeners know from their own lives and gives them words for them.</p>
+          <p class="vb-intro">That this became standing is shown by the 2005 ZDF poll: for many, one of his songs belongs to the shared repertoire. His life off stage is steady too: in 1977 he married Hella Mey, children and family were at the centre of his songs until the early 1990s, and the couple still lives in Berlin-Frohnau.</p>
         </blockquote>
 
         <h2 class="vb-section">3. The One-Wing: Precision and a Firm Standard</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>One-wing</strong> gives the Nine an inner standard of right and wrong and the wish to do a thing properly. In Mey this can be read from flying, which led him to "Über den Wolken": in 1973 he acquired a private pilot's licence, three years later the instrument rating, in 1982 the helicopter licence and in 1984 the aerobatics rating. Instrument flying requires following fixed procedures and rules exactly.</p>
+          <p class="vb-intro">The <strong>One-wing</strong> gives the Two an inner standard of right and wrong and the wish to do a thing properly. In Mey this can be read from flying, which led him to "Über den Wolken": in 1973 he acquired a private pilot's licence, three years later the instrument rating, in 1982 the helicopter licence and in 1984 the aerobatics rating. Instrument flying requires following fixed procedures and rules exactly.</p>
           <p class="vb-intro">His concert preparation fits this. According to recordings of him, he arrives about five hours before a big performance, does a thorough soundcheck and then plays the whole programme through once, alone. He describes stage fright as a driving force: "It is there every evening. It is the engine that drives me … the contest with myself, the free fall, the triumph over fear."</p>
           <p class="vb-intro">The same standard shows in his convictions. Pacifist songs such as "Nein, meine Söhne geb' ich nicht" ("No, I Won't Give Up My Sons") run through his work, more and more often since the 1990s. He lives vegetarian, campaigns for animal welfare and wrote songs such as "Die Würde des Schweins ist unantastbar" ("The Dignity of the Pig Is Inviolable"). With "Die Kinder von Izieu" ("The Children of Izieu") he remembers children who were victims of Nazi crimes.</p>
         </blockquote>
 
         <h2 class="vb-section">4. Gentle in Tone, Firm in Substance</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The Nine avoids open conflict. Mey answered criticism with a song. After his gold record in 1971 some considered him commercial, and left-wing critics called him a "Rückzugslyriker" (a poet of withdrawal). In 1972 he wrote "Mein Achtel Lorbeerblatt" ("My Eighth of a Bay Leaf"). He delivers even his mockery of tradesmen, experimental theatre and politicians with quiet irony.</p>
-          <p class="vb-intro">Where his standard is touched, he does not give way. With his song "Sei wachsam" ("Be Vigilant") he did not cut a controversial line and for that reason withdrew for several years as host of "Songs an einem Sommerabend" ("Songs on a Summer Evening"). This is how the social Nine with a One-wing works: accommodating outwardly, firm inside about what it holds to be right.</p>
+          <p class="vb-intro">Mey's attention stays with the regard of his listeners, even when criticism comes. Mey answered criticism with a song. After his gold record in 1971 some considered him commercial, and left-wing critics called him a "Rückzugslyriker" (a poet of withdrawal). In 1972 he wrote "Mein Achtel Lorbeerblatt" ("My Eighth of a Bay Leaf"). He delivers even his mockery of tradesmen, experimental theatre and politicians with quiet irony.</p>
+          <p class="vb-intro">Where his standard is touched, he does not give way. With his song "Sei wachsam" ("Be Vigilant") he did not cut a controversial line and for that reason withdrew for several years as host of "Songs an einem Sommerabend" ("Songs on a Summer Evening"). This is how the social Two with a One-wing works: turned towards others outwardly and binding, firm inside about what it holds to be right.</p>
         </blockquote>
 
         <h2 class="vb-section">5. The Loss of a Son</h2>
         <blockquote class="vb-blockquote">
           <p class="vb-intro">Mey's son Maximilian, born in 1982, lay in a coma for about five years and died in May 2014 at age 32. In 2010 Mey released the album "Mairegen" ("May Rain") without any promotion because of his son's illness. In doing so he gave up what is customary in the music business and put the family before the public.</p>
-          <p class="vb-intro">Here shows a side of the social Nine that is easily overlooked: it carries a burden for a long time and quietly, without complaint to the outside. Mey kept performing in those years and released the album "dann mach's gut" ("Then Take Care") in 2013.</p>
+          <p class="vb-intro">Here shows a side that is easily overlooked in an artist with a large audience: he carries a burden quietly, without complaint to the outside. Mey kept performing in those years and released the album "dann mach's gut" ("Then Take Care") in 2013.</p>
         </blockquote>
 
         <h2 class="vb-section">6. Parallels in the Same Subtype</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-sandra-hueller">Sandra Hüller</a> (SO9w1) shares with Mey a loyalty to her own place: despite international fame she stayed attached to her theatre in Leipzig, while he has lived in Berlin-Frohnau for decades. In both, the One-wing shows as a high standard for their own work.</p>
-          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-peter-falk">Peter Falk</a> (SO9w1) played Columbo without a weapon and without loud tones, with the same attention for every person in the room. Mey's songs have a similar gaze: on the tradesman, the official, the child on report-card day.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-bob-marley">Bob Marley</a> (SO2w1) likewise addressed his songs to a whole community rather than to individuals. In both, music is the way of passing attention and stance on to many people at once.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-albert-schweitzer">Dr. Albert Schweitzer</a> (SO2w1) was an organist and physician and stood for "reverence for life". Mey's commitment to animal welfare and against war follows a related standard.</p>
         </blockquote>
 
       </div>
@@ -1391,9 +1391,9 @@ export function reinhardMeyPortraitPage() {
       ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 personalities, 27 inner logics &ndash; the handbook for precise self- and other-awareness in the Enneagram.", "Die 27 Persönlichkeiten des Enneagramms")}
       ${relatedLinks([
         {route:"beruehmte-persoenlichkeiten", label:"All Famous Personalities"},
-        {route:"subtype/so9", label:"SO9 – The Buffalo: subtype profile"},
-        {route:"beruehmte-sandra-hueller", label:"Portrait: Sandra Hüller (SO9w1) – same subtype"},
-        {route:"beruehmte-peter-falk", label:"Portrait: Peter Falk (SO9w1)"},
+        {route:"subtype/so2", label:"SO2 – The Golden Retriever: subtype profile"},
+        {route:"beruehmte-bob-marley", label:"Portrait: Bob Marley (SO2w1) – same subtype"},
+        {route:"beruehmte-albert-schweitzer", label:"Portrait: Dr. Albert Schweitzer (SO2w1)"},
         {route:"beruehmte-leonard-cohen", label:"Portrait: Leonard Cohen (SO4w5)"},
       ])}
     </div>
@@ -1456,7 +1456,6 @@ export function sandraHuellerPortraitPage() {
 
         ${relatedLinks([
         {route:"beruehmte-steffi-graf", label:"Portrait: Steffi Graf (SO9w1)"},
-        {route:"beruehmte-reinhard-mey", label:"Portrait: Reinhard Mey (SO9w1)"},
         {route:"beruehmte-peter-falk", label:"Portrait: Peter Falk (SO9w1)"},
         {route:"beruehmte-tom-hanks", label:"Portrait: Tom Hanks (SO9w1)"},
         {route:"beruehmte-alan-mcelligott", label:"Portrait: Dr. Alan McElligott (SO9w1)"},
