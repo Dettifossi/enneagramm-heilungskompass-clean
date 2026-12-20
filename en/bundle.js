@@ -6416,6 +6416,7 @@ const HEILWISSEN_ROUTES = new Set(["wann-entsteht-der-typ", "kroetenschlucken", 
     "niesverhalten-der-9-typen",
     "essverhalten-der-9-typen",
     "arbeitsverhalten-der-9-typen",
+    "blickqualitaeten-der-9-typen",
     "verhaeltnis-zu-geld-der-9-typen",
     "sexualverhalten-der-9-typen",
     "kussverhalten-der-9-typen",
@@ -6760,6 +6761,7 @@ text.nav = [
     { route: "erfolgsverhalten", label: "Success Behavior of the 9 Types" },
     { route: "superpower-der-9-typen", label: "Superpower of the 9 Types" },
     { route: "arbeitsverhalten-der-9-typen", label: "Work Behavior of the 9 Types" },
+    { route: "blickqualitaeten-der-9-typen", label: "Gaze Qualities of the 9 Types" },
     { heading: "Animals of the 9 Types" },
     { route: "baerenarten-der-9-typen", label: "Bear Species of the 9 Types" },
     { route: "vogelarten-der-9-typen", label: "Bird Species of the 9 Types" },
@@ -35606,6 +35608,65 @@ function essverhalteDer9TypenPage() {
   `);
 }
 
+function blickqualitaetenDer9TypenPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Gaze Qualities of the 9 Types", "Charts · Perception")}
+      <p class="psycho-intro">A person's gaze often shows how they take in the world. For each Enneagram type, the nine overviews give the basic quality of the gaze, the types it is easy to tell apart from, and finer differences from related types. They are meant for information and orientation. Recognizing gaze qualities properly takes sound training and cannot be learned from pictures and texts alone.</p>
+      <div class="vb-section" style="max-width:100%;">
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Type 1 – Precise, orderly, norm-conscious</h3>
+      <img src="../assets/blickqualitaet-typ1.jpg" alt="Gaze quality of Type 1: Precise, orderly, norm-conscious (German overview)" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1rem;border-radius:12px;cursor:zoom-in;" />
+      <p class="vb-intro"><strong>Basic quality of the gaze.</strong> Precise, orderly, norm-conscious and directed at correctness. A clear, ordered gaze that takes in details, deviations and standards. It often seems factual, disciplined and examining, as if the One saw at once what is off or could be improved.</p>
+      <p class="vb-intro"><strong>Easy to tell apart from</strong></p><ul><li>Type 7 (mobile, curious): Type 7 looks in a leaping, light and horizon-opening way (Type 1 looks orderly, examining and standard-oriented).</li><li>Type 9 (wide, lingering): Type 9 looks soft, relaxed and spacious (Type 1 looks clear, focused and discriminating).</li></ul>
+      <p class="vb-intro"><strong>Finer differences</strong></p><ul><li>Type 6 (watchful, securing): Type 6 checks for safety and risk ('Can I trust?'); Type 1 looks normatively and spots errors ('Is this right?').</li><li>Type 5 (probing, distanced): Type 5 looks analytically and knowledge-seeking from a distance; Type 1 looks evaluating, ordering and standard-related.</li><li>Type 3 (alert, goal-directed): Type 3 looks at impact, success and outer impression; Type 1 looks at correctness, integrity and order.</li></ul>
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Type 2 – Turning toward, receptive, relationship-near</h3>
+      <img src="../assets/blickqualitaet-typ2.jpg" alt="Gaze quality of Type 2: Turning toward, receptive, relationship-near (German overview)" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1rem;border-radius:12px;cursor:zoom-in;" />
+      <p class="vb-intro"><strong>Basic quality of the gaze.</strong> Warm, alert, soft and palpably turned toward the other. An inviting, receptive gaze that seeks resonance and picks up emotional vibrations. It signals openness and connection, often looks straight at the other and unconsciously asks: 'How are you?'</p>
+      <p class="vb-intro"><strong>Easy to tell apart from</strong></p><ul><li>Type 5 (cool-distanced, withdrawn, observing): Type 2 seeks closeness and emotional bonding.</li><li>Type 8 (unyielding, boundary-conscious, challenging): Type 2 looks soft, offering and resonating.</li></ul>
+      <p class="vb-intro"><strong>Finer differences</strong></p><ul><li>Type 9 (wide, lingering): Type 9 often looks spacious, diffuse and enraptured ('through the world'). Type 2 looks directed at the person, lively, attentive and relationship-active.</li><li>Type 7 (curious, mobile): Type 7 looks playful, shifting, drawn to stimuli and possibilities. Type 2 looks relationship-oriented, lingering, warm and emotionally connected.</li><li>Type 3 (alert, effective): Type 3 looks targeted, present and performance-oriented, aimed at impact and image. Type 2 looks empathic, close to feeling and concerned with personal appreciation.</li></ul>
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Type 3 – Alert, goal-directed, effective</h3>
+      <img src="../assets/blickqualitaet-typ3.jpg" alt="Gaze quality of Type 3: Alert, goal-directed, effective (German overview)" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1rem;border-radius:12px;cursor:zoom-in;" />
+      <p class="vb-intro"><strong>Basic quality of the gaze.</strong> Alert, goal-directed, present and aimed at impact. A bright, quick gaze that grasps situation, impression and success. It often seems sharpened, sovereign and to the point, as if the Three saw at once what is asked for.</p>
+      <p class="vb-intro"><strong>Easy to tell apart from</strong></p><ul><li>Type 9 (wide, lingering): Type 9 looks soft, relaxed and spacious (Type 3 looks focused, quick and impact-oriented).</li><li>Type 4 (deep, searching): Type 4 often looks inward and longing (Type 3 looks outward at image, success and effectiveness).</li></ul>
+      <p class="vb-intro"><strong>Finer differences</strong></p><ul><li>Type 8 (direct, forceful): Type 8 looks earthy, power- and boundary-conscious; Type 3 looks more at presentation, adaptation and outer impression.</li><li>Type 1 (precise, orderly): Type 1 looks by standard, error and correctness; Type 3 looks at effectiveness, tempo and success.</li><li>Type 7 (mobile, curious): Type 7 roams over possibilities in leaps; Type 3 bundles the gaze, more goal-driven, on result and impact.</li></ul>
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Type 4 – Deep, searching, longing</h3>
+      <img src="../assets/blickqualitaet-typ4.jpg" alt="Gaze quality of Type 4: Deep, searching, longing (German overview)" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1rem;border-radius:12px;cursor:zoom-in;" />
+      <p class="vb-intro"><strong>Basic quality of the gaze.</strong> Profound, searching, longing and often turned inward. A gaze that looks for the unspoken, the hidden or the missed. It often seems melancholic, saturated with feeling, vulnerable and carried by an inner longing or emotional depth.</p>
+      <p class="vb-intro"><strong>Easy to tell apart from</strong></p><ul><li>Type 3 (alert, effective): Type 3 looks bright, present, outward-oriented and success-conscious (Type 4 looks inward, full of feeling and searching).</li><li>Type 8 (direct, fearless): Type 8 looks forceful, steadfast and space-taking (Type 4 looks vulnerable, withdrawn and profound).</li></ul>
+      <p class="vb-intro"><strong>Finer differences</strong></p><ul><li>Type 9 (wide, lingering): Type 9 looks relaxed, diffuse and as if through a veil; Type 4 looks emotionally saturated, longing, with palpable personal depth or melancholy.</li><li>Type 5 (probing, distanced): Type 5 looks cool, analytical and objective from a distance; Type 4 looks emotionally involved, searching and subjectively moved.</li><li>Type 2 (turning toward, receptive): Type 2 looks warmly inviting and relationship-active outward; Type 4 looks more sunken, self-referential and introspective.</li></ul>
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Type 5 – Probing, weighing, distanced</h3>
+      <img src="../assets/blickqualitaet-typ5.jpg" alt="Gaze quality of Type 5: Probing, weighing, distanced (German overview)" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1rem;border-radius:12px;cursor:zoom-in;" />
+      <p class="vb-intro"><strong>Basic quality of the gaze.</strong> Calm, concentrated, probing and palpably distanced. An examining looking-into that seeks observation and analysis without becoming emotionally entangled. The gaze acts like an optical instrument: reserved, factual, collecting and guided by an inner question.</p>
+      <p class="vb-intro"><strong>Easy to tell apart from</strong></p><ul><li>Type 2 (turning toward, emotional): Type 2 looks inviting, warm and relationship-seeking (Type 5 keeps a cool, observing distance).</li><li>Type 7 (mobile, leaping): Type 7 looks restless, curious and stimulus-seeking (Type 5 looks calm, focused and persistently observing).</li></ul>
+      <p class="vb-intro"><strong>Finer differences</strong></p><ul><li>Type 9 (wide, lingering): Type 9 looks soft, diffuse and takes in the whole; Type 5 looks targeted, bundles attention and wants to penetrate connections.</li><li>Type 1 (precise, orderly): Type 1 looks normative, comparing and correcting ('Is this right?'); Type 5 looks uninvolved, probing and value-free ('How does this work?').</li><li>Type 6 (watchful, securing): Type 6 looks watchful-cautious, relationship-oriented and risk-checking; Type 5 looks factual, withdrawn and oriented to knowledge and understanding.</li></ul>
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Type 6 – Watchful, examining, securing</h3>
+      <img src="../assets/blickqualitaet-typ6.jpg" alt="Gaze quality of Type 6: Watchful, examining, securing (German overview)" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1rem;border-radius:12px;cursor:zoom-in;" />
+      <p class="vb-intro"><strong>Basic quality of the gaze.</strong> Watchful, examining, securing and vigilant. An attentive, often swiftly probing gaze that sounds out surroundings and the other for reliability, risks and intentions. It seems questioning, examining, sometimes slightly worried or skeptical: 'Who means it honestly? Where is the catch?'</p>
+      <p class="vb-intro"><strong>Easy to tell apart from</strong></p><ul><li>Type 7 (carefree, leaping): Type 7 looks optimistic, playful and stimulus-seeking forward (Type 6 looks skeptical, securing and danger-aware).</li><li>Type 9 (trusting, wide): Type 9 looks unconcerned, soft and lingering into the world (Type 6 looks watchful, examining and attentive to nuance).</li></ul>
+      <p class="vb-intro"><strong>Finer differences</strong></p><ul><li>Type 1 (precise, orderly): Type 1 looks normatively at errors and correctness ('Is this right?'); Type 6 looks relationally and situationally at safety and reliability ('Can I trust?').</li><li>Type 5 (probing, distanced): Type 5 looks from cool distance in order to understand neutrally; Type 6 looks close to relationship, engaged and questioning in order to find support and security.</li><li>Type 8 (direct, fearless): Type 8 looks unshakeable, space-taking and sovereign; Type 6 looks watchful, tentatively examining and often alternating between caution and readiness to react.</li></ul>
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Type 7 – Mobile, curious, sparkling</h3>
+      <img src="../assets/blickqualitaet-typ7.jpg" alt="Gaze quality of Type 7: Mobile, curious, sparkling (German overview)" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1rem;border-radius:12px;cursor:zoom-in;" />
+      <p class="vb-intro"><strong>Basic quality of the gaze.</strong> Mobile, curious, sparkling and directed at possibilities. An open, lively gaze that quickly catches impressions and stimuli and rarely dwells on heaviness. It seems spontaneous, playful, often twinkling and full of anticipation: 'What else is there to discover?'</p>
+      <p class="vb-intro"><strong>Easy to tell apart from</strong></p><ul><li>Type 5 (distanced, probing): Type 5 looks calm, motionless, waiting and persistently focused (Type 7 looks mobile, open and stimulus-seeking).</li><li>Type 1 (serious, judging): Type 1 looks disciplined, normative and measuring (Type 7 looks playful, light and horizon-opening).</li></ul>
+      <p class="vb-intro"><strong>Finer differences</strong></p><ul><li>Type 3 (alert, goal-directed): Type 3 looks more focused, result-oriented and aimed at impact; Type 7 looks more open, associative, playful and scattering.</li><li>Type 2 (turning toward, receptive): Type 2 seeks intimate, emotional resonance in the other; Type 7 seeks stimulating ideas, experiences and new perspectives.</li><li>Type 6 (watchful, securing): Type 6 looks examining, skeptical and danger-aware; Type 7 looks optimistic, opportunity-oriented and forward.</li></ul>
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Type 8 – Direct, forceful, fearless</h3>
+      <img src="../assets/blickqualitaet-typ8.jpg" alt="Gaze quality of Type 8: Direct, forceful, fearless (German overview)" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1rem;border-radius:12px;cursor:zoom-in;" />
+      <p class="vb-intro"><strong>Basic quality of the gaze.</strong> Direct, forceful, fearless and space-taking. A straight, weighty gaze that does not evade, holds its ground and tests the other directly for strength and authenticity. It seems unstaged, sovereign, sometimes confronting and carries a natural physical presence.</p>
+      <p class="vb-intro"><strong>Easy to tell apart from</strong></p><ul><li>Type 9 (wide, lingering): Type 9 looks relaxed, wide and peaceable-yielding (Type 8 looks sharp, forceful, dominant and directly demanding).</li><li>Type 4 (deep, longing): Type 4 looks vulnerable, melancholic and inward (Type 8 looks firmly outward, confronting and action-oriented).</li></ul>
+      <p class="vb-intro"><strong>Finer differences</strong></p><ul><li>Type 3 (alert, effective): Type 3 looks targeted, present and aimed at impact, charm and image; Type 8 looks earthy, power- and boundary-conscious, without wanting to please.</li><li>Type 6 (watchful, examining): Type 6 looks tentatively examining, cautious-skeptical and securing; Type 8 looks unshakeable, offensive and from his own unchallenged strength.</li><li>Type 1 (precise, orderly): Type 1 looks morally critical, controlled and by rules; Type 8 looks instinctively, space-taking and at eye level, often beyond conventions.</li></ul>
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Type 9 – Wide, soft, lingering</h3>
+      <img src="../assets/blickqualitaet-typ9.jpg" alt="Gaze quality of Type 9: Wide, soft, lingering (German overview)" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1rem;border-radius:12px;cursor:zoom-in;" />
+      <p class="vb-intro"><strong>Basic quality of the gaze.</strong> Wide, soft, unagitated and lingering. A calm, relaxed looking that is not fixed on one point but takes in the surroundings as a whole. The gaze often seems dreamy, gentle, open and a little enraptured – as if a fine veil lay before it or as if the Nine were looking through the world.</p>
+      <p class="vb-intro"><strong>Easy to tell apart from</strong></p><ul><li>Type 8 (direct, fearless): Type 8 looks unyielding, demanding, space-taking and confronting (Type 9 looks peaceable, smoothing, soft and relaxed).</li><li>Type 3 (alert, goal-directed): Type 3 looks sharp, present, focused and concerned with impact (Type 9 looks purposeless, diffuse and lingering).</li></ul>
+      <p class="vb-intro"><strong>Finer differences</strong></p><ul><li>Type 5 (probing, distanced): Type 5 looks concentrated, examining and penetrating ('peering'); Type 9 looks relaxed, wide and taking in without purpose ('gazing').</li><li>Type 4 (deep, searching): Type 4 looks emotionally saturated, longing or melancholic inward; Type 9 looks relaxed, peaceable, wide and harmonizing.</li><li>Type 2 (turning toward, receptive): Type 2 looks targeted, lively and relationship-seeking at the other; Type 9 looks space-taking, diffuse, calm and unobtrusive.</li></ul>
+      </div>
+      ${relatedLinks([
+        {route:"arbeitsverhalten-der-9-typen", label:"Work Behavior of the 9 Types"},
+      ])}
+    </div>
+  `);
+}
+
 function arbeitsverhalteDer9TypenPage() {
   return shell(`
     <div class="page-container">
@@ -49552,6 +49613,7 @@ function subtypeSchaubilderPage() {
     "niesverhalten-der-9-typen": niesverhalteDer9TypenPage,
     "essverhalten-der-9-typen": essverhalteDer9TypenPage,
     "arbeitsverhalten-der-9-typen": arbeitsverhalteDer9TypenPage,
+    "blickqualitaeten-der-9-typen": blickqualitaetenDer9TypenPage,
     "verhaeltnis-zu-geld-der-9-typen": verhaeltnisZuGeldDer9TypenPage,
     "sexualverhalten-der-9-typen": sexualverhaltenDer9TypenPage,
     "kussverhalten-der-9-typen": kussverhaltenDer9TypenPage,

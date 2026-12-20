@@ -17399,6 +17399,7 @@ const uiText = {
       { route: "zentrale-fragen", label: "Zentrale Fragen" },
       { heading: "Verhalten im Alltag und in Beziehungen" },
         { route: "arbeitsverhalten-der-9-typen", label: "Arbeitsverhalten der 9 Typen" },
+        { route: "blickqualitaeten-der-9-typen", label: "Blickqualit\u00e4ten der 9 Typen" },
       { route: "beziehungen-schaubild", label: "Beziehungen" },
       { route: "erfolgsverhalten", label: "Erfolgsverhalten der 9 Typen" },
         { route: "essverhalten-der-9-typen", label: "Essverhalten der 9 Typen" },
@@ -32307,6 +32308,7 @@ const HEILWISSEN_ROUTES = new Set(["wann-entsteht-der-typ", "kroetenschlucken", 
     "niesverhalten-der-9-typen",
     "essverhalten-der-9-typen",
     "arbeitsverhalten-der-9-typen",
+    "blickqualitaeten-der-9-typen",
     "verhaeltnis-zu-geld-der-9-typen",
     "sexualverhalten-der-9-typen",
     "kussverhalten-der-9-typen",
@@ -56042,6 +56044,39 @@ function essverhalteDer9TypenPage() {
   `);
 }
 
+function blickqualitaetenDer9TypenPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Blickqualitäten der 9 Typen", "Schaubilder · Wahrnehmung")}
+      <p class="psycho-intro">Der Blick eines Menschen verrät oft, wie er die Welt aufnimmt. Die neun Übersichten zeigen zu jedem Enneagrammtyp die Grundqualität des Blicks, die Typen, von denen er sich gut abgrenzen lässt, und feinere Unterschiede zu verwandten Typen. Sie dienen der Information und der Orientierung. Das eigentliche Erkennen von Blickqualitäten ist Sache einer fundierten Ausbildung und lässt sich aus Bildern und Texten allein nicht lernen.</p>
+      <div class="vb-section" style="max-width:100%;">
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Typ 1 – Präzise, ordnend, normbewusst</h3>
+      <img src="./assets/blickqualitaet-typ1.jpg" alt="Blickqualität von Typ 1: Präzise, ordnend, normbewusst" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1.5rem;border-radius:12px;cursor:zoom-in;" />
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Typ 2 – Zuwendend, empfangend, beziehungsnah</h3>
+      <img src="./assets/blickqualitaet-typ2.jpg" alt="Blickqualität von Typ 2: Zuwendend, empfangend, beziehungsnah" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1.5rem;border-radius:12px;cursor:zoom-in;" />
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Typ 3 – Wach, zielgerichtet, wirksam</h3>
+      <img src="./assets/blickqualitaet-typ3.jpg" alt="Blickqualität von Typ 3: Wach, zielgerichtet, wirksam" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1.5rem;border-radius:12px;cursor:zoom-in;" />
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Typ 4 – Tief, suchend, sehnsüchtig</h3>
+      <img src="./assets/blickqualitaet-typ4.jpg" alt="Blickqualität von Typ 4: Tief, suchend, sehnsüchtig" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1.5rem;border-radius:12px;cursor:zoom-in;" />
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Typ 5 – Forschend, abwägend, distanziert</h3>
+      <img src="./assets/blickqualitaet-typ5.jpg" alt="Blickqualität von Typ 5: Forschend, abwägend, distanziert" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1.5rem;border-radius:12px;cursor:zoom-in;" />
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Typ 6 – Wachsam, prüfend, absichernd</h3>
+      <img src="./assets/blickqualitaet-typ6.jpg" alt="Blickqualität von Typ 6: Wachsam, prüfend, absichernd" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1.5rem;border-radius:12px;cursor:zoom-in;" />
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Typ 7 – Beweglich, neugierig, sprühend</h3>
+      <img src="./assets/blickqualitaet-typ7.jpg" alt="Blickqualität von Typ 7: Beweglich, neugierig, sprühend" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1.5rem;border-radius:12px;cursor:zoom-in;" />
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Typ 8 – Direkt, kraftvoll, unerschrocken</h3>
+      <img src="./assets/blickqualitaet-typ8.jpg" alt="Blickqualität von Typ 8: Direkt, kraftvoll, unerschrocken" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1.5rem;border-radius:12px;cursor:zoom-in;" />
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Typ 9 – Weit, weich, verweilend</h3>
+      <img src="./assets/blickqualitaet-typ9.jpg" alt="Blickqualität von Typ 9: Weit, weich, verweilend" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1.5rem;border-radius:12px;cursor:zoom-in;" />
+      </div>
+      ${relatedLinks([
+        {route:"arbeitsverhalten-der-9-typen", label:"Arbeitsverhalten der 9 Typen"},
+        {route:"schaubilder-als-spiegel", label:"Schaubilder als Spiegel"},
+      ])}
+    </div>
+  `);
+}
+
 function arbeitsverhalteDer9TypenPage() {
   return shell(`
     <div class="page-container">
@@ -69727,6 +69762,7 @@ const ROUTES = {
     "niesverhalten-der-9-typen": niesverhalteDer9TypenPage,
     "essverhalten-der-9-typen": essverhalteDer9TypenPage,
     "arbeitsverhalten-der-9-typen": arbeitsverhalteDer9TypenPage,
+    "blickqualitaeten-der-9-typen": blickqualitaetenDer9TypenPage,
     "verhaeltnis-zu-geld-der-9-typen": verhaeltnisZuGeldDer9TypenPage,
     "sexualverhalten-der-9-typen": sexualverhaltenDer9TypenPage,
     "kussverhalten-der-9-typen": kussverhaltenDer9TypenPage,
