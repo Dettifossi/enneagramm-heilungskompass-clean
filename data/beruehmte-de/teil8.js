@@ -1424,46 +1424,45 @@ export function reinhardMeyPortraitPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-reinhard-mey-v2-portrait.jpg" alt="Reinhard Mey" class="krim-portrait-img" loading="lazy" />
         </div>
         <p class="krim-portrait-name">Reinhard Mey</p>
-        <p class="krim-portrait-typ">SO2w1 &middot; Sozialer Typ 2 mit Einserflügel</p>
-        <p class="krim-portrait-subtitle">Deutscher Liedermacher, geb. 1942 in Berlin &ndash; Tierentsprechung: Golden Retriever</p>
+        <p class="krim-portrait-typ">SE4w5 &middot; Selbsterhaltender Typ 4 mit Fünferflügel</p>
+        <p class="krim-portrait-subtitle">Deutscher Liedermacher, geb. 1942 in Berlin &ndash; Tierentsprechung: Haustaube</p>
       </div>
       <div class="page-content">
 
-        <h2 class="vb-section">1. Der Golden Retriever mit der Gitarre</h2>
+        <h2 class="vb-section">1. Die Haustaube mit der Gitarre</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Der <strong>Golden Retriever</strong> ist das Tier der sozialen Zwei: Er wendet sich nicht einem Einzelnen zu, sondern allen, die gerade in Reichweite sind. Reinhard Mey steht seit über fünf Jahrzehnten mit seiner Gitarre auf der Bühne, ohne Show und ohne große Gesten. Seine Lieder handeln von Dingen, die viele Menschen kennen: vom Alltag und der Familie, vom Ärger mit Behörden und vom Abschied nach einem gemeinsamen Abend.</p>
+          <p class="vb-intro">Die <strong>Haustaube</strong> ist das Tier der selbsterhaltenden Vier: Sie trägt ihre Sehnsucht still, empfindet tiefer, als sie zeigt, und findet immer wieder zurück in den eigenen, geschützten Raum. Reinhard Mey steht seit über fünf Jahrzehnten mit seiner Gitarre auf der Bühne, ohne Show und ohne große Gesten. Seine Lieder handeln vom Alltag und der Familie, vom Ärger mit Behörden und vom Abschied nach einem gemeinsamen Abend; das Eigentliche, sein Innenleben, liegt darunter.</p>
           <p class="vb-intro">Reinhard Mey wurde am 21. Dezember 1942 in Berlin geboren und legte 1963 am Französischen Gymnasium Abitur und Baccalauréat ab. In Frankreich trat er als Frédérik Mey auf und nahm dort mehrere Alben auf. In Deutschland gelang ihm 1971 der Durchbruch mit einer Live-Platte und dem Lied &sbquo;Der Mörder ist immer der Gärtner&lsquo;. &sbquo;Über den Wolken&lsquo; (1974) kam 2005 bei der ZDF-Wahl der besten Lieder des Jahrhunderts auf Platz vier. Insgesamt schrieb er mehr als 500 Lieder.</p>
         </blockquote>
 
-        <h2 class="vb-section">2. Die soziale Zwei: Zuwendung an ein ganzes Publikum</h2>
+        <h2 class="vb-section">2. Die selbsterhaltende Vier: Unerschrockenheit im Stillen</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Dr. Claudio Naranjo nannte die soziale Zwei (SO2) den Subtyp der Ambition: Die Zuwendung gilt nicht der einen Beziehung, sondern einer Gemeinschaft, und aus ihr entsteht Ansehen. Bei Mey zeigt sich das in der Richtung seiner Lieder. Er singt seine Zuhörer an: den Zeugnistag, den Papierkrieg im &sbquo;Antrag auf Erteilung eines Antragformulars&lsquo;, den Abschied in &sbquo;Gute Nacht, Freunde&lsquo; (1972), der sich an das Publikum im Saal richtet. Er erzählt Erfahrungen, die seine Zuhörer aus dem eigenen Leben kennen, und gibt ihnen Worte dafür.</p>
-          <p class="vb-intro">Dass daraus Ansehen wurde, zeigt die ZDF-Wahl von 2005: Ein Lied von ihm gehört für viele zum gemeinsamen Liedgut. Auch das Leben abseits der Bühne ist beständig: 1977 heiratete er Hella Mey, Kinder und Familie standen bis in die frühen 1990er-Jahre im Mittelpunkt seiner Lieder, und das Paar lebt bis heute in Berlin-Frohnau.</p>
+          <p class="vb-intro">Dr. Claudio Naranjo ordnete der selbsterhaltenden Vier die Unerschrockenheit zu: Das Leiden wird nicht zur Schau gestellt, sondern durchgestanden, oft mit einem Wagemut, der auf den ersten Blick gar nicht zu einem so empfindsamen Menschen passt. Bei Mey zeigt sich das auf der Bühne und in der Luft. Das Lampenfieber beschreibt er als Antrieb: &sbquo;Es ist jeden Abend da. Es ist der Motor, der mich antreibt … der Wettkampf mit mir selbst, der freie Fall, der Triumph über die Angst.&lsquo; Er stellt sich der Angst, statt ihr auszuweichen, und trägt sie Abend für Abend allein.</p>
+          <p class="vb-intro">Dazu passt das Fliegen, das ihn zu &sbquo;Über den Wolken&lsquo; brachte: 1973 erwarb er die Privatpilotenlizenz, drei Jahre später die Instrumentenflugberechtigung, 1982 die Lizenz für Hubschrauber und 1984 die Berechtigung zum Kunstflug. Es ist Mut, aber ein Mut mit Absicherung, mit Verfahren, mit Regeln, mit Anleitung für den Ernstfall. Auch sein Zuhause ist der geschützte Raum der selbsterhaltenden Vier: 1977 heiratete er Hella Mey, Kinder und Familie standen bis in die frühen 1990er-Jahre im Mittelpunkt seiner Lieder, und das Paar lebt bis heute in Berlin-Frohnau.</p>
         </blockquote>
 
-        <h2 class="vb-section">3. Der Einserflügel: Genauigkeit und ein fester Maßstab</h2>
+        <h2 class="vb-section">3. Der Fünferflügel: Abstand, Genauigkeit und Vorbereitung</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Der <strong>Einserflügel</strong> gibt der Zwei einen inneren Maßstab für Richtig und Falsch und den Anspruch, eine Sache ordentlich zu machen. Bei Mey lässt sich das am Fliegen ablesen, das ihn zu &sbquo;Über den Wolken&lsquo; brachte: 1973 erwarb er die Privatpilotenlizenz, drei Jahre später die Instrumentenflugberechtigung, 1982 die Lizenz für Hubschrauber und 1984 die Berechtigung zum Kunstflug. Instrumentenflug verlangt, festen Verfahren und Regeln genau zu folgen.</p>
-          <p class="vb-intro">Dazu passt seine Vorbereitung auf Konzerte. Nach Aufzeichnungen von ihm erscheint er rund fünf Stunden vor einem großen Auftritt in der Halle, macht einen gründlichen Soundcheck und spielt das gesamte Programm einmal allein durch. Das Lampenfieber beschreibt er als Antrieb: &sbquo;Es ist jeden Abend da. Es ist der Motor, der mich antreibt … der Wettkampf mit mir selbst, der freie Fall, der Triumph über die Angst.&lsquo;</p>
-          <p class="vb-intro">Derselbe Maßstab zeigt sich in seinen Haltungen. Pazifistische Lieder wie &sbquo;Nein, meine Söhne geb&lsquo; ich nicht&lsquo; ziehen sich durch sein Werk, seit den 1990er-Jahren immer häufiger. Er lebt vegetarisch, setzt sich für den Tierschutz ein und schrieb Lieder wie &sbquo;Die Würde des Schweins ist unantastbar&lsquo;. Mit &sbquo;Die Kinder von Izieu&lsquo; erinnert er an Kinder, die Opfer der NS-Verbrechen wurden. Die Fürsorge der Zwei reicht hier über das Publikum hinaus zu denen, die sich nicht selbst wehren können.</p>
+          <p class="vb-intro">Der <strong>Fünferflügel</strong> gibt der Vier Abstand und den Hang, eine Sache erst zu durchdringen und zu beherrschen, bevor sie nach außen geht. Bei Mey lässt sich das an seiner Vorbereitung ablesen: Nach Aufzeichnungen von ihm erscheint er rund fünf Stunden vor einem großen Auftritt in der Halle, macht einen gründlichen Soundcheck und spielt das gesamte Programm einmal allein durch. Vor das Publikum tritt er erst, wenn alles geprüft ist. Instrumentenflug verlangt genau dasselbe: festen Verfahren und Regeln genau zu folgen.</p>
+          <p class="vb-intro">Dazu passt die Genauigkeit seiner Texte, die oft lange Zeilen haben und mit Sprache spielen, und die Unabhängigkeit seiner Haltungen. Pazifistische Lieder wie &sbquo;Nein, meine Söhne geb&lsquo; ich nicht&lsquo; ziehen sich durch sein Werk, seit den 1990er-Jahren immer häufiger. Er lebt vegetarisch, setzt sich für den Tierschutz ein und schrieb Lieder wie &sbquo;Die Würde des Schweins ist unantastbar&lsquo;. Mit &sbquo;Die Kinder von Izieu&lsquo; erinnert er an Kinder, die Opfer der NS-Verbrechen wurden.</p>
         </blockquote>
 
         <h2 class="vb-section">4. Sanft im Ton, fest in der Sache</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Dem Ansehen bei den Zuhörern gilt Meys Aufmerksamkeit, auch wenn Kritik kommt. Nach seiner Goldenen Schallplatte 1971 galt er manchen als kommerziell, linke Kritiker nannten ihn einen &sbquo;Rückzugslyriker&lsquo;. Er schrieb 1972 &sbquo;Mein Achtel Lorbeerblatt&lsquo;. Auch seinen Spott über Handwerker, Regietheater und Politiker trägt er mit leiser Ironie vor.</p>
-          <p class="vb-intro">Wo sein Maßstab berührt ist, gibt er nicht nach. Bei seinem Lied &sbquo;Sei wachsam&lsquo; strich er eine umstrittene Zeile nicht und zog sich deshalb für mehrere Jahre als Moderator von &sbquo;Songs an einem Sommerabend&lsquo; zurück. So wirkt die soziale Zwei mit Einserflügel: nach außen zugewandt und verbindlich, innen fest bei dem, was sie für richtig hält.</p>
+          <p class="vb-intro">Nach seiner Goldenen Schallplatte 1971 galt Mey manchen als kommerziell, linke Kritiker nannten ihn einen &sbquo;Rückzugslyriker&lsquo;. Er antwortete darauf 1972 mit dem Lied &sbquo;Mein Achtel Lorbeerblatt&lsquo;, nicht mit einer Rechtfertigung. Auch seinen Spott über Handwerker, Regietheater und Politiker trägt er mit leiser Ironie vor.</p>
+          <p class="vb-intro">Wo sein Maßstab berührt ist, gibt er nicht nach. Bei seinem Lied &sbquo;Sei wachsam&lsquo; strich er eine umstrittene Zeile nicht und zog sich deshalb für mehrere Jahre als Moderator von &sbquo;Songs an einem Sommerabend&lsquo; zurück. So wirkt die selbsterhaltende Vier mit Fünferflügel: nach außen sanft, innen zäh und unbeirrbar.</p>
         </blockquote>
 
         <h2 class="vb-section">5. Der Verlust des Sohnes</h2>
         <blockquote class="vb-blockquote">
           <p class="vb-intro">Meys Sohn Maximilian, geboren 1982, lag rund fünf Jahre im Wachkoma und starb im Mai 2014 mit 32 Jahren. Das Album &sbquo;Mairegen&lsquo; brachte Mey 2010 wegen der Krankheit seines Sohnes ohne jede Werbung heraus. Er verzichtete damit auf das, was im Musikgeschäft üblich ist, und stellte die Familie vor die Öffentlichkeit.</p>
-          <p class="vb-intro">Hier zeigt sich eine Seite, die man bei einem Künstler mit großem Publikum leicht übersieht: Er trägt eine Last still, ohne Klage nach außen. Mey stand in diesen Jahren weiter auf der Bühne und veröffentlichte 2013 das Album &sbquo;dann mach&lsquo;s gut&lsquo;.</p>
+          <p class="vb-intro">Hier zeigt sich die Haustaube in ihrer stärksten Form: Er trägt die Last still, ohne Klage nach außen. Mey stand in diesen Jahren weiter auf der Bühne und veröffentlichte 2013 das Album &sbquo;dann mach&lsquo;s gut&lsquo;. Der Schmerz geht in die Kunst, nicht in die Öffentlichkeit.</p>
         </blockquote>
 
-        <h2 class="vb-section">6. Parallelen im selben Subtyp</h2>
+        <h2 class="vb-section">6. Parallelen und ein Gegenstück</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-bob-marley">Bob Marley</a> (SO2w1) richtete seine Lieder ebenfalls an eine ganze Gemeinschaft statt an Einzelne. Bei beiden ist die Musik der Weg, Zuwendung und Haltung an viele Menschen zugleich weiterzugeben.</p>
-          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-albert-schweitzer">Dr. Albert Schweitzer</a> (SO2w1) war Organist und Arzt und trat für die &sbquo;Ehrfurcht vor dem Leben&lsquo; ein. Meys Einsatz für den Tierschutz und gegen den Krieg folgt einem verwandten Maßstab.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-paul-simon">Paul Simon</a> (SE4w5) teilt Subtyp und Flügel: Auch er ist ein Liedermacher, der tiefe Trauer still in Lieder fasst und dem Publikum nicht seine Wunde, sondern das fertige Werk zeigt.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-leonard-cohen">Leonard Cohen</a> (SO4w5) teilt mit Mey den Fünferflügel und den Text im Mittelpunkt, ist aber eine soziale Vier: Bei ihm steht die Frage der Zugehörigkeit stärker im Vordergrund, bei Mey das stille Durchstehen im eigenen, geschützten Raum.</p>
         </blockquote>
 
       </div>
@@ -1472,9 +1471,8 @@ export function reinhardMeyPortraitPage() {
       ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
       ${relatedLinks([
         {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
-        {route:"subtype/so2", label:"SO2 – Der Golden Retriever: Subtyp-Profil"},
-        {route:"beruehmte-bob-marley", label:"Porträt: Bob Marley (SO2w1) – derselbe Subtyp"},
-        {route:"beruehmte-albert-schweitzer", label:"Porträt: Dr. Albert Schweitzer (SO2w1)"},
+        {route:"subtype/se4", label:"SE4 – Die Haustaube: Subtyp-Profil"},
+        {route:"beruehmte-paul-simon", label:"Porträt: Paul Simon (SE4w5) – derselbe Subtyp"},
         {route:"beruehmte-leonard-cohen", label:"Porträt: Leonard Cohen (SO4w5)"},
       ])}
     </div>
