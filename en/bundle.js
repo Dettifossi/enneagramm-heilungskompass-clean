@@ -11,7 +11,7 @@ _LAZY_DATA.beziehungen = { spec: "../data/beziehungspaarungen.js", assign: m => 
 import { DIFFERENZIERUNGEN } from "../data/differenzierungen.js?v=5";
 let SITUATIONSKOMPASS = null;
 _LAZY_DATA.situationskompass = { spec: "../data/situationskompass.js", assign: m => { SITUATIONSKOMPASS = m.SITUATIONSKOMPASS; } };
-import { registerEntries, registerEntriesEN } from "../data/register.js?v=549";
+import { registerEntries, registerEntriesEN } from "../data/register.js?v=550";
 import { psychogrammErklaerung, psychogrammDaten } from "../data/psychogramme-erklaerung.js?v=3";
 import { TIERENTSPRECHUNGEN_EN as TIERENTSPRECHUNGEN } from "../data/tierentsprechungen_en.js?v=1";
 import { VERHALTEN_EN as VERHALTEN } from "../data/verhalten_en.js?v=1";
@@ -4208,9 +4208,9 @@ const BERUEHMT_PORTRAITS = [
     heading:"Gustav Mahler – Social Type 4",
     teaser:"SO4w5 · 1860–1911. Austrian composer and conductor, director of the Vienna Court Opera. Symphonies, Kindertotenlieder, Das Lied von der Erde. The armadillo that translated existential loss into monumental, all-encompassing soundscapes.",
     land:"Austria", tags:["Music"], gender:"m"},
-{ route:"beruehmte-reinhard-mey", name:"Reinhard Mey", added:"2026-08-25", subtyp:"SO2w1",
-    heading:"Reinhard Mey – Social Type 2",
-    teaser:"SO2w1 · born 1942. German singer-songwriter, on stage for over five decades, more than 500 songs about everyday life, family and officialdom. Married since 1977, still living in Berlin-Frohnau. Pilot with an instrument rating, pacifist, vegetarian, committed to animal welfare. The golden retriever with a One-wing: gentle in tone, firm in substance.",
+{ route:"beruehmte-reinhard-mey", name:"Reinhard Mey", added:"2026-08-25", subtyp:"SE4w5",
+    heading:"Reinhard Mey – Self-Preservation Type 4",
+    teaser:"SE4w5 · born 1942. German singer-songwriter, on stage for over five decades, more than 500 songs about everyday life, family and officialdom. Married since 1977, still living in Berlin-Frohnau. Pilot with an instrument rating, pacifist, vegetarian, committed to animal welfare. The domestic pigeon with a Five-wing: gentle in tone, quiet and tough in substance.",
     land:"Germany", tags:["Music"], gender:"m"},
 { route:"beruehmte-marcel-proust", name:"Marcel Proust", added:"2026-08-09", subtyp:"SO4w5",
     heading:"Marcel Proust – Social Type 4",
