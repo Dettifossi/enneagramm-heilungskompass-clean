@@ -2470,7 +2470,7 @@ export function michaelMinaPortraitPage() {
 
         <h2 class="vb-section">4. Der Zweierflügel: Gastfreundschaft als Prinzip, nicht als Pose</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Der <strong>Zweierflügel (w2)</strong> zeigt sich bei Mina weniger in Gefühlsbetontheit als in einer durchgehenden Fürsorge-Haltung gegenüber Gästen und Mitarbeitern. Seine öffentlich formulierte Küchenphilosophie kreist immer wieder um ›thoughtful service‹, ›care and attention‹ und ›balance and harmony‹ – das Wohlergehen des Gegenübers steht im Mittelpunkt, nicht die individualistisch-künstlerische Selbstverwirklichung, wie sie ein Koch mit Vierer-Flügel eher in den Vordergrund stellen würde.</p>
+          <p class="vb-intro">Der <strong>Zweierflügel (w2)</strong> zeigt sich bei Mina weniger in Gefühlsbetontheit als in einer durchgehenden Fürsorge-Haltung gegenüber Gästen und Mitarbeitern. Seine öffentlich formulierte Küchenphilosophie kreist immer wieder um ›thoughtful service‹, ›care and attention‹ und ›balance and harmony‹ – das Wohlergehen des Gegenübers steht im Mittelpunkt, nicht die individualistisch-künstlerische Selbstverwirklichung, wie sie ein Koch mit Viererflügel eher in den Vordergrund stellen würde.</p>
           <p class="vb-intro">Diese Fürsorge-Orientierung zeigt sich auch strukturell: Statt sein Imperium als Ein-Mann-Show zu führen, hat Mina über Jahrzehnte zahlreiche Küchenchefs innerhalb der Mina Group ausgebildet und in Führungsrollen gebracht – Skalierung über Menschen und Mentorschaft, nicht über eine unverwechselbare Einzelvision. Das tableside zubereitete Gericht selbst ist im Kern ein Beziehungsmoment mit dem Gast, kein introspektiv-künstlerisches Statement.</p>
         </blockquote>
 
@@ -3352,7 +3352,7 @@ export function alexanderDudaPortraitPage() {
         {route:"beruehmte-joachim-llambi", label:"Porträt: Joachim Llambi (SE2w1)"},
         {route:"beruehmte-franka-potente", label:"Porträt: Franka Potente (SE2w1)"},
         {route:"beruehmte-marisa-burger", label:"Porträt: Marisa Burger (SX3w2)"},
-        {route:"beruehmte-max-mueller", label:"Porträt: Max Müller (SO7w6)"},
+        {route:"beruehmte-max-mueller", label:"Porträt: Max Müller (SE6w7)"},
         {route:"beruehmte-igor-jeftic", label:"Porträt: Igor Jeftić (SO1w2)"},
         {route:"beruehmte-axel-prahl", label:"Porträt: Axel Prahl (SE9w8) – Kommissar Thiel im Münsteraner Tatort"},
       ])}

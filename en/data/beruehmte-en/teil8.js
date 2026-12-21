@@ -1343,45 +1343,46 @@ export function reinhardMeyPortraitPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-reinhard-mey-v2-portrait.jpg" alt="Reinhard Mey" class="krim-portrait-img" loading="lazy" />
         </div>
         <p class="krim-portrait-name">Reinhard Mey</p>
-        <p class="krim-portrait-typ">SO4w5 &middot; Social Type 4 with Five-Wing</p>
-        <p class="krim-portrait-subtitle">German singer-songwriter, b. 1942 in Berlin &ndash; Animal correspondence: Armadillo</p>
+        <p class="krim-portrait-typ">SO2w1 &middot; Social Type 2 with One-Wing</p>
+        <p class="krim-portrait-subtitle">German singer-songwriter, b. 1942 in Berlin &ndash; Animal correspondence: Golden Retriever</p>
       </div>
       <div class="page-content">
 
-        <h2 class="vb-section">1. The Armadillo with a Guitar</h2>
+        <h2 class="vb-section">1. The Golden Retriever with a Guitar</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>armadillo</strong> is the animal of the social Four: a hard shell on the outside, an exceptionally sensitive interior underneath. Reinhard Mey fits this image: for over five decades one of the most successful German singer-songwriters, he nevertheless keeps his private life behind a dense shell while the sensitive side lies open in his songs.</p>
-          <p class="vb-intro">Reinhard Mey was born on 21 December 1942 in Berlin and attended the French Gymnasium (a secondary school with French as its language of instruction). In the 1960s he first sang chansons, appeared in France as Frédérik Mey and only from there returned to German lyrics. The breakthrough came in the early 1970s, with songs like "Mein Achtel Lorbeerblatt" ("My Eighth of a Laurel Leaf," 1972) and "Über den Wolken" ("Above the Clouds," 1974), which a ZDF poll ranked fourth among the best songs of the century. He wrote more than 500 songs and is regarded as a lone figure among German singer-songwriters.</p>
+          <p class="vb-intro">The <strong>golden retriever</strong> is the animal of the social Two: it turns not to one individual but to everyone within reach. Reinhard Mey has stood on stage with his guitar for over five decades, without show and without grand gestures. His songs are about things many people know: everyday life and family, trouble with officialdom, and the farewell after an evening together.</p>
+          <p class="vb-intro">Reinhard Mey was born on 21 December 1942 in Berlin and in 1963 passed both the Abitur and the Baccalauréat at the French Gymnasium (a secondary school with French as its language of instruction). In France he performed as Frédérik Mey and recorded several albums there. In Germany his breakthrough came in 1971 with a live record and the song "Der Mörder ist immer der Gärtner" ("The Murderer Is Always the Gardener"). "Über den Wolken" (1974) ranked fourth in the 2005 ZDF poll of the best songs of the century. In all he wrote more than 500 songs.</p>
         </blockquote>
 
-        <h2 class="vb-section">2. The Social Four: Being Different Within the Community</h2>
+        <h2 class="vb-section">2. The Social Two: Attention Given to a Whole Audience</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Dr. Claudio Naranjo described the <strong>social Four (SO4)</strong> with the keyword <em>Shame</em>: the feeling of not quite belonging, together with the wish to be seen by the community after all. In Mey this shows in his place in the business: he never fitted the Schlager world (German pop of the sentimental, easy-listening kind), never served the taste of the day and remained, with guitar, long lines of text and quiet irony, a solitary figure who still reached a large audience across generations.</p>
-          <p class="vb-intro">Even his protest song "Nein, meine Söhne geb' ich nicht" ("No, I Won't Give Up My Sons," 1986) is not a slogan for the crowd but a very personal statement: protecting his own children from war and the state's grasp. His otherness is aimed at authority and bureaucracy, as in the "Antrag auf Erteilung eines Antragsformulars" ("Application for Issuing an Application Form"), and stays turned toward the community.</p>
+          <p class="vb-intro">Dr. Claudio Naranjo called the social Two (SO2) the subtype of ambition: the attention goes not to a single relationship but to a community, and standing grows out of it. In Mey this shows in the direction of his songs. He sings to his listeners: report-card day, the paper war in "Antrag auf Erteilung eines Antragformulars" ("Application for the Issue of an Application Form"), the farewell in "Gute Nacht, Freunde" ("Good Night, Friends," 1972), addressed to the audience in the hall. He tells of experiences his listeners know from their own lives and gives them words for them.</p>
+          <p class="vb-intro">That this became standing is shown by the 2005 ZDF poll: for many, one of his songs belongs to the shared repertoire. His life off stage is steady too: in 1977 he married Hella Mey, children and family were at the centre of his songs until the early 1990s, and the couple still lives in Berlin-Frohnau.</p>
         </blockquote>
 
-        <h2 class="vb-section">3. The Five-Wing: Distance, Precision and Preparation</h2>
+        <h2 class="vb-section">3. The One-Wing: Precision and a Firm Standard</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>Five-wing</strong> gives the Four distance and the tendency to penetrate and master a matter before it goes outward. Mey's way of working can be linked with this: he arrives about five hours before a big performance, does a thorough soundcheck and then plays the entire concert programme through once, alone. He steps in front of the audience only when everything has been checked.</p>
-          <p class="vb-intro">The precision of his lyrics fits this, with their long lines and play on language. Flying, which carried him to "Über den Wolken," is likewise no mere daydream for him: in 1973 he acquired a private pilot's licence, three years later the instrument rating, that is, the ability to navigate by instruments and rules. The stage fright remains nevertheless: "It's there every evening. It's the engine that drives me … the contest with myself, the free fall, the triumph over fear."</p>
+          <p class="vb-intro">The <strong>One-wing</strong> gives the Two an inner standard of right and wrong and the wish to do a thing properly. In Mey this can be read from flying, which led him to "Über den Wolken": in 1973 he acquired a private pilot's licence, three years later the instrument rating, in 1982 the helicopter licence and in 1984 the aerobatics rating. Instrument flying requires following fixed procedures and rules exactly.</p>
+          <p class="vb-intro">His concert preparation fits this. According to recordings of him, he arrives about five hours before a big performance, does a thorough soundcheck and then plays the whole programme through once, alone. He describes stage fright as a driving force: "It is there every evening. It is the engine that drives me … the contest with myself, the free fall, the triumph over fear."</p>
+          <p class="vb-intro">The same standard shows in his convictions. Pacifist songs such as "Nein, meine Söhne geb' ich nicht" ("No, I Won't Give Up My Sons") run through his work, more and more often since the 1990s. He lives vegetarian, campaigns for animal welfare and wrote songs such as "Die Würde des Schweins ist unantastbar" ("The Dignity of the Pig Is Inviolable"). With "Die Kinder von Izieu" ("The Children of Izieu") he remembers children who were victims of Nazi crimes.</p>
         </blockquote>
 
-        <h2 class="vb-section">4. The Loss of a Son: What Remains Behind the Shell</h2>
+        <h2 class="vb-section">4. Gentle in Tone, Firm in Substance</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">In 2009, Mey's son Maximilian suffered severe pneumonia that left him in a coma; he died in 2014 at age 32, never having regained consciousness. Mey never made the loss a recurring public topic but processed it in the song "Du bist ein Riese, Max!" ("You Are a Giant, Max!"), including the thought of how parents often make their children small rather than great through upbringing. The deeply personal stayed protected; in art it was allowed to become visible.</p>
-          <p class="vb-intro">His stated parenting principle of leaving his sons plenty of freedom and "letting them be" suits a Four who values his own otherness and grants it to others.</p>
+          <p class="vb-intro">Mey's attention stays with the regard of his listeners, even when criticism comes. Mey answered criticism with a song. After his gold record in 1971 some considered him commercial, and left-wing critics called him a "Rückzugslyriker" (a poet of withdrawal). In 1972 he wrote "Mein Achtel Lorbeerblatt" ("My Eighth of a Bay Leaf"). He delivers even his mockery of tradesmen, experimental theatre and politicians with quiet irony.</p>
+          <p class="vb-intro">Where his standard is touched, he does not give way. With his song "Sei wachsam" ("Be Vigilant") he did not cut a controversial line and for that reason withdrew for several years as host of "Songs an einem Sommerabend" ("Songs on a Summer Evening"). This is how the social Two with a One-wing works: turned towards others outwardly and binding, firm inside about what it holds to be right.</p>
         </blockquote>
 
-        <h2 class="vb-section">5. Closeness and Withdrawal</h2>
+        <h2 class="vb-section">5. The Loss of a Son</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The bright side in Mey is the union of depth and reach: "Gute Nacht, Freunde" ("Good Night, Friends"), "Über den Wolken" and many more became fixtures of the German-language song repertoire because real feeling and careful work meet in them.</p>
-          <p class="vb-intro">The tension behind it is the other part: even after thousands of concerts the stage fright remains as strong as ever, and the demand to measure up in his own eyes must be met anew before every performance. The wish to be seen and the protection of the private stand side by side, as one would expect of a social Four with a Five-wing.</p>
+          <p class="vb-intro">Mey's son Maximilian, born in 1982, lay in a coma for about five years and died in May 2014 at age 32. In 2010 Mey released the album "Mairegen" ("May Rain") without any promotion because of his son's illness. In doing so he gave up what is customary in the music business and put the family before the public.</p>
+          <p class="vb-intro">Here shows a side that is easily overlooked in an artist with a large audience: he carries a burden quietly, without complaint to the outside. Mey kept performing in those years and released the album "dann mach's gut" ("Then Take Care") in 2013.</p>
         </blockquote>
 
-        <h2 class="vb-section">6. Singer-Songwriters in the Same Subtype</h2>
+        <h2 class="vb-section">6. Parallels in the Same Subtype</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-leonard-cohen">Leonard Cohen</a> (SO4w5) shares the Five-wing with Mey: with him too the text stands at the centre, and he too kept his distance from the business although his songs reached millions.</p>
-          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-cat-stevens">Cat Stevens / Yusuf Islam</a> (SO4w3) forms an instructive counterpart: likewise a singer-songwriter with a gentle, very personal voice, but with the Three-wing aiming more strongly at impact and the pursuit of success, whereas Mey stays with preparation and precision.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-bob-marley">Bob Marley</a> (SO2w1) likewise addressed his songs to a whole community rather than to individuals. In both, music is the way of passing attention and stance on to many people at once.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-albert-schweitzer">Dr. Albert Schweitzer</a> (SO2w1) was an organist and physician and stood for "reverence for life". Mey's commitment to animal welfare and against war follows a related standard.</p>
         </blockquote>
 
       </div>
@@ -1390,9 +1391,10 @@ export function reinhardMeyPortraitPage() {
       ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 personalities, 27 inner logics &ndash; the handbook for precise self- and other-awareness in the Enneagram.", "Die 27 Persönlichkeiten des Enneagramms")}
       ${relatedLinks([
         {route:"beruehmte-persoenlichkeiten", label:"All Famous Personalities"},
-        {route:"subtype/so4", label:"SO4 – The Armadillo: Subtype Profile"},
-        {route:"beruehmte-leonard-cohen", label:"Portrait: Leonard Cohen (SO4w5) – same subtype"},
-        {route:"beruehmte-cat-stevens", label:"Portrait: Cat Stevens / Yusuf Islam (SO4w3)"},
+        {route:"subtype/so2", label:"SO2 – The Golden Retriever: subtype profile"},
+        {route:"beruehmte-bob-marley", label:"Portrait: Bob Marley (SO2w1) – same subtype"},
+        {route:"beruehmte-albert-schweitzer", label:"Portrait: Dr. Albert Schweitzer (SO2w1)"},
+        {route:"beruehmte-leonard-cohen", label:"Portrait: Leonard Cohen (SO4w5)"},
       ])}
     </div>
   `);
@@ -2267,45 +2269,45 @@ export function vincenzoCalifanoPortraitPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-vincenzo-califano-portrait.jpg" alt="Vincenzo Califano" class="krim-portrait-img" loading="lazy" />
         </div>
         <p class="krim-portrait-name">Vincenzo Califano</p>
-        <p class="krim-portrait-typ">SP3w2 &middot; Self-Preservation Type 3 with Two-wing</p>
-        <p class="krim-portrait-subtitle">Spiritual teacher (Advaita/Direct Path), b. unknown, Zurich &ndash; Animal correspondence: Raccoon</p>
+        <p class="krim-portrait-typ">SO3w2 &middot; Social Type 3 with Two-wing</p>
+        <p class="krim-portrait-subtitle">Spiritual teacher (Advaita/Direct Path), b. unknown, Zurich &ndash; Animal correspondence: Cheetah</p>
       </div>
       <div class="page-content">
 
-        <h2 class="vb-section">1. The Raccoon Who Built a Business Into a Teaching</h2>
+        <h2 class="vb-section">1. The Cheetah Who Went From Entrepreneur to Teacher</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Vincenzo Califano lives and teaches in Zurich. By his own account, he had an experience in his youth "for which there was no explanation" – a sudden break in ordinary experience. In parallel, he lived a completely ordinary life for years: he worked, took on responsibility, ran a business. Only after years of intensive seeking – meditation, studying various methods – came the actual turning point: not an event brought about by effort, but the sudden falling away of the seeker itself.</p>
-          <p class="vb-intro">The <strong>raccoon</strong> is the animal counterpart of the self-preservation Three – an animal that works patiently and thoroughly out of sight before it shows itself. That fits Califano's path: years of quiet seeking were followed by a sudden turning point, and out of the sober entrepreneurial biography grew a teaching practice built step by step – satsangs in several cities, a weekly YouTube channel, his own book, fixed programs for one-on-one guidance.</p>
+          <p class="vb-intro">Vincenzo Califano lives and teaches in Zurich. By his own account, he had an experience in his youth "for which there was no explanation" – a sudden break in ordinary experience. For years he also lived a completely ordinary life: he worked, took on responsibility, ran a business. Then came years of intensive seeking, with meditation and the study of various methods. In his words, the turning point did not come through effort: the seeker itself suddenly fell away.</p>
+          <p class="vb-intro">The <strong>cheetah</strong> is the animal of the social Three. It acts out of stillness, and its appearance is decided in a few moments. In Califano's life one such moment changed the direction. Afterwards he took what he had experienced into the public: satsangs in several cities, a weekly YouTube channel, his own book and fixed programs for one-on-one guidance.</p>
         </blockquote>
 
-        <h2 class="vb-section">2. The Self-Preservation Three: Security Through a Sustainable Offering</h2>
+        <h2 class="vb-section">2. The Social Three: Impact in Front of People</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>self-preservation Three (SP3)</strong> is the countertype of the Three: it seeks security not through glamour but through demonstrable, reliable competence, and Claudio Naranjo called this subtype <em>Security</em>. Califano answers by putting his teaching on a sustainable foundation: he regularly holds satsangs, is listed in directories such as Jetzt-TV and builds step by step what gives him lasting ground. His offering is clearly structured: an "8-week 1:1 accompaniment," individual sessions, a fixed membership ("Inner Circle"), bookable day events with a specific date and countdown on his own website.</p>
-          <p class="vb-intro">This shows the self-preservation Three in a field that traditionally resists structure: even the teaching of the radical dissolution of the seeking self gets translated by Califano into a reliable, repeatable system lived in a community of participants – competence and consistency as the foundation, not the performance as the goal.</p>
+          <p class="vb-intro">Claudio Naranjo called the <strong>social Three (SO3)</strong> the subtype of <em>Prestige</em>: it wants standing in the community, earns it through achievement and watches its own image. Unlike the self-preservation Three, the countertype, it does not stay in the background. Califano stands in front of people: he holds regular satsangs, is listed in directories such as Jetzt-TV and appears on YouTube week after week.</p>
+          <p class="vb-intro">The form fits too. His offering is clearly structured and easy to see: an "8-week 1:1 accompaniment," individual sessions, a fixed membership ("Inner Circle"), bookable day events with a date and countdown on his own website. Even the teaching of the dissolution of the seeking self gets a frame in which a community of participants comes together.</p>
         </blockquote>
 
-        <h2 class="vb-section">3. The Two-Wing: Accompaniment as the Actual Drive</h2>
+        <h2 class="vb-section">3. The Two-Wing: Attention to the Individual</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>Two-wing (w2)</strong> gives the self-preservation Three its genuine impulse toward personal warmth. Califano describes his current work explicitly in this language: "I accompany people who are at a similar point… I open a space." This isn't detached lecturing on abstract concepts, but deliberately personal accompaniment – reinforced by regular live chats and Q&A formats in which he responds directly to individual people and their concrete questions.</p>
-          <p class="vb-intro">This same warmth explains why he's listed in the German-speaking nondual-teacher scene alongside established names like Gangaji, Mooji, or Byron Katie, even though his reach is considerably smaller: it isn't scale that makes the difference, but the palpable, direct attention to the individual within a space deliberately opened for that purpose.</p>
+          <p class="vb-intro">The <strong>Two-wing (w2)</strong> turns the wish for impact toward people. Califano describes his current work in this language: "I accompany people who are at a similar point… I open a space." He does not give detached lectures on abstract concepts. In live chats and Q&A formats he responds directly to individual people and their concrete questions.</p>
+          <p class="vb-intro">In the German-speaking scene of nondual teachers he is listed alongside well-known names such as Gangaji, Mooji or Byron Katie, although his reach is considerably smaller. Attention to the individual and a good name among teachers go together here.</p>
         </blockquote>
 
-        <h2 class="vb-section">4. The Actual Achievement: An Entrepreneurial Biography Translated Into a Sustainable Teaching Practice</h2>
+        <h2 class="vb-section">4. The Actual Achievement: Making a Personal Experience Understandable</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">What distinguishes Califano from many other teachers in the same field is the consistency with which he applies his earlier entrepreneurial experience to his own teaching practice. Since at least 2021 he has regularly held satsangs (including in Munich and Cologne), publishes new content weekly on YouTube, and is listed in established directories of the German-speaking spirituality scene such as Jetzt-TV – alongside teachers who have been established in the field for decades.</p>
-          <p class="vb-intro">In his book ›Vom einfachen Finden des Glücks – Über den Sinn des Lebens‹ (›On Simply Finding Happiness – On the Meaning of Life‹), he translates his own experience into accessible, everyday language – without the esoteric jargon typical of many teachers in the field. This translation work, from an abstract awakening experience into a concrete, bookable format, is the actual professional achievement: clarity and structure as a deliberate choice, not a compromise.</p>
+          <p class="vb-intro">Califano applies his entrepreneurial experience to his teaching. Since at least 2021 he has held regular satsangs, including in Munich and Cologne, published new content weekly on YouTube and been listed in established directories of the German-speaking spirituality scene such as Jetzt-TV – alongside teachers who have been in the field for decades.</p>
+          <p class="vb-intro">In his book ›Vom einfachen Finden des Glücks – Über den Sinn des Lebens‹ (›On Simply Finding Happiness – On the Meaning of Life‹) he writes about his experience in accessible, everyday language, without esoteric jargon. This is where his actual achievement lies: he makes something hard to grasp so understandable that people can engage with it.</p>
         </blockquote>
 
-        <h2 class="vb-section">5. Light and Shadow of the Self-Preservation Three with Two-Wing</h2>
+        <h2 class="vb-section">5. Light and Shadow of the Social Three with Two-Wing</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The light of the SP3w2 shows in the fact that Califano turns complex, often inaccessibly worded nondual teachings into a concrete, reliable offering that people can actually reach and use – structure in service of genuine care, not as an end in itself.</p>
-          <p class="vb-intro">The Three's fatal flaw is <strong>vanity / deceit</strong> – in the self-preservation Three it shows more quietly, as a countertype: in the claim to have a reliable, sustainable offering behind which the vanity hardly stands out: the message "There is nothing to find, no one who needs to arrive" itself becomes a marketable, paid product – individual sessions, a membership, ticketed day events. This tension between a radical message of non-necessity and a clearly structured business built around exactly that message is not unique to Califano in this scene, but deserves particular attention here because it is so unmistakably entrepreneurially organized.</p>
+          <p class="vb-intro">The strength of the SO3w2 shows in the way Califano turns nondual teachings, often worded inaccessibly, into a concrete, reliable offering. His presence and clear language reach people, and the structure serves his care for them.</p>
+          <p class="vb-intro">At the centre of the Three is <strong>vanity / deceit</strong>. In the social Three it attaches to standing: self-worth can bind itself to the image others see. For a teacher this creates a particular tension. The message "There is nothing to find, no one who needs to arrive" is presented before an audience and run as a paid offering. This tension is common in the scene; with Califano it stands out because he organises his offering in such an entrepreneurial way.</p>
         </blockquote>
 
-        <h2 class="vb-section">6. The Healing Path: From Building to Being</h2>
+        <h2 class="vb-section">6. The Healing Path: From Image to Being</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The Three's healing path leads from the question <em>What have I achieved?</em> to the insight <em>I am – beyond all achievement.</em> Califano teaches exactly this as the core of his own message: "It's not about creating a better life. It's about recognizing what is already complete." Notably, he himself states that identification with the seeking itself was the actual obstacle – a very direct, almost literal description of what the Three's healing path is meant to lead away from: fixation on achievement.</p>
-          <p class="vb-intro">A revealing comparison is <a href="javascript:void(0)" data-route="beruehmte-sadhguru">Sadhguru</a> (SP3w2), who lives the same subtype with the same Two-wing: in him the construction of a spiritual institution grew into a worldwide movement, in Califano it remains a manageable teaching practice with personal accompaniment. More in the <a href="javascript:void(0)" data-route="beruehmte-sadhguru">portrait of Sadhguru</a>. By contrast, <a href="javascript:void(0)" data-route="beruehmte-christiane-hoerbiger">Christiane Hörbiger (SO3w2)</a> lives the same Two-wing as a social Three: there the warmth moves into the spotlight of a broad audience.</p>
+          <p class="vb-intro">The Three's healing path leads from the question <em>What have I achieved?</em> to the insight <em>I am – beyond all achievement.</em> For the social Three this also means: one's own worth needs no audience. Califano teaches this as the core of his message: "It's not about creating a better life. It's about recognizing what is already complete." He himself calls identification with the seeking the actual obstacle.</p>
+          <p class="vb-intro">Two people with the same subtype and wing show the range: <a href="javascript:void(0)" data-route="beruehmte-christiane-hoerbiger">Christiane Hörbiger (SO3w2)</a> held her standing for decades before a large television audience, <a href="javascript:void(0)" data-route="beruehmte-christiaan-barnard">Dr. Christiaan Barnard (SO3w2)</a> became world-famous with the first heart transplant. Califano's stage is far smaller: a room for satsang, a channel, a one-on-one accompaniment.</p>
         </blockquote>
 
       </div>
@@ -2314,11 +2316,11 @@ export function vincenzoCalifanoPortraitPage() {
       ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 character profiles compared – how subtypes of the same type differ from one another.", "The 27 Personalities of the Enneagram")}
       ${relatedLinks([
         {route:"beruehmte-persoenlichkeiten", label:"All famous personalities"},
-        {route:"subtype/se3", label:"SP3 – The Raccoon: Subtype Profile"},
-        {route:"lebensmusterkompass/se3", label:"Life Pattern Compass: SP3 – Raccoon"},
-        {route:"beruehmte-susan-link", label:"Portrait: Susan Link (SP3w2)"},
-        {route:"beruehmte-lang-lang", label:"Portrait: Lang Lang (SP3w2)"},
-        {route:"beruehmte-sadhguru", label:"Portrait: Sadhguru (SP3w2)"},
+        {route:"subtype/so3", label:"SO3 – The Cheetah: Subtype Profile"},
+        {route:"lebensmusterkompass/so3", label:"Life Pattern Compass: SO3 – Cheetah"},
+        {route:"beruehmte-christiane-hoerbiger", label:"Portrait: Christiane Hörbiger (SO3w2)"},
+        {route:"beruehmte-zoe-kravitz", label:"Portrait: Zoë Kravitz (SO3w2)"},
+        {route:"beruehmte-christiaan-barnard", label:"Portrait: Dr. Christiaan Barnard (SO3w2)"},
       ])}
     </div>
   `);

@@ -1448,7 +1448,6 @@ export function queenElizabethIIPortraitPage() {
         {route:"subtype/se1", label:"SP1 – The Eagle: Subtype Profile"},
         {route:"beruehmte-sting", label:"Portrait: Sting (SP1w9)"},
         {route:"beruehmte-christoph-waltz", label:"Portrait: Christoph Waltz (SP1w2)"},
-        {route:"beruehmte-ludwig-wittgenstein", label:"Portrait: Ludwig Wittgenstein (SP1w9)"},
         {route:"beruehmte-harald-v", label:"Portrait: King Harald V (SP1w9)"},
         {route:"beruehmte-alain-delon", label:"Portrait: Alain Delon (SP1w2)"},
         {route:"beruehmte-carl-xvi-gustaf", label:"Portrait: Carl XVI Gustaf (SP1w9)"},
@@ -3348,7 +3347,7 @@ export function marisaBurgerPortraitPage() {
         {route:"beruehmte-christina-plate", label:"Portrait: Christina Plate (SX3w2)"},
         {route:"beruehmte-iris-berben", label:"Portrait: Iris Berben (SX3w2)"},
         {route:"beruehmte-alexander-duda", label:"Portrait: Alexander Duda (SE2w1)"},
-        {route:"beruehmte-max-mueller", label:"Portrait: Max Müller (SO7w6)"},
+        {route:"beruehmte-max-mueller", label:"Portrait: Max Müller (SE6w7)"},
         {route:"beruehmte-igor-jeftic", label:"Portrait: Igor Jeftić (SO1w2)"},
         {route:"beruehmte-axel-prahl", label:"Portrait: Axel Prahl (SP9w8) – Detective Thiel in the Münster Tatort"},
       ])}

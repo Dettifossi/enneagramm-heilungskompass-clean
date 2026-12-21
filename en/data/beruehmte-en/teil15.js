@@ -2844,9 +2844,9 @@ export function heinzRudolfKunzePortraitPage() {
           <p class="vb-intro">Added to this is his work on the German word for others: he rendered the musicals &lsquo;Les Misérables&rsquo; (&lsquo;The Wretched&rsquo;, 1987), &lsquo;Miss Saigon&rsquo; (1994), &lsquo;Joseph and the Amazing Technicolor Dreamcoat&rsquo; (1996) and &lsquo;RENT&rsquo; (1999) into German and wrote librettos with Heiner Lürig for Shakespeare adaptations, among them &lsquo;A Midsummer Night&rsquo;s Dream&rsquo; (2003 to 2014 in Hannover-Herrenhausen). In 2007 he taught songwriting for two semesters at Osnabrück University of Applied Sciences. Someone who pays such close attention to language is a craftsman of the text, and this fits the One, who does not let up on the craft.</p>
         </blockquote>
 
-        <h2 class="vb-section">6. Parallel in the same subtype: Phil Collins and Ludwig Wittgenstein</h2>
+        <h2 class="vb-section">6. Parallels: Phil Collins in the same subtype, Ludwig Wittgenstein in the same type</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Among the SP1w9s in this Compass are also people who pursue their craft with inner strictness. <a href="#beruehmte-phil-collins">Phil Collins (SP1w9)</a> is, like Kunze, a musician whose effect comes from meticulous work, in the studio as on stage. <a href="#beruehmte-ludwig-wittgenstein">Ludwig Wittgenstein (SP1w9)</a> struggled as a philosopher for precision in language.</p>
+          <p class="vb-intro">Among the SP1w9s in this Compass are also people who pursue their craft with inner strictness. <a href="#beruehmte-phil-collins">Phil Collins (SP1w9)</a> is, like Kunze, a musician whose effect comes from meticulous work, in the studio as on stage. <a href="#beruehmte-ludwig-wittgenstein">Ludwig Wittgenstein (SX1w9)</a> is also a Type 1, but a sexual One: he too struggled as a philosopher for precision in language, yet in him the strictness breaks outward as zeal, while in Kunze it stays craft.</p>
           <p class="vb-intro">The difference: Collins works on sound, Wittgenstein on thought, Kunze on the word. What they share is the inner standard they apply first of all to themselves, and a Nine-wing that softens the strictness with calm or humour.</p>
         </blockquote>
 
@@ -2871,7 +2871,6 @@ export function heinzRudolfKunzePortraitPage() {
         {route:"subtype/se1", label:"SP1 – The Eagle: Subtype Profile"},
         {route:"lebensmusterkompass/se1", label:"Life Pattern Compass: SP1 – Eagle"},
         {route:"beruehmte-phil-collins", label:"Portrait: Phil Collins (SP1w9)"},
-        {route:"beruehmte-ludwig-wittgenstein", label:"Portrait: Ludwig Wittgenstein (SP1w9)"},
       ])}
     </div>
   `);

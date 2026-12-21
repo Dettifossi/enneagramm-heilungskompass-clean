@@ -1370,9 +1370,9 @@ export function ingoZimmermannPortraitPage() {
           <p class="vb-intro">Auch seine Lehrmethode zeigt dieses Muster: Statt Ablenkung im Hörsaal zu verbieten, lenkt er sie gezielt um &ndash; "Die Studierenden sind durch die Eule abgelenkt und gleichzeitig zentrierter", sagt er selbst. Kein lautes Durchgreifen, sondern eine stille, indirekte Steuerung über ein sorgfältig gewähltes Mittel: reine Fünfer-Energie.</p>
         </blockquote>
 
-        <h2 class="vb-section">3. Der Vierer-Flügel: Das Geheimnisvolle, Naturverbundene, Eigenwillige</h2>
+        <h2 class="vb-section">3. Der Viererflügel: Das Geheimnisvolle, Naturverbundene, Eigenwillige</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Der <strong>Vierer-Flügel (w4)</strong> verleiht der Fünf eine Note von Individualität, Tiefe und einem Faible für das Seelisch-Geheimnisvolle jenseits der reinen Sachanalyse. Zimmermann verbindet strenge akademische Soziale Arbeit mit systemischer Therapie, Waldachtsamkeit und einer ausgeprägten Naturverbundenheit &ndash; eine Mischung, die weit über den nüchternen Fachexperten hinausgeht und stattdessen eine fast künstlerische, unverwechselbare Handschrift trägt.</p>
+          <p class="vb-intro">Der <strong>Viererflügel (w4)</strong> verleiht der Fünf eine Note von Individualität, Tiefe und einem Faible für das Seelisch-Geheimnisvolle jenseits der reinen Sachanalyse. Zimmermann verbindet strenge akademische Soziale Arbeit mit systemischer Therapie, Waldachtsamkeit und einer ausgeprägten Naturverbundenheit &ndash; eine Mischung, die weit über den nüchternen Fachexperten hinausgeht und stattdessen eine fast künstlerische, unverwechselbare Handschrift trägt.</p>
           <p class="vb-intro">Genau darin unterscheidet er sich vom stärker sicherheits- und systemorientierten Sechserflügel: Eine Eule als lebendiges, hochgradig individuelles Statement mit in den Hörsaal zu nehmen, ist kein Verwalten bestehender Strukturen, sondern ein persönlicher, fast poetischer Ausdruck dessen, wer er ist. Die Kombination aus zurückgezogenem Fünfer-Kern und diesem eigenwillig-tiefgründigen Ausdruck ist im akademischen Betrieb schlicht einzigartig.</p>
         </blockquote>
 
@@ -1540,7 +1540,6 @@ export function josephHaydnPortraitPage() {
         {route:"krankheitsportraets-joseph-haydn", label:"Krankheitsporträt: Joseph Haydn (SE3w2)"},
         {route:"beruehmte-edita-gruberova", label:"Porträt: Edita Gruberová (SE3w2)"},
         {route:"beruehmte-michael-dell", label:"Porträt: Michael Dell (SE3w2)"},
-        {route:"beruehmte-vincenzo-califano", label:"Porträt: Vincenzo Califano (SE3w2)"},
       ])}
     </div>
   `);
@@ -3362,7 +3361,7 @@ export function marisaBurgerPortraitPage() {
         {route:"beruehmte-christina-plate", label:"Porträt: Christina Plate (SX3w2)"},
         {route:"beruehmte-iris-berben", label:"Porträt: Iris Berben (SX3w2)"},
         {route:"beruehmte-alexander-duda", label:"Porträt: Alexander Duda (SE2w1)"},
-        {route:"beruehmte-max-mueller", label:"Porträt: Max Müller (SO7w6)"},
+        {route:"beruehmte-max-mueller", label:"Porträt: Max Müller (SE6w7)"},
         {route:"beruehmte-igor-jeftic", label:"Porträt: Igor Jeftić (SO1w2)"},
         {route:"beruehmte-axel-prahl", label:"Porträt: Axel Prahl (SE9w8) – Kommissar Thiel im Münsteraner Tatort"},
       ])}

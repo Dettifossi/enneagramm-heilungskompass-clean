@@ -3385,3 +3385,666 @@ export function wolfgangVoelzPortraitPage() {
     </div>
   `);
 }
+
+export function annaNicoleSmithPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-anna-nicole-smith-portrait.jpg" alt="Anna Nicole Smith – Porträt" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Anna Nicole Smith</p>
+        <p class="krim-portrait-typ">SX6w7 &middot; Sexueller Typ 6 mit Siebenerflügel</p>
+        <p class="krim-portrait-subtitle">US-amerikanisches Model, Schauspielerin und Fernsehdarstellerin, 1967&ndash;2007 &ndash; Tierentsprechung: Wolf</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Der Wolf, der gesehen werden wollte</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><strong>Der Wolf</strong> ist im Kompass das Tier der sexuellen Sechs: wachsam, auf ein starkes Gegenüber ausgerichtet und fähig, die eigene Unsicherheit hinter einer eindrucksvollen Erscheinung zu verbergen. Bei Anna Nicole Smith sah die Welt vor allem die Erscheinung.</p>
+          <p class="vb-intro">Geboren wurde sie am 28. November 1967 als Vickie Lynn Hogan in Houston. Aufgewachsen ist sie überwiegend bei der Mutter und weiteren Angehörigen in der texanischen Kleinstadt Mexia; der Vater ging, als sie noch ein Baby war. Die High School brach sie ab. Sie arbeitete in einem Hähnchen-Restaurant, bei Walmart und später als Tänzerin in Houston. Mit 17 heiratete sie den 16-jährigen Koch Billy Smith, im Januar 1986 kam ihr Sohn Daniel zur Welt. Die Ehe hielt nicht, geschieden wurde sie 1993.</p>
+          <p class="vb-intro">Über ihren Hunger nach Beachtung hat sie selbst gesprochen: „I've always liked attention. I didn't get very much growing up, and I always wanted to be, you know, noticed.“ Sie habe Aufmerksamkeit immer gemocht, als Kind wenig davon bekommen und stets bemerkt werden wollen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Die sexuelle Sechs: Schönheit als Schutz</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Claudio Naranjo beschreibt die sexuelle Sechs mit den Begriffen Stärke und Schönheit. Die Angst zeigt sich hier weniger als Zögern. Sie wird zur Gegenbewegung: Man macht sich so stark oder so anziehend, dass niemand die Unsicherheit bemerkt und sich vielleicht jemand findet, der Halt gibt.</p>
+          <p class="vb-intro">So lässt sich ihr Aufbruch lesen. Sie nannte Marilyn Monroe ihr Idol und sagte, sie wolle die neue Monroe werden. Ein Vorbild gibt einer ängstlichen Seele eine fertige Gestalt, in die sie hineinwachsen kann. Wer so aussieht wie die Frau, die alle anschauen, muss die Frage nach dem eigenen Wert eine Weile nicht stellen. Das ist eine Deutung; was in ihr vorging, wissen wir nur in Bruchstücken.</p>
+          <p class="vb-intro">Den Namen wechselte sie dabei mit: Aus Vickie Lynn wurde während der Guess-Kampagne Anna Nicole.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Was sie konnte</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">1992 erschien sie im Playboy, 1993 wurde sie Playmate of the Year. Im selben Jahr löste sie Claudia Schiffer als Gesicht von Guess ab, einem Platz, den zuvor ein etabliertes Supermodel innegehabt hatte. Sie modelte außerdem für H&amp;M, kam auf das Cover der Marie Claire und lief 2004 für das Label Heatherette.</p>
+          <p class="vb-intro">Ihre besondere Wirkung lag in der Verbindung von üppiger Figur und einer Bildsprache, die an die Filmstars der 1950er Jahre erinnerte. In den Guess-Anzeigen wurde sie als Wiedergängerin dieser Zeit inszeniert, teils in Aufnahmen nach dem Vorbild von Jayne Mansfield. Sie konnte vor der Kamera eine Figur aus einer anderen Epoche verkörpern, die zugleich nahbar wirkte. Das ist mehr als gutes Aussehen: Ein Bild muss in einem Augenblick eine ganze Welt aufrufen, und ihre Bilder taten das.</p>
+          <p class="vb-intro">Dieses Bild trug über Länder hinweg: In Schweden und Norwegen hing sie für H&amp;M auf Plakatwänden. 1994 verklagte sie das Magazin New York, weil es ein Foto von ihr ohne Erlaubnis auf den Titel gesetzt habe; der Streit endete mit einem Vergleich. Wer vom eigenen Bild lebt, hat Grund, darüber bestimmen zu wollen.</p>
+          <p class="vb-intro">Beim Film kam sie weniger weit. Sie spielte 1994 in „The Hudsucker Proxy“ und „Naked Gun 33⅓“, wofür sie die Goldene Himbeere als schlechtester neuer Star erhielt, später in kleineren Produktionen. Ab 2002 trug „The Anna Nicole Show“ auf E! zwei Jahre lang ihren Namen, eine Realityserie, in der ihr Alltag selbst zum Programm wurde. Ab 2003 warb sie für das Diätmittel TrimSpa.</p>
+          <p class="vb-intro">Das Serienformat verlangte etwas anderes als die Anzeigen. Das Standbild ließ sich gestalten, die Kamera im Alltag zeigte sie mit ihrem Sohn, ihrer Assistentin und ihrem Anwalt Howard K. Stern. Mit TrimSpa wurde auch ihr Körper zum Werbeargument; sie sagte, das Mittel habe ihr beim Abnehmen geholfen. Zwei Tage vor ihrem Tod wurde eine Sammelklage gegen die Firma und gegen sie eingereicht, weil die Werbung irreführend gewesen sei. Dass sie sich 2004 für eine Anti-Pelz-Kampagne der Tierschutzorganisation PETA fotografieren ließ, mit dem an Monroes Film angelehnten Titel „Gentlemen Prefer Fur-Free Blondes“, zeigt, wie lange das Vorbild sie begleitete.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Der Siebenerflügel und die große Geschichte</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Siebenerflügel bringt der Sechs Beweglichkeit, Verspieltheit und den Zug ins Mehr: mehr Glanz, mehr Erlebnis, mehr Möglichkeiten, dem Druck auszuweichen. Ihren Aufstieg verstand sie selbst als Aschenputtelgeschichte. Der Satz klingt nach einem Märchen, in dem am Ende jemand kommt und alles gut wird.</p>
+          <p class="vb-intro">1991 hatte sie in Houston den Ölmilliardär J. Howard Marshall II kennengelernt. 1994 heirateten sie, sie war 26, er 89. Viele unterstellten ihr, es gehe nur um Geld; sie bestritt das. Aus der Sicht der sexuellen Sechs lässt sich eine solche Bindung auch als Suche nach einem Beschützer lesen. Beides kann nebeneinander bestehen, und von außen lässt es sich nicht entscheiden.</p>
+          <p class="vb-intro">Marshall starb im August 1995. Sein Testament bedachte sie nicht. Es folgte ein jahrelanger Streit um das Erbe, in dem sie nicht aufgab. 2006 entschied der Supreme Court einstimmig zu ihren Gunsten, allerdings nur in der Frage, ob sie ihren Anspruch vor Bundesgerichten verfolgen durfte. 2011, nach ihrem Tod, unterlag ihr Nachlass dort im Verfahren Stern v. Marshall. Dazwischen lagen eine Insolvenz nach einem Versäumnisurteil über 850.000 Dollar wegen sexueller Belästigung eines Kindermädchens und Jahre, in denen die Boulevardpresse jede Wendung begleitete.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Parallelen im selben Subtyp: Heather Thomas und Steve McQueen</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Mit <a href="#beruehmte-heather-thomas">Heather Thomas (SX6w7)</a> teilt sie das Bild der makellosen, begehrten Frau, hinter dem eine weit verletzlichere Person stand. Thomas sprach später offen über eine Essstörung, wandte sich dem Schreiben zu und fand eine eigene Stimme. An ihr wird sichtbar, welchen Weg dieses Muster nehmen kann, wenn die Fassade irgendwann befragt wird.</p>
+          <p class="vb-intro">Bei <a href="#beruehmte-steve-mcqueen">Steve McQueen (SX6w7)</a> fehlt ebenfalls früh der Vater, und auch bei ihm wird aus der Unsicherheit eine starke öffentliche Gestalt. Er schützte sich durch Härte, sie durch Weichheit und Glanz. Die Gegenbewegung gegen die Angst kann sehr verschieden aussehen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Der Zusammenbruch</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Am 7. September 2006 brachte sie auf den Bahamas ihre Tochter zur Welt. Drei Tage später, am 10. September, starb ihr 20-jähriger Sohn Daniel in ihrem Krankenzimmer. Die Autopsie ergab eine Kombination von Medikamenten, darunter Methadon und Antidepressiva; eine Jury auf den Bahamas stufte den Tod als versehentliche Überdosis ein. Gleichzeitig stritten mehrere Männer um die Vaterschaft für das Neugeborene. 2007 stellte ein Gericht nach DNA-Tests fest, dass Larry Birkhead der Vater ist.</p>
+          <p class="vb-intro">Am 8. Februar 2007 wurde Anna Nicole Smith bewusstlos in einem Hotel in Hollywood, Florida, gefunden. Sie wurde 39 Jahre alt. Die Gerichtsmedizin nannte eine kombinierte Medikamentenvergiftung mit Chloralhydrat als Hauptbestandteil und wertete sie als Unfall.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Licht, Schatten und was offen bleibt</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Zum Licht gehören ihr Mut, aus einer engen Welt aufzubrechen, ihre Ausdauer im Rechtsstreit und eine Offenheit, mit der sie sich zeigte, auch wenn es ihr nicht nur nützte. Ihr Sohn war in ihrem Testament von 2001 als Alleinerbe eingesetzt.</p>
+          <p class="vb-intro">Im Schatten steht, dass die Aufmerksamkeit, nach der sie sich gesehnt hatte, kaum Schutz bot. Die sexuelle Sechs sucht Sicherheit in ihrer Wirkung und in starken Bindungen. Wird die Wirkung zum Gegenstand von Spott und brechen Bindungen weg, bleibt wenig, worauf sie stehen kann. Der Weg dieses Subtyps führt zu einem Halt, der nicht davon abhängt, wie man angeschaut wird. Das Muster erklärt weder den Tod ihres Sohnes noch ihren eigenen. Es hilft zu verstehen, warum eine Frau, die alle zu kennen glaubten, vermutlich nur von wenigen wirklich gekannt wurde.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/sx6", label:"SX6 – Der Wolf: Subtyp-Profil"},
+        {route:"beruehmte-heather-thomas", label:"Porträt: Heather Thomas (SX6w7)"},
+        {route:"beruehmte-steve-mcqueen", label:"Porträt: Steve McQueen (SX6w7)"},
+        {route:"lebensmusterkompass/sx6", label:"Lebensmusterkompass: SX6 – Wolf"},
+      ])}
+    </div>
+  `);
+}
+
+export function laisRibeiroPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-lais-ribeiro-portrait.jpg" alt="Laís Ribeiro – Porträt" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Laís Ribeiro</p>
+        <p class="krim-portrait-typ">SO3w4 &middot; Sozialer Typ 3 mit Viererflügel</p>
+        <p class="krim-portrait-subtitle">Brasilianisches Model, geb. 1989 &ndash; Tierentsprechung: Gepard</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Der Gepard auf dem Laufsteg</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Gepard ist im Kompass das Tier der sozialen Drei. Er verschwendet keine Kraft, und wenn es darauf ankommt, ist er ganz da. Ein Laufsteg verlangt Ähnliches: wenige Sekunden, ein Gang, ein Blick, und danach steht das Urteil.</p>
+          <p class="vb-intro">Laís Ribeiro, geboren 1989, stammt aus Miguel Alves im Bundesstaat Piauí im Nordosten Brasiliens. Ihr Plan war ein anderer Beruf: Sie wollte Krankenschwester werden. Zum Studium kam sie nach Teresina, die Hauptstadt des Bundesstaates. Dort lernte sie eine Freundin kennen, die als Werbemodel arbeitete und ihr riet, zu einem Casting zu gehen. 2009 nahm sie am Wettbewerb Beleza Mundial der Agentur JOY aus São Paulo teil und gehörte zu den Bestplatzierten. Damals war sie etwa 19 Jahre alt, für den Einstieg in diese Branche vergleichsweise spät.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Die soziale Drei: sich an dem Ort beweisen, der zählt</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Naranjo verbindet die soziale Drei mit dem Streben nach Ansehen und Geltung in der Gemeinschaft. Diese Drei lernt, welche Regeln ein Feld hat, und füllt die verlangte Rolle so gut aus, dass sie dazugehört und herausragt.</p>
+          <p class="vb-intro">Bei Ribeiro fällt das Tempo auf. Kurz nach dem Wettbewerb arbeitete sie international. In der Saison Frühjahr/Sommer 2011 lief sie in São Paulo und Rio mehr als 50 Schauen und galt damit als Rekordhalterin. Dann zog sie nach New York, ohne Englisch zu sprechen. Die Anpassung sei nicht leicht gewesen, sagte sie später, besonders in den ersten fünf Jahren, fern von ihrer Familie. Wer so etwas durchhält, hat ein klares Ziel vor Augen. In der Sprache des Enneagramms: Die Drei richtet ihre Energie auf das, was gelingen soll, und stellt das eigene Befinden eine Weile zurück. Wie sich das für sie angefühlt hat, wissen wir nur aus wenigen Sätzen.</p>
+          <p class="vb-intro">Von der selbsterhaltenden Drei, die vor allem durch Arbeit Sicherheit schaffen will, und von der sexuellen Drei, die für ein Gegenüber anziehend sein möchte, unterscheidet sich die soziale Drei durch ihren Blick auf das ganze Feld: Wer gibt hier den Ton an, welche Aufgabe gilt als Auszeichnung, wo steht man selbst? Die Mode ist ein Feld mit sehr sichtbaren Rangstufen, von der heimischen Schau über die großen Häuser bis zum Werbevertrag. Ribeiros Weg lässt sich entlang dieser Stufen erzählen. Dass sie die Stufen auch innerlich so erlebt hat, ist damit nicht gesagt. Sie selbst betonte rückblickend, wie knapp die Gelegenheiten zu Beginn gewesen seien.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Was sie kann</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Das Handwerk eines Laufstegmodels wird leicht unterschätzt. Ein Entwurf soll im Gehen wirken, jedes Haus verlangt eine andere Haltung, und die Trägerin darf das Kleid weder verschlucken noch hinter ihm verschwinden. Ribeiro lief unter anderem für Dolce &amp; Gabbana, Givenchy und Gucci. 2010 ging sie zum ersten Mal in der Schau von Victoria's Secret, 2015 wurde sie zu einem der „Angels“ des Hauses ernannt. 2017 trug sie in der Schau den Fantasy Bra, ein mit zwei Millionen Dollar bewertetes Schmuckstück von Mouawad, eine Aufgabe, die das Haus jeweils nur einem Model gab. 2018 lief sie in der vorerst letzten Ausgabe der Schau mit.</p>
+          <p class="vb-intro">Daneben beherrscht sie die zweite Seite des Berufs: das bewegte Bild vor der Kamera. Sie war in internationalen Ausgaben von Vogue, Elle und Harper's Bazaar zu sehen und viermal in der Swimsuit-Ausgabe von Sports Illustrated (2017, 2018, 2019 und 2021). Für ein Shooting auf den Bahamas ließ der Fotograf sie springen, durch die Brandung laufen und mit einem Fußball jonglieren. Aus solchen Bewegungen ein ruhiges, offenes Bild zu gewinnen, braucht Körpergefühl und Ausdauer. Die Schönheit ist ihre Begabung. Dass daraus eine Laufbahn über viele Jahre wurde, ist Arbeit.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Der Viererflügel: Herkunft und eigene Stimme</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Viererflügel gibt der Drei den Wunsch, mit dem Erfolg auch als unverwechselbarer Mensch mit eigener Geschichte sichtbar zu sein. Bei Ribeiro lässt sich das an den Themen ablesen, die sie öffentlich vertritt. Sie spricht über die engen Castings ihrer Anfangszeit: Unter mehr als 60 Bewerberinnen sei eine einzige Schwarze Frau nichts Ungewöhnliches gewesen. Es habe sich etwas verbessert, aber nicht genug. Sie moderierte das Format „Born to Fashion“ und tritt für mehr Vielfalt in der Mode ein.</p>
+          <p class="vb-intro">Auch ihrer Herkunft bleibt sie verbunden. Nach eigenen Angaben unterstützt sie Kunsthandwerkerinnen und Kunsthandwerker aus dem Nordosten Brasiliens, nachhaltiges Bauen und den Schutz Amazoniens gemeinsam mit indigenen Gemeinschaften. Sichtbarkeit solle man, so sagt sie, verantwortungsvoll und mit Sinn nutzen. In diesem Satz begegnen sich die beiden Seiten der Konstellation: Die Drei gewinnt die Bühne, der Viererflügel fragt, wofür sie da ist.</p>
+          <p class="vb-intro">Wo andere vom schnellen Durchbruch erzählen, rät sie zur Geduld. Alles geschehe zu seiner Zeit, würde sie ihrem 16-jährigen Ich sagen, man solle ohne Hast weitergehen. Von einer Frau, deren Aufstieg so rasch begann, klingt das wie eine später gewonnene Einsicht.</p>
+          <p class="vb-intro">Auch auf die veränderte Branche blickt sie nüchtern. Karrieren seien nicht wegwerfbar, sagt sie, doch das Tempo und der Wettbewerb hätten zugenommen. Man müsse eine Balance finden und das natürliche Timing der Dinge achten. Wer heute neu beginne, auch als Influencerin, solle professionell sein, sich verpflichten und sein Talent auf die eigene Weise zeigen. Hier spricht die Drei, der Verlässlichkeit wichtig ist.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Parallelen im selben Subtyp: Franziska van Almsick und Sarah Paulson</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="#beruehmte-franziska-van-almsick">Franziska van Almsick (SO3w4)</a> wurde sehr jung zum Gesicht, an das eine Öffentlichkeit Erwartungen knüpfte, und beschrieb später, wie weit das äußere Bild und das innere Erleben auseinandergehen können. Ihre Geschichte zeigt die Belastung, die in der öffentlichen Rolle der sozialen Drei stecken kann. Für Ribeiro ist ein solcher Bruch nicht belegt; gemeinsam ist beiden ein Beruf, in dem der Körper vor Publikum bestehen muss.</p>
+          <p class="vb-intro"><a href="#beruehmte-sarah-paulson">Sarah Paulson (SO3w4)</a> zeigt die handwerkliche Seite desselben Musters: Ansehen entsteht aus der Gründlichkeit, mit der eine Rolle ausgefüllt wird, und der Viererflügel fragt dabei nach dem Echten.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Licht und Schatten</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Im Licht stehen Mut zum Sprung in ein fremdes Land, Verlässlichkeit im Beruf und ein Selbstvertrauen, das sie als Grundlage von Schönheit beschreibt. Nach ihren Worten wuchs es, als sie aufhörte, sich für ihren Körper zu schämen, wie sie es als Kind getan hatte. Man müsse sich selbst annehmen.</p>
+          <p class="vb-intro">Der mögliche Schatten der sozialen Drei liegt darin, dass das gelungene Bild den Menschen überdeckt: Man funktioniert, liefert, lächelt und merkt spät, was man selbst braucht. In einem Beruf, der den Körper zum Arbeitsmittel macht, liegt diese Gefahr nahe. Ob und wie Ribeiro sie erlebt hat, lässt sich aus den verwendeten Quellen nicht sagen. Als Weg gilt für diesen Subtyp, den eigenen Wert auch dort zu spüren, wo gerade niemand zuschaut.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/so3", label:"SO3 – Der Gepard: Subtyp-Profil"},
+        {route:"beruehmte-franziska-van-almsick", label:"Porträt: Franziska van Almsick (SO3w4)"},
+        {route:"beruehmte-sarah-paulson", label:"Porträt: Sarah Paulson (SO3w4)"},
+        {route:"lebensmusterkompass/so3", label:"Lebensmusterkompass: SO3 – Gepard"},
+      ])}
+    </div>
+  `);
+}
+
+export function rianneVanRompaeyPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-rianne-van-rompaey-portrait.jpg" alt="Rianne van Rompaey – Porträt" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Rianne van Rompaey</p>
+        <p class="krim-portrait-typ">SO4w3 &middot; Sozialer Typ 4 mit Dreierflügel</p>
+        <p class="krim-portrait-subtitle">Niederländisches Model und Schauspielerin, geb. 1996 &ndash; Tierentsprechung: Gürteltier</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Das Gürteltier mit dem leisen Blick</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Das Gürteltier ist im Kompass das Tier der sozialen Vier: ein Panzer nach außen, darunter ein sehr empfindsames Inneres, und die leise Frage, ob man dazugehört. Bei Rianne van Rompaey begegnet uns zunächst etwas Leiseres, ein Gesicht mit rotem Haar und heller Haut, und dahinter eine Frau, die gern über sich selbst lacht.</p>
+          <p class="vb-intro">Geboren wurde sie am 3. Januar 1996 in Hoofddorp. Aufgewachsen ist sie in Wageningen, einer kleinen Universitätsstadt, die man nach ihren Worten mit dem Rad rasch durchquert. Dort besuchte sie eine Montessorischule und legte später den höheren Schulabschluss ab. Noch als Schülerin begann sie zu modeln, nachdem sie der Agentur Paparazzi in Amsterdam Fotos geschickt hatte. Anfang 2013 erschien ihre erste Strecke in der niederländischen Elle. Schauspielerin wollte sie schon als Kind werden.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Ein Tag, der alles verschob</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">2014 wählte Nicolas Ghesquière sie für seine erste Schau bei Louis Vuitton aus, sie eröffnete damit ihre internationale Laufbahn als Exklusivmodel des Hauses. Rückblickend sagte sie, sie sei innerhalb eines Tages von der Oberschülerin an die Spitze der Branche geraten.</p>
+          <p class="vb-intro">Ein solcher Sprung verlangt viel von einem jungen Menschen. Anfangs fühlte sie sich nach eigener Darstellung etwas fehl am Platz. Hier setzt die Deutung als Vier an. Die Grundfrage dieses Typs lautet, ob man mit dem, was man ist, dazugehört oder ob den anderen etwas gegeben ist, das einem selbst fehlt. Mitten unter den begehrtesten Gesichtern der Welt kann diese Frage sehr laut werden. Dass sie bei ihr genau so geklungen hat, ist eine Lesart.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Die soziale Vier und der Wert der eigenen Person</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Naranjo beschreibt die soziale Vier mit Scham: Das Gefühl des Mangels richtet sich nach innen und wird zur Frage, ob man mit dem, was man ist, in eine Gemeinschaft gehört. In den Gesprächen mit van Rompaey ist wenig Wettstreit zu sehen. Sichtbar wird eher das Ringen um den eigenen Wert und um den Platz unter anderen.</p>
+          <p class="vb-intro">2020 nannte sie in einem Interview mit dem Magazin i-D als größten persönlichen Erfolg ihr „growing sense of self-worth“, ein wachsendes Gefühl für den eigenen Wert. Wer das als größten Erfolg nennt, hat ihn offenbar nicht immer selbstverständlich gehabt. 2022 sagte sie der ELLE, sie habe verstanden, dass weder ihr Körper noch ihr Gesicht auf eine bestimmte Weise aussehen müssten. Seit sie nicht mehr perfekt sein müsse, habe sie mehr Freude an der Arbeit. Sie beschrieb auch den Druck dahinter: In diesem Beruf fühle es sich an, als sei man stets nur so gut wie das letzte Shooting oder die letzte Schau.</p>
+          <p class="vb-intro">Aus demselben Gespräch stammt, was sie sein möchte: mitfühlend, entspannt und frei, und dann Schauspielerin. Für das Jahr 2020 nahm sie sich vor, langsamer zu leben und gegenwärtiger zu sein. Die Vier sehnt sich oft nach dem, was fern ist. Der Wunsch nach Gegenwart weist in die andere Richtung. Auf die Frage, wie sie die Welt verändern wolle, nannte sie Frauen an die Macht zu bringen, und in ihre erträumte Mädchenband stellte sie unter anderem Simone de Beauvoir, Gloria Steinem, Ruth Bader Ginsburg und Madonna neben sich selbst. Das ist spielerisch gemeint und verrät doch etwas über die Frauen, die ihr Eindruck machen: eigenwillige Gestalten mit einer eigenen Stimme.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Was sie kann</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Ghesquières Wahl war der Anfang einer ungewöhnlich beständigen Laufbahn. Sie arbeitete unter anderem für Chanel, Prada, Valentino, Miu Miu, Alexander McQueen und Bottega Veneta und stand auf Titelseiten vieler Länderausgaben der Vogue. Zur 1000. Ausgabe der Vogue Paris im September 2019 erschienen vier verschiedene Cover mit ihr; sie selbst nannte diese Titel ihren größten beruflichen Erfolg. Models.com wählte sie 2019 auf den zweiten Platz beim „Model of the Year“ und führt sie inzwischen als „Industry Icon“.</p>
+          <p class="vb-intro">Ihre Substanz liegt in der Wandlungsfähigkeit. Dasselbe Gesicht trägt strenge Haute Couture ebenso wie eine verspielte Inszenierung, ohne dass die Person darunter verschwindet. Die damalige Chefredakteurin der Vogue Paris, Emmanuelle Alt, beschrieb sie als begeisterungsfähig, interaktiv und charismatisch. Ein Model, das mitdenkt und mitspielt, gibt Fotografen mehr als eine schöne Oberfläche.</p>
+          <p class="vb-intro">Dazu kommen Aufgaben, die über das stille Bild hinausgehen. In der Louis-Vuitton-Kampagne für Frühjahr/Sommer 2016 war sie in der Zeit zu sehen, in der auch Jaden Smith für das Haus vor der Kamera stand, und später wirkte sie in kurzen Werbefilmen für Louis Vuitton und Chanel mit. Eine Marke, die über Jahre wiederkommt, bucht nicht nur ein Gesicht. Sie verlässt sich darauf, dass jemand eine Stimmung herstellen kann.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Der Dreierflügel: Bühne, Rolle und Schutz</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Dreierflügel gibt der Vier Zielstrebigkeit und ein Gefühl dafür, wie etwas wirkt. Bei van Rompaey zeigt sich das in der Klarheit, mit der sie nach dem Erreichten das nächste Feld ins Auge fasst. Die Titelseiten seien abgehakt, nun wolle sie ins Kino, hieß es 2022; sie nahm Schauspielunterricht. 2024 spielte sie in David Findlays Kurzfilm „Faces“, für 2026 ist der Film „Forty Love“ verzeichnet.</p>
+          <p class="vb-intro">Aufschlussreich ist, welche Rollen sie sich wünscht: Figuren, die körperlich und seelisch auseinanderfallen. Das ist weit weg von den Rollen des hübschen Mädchens, die sie vom Modeln kennt. Und sie sagt, in solche Figuren zu schlüpfen sei auch eine Art, sich selbst zu schützen. Für eine Vier ist das ein sprechender Gedanke: In der Rolle darf das ganze Gefühl da sein, ohne dass die eigene Person zur Bewertung steht.</p>
+          <p class="vb-intro">Daneben engagiert sie sich mit der niederländischen Organisation VluchtelingenWerk für Geflüchtete und hört sich deren Geschichten an. Im Februar 2025 kündigte sie eine Pause vom Modeln an.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallele im selben Subtyp: Eddie Redmayne</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="#beruehmte-eddie-redmayne">Eddie Redmayne (SO4w3)</a> hat die Erfahrung, am Rand zu stehen, zum Beruf gemacht: Er wählte Figuren jenseits der Norm und setzte sich öffentlich für Betroffene ein. Bei van Rompaey zeigt sich Verwandtes in ihrem Wunsch nach Rollen von Menschen, die auseinanderfallen, und in ihrer Arbeit für Geflüchtete. Redmayne steht dort, wohin sie sich gerade bewegt: vom Bild zur Rolle.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Licht und Schatten</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Hell an diesem Weg sind ihr Humor und die Fähigkeit, den Maßstab der Branche zu befragen, während sie darin Erfolg hat. In Amsterdam, so beschrieb es die ELLE, lebt sie weit weg von der Modeblase und fährt schon einmal im Schlafanzug Rad.</p>
+          <p class="vb-intro">Als Schatten droht der sozialen Vier, sich im Vergleich mit den anderen als nicht zugehörig zu fühlen, in einem Beruf, der aus Vergleichen besteht. Ihr Weg führt zu der Erfahrung, dass nichts Wesentliches fehlt. Van Rompaeys Sätze über Selbstwert klingen nach jemandem, der an dieser Stelle gearbeitet hat. Offenen Wettstreit, wie ihn die sexuelle Vier zeigen würde, belegen die Quellen nicht; sie sprechen eher für Scham, die Frage nach der Zugehörigkeit und Gemeinsinn. Die Einordnung als SO4w3 bleibt eine Deutung, die vorsichtig gelesen werden will.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/so4", label:"SO4 – Das Gürteltier: Subtyp-Profil"},
+        {route:"beruehmte-eddie-redmayne", label:"Porträt: Eddie Redmayne (SO4w3)"},
+        {route:"lebensmusterkompass/so4", label:"Lebensmusterkompass: SO4 – Gürteltier"},
+      ])}
+    </div>
+  `);
+}
+
+export function lisaMariaPotthoffPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-lisa-maria-potthoff-portrait.jpg" alt="Lisa Maria Potthoff – Porträt" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Lisa Maria Potthoff</p>
+        <p class="krim-portrait-typ">SX6w7 &middot; Sexueller Typ 6 mit Siebenerflügel</p>
+        <p class="krim-portrait-subtitle">Deutsche Schauspielerin, geb. 1978 in Berlin &ndash; Tierentsprechung: Wolf</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Eine Wölfin ohne Heldenpose</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Wolf ist im Kompass das Tier der sexuellen Sechs. Er ist aufmerksam, prüft seine Umgebung und weiß, dass Stärke eine Antwort auf Gefahr sein kann. Bei Lisa Maria Potthoff gehört zu dieser Wachheit etwas, das man bei Actiondarstellerinnen selten hört: Sie redet die Gefahr nicht klein.</p>
+          <p class="vb-intro">Geboren wurde sie am 25. Juli 1978 in Berlin, aufgewachsen ist sie im Raum München. Mit 14 stand sie als Komparsin für „Derrick“ vor der Kamera, ab 16 übernahm sie kleine Rollen in Serien, 1995 war sie in „Polizeiruf 110“ und „SOKO 5113“ zu sehen. Ab 1997 absolvierte sie eine Schauspielausbildung in München, danach spielte sie auch Theater in München und Dortmund. Sie kam also früh und Schritt für Schritt in den Beruf.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Die sexuelle Sechs: der Angst etwas entgegensetzen</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Die sexuelle Sechs gilt als Kontratyp: Sie begegnet der Angst, indem sie stark wird und nach vorn geht. Naranjo spricht von Stärke und Schönheit. Dahinter steht die Frage, ob man sich wehren kann, wenn es darauf ankommt.</p>
+          <p class="vb-intro">Potthoff hat dazu eine Erinnerung erzählt. Als Jugendliche saß sie allein in einer S-Bahn, als ein Mann sie mit Blicken und Worten gezielt bedrängte. Er rührte sie nicht an, und sie stieg an der nächsten Station aus. Das Erlebte beschäftigte sie noch lange. Dass viele Frauen einem Mann körperlich nichts entgegensetzen können, nannte sie ein furchtbares Gefühl.</p>
+          <p class="vb-intro">Für ihre Rolle als Sarah Kohr lernte sie mehrere Kampfsportarten, darunter Krav Maga, und sie ist dabei geblieben. Das Training gebe ihr Sicherheit, sagte sie 2022, mache sie aber kaum mutiger, denn körperlich bleibe sie unterlegen. Gefahren solle man meiden. Sie glaubt allerdings, dass sie heute nicht mehr so leicht erstarren würde. So spricht jemand, der die Bedrohung genau ansieht und die eigene Stärke nüchtern einschätzt. In dieser Mischung aus Vorbereitung und Vorsicht lässt sich die Sechs gut erkennen. Ob jene Fahrt in der S-Bahn für ihr Leben prägend war, wissen wir nicht; sie sollte nicht zur Erklärung für alles werden.</p>
+          <p class="vb-intro">Auch über andere Frauen hat sie sich Gedanken gemacht. Das größte Problem in einer Bedrohung sieht sie darin, dass viele nicht schreien und den Moment der Überraschung nicht nutzen. Deshalb lerne man im Krav Maga zuerst, Aggression aufzubauen. Sie würde nachts auch nicht herausfordernd über den Berliner Alexanderplatz gehen. Mut und Vermeidung schließen sich für sie nicht aus.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Was sie kann</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Potthoffs besondere Fähigkeit liegt in der Spannweite zwischen Komik und Körperarbeit. Ihren Kinodurchbruch hatte sie 2003 mit „Soloalbum“ neben Matthias Schweighöfer. Es folgten Komödien und Dramen wie „Schwere Jungs“ und „Pornorama“, 2008 die erste Kinohauptrolle in „Die Geschichte vom Brandner Kaspar“.</p>
+          <p class="vb-intro">Seit „Dampfnudelblues“ (2013) spielt sie in den Eberhofer-Krimis nach Rita Falk die Susi, die Freundin der Hauptfigur an der Seite von Sebastian Bezzel. Eine Komödienfigur über viele Filme lebendig zu halten, verlangt genaues Timing und die Fähigkeit, sie ernst zu nehmen. Von sich selbst sagt sie, sie liebe die Figur, habe „aber auch ganz viel Respekt davor, sie zu spielen“.</p>
+          <p class="vb-intro">Ganz anders Sarah Kohr in der gleichnamigen ZDF-Reihe: eine Ermittlerin, die körperlich hineingeht. Pro Film gibt es nach Potthoffs Worten ein bis drei Kämpfe, die sich nicht erst am Set erarbeiten lassen; die Proben beginnen teils einen Monat vorher. Glaubwürdige Kämpfe sind Choreografie und Spiel zugleich. Man muss die Bewegung so sicher beherrschen, dass darin noch eine Figur sichtbar bleibt.</p>
+          <p class="vb-intro">Zum Handwerk gehört bei ihr auch das Äußere einer Figur. Die Kostüme der Susi, darunter die Jeans im Leopardenmuster und die pinke, wurden 2012 gemeinsam festgelegt; sie schätzt es, eine Figur auch über das Kostüm zu entwickeln. Ein eigener Ableger für die Susi sei nicht nötig, die Reihe funktioniere so, wie sie ist, am besten. Sie freue sich aber, dass die Figur inzwischen eine tragendere Rolle habe. Auch das ist Blick für das Ganze: Eine beliebte Nebenfigur muss nicht allein im Mittelpunkt stehen.</p>
+          <p class="vb-intro">Auch jenseits dieser beiden Reihen ist die Spanne groß. In einer schwarzen Komödie über eine Hochzeitsgesellschaft spielte sie die Braut, in „Männer wie wir“ die Managerin einer schwulen Fußballmannschaft, in „Sommer der Gaukler“ Eleonore Schikaneder. Im Fernsehen trug sie schon 2001 mit „Die Tochter des Kommissars“ eine Hauptrolle. Zeitweise ermittelte sie außerdem in der Usedom-Krimireihe. Solche Wechsel zwischen Klamauk, Historienstoff und Krimi schützen davor, auf einen Typ von Rolle festgelegt zu werden.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Der Siebenerflügel: Vielfalt, Geselligkeit, offenes Wort</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Siebenerflügel macht die Sechs beweglicher, kontaktfreudiger und neugierig auf Möglichkeiten. Das Schönste an ihrem Beruf sei, in die verschiedensten Rollen schlüpfen zu dürfen, sagt Potthoff. Sie könne sich auch einen Superheldenfilm oder eine historische Figur vorstellen. Im Vergleich zu Sarah Kohr beschreibt sie sich als deutlich kommunikativer und geselliger.</p>
+          <p class="vb-intro">Mit ihrer Figur teilt sie nach eigener Aussage eine Haltung: Wenn sie von etwas überzeugt ist, fürchtet sie meist wenig, wie ihr Handeln ankommt. Sie lässt sich in Diskussionen angreifen, und wenn sie meint, ein Problem lösen zu können, ist sie schwer davon abzubringen. Die Grenzgänge der Figur am Rand der Legalität teile sie nicht. Hier zeigt sich eine Sechs, deren Mut an eine Überzeugung gebunden ist.</p>
+          <p class="vb-intro">Auch beim Erfolgsdenken bleibt sie bodenständig. Die Eberhofer-Reihe solle nicht um jeden Preis weitergehen: „Nur um des Filmens willen wollen wir nicht weitermachen.“ Entschieden werde von Film zu Film, die Qualität solle stimmen.</p>
+          <p class="vb-intro">Zu dem Bild passt ihr Abstand zur Selbstdarstellung. Von Instagram lasse sie sich selbst beeindrucken und vergleiche sich dann mit Idealbildern, etwa von Mutterschaft, Beruf oder Aussehen. Anderen zu sagen, sie sollten es machen wie sie, fände sie eitel. Die Sechs prüft Autoritäten, auch die freundlich lächelnden, und stellt sich ungern selbst als eine hin.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Parallelen im selben Subtyp: Katja Riemann und Anna Loos</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="#beruehmte-katja-riemann">Katja Riemann (SX6w7)</a> steht für die kämpferische Seite desselben Subtyps im offenen Wort: Sie bezieht Position und weicht Widerspruch nicht aus. Auch Potthoff beschreibt, dass sie sich für eine Überzeugung angreifbar macht, wenn auch in einem leiseren öffentlichen Auftreten.</p>
+          <p class="vb-intro"><a href="#beruehmte-anna-loos">Anna Loos (SX6w7)</a> verbindet ebenfalls Wandlungsfähigkeit mit einer deutschen Krimireihe als Ermittlerin. Beide zeigen, wie der Siebenerflügel die Wachsamkeit der Sechs in Beweglichkeit und Spielfreude übersetzt.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Scheitern, Licht und Schatten</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Sie spreche lieber offen über ihr alltägliches Scheitern, als sich perfekt zu zeigen, sagte sie im Interview. Als jüngstes Beispiel nannte sie einen Tritt im Kampfsport, den Tornado-Kick, der ihr nicht gelang. Berufliche Absagen träfen sie, doch die Erfahrung, dass es immer weitergeht, helfe ihr. In eine wochenlange Krise falle sie nicht mehr, auch das Älterwerden mache sie gelassener. Ohne Misserfolge, meint sie, werde man bequem und arbeite nicht mehr an sich. Misserfolge als Chance zu sehen, müsse sie sich allerdings oft erst wieder sagen. Gerade dieser Nachsatz ist glaubwürdig: Die Gelassenheit wird geübt.</p>
+          <p class="vb-intro">Zum Licht dieses Subtyps gehören Loyalität zu dem, was man für richtig hält, Einsatz mit dem ganzen Körper und ein Humor, der Härte auflockert. Der mögliche Schatten liegt darin, immer gerüstet sein zu wollen und Sicherheit allein aus der eigenen Wehrhaftigkeit zu ziehen. Der Weg der Sechs führt zum Vertrauen, auch dort, wo man nicht alles prüfen und abwehren kann. Wenn Potthoff offen sagt, dass sie trotz Training verletzlich bleibt, klingt das wie ein Schritt in diese Richtung.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/sx6", label:"SX6 – Der Wolf: Subtyp-Profil"},
+        {route:"beruehmte-katja-riemann", label:"Porträt: Katja Riemann (SX6w7)"},
+        {route:"beruehmte-anna-loos", label:"Porträt: Anna Loos (SX6w7)"},
+        {route:"lebensmusterkompass/sx6", label:"Lebensmusterkompass: SX6 – Wolf"},
+      ])}
+    </div>
+  `);
+}
+
+export function saffronBurrowsPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-saffron-burrows-portrait.jpg" alt="Saffron Burrows – Porträt" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Saffron Burrows</p>
+        <p class="krim-portrait-typ">SX6w7 &middot; Sexueller Typ 6 mit Siebenerflügel</p>
+        <p class="krim-portrait-subtitle">Britisch-amerikanische Schauspielerin und früheres Model, geb. 1972 in London &ndash; Tierentsprechung: Wolf</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Die Wölfin aus Stoke Newington</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Wolf ist im Kompass das Tier der sexuellen Sechs: wachsam, treu zu denen, die zu ihm gehören, und bereit, sich dem entgegenzustellen, was bedroht. Bei Saffron Burrows richtete sich diese Wachheit früh auch auf Fragen, die größer waren als sie selbst.</p>
+          <p class="vb-intro">Geboren wurde sie am 22. Oktober 1972 im Londoner Stadtteil St Pancras, aufgewachsen ist sie in Stoke Newington. Ihre Mutter war Grundschullehrerin und Gewerkschafterin, ihr Vater Architekt und Lehrer. In ihrem Umfeld gehörten politische Kampagnen zum Alltag; sie selbst spricht von einer starken linken Gemeinschaft. Mit elf schloss sie sich einer Gruppe gegen Rassismus an, später war sie Vizepräsidentin des National Civil Rights Movement. Ebenfalls mit elf begann sie Schauspielunterricht am Anna Scher Theatre.</p>
+          <p class="vb-intro">Der Unterricht dort beruhte nach ihrer Erinnerung weitgehend auf Improvisation. Ans Theater hatte sie schon sehr früh gedacht, weil ihre Mutter sie oft zu Aufführungen in London mitnahm. Dass sie einmal zum Fach gehören oder davon leben würde, habe sie sich nicht träumen lassen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Die sexuelle Sechs: Angst und der Schritt nach vorn</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Naranjo beschreibt die sexuelle Sechs als Kontratyp: Sie weicht der Unsicherheit weniger aus, sie tritt ihr entgegen, mit Stärke und mit einer Erscheinung, die Eindruck macht. Zugleich braucht jede Sechs etwas, dem sie trauen kann, eine Überzeugung, Menschen, eine Gemeinschaft.</p>
+          <p class="vb-intro">Bei Burrows lässt sich beides als Lesart anlegen. Was zähle, so fasste sie ihre Grundwerte zusammen, sei Gleichheit und das Eintreten gegen Ungerechtigkeit. Sie sei daran so interessiert wie eh und je. Hier steht eine Haltung, die sich gegen Mächtigere stellt und aus der Verbundenheit mit anderen Kraft zieht. Ob dahinter die Grundunsicherheit der Sechs wirkt, ist eine Deutung. Ein politisch geprägtes Elternhaus erklärt solches Engagement auch ohne Enneagramm.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Von Covent Garden nach London und Paris</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Mit 15 sprach die Fotografin Beth Boldt sie in Covent Garden an. Fünf Jahre lang pendelte Burrows als Model zwischen London und Paris und lernte dabei Französisch. Ihre Erinnerung an den Anfang ist zweischneidig: „a combination of exhilaration and bewilderment“, Hochgefühl und Verwirrung zugleich, dazu eine gewisse Einsamkeit nach ihrem Londoner Leben, den Freunden und deren Normalität. Später nannte sie die Fixierung der Modewelt auf ein Körperideal beunruhigend.</p>
+          <p class="vb-intro">In dieser Rückschau zeigt sich ein wacher Blick. Sie nutzte die Welt, die sich ihr öffnete, und behielt Abstand zu ihr. Das Schöne und die Prüfung des Schönen standen nebeneinander.</p>
+          <p class="vb-intro">Ans Filmset kam sie mit Staunen. Sie habe die Arbeit dort geliebt und kaum fassen können, wie viele Menschen da waren, mit denen man reden konnte. Nach der Einsamkeit zwischen den Städten klingt das wie die Freude an einer Gemeinschaft, die an etwas Gemeinsamem arbeitet. Als Mentorin nennt sie die Filmemacherin Ngozi Onwurah, die sie mit 17 unter ihre Fittiche nahm. Für die Sechs, die prüft, wem sie trauen kann, wiegt ein solcher Mensch viel.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Was sie kann</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">1993 gab sie mit „In the Name of the Father“ ihr Filmdebüt, 1995 wurde sie als Nan in „Circle of Friends“ neben Minnie Driver international wahrgenommen. Danach folgten sehr unterschiedliche Aufgaben: der Hai-Thriller „Deep Blue Sea“, „Gangster No. 1“, der Kriegsfilm „Enigma“ mit Kate Winslet, Andromache in „Troy“, „The Bank Job“. Unter Mike Figgis spielte sie die Titelrolle in „Miss Julie“ nach Strindberg, ein Kammerspiel, das fast ganz von der Spannung zwischen wenigen Menschen lebt; die Kritik nahm den Film sehr unterschiedlich auf. Ebenfalls unter Figgis wirkte sie in dem Experimentalfilm „Timecode“ mit.</p>
+          <p class="vb-intro">Anfang der 2000er Jahre wandte sie sich stark dem Theater zu. Am National Theatre spielte sie unter Deborah Warner in Jeanette Wintersons „The Powerbook“, das auch in Paris und Rom gezeigt wurde, am Almeida Theatre schuf sie 2005 die Rolle der Janey Morris in „Earthly Paradise“. Im Fernsehen war sie in „Boston Legal“ und „Agents of S.H.I.E.L.D.“ zu sehen, von 2014 bis 2018 als Cellistin und Orchestermitglied Cynthia Taylor in „Mozart in the Jungle“ und von 2019 bis 2021 sowie in einem Gastauftritt 2025 in der Serie „You“.</p>
+          <p class="vb-intro">Ihre Stärke liegt in dieser Spanne. Sie kann kühl und beherrscht wirken und im nächsten Moment eine Figur zeigen, unter deren Fassung etwas ins Wanken gerät. Für „Mozart in the Jungle“ arbeitete sie sich in die Musik ein, was sie mit dem Büffeln für eine Prüfung verglich.</p>
+          <p class="vb-intro">Oft habe man nur vier oder fünf Tage, um ein Stück zu lernen; sie genieße das, schaffe aber meist nur etwa 90 Sekunden eines Stücks und wünsche sich mehr Zeit. Für einen spanischsprachigen Film, der in Kuba entstand, lernte sie nach eigenen Worten in drei Wochen beinahe fließend Spanisch. Daneben schreibt sie: Texte, Tagebücher und Buchbesprechungen von ihr erschienen unter anderem im Guardian, im Independent, in der Times und im New Statesman.</p>
+          <p class="vb-intro">Früh stand sie auch in anspruchsvollen Fernsehstoffen: 1996 in Dennis Potters „Karaoke“ für die BBC. Später folgten Kinofilme wie „Klimt“, „Fay Grim“, „Reign Over Me“ und „The Guitar“, das beim Sundance-Festival Premiere hatte. Neben großen Studioproduktionen stehen in ihrer Filmografie immer wieder kleine, eigenwillige Arbeiten. Wer so wählt, sucht offenbar mehr als die sichere Fortsetzung des Bekannten.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Der Siebenerflügel: dorthin, wo sie noch nicht war</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Siebenerflügel bringt Neugier, Weite und die Lust am Unbekannten in die Wachsamkeit der Sechs. Burrows sagte dem Magazin Glass, sie fühle sich zu Herausforderungen hingezogen, die sie noch nie gehabt habe. Für die Zukunft wünsche sie sich kompliziertere Figuren.</p>
+          <p class="vb-intro">Die Sechs meldet sich im selben Atemzug. Von einer anspruchsvollen Rolle erzählte sie, sie habe in der Badewanne gelegen und sich gefragt, was sie sich da aufgeladen habe. So sieht das Zusammenspiel im Alltag aus: Die Neugier sagt zu, der Zweifel meldet sich danach, und die Arbeit wird trotzdem getan.</p>
+          <p class="vb-intro">Ihr Leben führte sie auch über Länder und Felder hinweg. 2009 wurde sie US-Bürgerin. Ihr Engagement blieb: Sie wirkte 2010 an der Dokumentation „The People Speak“ mit, beteiligte sich an einem Video des Enough Project zu Konfliktmineralien aus dem Kongo und 2011 an einem Amnesty-Video über Gerechtigkeit in Mexiko. Sie wird auch als Fürsprecherin für die Rechte behinderter Menschen beschrieben.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallelen im selben Subtyp: Katja Riemann und Eva Mendes</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="#beruehmte-katja-riemann">Katja Riemann (SX6w7)</a> verbindet wie Burrows die Schauspielerei mit öffentlicher Stellungnahme zu gesellschaftlichen Fragen und wechselt ohne Scheu zwischen sehr verschiedenen Stoffen.</p>
+          <p class="vb-intro"><a href="#beruehmte-eva-mendes">Eva Mendes (SX6w7)</a> kommt ebenfalls aus der Nähe von Mode und Schönheitsbild und zeigt, wie eine Sechs sich Standbeine über ein einziges Feld hinaus schafft. Bei Burrows sind es Theater, Serie, Film und Schreiben.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Licht, Schatten und ein Maßstab</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Zum Licht dieses Weges gehören Mut zur schwierigen Rolle, Treue zu den eigenen Werten und eine geistige Beweglichkeit, die sich nicht auf das Aussehen festlegen lässt, mit dem alles begann. Als ihre Prioritäten nannte sie Familie, Freunde, Liebe, Gleichheit und Einbeziehung aller. Jedes dieser Worte beschreibt Bindung oder Gerechtigkeit.</p>
+          <p class="vb-intro">Der mögliche Schatten der Sechs ist der Zweifel, der jede Zusage nachträglich prüft, und eine Wachsamkeit, die schwer zur Ruhe kommt. Beim Gegentyp kann sich daraus auch die Neigung entwickeln, immer gegen etwas stehen zu müssen. Für Burrows selbst ist ein solcher Schatten nicht belegt. Der Weg der Sechs führt zum Vertrauen in das eigene Urteil, und eine Frau, die ihre Zweifel mit Humor erzählt und trotzdem weitergeht, hat dafür einen guten Ansatz.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/sx6", label:"SX6 – Der Wolf: Subtyp-Profil"},
+        {route:"beruehmte-katja-riemann", label:"Porträt: Katja Riemann (SX6w7)"},
+        {route:"beruehmte-eva-mendes", label:"Porträt: Eva Mendes (SX6w7)"},
+        {route:"lebensmusterkompass/sx6", label:"Lebensmusterkompass: SX6 – Wolf"},
+      ])}
+    </div>
+  `);
+}
+
+export function reeveCollinsPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-reeve-collins-portrait.jpg" alt="Reeve Collins – Porträt" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Reeve Collins</p>
+        <p class="krim-portrait-typ">SO7w6 &middot; Sozialer Typ 7 mit Sechserflügel</p>
+        <p class="krim-portrait-subtitle">US-amerikanischer Internet- und Blockchain-Unternehmer, Mitgründer von Tether &ndash; Tierentsprechung: Biber</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Der Biber am digitalen Fluss</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Ein Biber findet fließendes Wasser und beginnt zu bauen. Aus Ästen und Schlamm entsteht ein Damm, hinter dem Wasser steht, auf das sich auch andere Tiere verlassen. Dieses Bild passt zu Reeve Collins. Sein Berufsweg führt durch mehrere Branchen, und in fast jeder taucht dieselbe Bewegung auf: Er sieht eine Stelle, an der etwas fehlt, und gründet dort etwas.</p>
+          <p class="vb-intro">Nach seiner eigenen Darstellung begann er 1997 als einer der ersten Mitarbeiter von Avenue A, einer frühen Agentur für Onlinewerbung. Im Jahr 2000 startete er Traffic Marketplace, ein frühes Netzwerk für digitale Anzeigen, und verkaufte es 2002 an Vivendi Universal. Es folgten eine Produktionsfirma für Musikvideos, Direct-Response-Fernsehen, ein Unternehmen, das für Marken Produkte beschaffte und herstellte, und 2007 RedLever, eine Produktionsfirma für digitale Markenunterhaltung. 2011 gründete er mit Kasey Thompson und der Pala Band of Mission Indians das Unternehmen Pala Interactive. Werbung, Video, Warenherstellung, Glücksspieltechnik und Kryptowährungen liegen weit auseinander. Wer das in weniger als zwanzig Jahren durchquert, hat offenbar keine Scheu vor dem nächsten fremden Gelände.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Die soziale Sieben: Begeisterung, die sich in den Dienst eines Netzes stellt</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Die soziale Sieben (SO7) gilt als Kontratyp unter den Siebenern. Sie sucht Möglichkeiten wie jede Sieben, bindet ihren Appetit aber an eine Idee, von der viele etwas haben sollen. Naranjo beschrieb bei ihr das Opfer des eigenen Vergnügens zugunsten eines größeren Ganzen. Bei Collins sind es in der Selbstdarstellung immer wieder Systeme, an denen andere teilnehmen: Werbenetzwerke, Plattformen, Währungen, digitale Güter. Seine Website spricht von einem ganzen „Universum von Unternehmen“, das Nutzer in der neuen Internetwelt belohnen und stärken soll.</p>
+          <p class="vb-intro">Ob hinter dieser Sprache Idealismus, Geschäftssinn oder beides steht, lässt sich von außen nicht sagen. Als Lesart passt zur SO7, dass die eigene Chance als gemeinsame Zukunft erzählt wird. Auf seiner Seite heißt es in Großbuchstaben, ein neues Zeitalter des Eigentums stehe bevor. Die Sieben denkt in dem, was kommt, und lädt andere dorthin ein.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Der Sechserflügel: Deckung und Partner</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Sechserflügel (w6) gibt der Sieben Bindung, Sinn für Absicherung und die Neigung, nicht allein loszugehen. Auffällig ist, wie häufig Collins mit anderen gründet. Pala Interactive entstand mit einem Partner und einem Stamm, dem die Gegend ihren Namen gibt. Realcoin, aus dem Tether wurde, gründete er mit Brock Pierce und Craig Sellars. Auch 2025 tritt er in Verbindungen auf: Zusammen mit einer Tochtergesellschaft von CC Capital erwarb er die Sponsorenanteile einer börsennotierten Mantelgesellschaft und wurde deren Geschäftsführer.</p>
+          <p class="vb-intro">Zum Sechserflügel gehört außerdem die Frage, worauf man sich verlassen kann. Ein Stablecoin ist im Kern die Antwort auf diese Frage: ein digitales Zahlungsmittel, das an den Dollar gebunden bleiben soll, während andere Kryptowährungen heftig schwanken. Das ist eine Deutung, kein Beweis für den Flügel. Sie macht aber verständlich, warum gerade diese Idee zu einem Menschen passen kann, der Neues will und zugleich festen Boden sucht.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Die Substanz: Was Collins kann</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Seine bekannteste Leistung ist Tether. Nach den zugänglichen Darstellungen beschreibt er den Ausgangspunkt als eine Lücke: Auf der Blockchain fehlte eine stabile Recheneinheit, mit der sich Geschäfte praktisch abwickeln ließen. Realcoin brachte eine an den Dollar gekoppelte Wertmarke auf das Omni-Protokoll, das auf Bitcoin aufsetzt. Im November 2014 wurde das Projekt in Tether umbenannt, mit Collins als Geschäftsführer; zugleich begann die Zusammenarbeit mit der Börse Bitfinex. Ein Jahr später kauften deren Betreiber das Unternehmen, wie Collins selbst öffentlich bestätigt hat. USDT wurde danach zum meistgenutzten Stablecoin.</p>
+          <p class="vb-intro">Seine Stärke liegt, soweit die Quellen reichen, weniger in einer einzelnen Technik als im Erkennen des Zeitpunkts und im Bündeln: ein Problem benennen, Partner gewinnen, ein Produkt auf den Markt bringen, eine verständliche Geschichte dazu erzählen. So ging er auch mit digitalen Sammelobjekten vor. Er gehörte zu den Mitgründern von BLOCKv, das nach eigenen Angaben 22 Millionen Dollar einwarb, um programmierbare NFTs zu ermöglichen, also digitale Einzelstücke mit eingebauten Funktionen. 2018 folgte nach seiner Darstellung SmartMedia Technologies, das diese Technik zu großen Marken bringen sollte. Pala Interactive wurde 2022 an Boyd Gaming verkauft.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Weiterbauen: Stablecoins der nächsten Stufe</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">2025 trat Collins wieder mit dem Thema auf, das ihn bekannt gemacht hat. Er ist als Mitgründer der Stablecoin-Plattform STBL und von WeFi vorgestellt worden und wurde als künftiger Vorsitzender von ReserveOne angekündigt. Die Grundidee bei STBL: Hinterlegte reale Werte werden in einen dollarnahen Coin und einen Anteil mit Ertrag aufgeteilt, sodass die Erträge bei denen ankommen, die die Sicherheiten stellen. Bei klassischen Anbietern bleiben sie beim Herausgeber. In einem Gespräch sagte er über die Branche: „Stablecoins are no longer an experiment.“ Sie würden zu einer Grundschicht der Finanzwelt. Als Bitcoin mehr als 40 Prozent vom Höchststand verloren hatte, antwortete er sinngemäß, Zyklen gehörten zu jeder neuen Technik. Man muss dabei im Blick behalten, dass er an diesem Markt selbst beteiligt ist.</p>
+          <p class="vb-intro">Die Sieben deutet einen Rückschlag gern als Zwischenstation. Das kann Mut sein, weil es handlungsfähig hält. Es kann auch dazu führen, dass Bedenken zu kurz kommen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallelen im selben Subtyp: Elon Musk und Paul Ronzheimer</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="#beruehmte-elon-musk">Elon Musk (SO7w6)</a> zeigt dieselbe Neigung, mehrere Vorhaben nebeneinander zu führen und jedes in ein großes Zukunftsbild zu stellen. Der Maßstab ist ein anderer, und Musk steht mit seiner Person weit stärker im Vordergrund. <a href="#beruehmte-paul-ronzheimer">Paul Ronzheimer (SO7w6)</a> arbeitet in einem ganz anderen Feld. Konkret verwandt ist der Sechserflügel im Alltag: Beide gehen ins Neue nicht als Einzelgänger, Ronzheimer mit seinem Team, Collins mit wechselnden Mitgründern.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Licht und Schatten</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Im Licht steht die Fähigkeit, früh zu sehen, was viele später brauchen, und es mit anderen zu bauen, statt nur darüber zu reden. Ein dollargebundenes Zahlungsmittel auf der Blockchain hat den Kryptomarkt verändert, was man auch von ihm hält.</p>
+          <p class="vb-intro">Der Schatten der Sieben liegt in der Weite: Der nächste Anfang lockt, während das Gebaute in anderen Händen weiterläuft. Zur Geschichte von Tether gehören spätere Vorwürfe und Strafen. 2021 verhängte die US-Aufsicht CFTC 41 Millionen Dollar wegen irreführender Angaben zu den Reserven; in Zeiträumen zwischen 2016 und 2018 deckten die Dollarreserven die umlaufenden Münzen demnach nicht vollständig. Im selben Jahr einigte sich die Muttergesellschaft mit der Generalstaatsanwaltschaft von New York auf 18,5 Millionen Dollar, ohne ein Fehlverhalten einzuräumen. Diese Zeiträume liegen nach dem Verkauf, von dem Collins spricht; eine persönliche Verantwortung folgt daraus nicht. Sichtbar wird nur, wie schwer ein Damm zu halten ist, auf den sich sehr viele verlassen.</p>
+          <p class="vb-intro">Als Entwicklungsweg läge für eine SO7 nahe, beim Gebauten zu bleiben, die unbequemen Fragen auszuhalten und den Wert eines Vorhabens nicht an der Größe der Erzählung zu messen. Ob und wie Collins diesen Weg geht, wissen wir nicht. Über sein Inneres hat er in den hier genutzten Quellen kaum gesprochen.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/so7", label:"SO7 – Der Biber: Subtyp-Profil"},
+        {route:"beruehmte-elon-musk", label:"Porträt: Elon Musk (SO7w6)"},
+        {route:"beruehmte-paul-ronzheimer", label:"Porträt: Paul Ronzheimer (SO7w6)"},
+        {route:"lebensmusterkompass/so7", label:"Lebensmusterkompass: SO7 – Biber"},
+      ])}
+    </div>
+  `);
+}
+
+export function edYardeniPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-ed-yardeni-portrait.jpg" alt="Ed Yardeni – Porträt" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Ed Yardeni</p>
+        <p class="krim-portrait-typ">SO5w6 &middot; Sozialer Typ 5 mit Sechserflügel</p>
+        <p class="krim-portrait-subtitle">US-amerikanischer Ökonom und Marktstratege israelischer Herkunft, geb. 1950 &ndash; Tierentsprechung: Oktopus</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Der Oktopus am Datenmeer</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Ein Oktopus greift mit vielen Armen zugleich, tastet, prüft und fügt die Eindrücke zu einem Bild. So ungefähr sieht die Arbeit von Edward Yardeni aus: Zinsen, Inflation, Unternehmensgewinne, Staatsschulden und Politik behandelt seine Firma als ein zusammenhängendes System und belegt es mit Tausenden von Schaubildern.</p>
+          <p class="vb-intro">Yardeni wurde am 15. März 1950 in Haifa geboren. Als er sieben war, zog die Familie in die USA; Wikipedia nennt als Stationen Cleveland, Campbell und New Rochelle. Er studierte an der Cornell University und promovierte in Volkswirtschaft in Yale. Er lehrte an der Columbia Business School und arbeitete für die Notenbank in New York, für das Direktorium der Federal Reserve in Washington und für das US-Finanzministerium. Danach ging er an die Wall Street, als Chefökonom und Chefstratege unter anderem bei EF Hutton, Prudential, C. J. Lawrence und der Deutschen Bank. Im Januar 2007 gründete er Yardeni Research, deren Präsident und Chefstratege er ist.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Die soziale Fünf: Wissen als Mittelpunkt, um den sich andere sammeln</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Claudio Naranjo nannte die soziale Fünf „Totem“: Wissen wird zu einem Zeichen, um das sich eine Gruppe versammelt. Die SO5 hält Abstand wie jede Fünf, sucht ihren Platz in der Gemeinschaft aber über das, was sie versteht. Bei Yardeni ist diese Gemeinschaft die Welt der Anleger, Fachleute und Wirtschaftsjournalisten. Er wird in großen Finanzblättern zitiert und tritt oft bei amerikanischen Wirtschaftssendern auf.</p>
+          <p class="vb-intro">Bezeichnend ist die Form seiner Autorität. Er verwaltet in dieser Rolle keine Macht, er deutet. Seine Firma betont, dass sie keine Börsengeschäfte begleitet und nicht gegen ihre Kunden handelt; sie will unabhängig sein. Das lässt sich als Verkaufsargument lesen und zugleich als Fünferhaltung: Wer erkennen will, hält sich aus dem Gedränge heraus, damit der Blick frei bleibt. Auch der Untertitel seines Buchs „Predicting the Markets“ (2018) ist aufschlussreich: eine berufliche Autobiografie. Er erzählt sein Leben entlang dessen, was er über Märkte gelernt hat.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Der Sechserflügel: Prüfen, absichern, auf Institutionen schauen</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Sechserflügel (w6) gibt der Fünf Bodenhaftung, Sinn für Verlässlichkeit und Aufmerksamkeit für Gefahren in Systemen. Yardenis Lebenslauf beginnt in Institutionen: Hochschule, Notenbank, Ministerium, dann große Häuser. Erst nach Jahrzehnten stellte er sich auf eigene Füße, und auch dort arbeitet er mit einem festen Gerüst aus Daten.</p>
+          <p class="vb-intro">Die Wachsamkeit der Sechs zeigt sich in seinem Blick auf Staatsschulden. Mit dem Ausdruck „bond vigilantes“, den er nach eigenen Angaben 1983 prägte, beschreibt er Anleger, die eine unsolide Politik bestrafen, indem sie Staatsanleihen verkaufen und so die Zinsen nach oben treiben. Gemeint ist eine Art Bürgerwehr des Kapitalmarkts. Er schreibt seit Jahrzehnten über Schulden und sagt zugleich in einem Interview: „I will worry about a debt crisis when the bond vigilantes worry about it.“ Er will sich also erst sorgen, wenn diese Wächter es tun. Das ist die typische Mischung aus Wachsamkeit und nüchternem Abwarten: Die Gefahr bleibt im Blick, der Alarm folgt einem Messfühler.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Die Substanz: Begriffe, die das Denken ordnen</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Was Yardeni besonders kann: Er verdichtet verwickelte Zusammenhänge zu Bildern und Formeln, die in Gesprächen hängen bleiben. „Bond vigilantes“ gehört heute zum Wortschatz der Finanzwelt. Ende der 1990er-Jahre beschrieb er das sogenannte Fed-Modell. Es vergleicht die erwartete Gewinnrendite des Aktienmarkts mit der Rendite zehnjähriger Staatsanleihen, um die Bewertung einzuschätzen. Das Modell ist umstritten. Yardeni selbst sagte 2014, seine Vorhersagekraft habe bald nach der Entdeckung nachgelassen. Dass ein Urheber das über das eigene Werkzeug sagt, verdient Beachtung.</p>
+          <p class="vb-intro">Dazu kommt seine Art, mit Zukunft umzugehen. Seit 2020 vertritt er die These von den „Roaring 2020s“, einem kräftigen Jahrzehnt, getragen unter anderem von Produktivität. Er versieht sie mit Wahrscheinlichkeiten, verschiebt diese je nach Lage und rechnet ein Gegenszenario mit. In einem Gespräch bewertete er den Markt entlang der erwarteten Gewinne und prägte für den Gewinnschwung die Abkürzung FEMO, „fabulous earnings momentum“. Auch hier erfindet er ein Etikett, an dem sich andere festhalten können. 1998 wählte ihn eine Umfrage des „Wall Street Journal“ zum besten Konjunkturprognostiker für die späte Phase des Jahres 1997. Schon 1988 hatte er einen Dow Jones von 5.000 Punkten bis 1993 vorhergesagt, 1995 dann 10.000 bis 2000.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Der große Irrtum und der Umgang damit</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">1999 sagte Yardeni voraus, das Jahr-2000-Problem der Computer werde Lieferketten so stören, dass eine Rezession folge. Sie blieb aus. Im Januar 2000, als größere Störungen ausgeblieben waren, räumte er den Irrtum ein. Als Lesart: Eine Fünf mit Sechserflügel, die ein Risiko in einem vernetzten System durchdenkt, kann ihm im Kopf eine Folgerichtigkeit geben, die die Wirklichkeit nicht einlöst. Dass er öffentlich sagte, er habe falsch gelegen, ist für jemanden, dessen Ansehen an Erkenntnis hängt, kein kleiner Schritt.</p>
+          <p class="vb-intro">Auch in jüngerer Zeit benennt er Fehler. Die Verschiebung weg von US-Aktien habe er nicht voll kommen sehen, und beim Gold ging eine Erwartung nicht auf, sodass er sein Kursziel senkte. Beim Gold bekennt er außerdem, bei Anlagen ohne Zins oder Dividende sei er bei der Bewertung „honestly clueless“, also ehrlich ratlos. Für eine Fünf, deren Sicherheit aus dem Verstehen kommt, ist dieser Satz bemerkenswert.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallelen im selben Subtyp: Jimmy Wales und Günther Jauch</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="#beruehmte-jimmy-wales">Jimmy Wales (SO5w6)</a> baute mit Wikipedia ein Wissenszeichen, um das sich eine Gemeinschaft sammelt. Bei Yardeni ist das Totem kleiner und persönlicher: sein Datengerüst und seine Begriffe. <a href="#beruehmte-guenther-jauch">Günther Jauch (SO5w6)</a> teilt mit ihm die öffentliche Rolle dessen, der ruhig und informiert auftritt und über Jahrzehnte eine Instanz bleibt. Jauch hält seine Person dabei weitgehend verdeckt; Yardeni erzählt sein Leben vor allem als Berufsgeschichte, was auf eine verwandte Grenze hindeutet.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Licht und Schatten</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Im Licht steht die Gabe, vielen Menschen Orientierung zu geben, ohne sie in Angst zu treiben. Er beschreibt bei sich einen gewissen Hang zum Widerspruch gegen die Mehrheit und versucht, offen zu bleiben. Dauerpessimisten wirft er sinngemäß vor, sie brächten Anleger oben, in der Mitte und unten aus dem Markt. Zur Geduld rät er, weil Aktien für ihn eine Sache der langen Frist sind.</p>
+          <p class="vb-intro">Der Schatten der Fünf ist der Geiz, hier verstanden als Rückzug in den Kopf. Wer die Welt über Modelle liest, kann das Modell mit der Welt verwechseln. In der sozialen Form kommt hinzu, dass das eigene Etikett zur Marke wird, die man verteidigen muss. Eine These über ein ganzes Jahrzehnt bindet ihren Urheber. Yardeni begegnet dem, soweit sichtbar, mit veränderbaren Wahrscheinlichkeiten. Nach seinem Privatleben und seinem inneren Erleben fragen die hier genutzten Quellen kaum. Welche Verletzung hinter dem Wunsch zu verstehen stehen könnte, bleibt deshalb offen. Der Entwicklungsweg der Fünf führt zur Nichtanhaftung: Wissen teilen und es auch wieder loslassen können. Wo Yardeni seine Irrtümer ausspricht, ist davon etwas zu sehen.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/so5", label:"SO5 – Der Oktopus: Subtyp-Profil"},
+        {route:"beruehmte-jimmy-wales", label:"Porträt: Jimmy Wales (SO5w6)"},
+        {route:"beruehmte-guenther-jauch", label:"Porträt: Günther Jauch (SO5w6)"},
+        {route:"lebensmusterkompass/so5", label:"Lebensmusterkompass: SO5 – Oktopus"},
+      ])}
+    </div>
+  `);
+}
+
+export function paulinaKrasaPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-paulina-krasa-portrait.jpg" alt="Paulina Krasa – Porträt" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Paulina Krasa</p>
+        <p class="krim-portrait-typ">SO1w2 &middot; Sozialer Typ 1 mit Zweierflügel</p>
+        <p class="krim-portrait-subtitle">Deutsche Journalistin, Podcasterin (›Mordlust‹) und Moderatorin &ndash; Tierentsprechung: Gans</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Die Gans, die auf die Lücke aufmerksam macht</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Eine Gans merkt früh, wenn etwas nicht stimmt, und sie sagt es laut genug, dass die anderen hinschauen. Paulina Krasa tut das mit den Mitteln einer Journalistin. Bekannt ist sie vor allem durch den Podcast „Mordlust – Verbrechen und ihre Hintergründe“, den sie seit Juli 2018 gemeinsam mit Laura Wohlers führt.</p>
+          <p class="vb-intro">Sie studierte nach Angaben des ZDF Kommunikationswissenschaften in Berlin, machte ein redaktionelles Volontariat bei der Produktionsfirma Maz &amp; More und arbeitete beim Sat.1-Frühstücksfernsehen als Redakteurin, Reporterin und Moderatorin einer Live-Rubrik. Schon früh habe sie sich für „Aktenzeichen XY … ungelöst“ und das Magazin „Stern Crime“ interessiert. Als 2018 der Podcastmarkt wuchs, fiel den beiden Freundinnen auf, dass es hierzulande kaum Verbrechensformate gab, anders als in den USA. Krasa sagt dazu: „Diese Lücke wollten wir füllen.“ Was als Spaßprojekt begann, ist inzwischen eine Produktionsfirma.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Die soziale Eins: ein Maßstab für alle</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Bei der sozialen Eins (SO1) richtet sich das Streben nach Richtigkeit auf die Gemeinschaft. Naranjo verband mit diesem Subtyp das Wort Unangepasstheit: Die SO1 misst sich und das Zusammenleben an einem hohen Maßstab und will zeigen, wie es richtig geht.</p>
+          <p class="vb-intro">An Krasas eigenen Worten fällt auf, wohin ihr Interesse geht. Sie sagt, weniger die Tat selbst beschäftige sie als die Frage, wie es dazu kam und was danach passiert. Ein Verbrechen verrate viel über eine Gesellschaft, auch darüber, wie die Justiz versucht, Gerechtigkeit wiederherzustellen. Das ist der Blick der sozialen Eins: Der Einzelfall wird zum Prüfstein für die Ordnung, in der er geschieht. Die Formate ihrer Firma versteht sie auch als politisch; als Beispiele nennt sie Folgen über Gewalt in Partnerschaften und über die Kriminalisierung von Schwangerschaftsabbrüchen in Deutschland.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Der Zweierflügel: Wer wird gehört?</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Zweierflügel (w2) gibt der Eins Zuwendung und den Blick auf den einzelnen Menschen. In dem, was Krasa über ihre Arbeit sagt, kehrt dieser Blick wieder. An „Schuld &amp; Sühne“ schätzt sie, dass Betroffene viel Raum bekommen und sichtbar wird, wie ein Verbrechen ihr Leben noch lange danach prägt. Bei den Dreharbeiten sei besonders schwierig gewesen, Fälle zu finden, in denen Betroffene oder Familien sprechen wollten.</p>
+          <p class="vb-intro">Ihr erster Fall der ZDFinfo-Fassung zeigt, was sie anzieht: Ein 80-jähriger Berliner verschwindet, und jahrelang vermisst ihn kaum jemand. Ein Nachbar beschwert sich wiederholt über einen Geruch und wird nicht ernst genommen, bis nach zehn Jahren die Leiche gefunden wird. Krasa sagt, der Fall zeichne ein erschreckendes Bild der Gesellschaft. Im zweiten Fall, dem Tod einer jungen Frau in Portugal, sieht sie, wie gefährlich es für eine Frau werden kann, sich der Kontrolle eines Mannes zu entziehen. In beiden Deutungen fragt sie, wer übersehen wurde und wer Schutz gebraucht hätte.</p>
+          <p class="vb-intro">Auch die Hörerschaft gehört dazu. Den Instagram-Kanal sieht Krasa als Ort, an dem sich Hörerinnen und Hörer austauschen können, und die Touren nennt sie eine schöne Gelegenheit, sie persönlich kennenzulernen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Die Substanz: Recherche, Dramaturgie und Einordnung</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Was kann sie? Das Grundformat von „Mordlust“ ist einfach und anspruchsvoll zugleich. Jede der beiden recherchiert für sich einen deutschen Kriminalfall zu einem gemeinsamen Thema und erzählt ihn der anderen, die ihn nicht kennt. Danach folgt die Einordnung: Tat, Motive, Psychologie, oft mit Fachleuten, und die Frage, wie Strafverfolgung und Gericht gearbeitet haben. So entsteht aus der Spannung eine Stunde Rechtskunde, ohne dass sie wie Unterricht klingt. Die Beschreibungen der Folgen warnen meist mit Zeitangaben vor gewalthaltigen Stellen.</p>
+          <p class="vb-intro">Von Folge 13 bis 85 lief der Podcast beim Netzwerk funk von ARD und ZDF. Seit Januar 2022 produzieren die beiden ihn mit ihrer eigenen Firma Partner in Crime, mit Werbung. 2021 und 2022 gingen sie mit 17 Auftritten auf Tour. 2023 gewann der Podcast beim Deutschen Podcastpreis den Publikumspreis in der Kategorie Wissen. Er zählt zu den erfolgreichsten deutschen True-Crime-Podcasts; seit Januar 2024 erscheint er wöchentlich.</p>
+          <p class="vb-intro">Für das Fernsehen entwickelte sich aus dem funk-Format „Schuld &amp; Sühne“ die ZDFinfo-Reihe „Schuld &amp; Sühne mit Paulina Krasa“, zu sehen seit September 2023. Den Ablauf beschreibt sie nüchtern: Fälle auswählen, Beteiligte anschreiben, ein Konzept bauen, mit Betroffenen und Fachleuten drehen, schneiden, zuletzt die Moderationen im Studio. Vom Dreh bis zur fertigen Folge vergingen einige Monate. An der Reihe gefällt ihr, dass sie gründlicher recherchiert als Produktionen, die bereits erschienene Artikel neu aufbereiten. Der Maßstab ist deutlich: So solle man Kriminalfälle erzählen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Den Blick korrigieren</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Zur SO1 gehört die Bereitschaft, auch die eigene Arbeit am Maßstab zu messen. Ein Beitrag im Magazin des Weissen Rings beschreibt, wie sich die Perspektive des Podcasts verschoben hat. In Folge 61 erzählten die Hosts den Fall eines versuchten sexuellen Übergriffs aus der Sicht der betroffenen Person. Beide sagen, sie seien mit der Zeit empfindsamer für die Sicht von Opfern geworden, weil sich Verfahren oft um die Täter drehen. Sie vermeiden drastische Einzelheiten, fragen sich, wie Opfer und Angehörige die Erzählung hören würden, geben ihnen viel Raum und wollen den Täter nicht in den Mittelpunkt stellen. Sie behandeln nur Fälle mit Urteil, damit sie ihre Angaben prüfen können, obwohl viele Menschen ihnen ungeklärte oder nie verfolgte Taten schildern. Und sie räumen frühere Fehler ein, etwa unsensible Wortwahl.</p>
+          <p class="vb-intro">Das gehört zu den aufschlussreichsten Zügen. Eine Eins, die sich festbeißt, verteidigt ihre erste Form. Hier wird nachgebessert.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallelen im selben Subtyp: Wolfgang Niedecken und Hillary Clinton</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="#beruehmte-wolfgang-niedecken">Wolfgang Niedecken (SO1w2)</a> verbindet Haltung für die Gemeinschaft mit konkreter Hilfe. Bei ihm geschieht das in Liedern und Hilfsprojekten, bei Krasa im Erzählen, das Betroffenen Raum geben will. <a href="#beruehmte-hillary-clinton">Hillary Clinton (SO1w2)</a> richtet den Blick der Eins auf Fehler in Institutionen und verbindet ihn mit der Sorge für Menschen, die darin zu kurz kommen. Diese Verbindung findet sich bei Krasa im kleineren, journalistischen Maßstab.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Licht und Schatten</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Im Licht steht ein Journalismus, der das Publikum ernst nimmt und ihm zeigt, wo das Rechtssystem Lücken hat. Die Hosts sagen, der Podcast könne Betroffene ermutigen, sich zu melden. Ihre Hörerschaft ist nach ihren Angaben zu etwa drei Vierteln oder mehr weiblich.</p>
+          <p class="vb-intro">Der Schatten liegt im Genre selbst. True Crime lebt auch von Spannung, und die Hosts wissen um die Kritik, es könne Schaulust bedienen. Sie sagen, sie machten die Sendung nicht für Menschen, die bloße Unterhaltung suchen, könnten deren Motive aber nicht steuern. Für eine SO1 bleibt hier eine Spannung, die sich nicht auflösen lässt: ein hoher Anspruch in einem Markt, der Aufmerksamkeit belohnt. Die Leidenschaft der Eins ist der Zorn, oft als gehaltene Empörung über das, was nicht stimmt. Ob Krasa ihn so erlebt, ist nicht bekannt. Berichtet wird, dass sie wenig lineares Fernsehen schaut und bewusst einen Ausgleich zu der beruflichen Beschäftigung mit Verbrechen sucht. Der Entwicklungsweg der Eins führt zur Gelassenheit: das Richtige tun, ohne alles allein richten zu müssen. Über ihr Inneres hat sie in den genutzten Quellen wenig gesagt, und dabei soll es bleiben.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/so1", label:"SO1 – Die Gans: Subtyp-Profil"},
+        {route:"beruehmte-wolfgang-niedecken", label:"Porträt: Wolfgang Niedecken (SO1w2)"},
+        {route:"beruehmte-hillary-clinton", label:"Porträt: Hillary Clinton (SO1w2)"},
+        {route:"lebensmusterkompass/so1", label:"Lebensmusterkompass: SO1 – Gans"},
+      ])}
+    </div>
+  `);
+}
+
+export function stefanLoiblPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-stefan-loibl-portrait.jpg" alt="Stefan Loibl – Porträt" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Stefan Loibl</p>
+        <p class="krim-portrait-typ">SX5w6 &middot; Sexueller Typ 5 mit Sechserflügel</p>
+        <p class="krim-portrait-subtitle">Unternehmer, Autor und Podcaster, Mitgründer von immocation &ndash; Tierentsprechung: Igel</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Der Igel, der erst nachrechnet</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Igel steht im Enneagramm-Heilungskompass für die sexuelle Fünf. Er ist vorsichtig, beobachtet lange und schützt sich. Hat er aber Vertrauen gefasst, geht er erstaunlich entschlossen vor. Beim Weg von Stefan Loibl lässt sich dieses Bild an einem Thema anlegen, das viele Menschen nervös macht: dem Kauf einer Wohnung, um sie zu vermieten.</p>
+          <p class="vb-intro">Loibl ist Wirtschaftsinformatiker. Im Studium lernte er Marco Lücke kennen. Beide gingen in die Konzernwelt und blieben dort rund zehn Jahre. Ein Autorenprofil nennt für Loibl die Stationen IBM und Hilti als Projekt- und Finanzleiter; Lücke beschreibt die Rollen knapp so, dass er selbst in den Vertrieb ging und Stefan zum Finanzer wurde. Geld legte Loibl schon früh in Aktien an. In einem Podcast nennt er auch ein Ziel dahinter: „Ich wollte nicht bis Mitte 60 arbeiten.“</p>
+          <p class="vb-intro">Gegenüber Immobilien hatte er zunächst die verbreiteten Vorbehalte, etwa die Sorge vor Mietern, die nicht zahlen. Eine Veranstaltung über Vertriebsimmobilien mit Steuersparmodellen überzeugte ihn nicht. Später stellte er einen Bezug her, den er lange nicht gesehen hatte: Sein Großvater hatte als Unternehmer einen Einzelhandel aufgebaut und seinen Lebensabend mit Mieteinnahmen finanziert.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Die sexuelle Fünf: Öffnung über einen Menschen</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Die sexuelle Fünf gilt in der Subtypenlehre nach Naranjo als die Fünf, deren Thema das Vertrauen ist. Sie hält wie jede Fünf Abstand und geht sparsam mit ihren Kräften um. Zugleich sucht sie die eine Verbindung, in der sie sich ganz einlassen kann.</p>
+          <p class="vb-intro">Die folgende Deutung ist eine Lesart und kein Befund über Loibls Inneres. Auffällig ist, wie stark sein Einstieg an einer Person hängt. Lücke hatte in einem Blogbeitrag von einer Wohnung gelesen, die sich über die Miete selbst abbezahlt, und von der Hebelwirkung des Kredits. Nach Darstellung im Magazin AIZ ließ sich Stefan schnell überzeugen. Im Podcast nennt Loibl selbst zwei weitere Antriebe: den Wettbewerb mit dem Freund und die Sorge, eine Chance zu verpassen. Ungefähr zwei Monate nach dem Gespräch kaufte er seine erste Wohnung.</p>
+          <p class="vb-intro">Danach blieb es nicht beim Austausch von Tipps. Die beiden beschlossen, Vermögen gemeinsam aufzubauen, und gründeten dafür eine gemeinsame Holding. Eine Fünf teilt gewöhnlich ungern die Kontrolle über das, was ihr Sicherheit gibt. Hier liegt ein Teil davon bewusst bei einem zweiten Menschen, den er seit dem Studium kennt. Aus der Fünferperspektive lässt sich das als das Vertrauensthema des sexuellen Subtyps verstehen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Der Sechserflügel: Prüfen, absichern, Checkliste</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Sechserflügel bringt der Fünf den Blick für Risiken und den Wunsch nach einem geprüften Verfahren. Bei Loibl sind die beobachtbaren Spuren handfest. Das gemeinsame erste Investment von Ende 2015 wird mit genauen Zahlen erzählt: Kaufpreis 58.000 Euro, 7.000 Euro eigenes Geld, 256 Euro Rate an die Bank, 420 Euro Miete.</p>
+          <p class="vb-intro">Für Standorte zählte der erwartete Cashflow, Heidenheim an der Brenz ist ein Beispiel. Man muss nach seiner Darstellung nicht ständig vor Ort sein, wenn eine Wohnung vermietet ist. In Bonn ließen sie einen Studenten Besichtigungen nach ihrer Checkliste übernehmen. So wird aus persönlicher Anschauung ein Ablauf, den auch ein anderer ausführen kann.</p>
+          <p class="vb-intro">Die Altersvorsorge war das Motiv, das die beiden öffentlich nennen. Nach der Beschreibung ihres Buches bauten sie mit sechs kleinen Eigentumswohnungen innerhalb von zwei Jahren ihre eigene Rente auf. Das ist ihre Darstellung, und sie bezieht sich auf eine bestimmte Marktzeit. Als Aussage über künftige Erträge anderer taugt sie nicht. In der Lesart des Sechserflügels passt vor allem die Frage dahinter: Worauf kann ich mich später verlassen, wenn ich mich auf andere Zusagen nicht verlassen will?</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Die Substanz: Eine Rechnung, die andere nachvollziehen können</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Loibls fachlicher Beitrag liegt darin, eine unübersichtliche Entscheidung in prüfbare Schritte zu zerlegen. 2017 stellte ihn ein Fachblog als Controller vor, der in Wohnimmobilien investiert, und sprach mit ihm über „Excel für Immobilien“. Zu dem Angebot gehörte ein Rechenwerkzeug namens Immobilien Deal Optimizer, in einer freien und einer vollständigen Fassung, nutzbar auch mit LibreOffice und auf dem Mac. Wer so ein Blatt baut, muss festlegen, welche Größen über ein Angebot entscheiden und wie sie zusammenhängen. Die Berufserfahrung im Finanzcontrolling, die sein Autorenprofil hervorhebt, kommt hier zur Anwendung.</p>
+          <p class="vb-intro">Dazu trat das gemeinsame Buch „immocation – Die Do-it-yourself-Rente“, 2017 im Selbstverlag erschienen, mit gut 300 Seiten. Ein Teil begründet den Ansatz, der andere führt von der Suche über Prüfung, Kalkulation und Bankgespräch bis zum Notar und zum Eigentumsübergang. Eine Rezension auf dem Blog bookbeaches, die drei von fünf Sternen vergab, lobte den Praxisteil ausdrücklich. Den ersten Teil hielt sie für einseitig: Alternativen wie ETFs kämen kurz und abwertend vor, wissenschaftliche Grundlagen spielten kaum eine Rolle, und die Autoren hätten ein eigenes geschäftliches Interesse am Thema. Beides gehört zum Bild. Die Stärke liegt in der Anleitung, die Frage, ob eine vermietete Wohnung für einen bestimmten Menschen die richtige Anlage ist, beantwortet sie damit noch nicht.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Vom eigenen Wissen zur Plattform</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Auf YouTube begannen die beiden, von ihren Erfahrungen zu berichten, und die Sache wuchs schnell. immocation wurde nach Angaben des eigenen Shops 2016 von Lücke und Loibl gegründet. Die Konzernlaufbahn gaben sie auf. Heute gehören ein Podcast, Videos, ein Buch und ein Coaching-Programm dazu; das AIZ-Interview nennt 24 Coaches mit unterschiedlichen Strategien. Das Unternehmen beschreibt sich selbst als größte Ausbildungsplattform für private Immobilieninvestoren im deutschsprachigen Raum und spricht von fast hundert Mitarbeitenden. Als Ziel nennen die Gründer, das Investieren verständlicher zu erklären als die Angebote, die sie vorgefunden hatten.</p>
+          <p class="vb-intro">Für eine Fünf ist das ein weiter Weg. Wissen, das zunächst dem eigenen Schutz diente, wird öffentlich. Eine mögliche Lesart: Das Mikrofon fällt leichter, wenn es um eine Sache geht, die man durchdrungen hat, und wenn der vertraute Partner dabei ist. Bemerkenswert ist auch eine Angabe aus dem AIZ-Interview, nach der Stefan das Investieren in Immobilien eher als Hobby betrachtet. Das klingt nach jemandem, den der Gegenstand selbst beschäftigt.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallelen im selben Subtyp: Mark Zuckerberg, Blaise Pascal und Louis Klamroth</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Mit <a href="#beruehmte-mark-zuckerberg">Mark Zuckerberg (SX5w6)</a> verbindet Loibl im vorhandenen Porträt vor allem ein Motiv: Wesentliche Entscheidungen werden in einem sehr kleinen Kreis des Vertrauens getragen. Größe und Art der Unternehmen sind nicht vergleichbar. Das Porträt von <a href="#beruehmte-blaise-pascal">Blaise Pascal (SX5w6)</a> beschreibt, wie der Sechserflügel selbst eine große Frage in eine Abwägung von Gewinn und Verlust übersetzt. Bei Loibl geschieht das im Kleinen, bei Kaufpreis, Eigenkapital, Rate und Miete. <a href="#beruehmte-louis-klamroth">Louis Klamroth (SX5w6)</a> wird dort als jemand gelesen, der vor einem riskanten Schritt die Regeln klärt, die ihn schützen. Checkliste und gemeinsame Struktur bei Loibl haben eine verwandte Funktion.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Licht, Schatten und eine offene Frage</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Das Licht dieses Musters ist Verlässlichkeit im Konkreten. Aus Skepsis wird keine pauschale Ablehnung. Loibl prüft, probiert mit überschaubaren Objekten und hält fest, was er gelernt hat. Andere bekommen eine Rechnung und eine Reihenfolge in die Hand.</p>
+          <p class="vb-intro">Der mögliche Schatten liegt beim gleichen Werkzeug. Eine Tabelle zeigt nur, was jemand in sie einträgt. Annahmen über Miete, Zinsen, Reparaturen oder Leerstand können falsch sein, und ein sauber gerechnetes Ergebnis wirkt sicherer, als die Zukunft ist. Wer aus eigener Erfahrung lehrt, trägt außerdem die Versuchung, den eigenen Weg für den naheliegenden zu halten. Die Kritik der Rezension am einseitigen Begründungsteil berührt diesen Punkt. Ob und wie Loibl damit heute umgeht, geben die gelesenen Quellen nicht her.</p>
+          <p class="vb-intro">Der Entwicklungsweg der Fünf führt vom Sammeln und Absichern zum Teilnehmen, auch wo etwas unberechenbar bleibt. Beim sexuellen Subtyp mit Sechserflügel gehört dazu, Vertrauen zu schenken, ohne es vollständig durch Regeln ersetzen zu wollen. Die gemeinsame Holding und die offene Weitergabe des Gelernten lassen sich als solche Schritte lesen. Der Igel bleibt dabei ein Igel: Er rechnet nach, bevor er läuft.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/sx5", label:"SX5 – Der Igel: Subtyp-Profil"},
+        {route:"beruehmte-mark-zuckerberg", label:"Porträt: Mark Zuckerberg (SX5w6)"},
+        {route:"beruehmte-blaise-pascal", label:"Porträt: Blaise Pascal (SX5w6)"},
+        {route:"beruehmte-louis-klamroth", label:"Porträt: Louis Klamroth (SX5w6)"},
+        {route:"lebensmusterkompass/sx5", label:"Lebensmusterkompass: SX5 – Igel"},
+      ])}
+    </div>
+  `);
+}

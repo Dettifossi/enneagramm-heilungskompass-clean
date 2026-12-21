@@ -1424,45 +1424,46 @@ export function reinhardMeyPortraitPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-reinhard-mey-v2-portrait.jpg" alt="Reinhard Mey" class="krim-portrait-img" loading="lazy" />
         </div>
         <p class="krim-portrait-name">Reinhard Mey</p>
-        <p class="krim-portrait-typ">SO4w5 &middot; Sozialer Typ 4 mit Fünferflügel</p>
-        <p class="krim-portrait-subtitle">Deutscher Liedermacher, geb. 1942 in Berlin &ndash; Tierentsprechung: Gürteltier</p>
+        <p class="krim-portrait-typ">SO2w1 &middot; Sozialer Typ 2 mit Einserflügel</p>
+        <p class="krim-portrait-subtitle">Deutscher Liedermacher, geb. 1942 in Berlin &ndash; Tierentsprechung: Golden Retriever</p>
       </div>
       <div class="page-content">
 
-        <h2 class="vb-section">1. Das Gürteltier mit der Gitarre</h2>
+        <h2 class="vb-section">1. Der Golden Retriever mit der Gitarre</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Das <strong>Gürteltier</strong> ist das Tier der sozialen Vier: ein harter Panzer nach außen, darunter ein außergewöhnlich empfindsames Inneres. Reinhard Mey passt zu diesem Bild: Er ist seit über fünf Jahrzehnten einer der erfolgreichsten deutschen Liedermacher und hält sein Privatleben dennoch hinter einem dichten Panzer, während in seinen Liedern das Empfindsame offen liegt.</p>
-          <p class="vb-intro">Reinhard Mey wurde am 21. Dezember 1942 in Berlin geboren und besuchte das Französische Gymnasium. In den 1960er-Jahren sang er zunächst Chansons, trat in Frankreich als Frédérik Mey auf und kam erst von dort zurück zu deutschen Texten. Anfang der 1970er-Jahre setzte sich der Erfolg durch, mit Liedern wie &sbquo;Mein Achtel Lorbeerblatt&lsquo; (1972) und &sbquo;Über den Wolken&lsquo; (1974), das in einer ZDF-Wahl auf Platz vier der besten Lieder des Jahrhunderts kam. Er schrieb mehr als 500 Lieder und gilt als Alleingänger unter den deutschen Liedermachern.</p>
+          <p class="vb-intro">Der <strong>Golden Retriever</strong> ist das Tier der sozialen Zwei: Er wendet sich nicht einem Einzelnen zu, sondern allen, die gerade in Reichweite sind. Reinhard Mey steht seit über fünf Jahrzehnten mit seiner Gitarre auf der Bühne, ohne Show und ohne große Gesten. Seine Lieder handeln von Dingen, die viele Menschen kennen: vom Alltag und der Familie, vom Ärger mit Behörden und vom Abschied nach einem gemeinsamen Abend.</p>
+          <p class="vb-intro">Reinhard Mey wurde am 21. Dezember 1942 in Berlin geboren und legte 1963 am Französischen Gymnasium Abitur und Baccalauréat ab. In Frankreich trat er als Frédérik Mey auf und nahm dort mehrere Alben auf. In Deutschland gelang ihm 1971 der Durchbruch mit einer Live-Platte und dem Lied &sbquo;Der Mörder ist immer der Gärtner&lsquo;. &sbquo;Über den Wolken&lsquo; (1974) kam 2005 bei der ZDF-Wahl der besten Lieder des Jahrhunderts auf Platz vier. Insgesamt schrieb er mehr als 500 Lieder.</p>
         </blockquote>
 
-        <h2 class="vb-section">2. Die soziale Vier: Anderssein innerhalb der Gemeinschaft</h2>
+        <h2 class="vb-section">2. Die soziale Zwei: Zuwendung an ein ganzes Publikum</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Dr. Claudio Naranjo beschrieb die <strong>soziale Vier (SO4)</strong> mit dem Stichwort Scham: das Gefühl, nicht ganz dazuzugehören, bei gleichzeitigem Wunsch, von der Gemeinschaft doch gesehen zu werden. Bei Mey zeigt sich das in seiner Stellung im Musikgeschäft: Er passte nie in die Schlagerwelt, bediente nicht den Zeitgeschmack und blieb mit Gitarre, langen Textzeilen und leiser Ironie ein Einzelgänger, der trotzdem ein großes Publikum erreichte, über Generationen hinweg.</p>
-          <p class="vb-intro">Auch sein Protestlied &sbquo;Nein, meine Söhne geb&lsquo; ich nicht&lsquo; (1986) ist keine Parole für die Menge, sondern ein sehr persönliches Bekenntnis: Der Schutz der eigenen Kinder vor Krieg und staatlichem Zugriff. Das Anderssein richtet sich gegen Obrigkeit und Behörde, etwa im &sbquo;Antrag auf Erteilung eines Antragsformulars&lsquo;, und bleibt dabei der Gemeinschaft zugewandt.</p>
+          <p class="vb-intro">Dr. Claudio Naranjo nannte die soziale Zwei (SO2) den Subtyp der Ambition: Die Zuwendung gilt nicht der einen Beziehung, sondern einer Gemeinschaft, und aus ihr entsteht Ansehen. Bei Mey zeigt sich das in der Richtung seiner Lieder. Er singt seine Zuhörer an: den Zeugnistag, den Papierkrieg im &sbquo;Antrag auf Erteilung eines Antragformulars&lsquo;, den Abschied in &sbquo;Gute Nacht, Freunde&lsquo; (1972), der sich an das Publikum im Saal richtet. Er erzählt Erfahrungen, die seine Zuhörer aus dem eigenen Leben kennen, und gibt ihnen Worte dafür.</p>
+          <p class="vb-intro">Dass daraus Ansehen wurde, zeigt die ZDF-Wahl von 2005: Ein Lied von ihm gehört für viele zum gemeinsamen Liedgut. Auch das Leben abseits der Bühne ist beständig: 1977 heiratete er Hella Mey, Kinder und Familie standen bis in die frühen 1990er-Jahre im Mittelpunkt seiner Lieder, und das Paar lebt bis heute in Berlin-Frohnau.</p>
         </blockquote>
 
-        <h2 class="vb-section">3. Der Fünferflügel: Abstand, Genauigkeit und Vorbereitung</h2>
+        <h2 class="vb-section">3. Der Einserflügel: Genauigkeit und ein fester Maßstab</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Der <strong>Fünferflügel</strong> gibt der Vier Abstand und den Hang, eine Sache erst zu durchdringen und zu beherrschen, bevor sie nach außen geht. Bei Mey lässt sich damit seine Arbeitsweise in Verbindung bringen: Er erscheint rund fünf Stunden vor einem großen Auftritt in der Halle, macht einen gründlichen Soundcheck und spielt danach allein das gesamte Konzertprogramm einmal durch. Vor das Publikum tritt er erst, wenn alles geprüft ist.</p>
-          <p class="vb-intro">Dazu passt die Genauigkeit seiner Texte, die oft lange Zeilen haben und mit Sprache spielen. Auch das Fliegen, das ihn zu &sbquo;Über den Wolken&lsquo; trug, ist bei ihm keine bloße Schwärmerei: 1973 erwarb er die Privatpilotenlizenz, drei Jahre später die Instrumentenflugberechtigung, also die Fähigkeit, nach Instrumenten und Regeln zu navigieren. Das Lampenfieber bleibt trotzdem: &sbquo;Es ist jeden Abend da. Es ist der Motor, der mich antreibt … der Wettkampf mit mir selbst, der freie Fall, der Triumph über die Angst.&lsquo;</p>
+          <p class="vb-intro">Der <strong>Einserflügel</strong> gibt der Zwei einen inneren Maßstab für Richtig und Falsch und den Anspruch, eine Sache ordentlich zu machen. Bei Mey lässt sich das am Fliegen ablesen, das ihn zu &sbquo;Über den Wolken&lsquo; brachte: 1973 erwarb er die Privatpilotenlizenz, drei Jahre später die Instrumentenflugberechtigung, 1982 die Lizenz für Hubschrauber und 1984 die Berechtigung zum Kunstflug. Instrumentenflug verlangt, festen Verfahren und Regeln genau zu folgen.</p>
+          <p class="vb-intro">Dazu passt seine Vorbereitung auf Konzerte. Nach Aufzeichnungen von ihm erscheint er rund fünf Stunden vor einem großen Auftritt in der Halle, macht einen gründlichen Soundcheck und spielt das gesamte Programm einmal allein durch. Das Lampenfieber beschreibt er als Antrieb: &sbquo;Es ist jeden Abend da. Es ist der Motor, der mich antreibt … der Wettkampf mit mir selbst, der freie Fall, der Triumph über die Angst.&lsquo;</p>
+          <p class="vb-intro">Derselbe Maßstab zeigt sich in seinen Haltungen. Pazifistische Lieder wie &sbquo;Nein, meine Söhne geb&lsquo; ich nicht&lsquo; ziehen sich durch sein Werk, seit den 1990er-Jahren immer häufiger. Er lebt vegetarisch, setzt sich für den Tierschutz ein und schrieb Lieder wie &sbquo;Die Würde des Schweins ist unantastbar&lsquo;. Mit &sbquo;Die Kinder von Izieu&lsquo; erinnert er an Kinder, die Opfer der NS-Verbrechen wurden. Die Fürsorge der Zwei reicht hier über das Publikum hinaus zu denen, die sich nicht selbst wehren können.</p>
         </blockquote>
 
-        <h2 class="vb-section">4. Der Verlust des Sohnes: Was hinter dem Panzer bleibt</h2>
+        <h2 class="vb-section">4. Sanft im Ton, fest in der Sache</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">2009 erlitt Meys Sohn Maximilian eine schwere Lungenentzündung, die ihn ins Koma versetzte; er starb 2014 im Alter von 32 Jahren, ohne das Bewusstsein wiedererlangt zu haben. Mey machte den Verlust nie zum öffentlichen Dauerthema, verarbeitete ihn aber in dem Lied &sbquo;Du bist ein Riese, Max!&lsquo;, auch mit dem Gedanken, wie Eltern ihre Kinder durch Erziehung oft klein statt groß werden lassen. Das zutiefst Persönliche blieb geschützt, in der Kunst durfte es sichtbar werden.</p>
-          <p class="vb-intro">Sein erklärtes erzieherisches Prinzip, den Söhnen viel Freiraum zu lassen und sie &sbquo;sein zu lassen&lsquo;, passt zu einer Vier, die das eigene Anderssein schätzt und es anderen zugesteht.</p>
+          <p class="vb-intro">Dem Ansehen bei den Zuhörern gilt Meys Aufmerksamkeit, auch wenn Kritik kommt. Nach seiner Goldenen Schallplatte 1971 galt er manchen als kommerziell, linke Kritiker nannten ihn einen &sbquo;Rückzugslyriker&lsquo;. Er schrieb 1972 &sbquo;Mein Achtel Lorbeerblatt&lsquo;. Auch seinen Spott über Handwerker, Regietheater und Politiker trägt er mit leiser Ironie vor.</p>
+          <p class="vb-intro">Wo sein Maßstab berührt ist, gibt er nicht nach. Bei seinem Lied &sbquo;Sei wachsam&lsquo; strich er eine umstrittene Zeile nicht und zog sich deshalb für mehrere Jahre als Moderator von &sbquo;Songs an einem Sommerabend&lsquo; zurück. So wirkt die soziale Zwei mit Einserflügel: nach außen zugewandt und verbindlich, innen fest bei dem, was sie für richtig hält.</p>
         </blockquote>
 
-        <h2 class="vb-section">5. Nähe und Rückzug</h2>
+        <h2 class="vb-section">5. Der Verlust des Sohnes</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Hell ist bei Mey die Verbindung von Tiefe und Reichweite: &sbquo;Gute Nacht, Freunde&lsquo;, &sbquo;Über den Wolken&lsquo; und viele weitere wurden fester Bestandteil des deutschsprachigen Liedguts, weil in ihnen echtes Gefühl und sorgfältige Arbeit zusammenkommen.</p>
-          <p class="vb-intro">Die Anspannung dahinter ist der andere Teil: Auch nach Tausenden Konzerten bleibt das Lampenfieber unverändert stark, und der Anspruch, vor sich selbst zu bestehen, muss vor jedem Auftritt neu eingelöst werden. Der Wunsch, gesehen zu werden, und der Schutz des Privaten stehen dabei nebeneinander, wie es bei einer sozialen Vier mit Fünferflügel zu erwarten ist.</p>
+          <p class="vb-intro">Meys Sohn Maximilian, geboren 1982, lag rund fünf Jahre im Wachkoma und starb im Mai 2014 mit 32 Jahren. Das Album &sbquo;Mairegen&lsquo; brachte Mey 2010 wegen der Krankheit seines Sohnes ohne jede Werbung heraus. Er verzichtete damit auf das, was im Musikgeschäft üblich ist, und stellte die Familie vor die Öffentlichkeit.</p>
+          <p class="vb-intro">Hier zeigt sich eine Seite, die man bei einem Künstler mit großem Publikum leicht übersieht: Er trägt eine Last still, ohne Klage nach außen. Mey stand in diesen Jahren weiter auf der Bühne und veröffentlichte 2013 das Album &sbquo;dann mach&lsquo;s gut&lsquo;.</p>
         </blockquote>
 
-        <h2 class="vb-section">6. Liedermacher im selben Subtyp</h2>
+        <h2 class="vb-section">6. Parallelen im selben Subtyp</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-leonard-cohen">Leonard Cohen</a> (SO4w5) teilt mit Mey den Fünferflügel: Auch bei ihm steht der Text im Mittelpunkt, und auch er hielt Abstand zum Betrieb, obwohl seine Lieder Millionen erreichten.</p>
-          <p class="vb-intro">Einen aufschlussreichen Gegenpol bildet <a href="javascript:void(0)" data-route="beruehmte-cat-stevens">Cat Stevens / Yusuf Islam</a> (SO4w3): ebenfalls ein Liedermacher mit sanfter, sehr persönlicher Stimme, bei dem aber der Dreierflügel stärker auf Wirkung und Suche nach Erfolg zielt, während Mey bei Vorbereitung und Genauigkeit bleibt.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-bob-marley">Bob Marley</a> (SO2w1) richtete seine Lieder ebenfalls an eine ganze Gemeinschaft statt an Einzelne. Bei beiden ist die Musik der Weg, Zuwendung und Haltung an viele Menschen zugleich weiterzugeben.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-albert-schweitzer">Dr. Albert Schweitzer</a> (SO2w1) war Organist und Arzt und trat für die &sbquo;Ehrfurcht vor dem Leben&lsquo; ein. Meys Einsatz für den Tierschutz und gegen den Krieg folgt einem verwandten Maßstab.</p>
         </blockquote>
 
       </div>
@@ -1471,9 +1472,10 @@ export function reinhardMeyPortraitPage() {
       ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
       ${relatedLinks([
         {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
-        {route:"subtype/so4", label:"SO4 – Das Gürteltier: Subtyp-Profil"},
-        {route:"beruehmte-leonard-cohen", label:"Porträt: Leonard Cohen (SO4w5) – derselbe Subtyp"},
-        {route:"beruehmte-cat-stevens", label:"Porträt: Cat Stevens / Yusuf Islam (SO4w3)"},
+        {route:"subtype/so2", label:"SO2 – Der Golden Retriever: Subtyp-Profil"},
+        {route:"beruehmte-bob-marley", label:"Porträt: Bob Marley (SO2w1) – derselbe Subtyp"},
+        {route:"beruehmte-albert-schweitzer", label:"Porträt: Dr. Albert Schweitzer (SO2w1)"},
+        {route:"beruehmte-leonard-cohen", label:"Porträt: Leonard Cohen (SO4w5)"},
       ])}
     </div>
   `);
@@ -3321,9 +3323,9 @@ export function janJosefLiefersPortraitPage() {
           <p class="vb-intro">Das Licht liegt in Humor, Vielseitigkeit und Tatkraft, mit der Liefers eine Gemeinschaft mitreißt. Der Schatten des Siebeners liegt darin, Unangenehmes mit Witz zu überspielen; beim Sechserflügel kommt die Empfindlichkeit gegenüber Ablehnung hinzu.</p>
         </blockquote>
 
-        <h2 class="vb-section">8. Parallelen im selben Subtyp: Max Müller und Rowan Atkinson</h2>
+        <h2 class="vb-section">8. Parallele im selben Subtyp: Rowan Atkinson</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-max-mueller">Max Müller</a> (SO7w6) ist als Polizeihauptmeister Michi Mohr ebenfalls über zwei Jahrzehnte Teil eines festen Serien-Ensembles und dient dem Ganzen aus der zweiten Reihe. <a href="javascript:void(0)" data-route="beruehmte-rowan-atkinson">Rowan Atkinson</a> (SO7w6) teilt mit Liefers den Sechserflügel und die Verbindung aus Komik und Perfektion.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-rowan-atkinson">Rowan Atkinson</a> (SO7w6) teilt mit Liefers den Sechserflügel und die Verbindung aus Komik und Perfektion.</p>
         </blockquote>
 
         <h2 class="vb-section">9. Stand im November 2026</h2>
@@ -3340,7 +3342,6 @@ export function janJosefLiefersPortraitPage() {
         {route:"subtype/so7", label:"SO7 – Der Biber: Subtyp-Profil"},
         {route:"lebensmusterkompass/so7", label:"Lebensmusterkompass: SO7 – Biber"},
         {route:"beruehmte-axel-prahl", label:"Porträt: Axel Prahl (SE9w8) – Thiel im Münsteraner Tatort"},
-        {route:"beruehmte-max-mueller", label:"Porträt: Max Müller (SO7w6)"},
         {route:"beruehmte-rowan-atkinson", label:"Porträt: Rowan Atkinson (SO7w6)"},
         {route:"beruehmte-anna-loos", label:"Porträt: Anna Loos (SX6w7) – Schauspielerin und Sängerin"},
       ])}

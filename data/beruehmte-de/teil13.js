@@ -3265,52 +3265,53 @@ export function maxMuellerPortraitPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-max-mueller-portrait.jpg" alt="Max Müller – Porträt" class="krim-portrait-img" loading="lazy" onerror="this.onerror=null;this.src='/assets/portraits/beruehmte-max-mueller-portrait.jpg'" />
         </div>
         <p class="krim-portrait-name">Max Müller</p>
-        <p class="krim-portrait-typ">SO7w6 &middot; Sozialer Typ 7 mit Sechserflügel</p>
-        <p class="krim-portrait-subtitle">Schauspieler und Sänger, geb. 1965 in Klagenfurt &ndash; Tierentsprechung: Biber</p>
+        <p class="krim-portrait-typ">SE6w7 &middot; Selbsterhaltender Typ 6 mit Siebenerflügel</p>
+        <p class="krim-portrait-subtitle">Schauspieler und Sänger, geb. 1965 in Klagenfurt &ndash; Tierentsprechung: Kaninchen</p>
       </div>
       <div class="page-content">
 
-        <h2 class="vb-section">1. Der Biber aus Kärnten: ein Bariton wird Streifenpolizist</h2>
+        <h2 class="vb-section">1. Das Kaninchen aus Kärnten: ein Bariton wird Streifenpolizist</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Der <strong>Biber</strong> baut unermüdlich, und zwar nicht für sich allein, sondern für die Gemeinschaft, die in seinem Revier lebt. Max Müller wurde am 12. März 1965 in Klagenfurt am Wörthersee geboren. Nach Angaben von Porträts studierte er an der Hochschule für Musik und darstellende Kunst in Wien Schauspiel und Gesang. Er ist ausgebildeter Opernsänger in der Stimmlage Bariton; sein Debüt als lyrischer Bariton gab er 2002 beim Carinthischen Sommer.</p>
+          <p class="vb-intro">Das <strong>Kaninchen</strong> hat seinen Bau gern in der Nähe vertrauter Wege und kommt am liebsten dann heraus, wenn es sich auskennt. Max Müller wurde am 12. März 1965 in Klagenfurt am Wörthersee geboren. Nach Angaben von Porträts studierte er an der Hochschule für Musik und darstellende Kunst in Wien Schauspiel und Gesang. Er ist ausgebildeter Opernsänger in der Stimmlage Bariton; sein Debüt als lyrischer Bariton gab er 2002 beim Carinthischen Sommer.</p>
           <p class="vb-intro">Dem breiten Fernsehpublikum ist er als Polizeihauptmeister Michael ›Michi‹ Mohr in der ZDF-Serie ›Die Rosenheim-Cops‹ bekannt, einer Rolle, die er seit dem Start der Serie 2002 spielt. Die Quellen weichen hier leicht ab: Eine nennt schon das Jahr 2000 für die ersten Dreharbeiten.</p>
         </blockquote>
 
-        <h2 class="vb-section">2. Der soziale Siebener: Lebensfreude im Dienst der Gruppe</h2>
+        <h2 class="vb-section">2. Die selbsterhaltende Sechs: Halt im Vertrauten</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Der <strong>soziale Siebener</strong> gilt als der <em>Kontratyp</em> (Gegentyp) der Sieben: Statt Genuss und Vergnügen für sich zu suchen, stellt er Lebensfreude, Einsatz und Planung in den Dienst einer Gemeinschaft. Claudio Naranjo sprach hier von <em>Opfer</em> (Sacrifice): Der Vergnügungssucher opfert das eigene Vergnügen, um dazuzugehören und gebraucht zu werden. Im Lebensmusterkompass dieser App steht dafür der Biber: rastloses Bauen im Dienst eines größeren Ganzen.</p>
-          <p class="vb-intro">Müller verkörpert diesen Zug in seiner Rolle wie im Beruf. Mohr ist der Mann der Streife und des Reviers, der Polizeihauptmeister, nicht der Kommissar und nicht der Star, ein Mann der Pflicht und der Gemeinschaft, der aus der zweiten Reihe heraus dem Ganzen dient.</p>
+          <p class="vb-intro">Die Sechs sucht Sicherheit, weil sie weiß, wie schnell sie fehlen kann. Die <strong>selbsterhaltende Sechs (SE6)</strong> nannte Claudio Naranjo den Subtyp der <em>Wärme</em>: Sie findet Halt in einem überschaubaren Kreis von Menschen und in verlässlichen Abläufen, und sie gewinnt diesen Halt, indem sie selbst zugewandt und verlässlich ist.</p>
+          <p class="vb-intro">Bei Müller zeigt sich das in seiner Rolle wie im Beruf. Eine Serie mit festem Ensemble, ein vertrautes Revier, wiederkehrende Abläufe: Darin ist er seit mehr als zwei Jahrzehnten zu Hause. Mohr ist der Mann der Streife, der Polizeihauptmeister, nicht der Kommissar und nicht der Star, ein Mensch, auf den sich die anderen verlassen können.</p>
         </blockquote>
 
-        <h2 class="vb-section">3. Der Sechserflügel: Treue und Verlässlichkeit</h2>
+        <h2 class="vb-section">3. Der Siebenerflügel: Leichtigkeit und eine zweite Welt</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Der <strong>Sechserflügel (w6)</strong> bringt Loyalität, Verbindlichkeit und das Bedürfnis nach festem Boden. Das zeigt sich in der Treue zu einer einzigen Serie über mehr als zwei Jahrzehnte und in einer bemerkenswerten Entscheidung, über die Medien 2026 berichteten: Müller reduziert seine Drehtage, um sich stärker um seine Mutter zu kümmern, die in einem Pflegeheim bei Wien lebt. Sein Vater sei verstorben, und die Mutter brauche ihn jetzt. Die Figur Michi Mohr soll dennoch weiter in der Serie auftreten. Verlässlichkeit gegenüber dem Beruf und gegenüber der Familie liegen hier nebeneinander.</p>
+          <p class="vb-intro">Der <strong>Siebenerflügel (w7)</strong> gibt der vorsichtigen Sechs Beweglichkeit, Freundlichkeit und Freude an mehreren Möglichkeiten. Bei Müller passt dazu die musikalische Seite: Er ist ausgebildeter Bariton, spielt Klavier und Gitarre und pflegt diese zweite Welt neben der Serie. Auch die Wärme, mit der er seine Figur spielt, gehört hierher.</p>
         </blockquote>
 
-        <h2 class="vb-section">4. Die Substanz: aus einer Nebenrolle die Rolle des Lebens gemacht</h2>
+        <h2 class="vb-section">4. Die Substanz: aus einer kleinen Rolle die Rolle des Lebens gemacht</h2>
         <blockquote class="vb-blockquote">
           <p class="vb-intro">Nach Medienberichten bewarb sich Müller ursprünglich für eine ganz andere Rolle, die des Kommissars an der Seite von Joseph Hannesschläger, und erhielt stattdessen die zunächst kleine Rolle eines Polizisten. Er machte daraus eine Figur, die über ein Vierteljahrhundert trägt: einen Polizisten, der im Ensemble als verlässlicher Rückhalt wirkt. Das ist handwerklich nicht trivial. Eine Figur, die nicht im Zentrum der Handlung steht, über Jahre lebendig zu halten, verlangt Genauigkeit im Kleinen: Timing, Wärme und ein Gespür dafür, wann man im Bild nur da sein darf.</p>
-          <p class="vb-intro">Dazu kommt seine musikalische Seite: Als ausgebildeter Bariton, der Klavier und Gitarre spielt, bringt er eine zweite Welt mit, die er neben der Serie pflegt. 2017 erhielt er gemeinsam mit seinen Kollegen <a href="javascript:void(0)" data-route="beruehmte-marisa-burger">Marisa Burger</a> und <a href="javascript:void(0)" data-route="beruehmte-alexander-duda">Alexander Duda</a> die Bayerische Staatsmedaille für Innere Sicherheit (›Stern der Sicherheit‹), 2019 nach Berichten außerdem eine Auszeichnung der Gewerkschaft der Polizei Hessen.</p>
+          <p class="vb-intro">2017 erhielt er gemeinsam mit seinen Kollegen <a href="javascript:void(0)" data-route="beruehmte-marisa-burger">Marisa Burger</a> und <a href="javascript:void(0)" data-route="beruehmte-alexander-duda">Alexander Duda</a> die Bayerische Staatsmedaille für Innere Sicherheit (›Stern der Sicherheit‹), 2019 nach Berichten außerdem eine Auszeichnung der Gewerkschaft der Polizei Hessen.</p>
         </blockquote>
 
-        <h2 class="vb-section">5. Das Opfer für die Familie</h2>
+        <h2 class="vb-section">5. Da sein für die Familie</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Für einen sozialen Siebener ist es aufschlussreich, dass sein sichtbarster Verzicht nicht der Gruppe am Set, sondern der Familie gilt: Er nimmt sich bewusst zurück, damit er bei seiner Mutter sein kann. Der Siebener, der sonst Freiheit und Möglichkeiten liebt, entscheidet sich hier für Bindung. Er selbst begründet es schlicht mit der Notwendigkeit.</p>
+          <p class="vb-intro">2026 berichteten Medien, dass Müller seine Drehtage reduziert, um sich stärker um seine Mutter zu kümmern, die in einem Pflegeheim bei Wien lebt. Sein Vater sei verstorben, und die Mutter brauche ihn jetzt. Die Figur Michi Mohr soll dennoch weiter in der Serie auftreten.</p>
+          <p class="vb-intro">Hier wird sichtbar, was die selbsterhaltende Sechs trägt: Bindung ist für sie gelebte Verlässlichkeit. Er gibt das Vertraute im Beruf nicht auf und ist zugleich dort, wo seine Familie ihn braucht. Er selbst begründet es schlicht mit der Notwendigkeit.</p>
         </blockquote>
 
-        <h2 class="vb-section">6. Licht und Schatten des sozialen Siebeners mit Sechserflügel</h2>
+        <h2 class="vb-section">6. Licht und Schatten der selbsterhaltenden Sechs mit Siebenerflügel</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Das Licht liegt in der Wärme, der Hilfsbereitschaft und der Treue, mit der Müller einer Figur und einer Gemeinschaft dient. Der Schatten des sozialen Siebeners liegt darin, die eigenen Wünsche und das eigene Vergnügen zu lange zurückzustellen, damit niemand enttäuscht wird, und Unangenehmes mit Freundlichkeit zu überspielen.</p>
+          <p class="vb-intro">Das Licht liegt in der Wärme, der Treue und der Verlässlichkeit, mit der Müller einer Figur, einem Ensemble und seiner Familie verbunden bleibt. Der Siebenerflügel bringt Leichtigkeit dazu. Der Schatten der selbsterhaltenden Sechs liegt allgemein darin, das Gewohnte aus Vorsicht länger festzuhalten, als es guttut, und die eigene Sorge hinter Freundlichkeit zu verbergen.</p>
         </blockquote>
 
-        <h2 class="vb-section">7. Parallelen im selben Subtyp: Rowan Atkinson und Paul Ronzheimer</h2>
+        <h2 class="vb-section">7. Parallelen im selben Typ: Katie Couric und Milan Peschel</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-rowan-atkinson">Rowan Atkinson</a> (SO7w6) teilt mit Müller den Sechserflügel und das Muster ›Zugehörigkeit statt Ausbruch‹, nur dass Atkinson es in Komik verwandelt. <a href="javascript:void(0)" data-route="beruehmte-paul-ronzheimer">Paul Ronzheimer</a> (SO7w6) zeigt den Biber, der dort baut, wo andere nicht hinkommen: ebenfalls kein Mann des Rampenlichts um seiner selbst willen, sondern ein Dienender am Werk. <a href="javascript:void(0)" data-route="beruehmte-jan-josef-liefers">Jan Josef Liefers</a> (SO7w6) schließlich ist als Boerne im Münsteraner ›Tatort‹ ebenfalls seit über zwanzig Jahren Teil eines festen Serien-Tandems.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-katie-couric">Katie Couric</a> (SE6w7) zeigt, wie die Sorge um die eigenen Menschen bei diesem Subtyp zum Handeln wird: Nach dem Darmkrebstod ihres Mannes setzte sie sich öffentlich für die Vorsorge ein. <a href="javascript:void(0)" data-route="beruehmte-milan-peschel">Milan Peschel</a> (SE6w5), ebenfalls Schauspieler, fand über viele Jahre im Ensemble der Berliner Volksbühne ein Haus und nennt seine Familie eine Grundierung seines Lebens. Mit dem Fünferflügel ist er der nüchterne Beobachter, Müller mit dem Siebenerflügel der Zugewandtere und Beschwingtere.</p>
         </blockquote>
 
         <h2 class="vb-section">8. Stand im November 2026</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Müller spielt weiterhin Michi Mohr, seit 2026 mit reduzierten Drehtagen. Zum Ensemble gehört auch <a href="javascript:void(0)" data-route="beruehmte-igor-jeftic">Igor Jeftić</a> als Hauptkommissar Sven Hansen. Müller ist ein sozialer Siebener mit Sechserflügel (SO7w6): Das zeigen Lebenslauf und Rolle im Enneagramm-Profiling-System von David L. Rathmer. Der Drehbeginn und einzelne Auszeichnungen werden in den Quellen nicht einheitlich angegeben.</p>
+          <p class="vb-intro">Müller spielt weiterhin Michi Mohr, seit 2026 mit reduzierten Drehtagen. Zum Ensemble gehört auch <a href="javascript:void(0)" data-route="beruehmte-igor-jeftic">Igor Jeftić</a> als Hauptkommissar Sven Hansen. Müller ist eine selbsterhaltende Sechs mit Siebenerflügel (SE6w7): Das zeigen Lebenslauf und Rolle im Enneagramm-Profiling-System von David L. Rathmer. Der Drehbeginn und einzelne Auszeichnungen werden in den Quellen nicht einheitlich angegeben.</p>
         </blockquote>
 
       </div>
@@ -3319,14 +3320,81 @@ export function maxMuellerPortraitPage() {
       ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
       ${relatedLinks([
         {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
-        {route:"subtype/so7", label:"SO7 – Der Biber: Subtyp-Profil"},
-        {route:"lebensmusterkompass/so7", label:"Lebensmusterkompass: SO7 – Biber"},
-        {route:"beruehmte-rowan-atkinson", label:"Porträt: Rowan Atkinson (SO7w6)"},
-        {route:"beruehmte-paul-ronzheimer", label:"Porträt: Paul Ronzheimer (SO7w6)"},
+        {route:"subtype/se6", label:"SE6 – Das Kaninchen: Subtyp-Profil"},
+        {route:"lebensmusterkompass/se6", label:"Lebensmusterkompass: SE6 – Kaninchen"},
+        {route:"beruehmte-katie-couric", label:"Porträt: Katie Couric (SE6w7)"},
+        {route:"beruehmte-milan-peschel", label:"Porträt: Milan Peschel (SE6w5)"},
         {route:"beruehmte-marisa-burger", label:"Porträt: Marisa Burger (SX3w2)"},
         {route:"beruehmte-alexander-duda", label:"Porträt: Alexander Duda (SE2w1)"},
         {route:"beruehmte-igor-jeftic", label:"Porträt: Igor Jeftić (SO1w2)"},
         {route:"beruehmte-axel-prahl", label:"Porträt: Axel Prahl (SE9w8) – Kommissar Thiel im Münsteraner Tatort"},
+      ])}
+    </div>
+  `);
+}
+
+export function michaelCainePortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-michael-caine-portrait.jpg" alt="Michael Caine – Porträt" class="krim-portrait-img" loading="lazy" onerror="this.onerror=null;this.src='/assets/portraits/beruehmte-michael-caine-portrait.jpg'" />
+        </div>
+        <p class="krim-portrait-name">Sir Michael Caine</p>
+        <p class="krim-portrait-typ">SX4w3 &middot; Sexueller Typ 4 mit Dreierflügel</p>
+        <p class="krim-portrait-subtitle">Britischer Schauspieler, 1933&ndash;2026 &ndash; &rsaquo;The Ipcress File&lsaquo;, &rsaquo;Alfie&lsaquo;, &rsaquo;Hannah and Her Sisters&lsaquo; &ndash; Tierentsprechung: Chihuahua</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Der Chihuahua aus Rotherhithe: das Arbeiterkind, das nicht klein bleiben wollte</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der <strong>Chihuahua</strong> ist klein, aber er tritt auf, als gehöre ihm der Raum. Michael Caine wurde am 14. März 1933 als Maurice Joseph Micklewhite im St Olave&rsquo;s Hospital in Rotherhithe im Osten Londons geboren. Sein Vater war Träger auf dem Fischmarkt, seine Mutter Putzfrau. Die Familie lebte in Armut im Süden der Stadt, im Krieg wurde das Kind aufs Land evakuiert. Beim Wehrdienst kam er in den Koreakrieg; danach stand er in der Provinz auf der Bühne. Den Künstlernamen, mit dem er berühmt wurde, nahm er von einem Kinoplakat des Films &rsaquo;The Caine Mutiny&lsaquo;, zuerst hatte er sich Michael Scott genannt, doch der Name war schon vergeben.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Die sexuelle Vier: der Kampf um den eigenen Platz</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Die Vier fühlt sich anders und sucht den Ausdruck, der dieses Anderssein sichtbar macht. Die <strong>sexuelle Vier (SX4)</strong> nannte Claudio Naranjo den Subtyp des ›Konkurrenzneids‹ (Competition): Sie vergleicht sich mit denen, die scheinbar mehr haben, und setzt dem eine Intensität entgegen, die keine Halbheiten kennt. Bei Caine ist das der Wille, in einer Branche zu bestehen, in der die Klasse über die Rolle entschied. Er kam als Cockney, als Sohn der Londoner Arbeiterviertel, in eine Welt vornehmer Akzente und behielt seine Sprache, bis sie zum Markenzeichen wurde.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Der Dreierflügel: Fleiß, Wirkung und Erfolg</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der <strong>Dreierflügel (w3)</strong> gibt der Vier Zielstrebigkeit und den Blick auf die Wirkung. Caine war kein Träumer der Außenseiterrolle: Er arbeitete, nach Berichten in rund 160 Filmen über sechs Jahrzehnte, und er sprach offen darüber, dass die Alternative zum Beruf für ihn die Fabrik gewesen wäre. Er schrieb Erinnerungsbücher, gab eine Lehrreihe über das Spiel vor der Kamera (›Acting in Film‹, ›Schauspielen im Film‹) und beteiligte sich 1976 mit Peter Langan an der Londoner Brasserie ›Langan&rsquo;s‹. Der Außenseiter wollte dazugehören, ohne sich zu verbiegen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Die Substanz: Zurückhaltung vor der Kamera</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Was Caine auszeichnet, ist die Kunst des Weglassens. In ›Zulu‹ (1964) spielte er den Leutnant Bromhead, in ›The Ipcress File‹ (1965) den Agenten Harry Palmer, einen Spion mit Brille und Arbeiterherkunft, der kocht und über die Bürokratie schimpft, ein Gegenentwurf zu James Bond. ›Alfie‹ (1966) machte ihn international bekannt: Er wendet sich als Frauenheld direkt an die Kamera und erzählt dem Publikum sein Leben, bis das Lachen im Hals stecken bleibt (Oscar-Nominierung). Es folgten der kalte Gangster in ›Get Carter‹ (1971), das Duell mit Laurence Olivier in ›Sleuth‹ (1972), ›The Man Who Would Be King‹ (1975) an der Seite von Sean Connery und der Lehrer in ›Educating Rita‹ (1983).</p>
+          <p class="vb-intro">Zweimal gewann er den Oscar als bester Nebendarsteller, für ›Hannah and Her Sisters‹ (1986) und ›The Cider House Rules‹ (1999); insgesamt wurde er sechsmal nominiert. In seiner späteren Laufbahn war er der Butler Alfred in Christopher Nolans ›Batman‹-Trilogie und ein verlässlicher Gast in Nolans Filmen wie ›The Prestige‹, ›Inception‹ und ›Interstellar‹. Sein bekannter Rat an junge Schauspieler, vor der Kamera nicht zu blinzeln und die Szene klein zu halten, fasst seine Technik zusammen: Die Wirkung entsteht durch Ruhe. Im Jahr 2000 wurde er zum Ritter geschlagen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Parallelen im selben Subtyp: Charlie Chaplin, James Dean und Prince</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Die engste Parallele ist <a href="javascript:void(0)" data-route="beruehmte-charlie-chaplin">Charlie Chaplin</a> (SX4w3): Auch er kam aus dem armen London und verwandelte die Herkunft in Wirkung. <a href="javascript:void(0)" data-route="beruehmte-james-dean">James Dean</a> (SX4w3) machte sein Anderssein zur Rebellenfigur, <a href="javascript:void(0)" data-route="beruehmte-prince-rogers-nelson">Prince</a> (SX4w3) setzte dem Konkurrenzdruck eine eigene Welt entgegen. Caine ist der Ruhigste dieser Reihe: Wo die anderen laut anders sind, macht er das Anderssein zur Beiläufigkeit.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Licht und Schatten der sexuellen Vier mit Dreierflügel</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Das Licht liegt im Humor, mit dem Caine über sich selbst und die eigene Herkunft sprach, und in der Treue: 1973 heiratete er Shakira Baksh, die Ehe hielt bis zu seinem Tod, über fünfzig Jahre. Aus einer ersten Ehe mit der Schauspielerin Patricia Haines stammt seine Tochter Dominique. Der Schatten der Vier ist das Gefühl, nicht dazuzugehören, und der Dreierflügel macht daraus Leistung. Sein Halbbruder David, der an Epilepsie litt, lebte jahrelang in einer Anstalt, was die Familie verschwieg; Caine hat das später öffentlich gemacht. Auch dass er in jungen Jahren stark rauchte und trank, hat er nicht verschwiegen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Tod und Einordnung</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Nach &rsaquo;The Great Escaper&lsaquo; (2023) erklärte Caine seinen Abschied vom Schauspielen. Sir Michael Caine starb am 1. Dezember 2026 im Alter von 93 Jahren zu Hause in London, nach der Mitteilung der Familie friedlich und im Beisein seiner Frau Shakira, seiner Kinder und Enkel. Der Junge aus Rotherhithe, der nicht klein bleiben wollte, hat seine Vier in Leistung verwandelt und dabei den Humor behalten.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/sx4", label:"SX4 – Der Chihuahua: Subtyp-Profil"},
+        {route:"lebensmusterkompass/sx4", label:"Lebensmusterkompass: SX4 – Chihuahua"},
+        {route:"beruehmte-charlie-chaplin", label:"Porträt: Charlie Chaplin (SX4w3)"},
+        {route:"beruehmte-james-dean", label:"Porträt: James Dean (SX4w3)"},
+        {route:"beruehmte-prince-rogers-nelson", label:"Porträt: Prince (SX4w3)"},
       ])}
     </div>
   `);

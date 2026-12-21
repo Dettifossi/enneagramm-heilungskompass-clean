@@ -1,6 +1,6 @@
 // Register der nachladbaren Datenblöcke (muss vor den Einträgen in _LAZY_DATA stehen)
 const _LAZY_DATA = {};
-import { registerEntries, registerEntriesEN } from "./data/register.js?v=526";
+import { registerEntries, registerEntriesEN } from "./data/register.js?v=550";
 import { psychogrammErklaerung, psychogrammDaten } from "./data/psychogramme-erklaerung.js?v=3";
 
 // ── Porträt-Seiten werden erst beim Aufruf geladen (statt alle beim Start) ─────────
@@ -137,6 +137,14 @@ const ninaChubaPortraitPage = () => _lazyPage("./data/beruehmte-de/teil1.js", "n
 const pierceBrosnanPortraitPage = () => _lazyPage("./data/beruehmte-de/teil1.js", "pierceBrosnanPortraitPage");
 const jeanMaraisPortraitPage = () => _lazyPage("./data/beruehmte-de/teil14.js", "jeanMaraisPortraitPage");
 const martinaGedeckPortraitPage = () => _lazyPage("./data/beruehmte-de/teil6.js", "martinaGedeckPortraitPage");
+const stefanLoiblPortraitPage = () => _lazyPage("./data/beruehmte-de/teil15.js", "stefanLoiblPortraitPage");
+const paulinaKrasaPortraitPage = () => _lazyPage("./data/beruehmte-de/teil15.js", "paulinaKrasaPortraitPage");
+const edYardeniPortraitPage = () => _lazyPage("./data/beruehmte-de/teil15.js", "edYardeniPortraitPage");
+const reeveCollinsPortraitPage = () => _lazyPage("./data/beruehmte-de/teil15.js", "reeveCollinsPortraitPage");
+const saffronBurrowsPortraitPage = () => _lazyPage("./data/beruehmte-de/teil15.js", "saffronBurrowsPortraitPage");
+const lisaMariaPotthoffPortraitPage = () => _lazyPage("./data/beruehmte-de/teil15.js", "lisaMariaPotthoffPortraitPage");
+const rianneVanRompaeyPortraitPage = () => _lazyPage("./data/beruehmte-de/teil15.js", "rianneVanRompaeyPortraitPage");
+const laisRibeiroPortraitPage = () => _lazyPage("./data/beruehmte-de/teil15.js", "laisRibeiroPortraitPage");
 const joeVitalePortraitPage = () => _lazyPage("./data/beruehmte-de/teil15.js", "joeVitalePortraitPage");
 const klausMariaBrandauerPortraitPage = () => _lazyPage("./data/beruehmte-de/teil7.js", "klausMariaBrandauerPortraitPage");
 const mireilleMathieuPortraitPage = () => _lazyPage("./data/beruehmte-de/teil7.js", "mireilleMathieuPortraitPage");
@@ -177,6 +185,7 @@ const spirituellesEnneagrammPage = () => _lazyPage("./data/wissen-de/spirituelle
 const endeDerSuchePage = () => _lazyPage("./data/praxistipps-de/ende-der-suche.js", "endeDerSuchePage");
 const wasIstLiebePage = () => _lazyPage("./data/praxistipps-de/was-ist-liebe.js", "wasIstLiebePage");
 const wenigerIstMehrPage = () => _lazyPage("./data/praxistipps-de/weniger-ist-mehr.js", "wenigerIstMehrPage");
+const innererPanzerHorchenPage = () => _lazyPage("./data/praxistipps-de/innerer-panzer-horchen.js", "innererPanzerHorchenPage");
 const ausatmenBeruhigungPage = () => _lazyPage("./data/praxistipps-de/ausatmen-beruhigung.js", "ausatmenBeruhigungPage");
 const guteStimmungVierSchalterPage = () => _lazyPage("./data/praxistipps-de/gute-stimmung-vier-schalter.js", "guteStimmungVierSchalterPage");
 const morgenroutineFuenfGewohnheitenPage = () => _lazyPage("./data/praxistipps-de/morgenroutine-fuenf-gewohnheiten.js", "morgenroutineFuenfGewohnheitenPage");
@@ -187,8 +196,11 @@ const sonntagsgeschichtePage = () => _lazyPage("./data/sonntagsgeschichte-de.js"
 const stresslinienSymmetriePage = () => _lazyPage("./data/stresslinien-symmetrie-de.js", "stresslinienSymmetriePage");
 const reizeFastenRuhetagPage = () => _lazyPage("./data/praxistipps-de/reize-fasten-ruhetag.js", "reizeFastenRuhetagPage");
 const gluecklichDreiGewohnheitenPage = () => _lazyPage("./data/praxistipps-de/gluecklich-drei-gewohnheiten.js", "gluecklichDreiGewohnheitenPage");
+const tugendenAlchemistischerWegPage = () => _lazyPage("./data/praxistipps-de/tugenden-alchemistischer-weg.js", "tugendenAlchemistischerWegPage");
+const tiefeLeidenschaftResonanzPage = () => _lazyPage("./data/praxistipps-de/tiefe-leidenschaft-resonanz.js", "tiefeLeidenschaftResonanzPage");
 const zweiWegeEgoSelbsterkenntnisPage = () => _lazyPage("./data/praxistipps-de/zwei-wege-ego-selbsterkenntnis.js", "zweiWegeEgoSelbsterkenntnisPage");
- _lazyPage("./data/praxistipps-de/kino-erwachen.js", "kinoErwachenPage");
+const achtGewohnheitenGlueckPage = () => _lazyPage("./data/praxistipps-de/acht-gewohnheiten-glueck.js", "achtGewohnheitenGlueckPage");
+const kinoErwachenPage = () => _lazyPage("./data/praxistipps-de/kino-erwachen.js", "kinoErwachenPage");
 const albertBrooksPortraitPage = () => _lazyPage("./data/beruehmte-de/teil8.js", "albertBrooksPortraitPage");
 const emilyBluntPortraitPage = () => _lazyPage("./data/beruehmte-de/teil13.js", "emilyBluntPortraitPage");
 const rjMittePortraitPage = () => _lazyPage("./data/beruehmte-de/teil9.js", "rjMittePortraitPage");
@@ -567,6 +579,8 @@ const mariaHasbolatPortraitPage = () => _lazyPage("./data/beruehmte-de/teil6.js"
 const leonieBeneschPortraitPage = () => _lazyPage("./data/beruehmte-de/teil12.js", "leonieBeneschPortraitPage");
 const clausTheoGaertnerPortraitPage = () => _lazyPage("./data/beruehmte-de/teil6.js", "clausTheoGaertnerPortraitPage");
 const oliverReedPortraitPage = () => _lazyPage("./data/beruehmte-de/teil17.js", "oliverReedPortraitPage");
+const annaNicoleSmithPortraitPage = () => _lazyPage("./data/beruehmte-de/teil15.js", "annaNicoleSmithPortraitPage");
+const wolfgangVoelzPortraitPage = () => _lazyPage("./data/beruehmte-de/teil15.js", "wolfgangVoelzPortraitPage");
 const michaelFassbenderPortraitPage = () => _lazyPage("./data/beruehmte-de/teil10.js", "michaelFassbenderPortraitPage");
 const paulDanoPortraitPage = () => _lazyPage("./data/beruehmte-de/teil10.js", "paulDanoPortraitPage");
 const axelPrahlPortraitPage = () => _lazyPage("./data/beruehmte-de/teil11.js", "axelPrahlPortraitPage");
@@ -654,6 +668,10 @@ const milanPeschelPortraitPage = () => _lazyPage("./data/beruehmte-de/teil5.js",
 const thomasSchmelzerPortraitPage = () => _lazyPage("./data/beruehmte-de/teil15.js", "thomasSchmelzerPortraitPage");
 const michaelGregerPortraitPage = () => _lazyPage("./data/beruehmte-de/teil14.js", "michaelGregerPortraitPage");
 const johnTravoltaPortraitPage = () => _lazyPage("./data/beruehmte-de/teil9.js", "johnTravoltaPortraitPage");
+const jackNicholsonPortraitPage = () => _lazyPage("./data/beruehmte-de/teil4.js", "jackNicholsonPortraitPage");
+const michaelCainePortraitPage = () => _lazyPage("./data/beruehmte-de/teil13.js", "michaelCainePortraitPage");
+const lewisHowesPortraitPage = () => _lazyPage("./data/beruehmte-de/teil18.js", "lewisHowesPortraitPage");
+const abdulHayyHoldijkPortraitPage = () => _lazyPage("./data/beruehmte-de/teil6.js", "abdulHayyHoldijkPortraitPage");
 const wietskeVanTongerenPortraitPage = () => _lazyPage("./data/beruehmte-de/teil12.js", "wietskeVanTongerenPortraitPage");
 const heleneSpillingOedegaardPortraitPage = () => _lazyPage("./data/beruehmte-de/teil18.js", "heleneSpillingOedegaardPortraitPage");
 const duncanHaldanePortraitPage = () => _lazyPage("./data/beruehmte-de/teil7.js", "duncanHaldanePortraitPage");
@@ -17453,12 +17471,13 @@ const uiText = {
       { route: "homoeopathie-songs", label: "Enneagramm, Hom\u00f6opathie & Songs" },
       { route: "epochen-weltgeschichte", label: "Epochen der Weltgeschichte" },
       { route: "grimms-maerchen-der-9-typen", label: "Grimms Märchen der 9 Typen" },
-      { route: "haiku-der-9-typen", label: "Haiku der 9 Typen" },
       { route: "hoellenkreise-dante", label: "H\u00f6llenkreise nach Dantes Inferno" },
       { route: "humor-der-9-typen", label: "Humor der 9 Typen" },
-      { route: "limericks", label: "Limericks" },
       { route: "rumi-zitate", label: "Rumi-Zitate" },
       { route: "schopenhauer-zitat", label: "Schopenhauer-Zitat" },
+      { heading: "Gedichte der 9 Typen" },
+      { route: "haiku-der-9-typen", label: "Haiku der 9 Typen" },
+      { route: "limericks", label: "Limericks" },
     ]},
     { route: "stille", label: "\u23f1 Stille" },
     { route: "musik",  label: "\ud83c\udfb5 Entspannungs- und Heilungsmusik" },
@@ -27461,7 +27480,7 @@ const KRIMINAL_PORTRAITS = [
   { route:"kriminalpsychologie-andrew-cunanan",      name:"Andrew Cunanan",                      subtyp:"SO3w4",  heading:"Andrew Cunanan \u2013 Sozialer Typ 3",                                       teaser:"SO3w4 \u2013 F\xfcnffachm\u00f6rder und M\u00f6rder von Gianni Versace, 1969\u20131997. Vier Morde in zw\u00f6lf Tagen quer durch die USA, dann Versace vor seiner Villa in Miami Beach. Der Gepard: Prestige als Lebensinhalt, Fassade als einzige Realit\u00e4t, Viererfl\u00fcgel als dunkle Unterstr\u00f6mung." , land:"USA", tags:["Serienmord"], gender:"m"},
   { route:"kriminalpsychologie-oj-simpson",          name:"O.J. Simpson",                        subtyp:"SO3w4",  heading:"O.J. Simpson \u2013 Sozialer Typ 3",                                         teaser:"SO3w4 \u2013 NFL-Legende und Protagonist des \u201eProcesses des Jahrhunderts\u201c, 1947\u20132024. Freigesprochen im Strafprozess 1995, zivilrechtlich schuldig 1997. Der Gepard: das \xf6ffentliche Selbstbild als einzige Realit\xe4t, Inszenierung bis zur letzten Sekunde. Tierentsprechung: Gepard." , land:"USA", tags:["Nahbereich"], gender:"m"},
   { route:"kriminalpsychologie-vincenzo-peruggia",     name:"Vincenzo Peruggia",                    subtyp:"SO3w4",  heading:"Vincenzo Peruggia \u2013 Sozialer Typ 3",                      teaser:"SO3w4 \u2013 Der Dieb der Mona Lisa, 1881\u20131925. Stahl am 21. August 1911 die Mona Lisa aus dem Louvre und verbarg sie zwei Jahre in seiner Pariser Mansardenwohnung. Verhaftet 1913. Der Gepard: einmaliger pr\xe4ziser Schlag, patriotische Inszenierung, \xe4sthetische Bindung ans Objekt. Tierentsprechung: Gepard.", land:"Italien", tags:["Betrug"], gender:"m"},
-  { route:"kriminalpsychologie-wade-wilson",         name:"Wade Wilson",                         subtyp:"SO3w4",  heading:"Wade Wilson \u2013 Sozialer Typ 3",                                         teaser:"SO3w4 \u2013 Doppelm\u00f6rder, geb. 1996. Zwei Morde in einer Nacht (Oktober 2019, Florida). Todesurteil 2024. Der Gerichtssaal als B\u00fchne: wie die soziale Drei mit Vierfl\u00fcgel Aufmerksamkeit zur einzigen W\u00e4hrung macht. Tierentsprechung: Gepard." , land:"USA", tags:["Nahbereich","Serienmord"], gender:"m"},
+  { route:"kriminalpsychologie-wade-wilson",         name:"Wade Wilson",                         subtyp:"SO3w4",  heading:"Wade Wilson \u2013 Sozialer Typ 3",                                         teaser:"SO3w4 \u2013 Doppelm\u00f6rder, geb. 1996. Zwei Morde in einer Nacht (Oktober 2019, Florida). Todesurteil 2024. Der Gerichtssaal als B\u00fchne: wie die soziale Drei mit Viererfl\u00fcgel Aufmerksamkeit zur einzigen W\u00e4hrung macht. Tierentsprechung: Gepard." , land:"USA", tags:["Nahbereich","Serienmord"], gender:"m"},
   { route:"kriminalpsychologie-frank-hanebuth",      name:"Frank Hanebuth",                       subtyp:"SO8w9", added:"2026-10-19", heading:"Frank Hanebuth \u2013 Sozialer Typ 8",                                     teaser:"SO8w9 \u2013 langj\u00e4hriger Anf\u00fchrer des Hells-Angels-Charters Hannover, geb. 1964. 2001 Verurteilung wegen K\u00f6rperverletzung, 2013\u20132015 Untersuchungshaft in Spanien und Freispruch. Macht als ruhige, kaum herausgeforderte Autorit\u00e4t \u00fcber ein ganzes Milieu. Tierentsprechung: L\u00f6we." , land:"Deutschland", tags:["Organisierte Kriminalit\u00e4t"], gender:"m"},
   { route:"kriminalpsychologie-werner-gladow",       name:"Werner Gladow",                       subtyp:"SO3w4",  heading:"Werner Gladow \u2013 Sozialer Typ 3",                                        teaser:"SO3w4 \u2013 \u201eDer Al Capone von Berlin\u201c, 1931\u20131950. Gr\u00fcndete mit 17 Jahren die Gladow-Bande, mit 19 wegen Mordes hingerichtet. Ma\u00dfanzug, wei\u00dfe Krawatte als Markenzeichen, Visitenkarten am Tatort \u2013 der Gepard, der \u201ereich und gef\u00fcrchtet\u201c sein wollte. Tierentsprechung: Gepard." , land:"Deutschland", tags:["Raub","Mafia"], gender:"m"},
   { route:"kriminalpsychologie-diane-downs",          name:"Diane Downs",                         subtyp:"SX3w4",  heading:"Diane Downs \u2013 Sexueller Typ 3",                                       teaser:"SX3w4 \u2013 Kindsm\u00f6rderin, geb. 1955. 1983 erschoss sie ihre drei Kinder in Oregon, um einem Mann das perfekte, ungebundene Ideal zu sein. Die sexuelle Drei mit Viererfl\u00fcgel: Kinder als st\u00f6rende Requisiten, blockierte Herzenergie als Tatmotiv, Kalk\u00fcl statt Gef\u00fchl. Tierentsprechung: Pfau." , land:"USA", tags:["Nahbereich"], gender:"f"},
@@ -27684,7 +27703,7 @@ const KRANKHEITS_PORTRAITS = [
   { route:"krankheitsportraets-sean-connery", name:"Sean Connery", subtyp:"SO3w4", heading:"Sean Connery – Sozialer Typ 3", krankheit:"Demenzerkrankung, erst nach dem Tod öffentlich bestätigt", teaser:"SO3w4 – Schauspieler, 1930–2020. Demenzerkrankung in den letzten Lebensjahren, über Jahre vor der Öffentlichkeit verborgen, erst nach seinem Tod 2020 von seinem Sohn bestätigt." , land:"Vereinigtes Königreich", gender:"m", jahre:"1930–2020"},
   { route:"krankheitsportraets-ashton-kutcher", name:"Ashton Kutcher", subtyp:"SO2w3", heading:"Ashton Kutcher – Sozialer Typ 2", krankheit:"Seltene Autoimmunerkrankung (Vaskulitis) mit zeitweiligem Verlust von Seh-, Hör- und Gehfähigkeit", teaser:"SO2w3 – Schauspieler und Unternehmer, geb. 1978. Seltene autoimmune Gefäßentzündung mit zeitweiligem Verlust von Seh-, Hör- und Gehfähigkeit, zwei Jahre lang privat gehalten, öffentlich gemacht 2023." , land:"USA", gender:"m", jahre:"geb. 1978"},
   { route:"krankheitsportraets-robert-de-niro", name:"Robert De Niro", subtyp:"SE1w9", heading:"Robert De Niro – Selbsterhaltender Typ 1", krankheit:"Prostatakrebs, 2003 diagnostiziert, erfolgreich und weitgehend privat behandelt", teaser:"SE1w9 – Schauspieler und Produzent, geb. 1943. 2003 diagnostizierter Prostatakrebs, zügig und diskret behandelt, seither nur vereinzelte öffentliche Erwähnungen im Kontext von Vorsorgeappellen." , land:"USA", gender:"m", jahre:"geb. 1943"},
-  { route:"krankheitsportraets-ludwig-wittgenstein", name:"Ludwig Wittgenstein", subtyp:"SE1w9", heading:"Ludwig Wittgenstein – Selbsterhaltender Typ 1", krankheit:"Prostatakrebs mit Wirbelsäulen-Metastasen, Dezember 1949 diagnostiziert, unheilbar", teaser:"SE1w9 – Philosoph, 1889–1951. Monatelange Erschöpfung, fehlgedeutet als Blutarmut, im Dezember 1949 als Prostatakrebs mit Metastasen in der Wirbelsäule erkannt. Hormonbehandlung raubte ihm über ein Jahr lang die Denkfähigkeit. Starb am 29. April 1951 in Cambridge." , land:"Österreich/Vereinigtes Königreich", gender:"m", jahre:"1889–1951"},
+  { route:"krankheitsportraets-ludwig-wittgenstein", name:"Ludwig Wittgenstein", subtyp:"SX1w9", heading:"Ludwig Wittgenstein – Sexueller Typ 1", krankheit:"Prostatakrebs mit Wirbelsäulen-Metastasen, Dezember 1949 diagnostiziert, unheilbar", teaser:"SX1w9 – Philosoph, 1889–1951. Monatelange Erschöpfung, fehlgedeutet als Blutarmut, im Dezember 1949 als Prostatakrebs mit Metastasen in der Wirbelsäule erkannt. Hormonbehandlung raubte ihm über ein Jahr lang die Denkfähigkeit. Starb am 29. April 1951 in Cambridge." , land:"Österreich/Vereinigtes Königreich", gender:"m", jahre:"1889–1951"},
   { route:"krankheitsportraets-elon-musk", name:"Elon Musk", subtyp:"SO7w6", heading:"Elon Musk – Sozialer Typ 7", krankheit:"Asperger-Syndrom, öffentlich bekannt gegeben 2021", teaser:"SO7w6 – Unternehmer, geb. 1971. Am 8. Mai 2021 live bei 'Saturday Night Live' öffentlich bekannt gegebenes Asperger-Syndrom, davor jahrzehntelang keine formale Diagnose." , land:"USA", gender:"m", jahre:"geb. 1971"},
   { route:"krankheitsportraets-frans-de-waal", name:"Prof. Dr. Frans de Waal", subtyp:"SX7w6", heading:"Frans de Waal – Sexueller Typ 7", krankheit:"Magenkrebs, arbeitete bis wenige Monate vor dem Tod weiter", teaser:"SX7w6 – Primatenforscher, 1948–2024. Magenkrebs-Diagnose im August 2023, blieb öffentlich und wissenschaftlich aktiv, starb am 14. März 2024 im Alter von 75 Jahren." , land:"Niederlande/USA", gender:"m", jahre:"1948–2024"},
   { route:"krankheitsportraets-salvatore-riina", name:"Salvatore Riina", subtyp:"SE8w9", heading:"Salvatore Riina – Selbsterhaltender Typ 8", krankheit:"Niereninsuffizienz, Schlaganfall", teaser:"SE8w9 – Boss der Cosa Nostra, 1930–2017. Fortschreitende Niereninsuffizienz, Schlaganfall 2017, wiederholt abgelehnte Anträge auf Haftverschonung. Gestorben am 17. November 2017 im Krankenhausflügel des Gefängnisses von Parma." , land:"Italien", gender:"m", jahre:"1930–2017"},
@@ -27733,6 +27752,46 @@ const BERUEHMT_PORTRAITS = [
     heading:"Claus Theo G\u00e4rtner \u2013 Selbsterhaltender Typ 1",
     teaser:"SE1w9 \u00b7 geb. 1943 in Berlin. Schauspieler, 32 Jahre \u203aMatula\u2039 in \u203aEin Fall f\u00fcr zwei\u2039. Der Adler, der still genau hinsieht. Tierentsprechung: Adler.",
     land:"Deutschland", tags:["Schauspiel","Film"], gender:"m"},
+  { route:"beruehmte-anna-nicole-smith", name:"Anna Nicole Smith", added:"2026-11-30", subtyp:"SX6w7",
+    heading:"Anna Nicole Smith – Sexueller Typ 6",
+    teaser:"SX6w7 · 1967–2007. Amerikanisches Model und Fernsehdarstellerin: Playmate des Jahres 1993, Gesicht der Guess-Kampagne, ›The Anna Nicole Show‹. Der Wolf, der gesehen werden wollte. Tierentsprechung: Wolf.",
+    land:"USA", tags:["Mode","Film"], gender:"f"},
+  { route:"beruehmte-lais-ribeiro", name:"Laís Ribeiro", added:"2026-11-30", subtyp:"SO3w4",
+    heading:"Laís Ribeiro – Sozialer Typ 3",
+    teaser:"SO3w4 · geb. 1989. Brasilianisches Model aus Piauí, von der angehenden Krankenschwester zur festen Größe auf den internationalen Laufstegen. Der Gepard, der sich dort beweist, wo es zählt. Tierentsprechung: Gepard.",
+    land:"Brasilien", tags:["Mode"], gender:"f"},
+  { route:"beruehmte-rianne-van-rompaey", name:"Rianne van Rompaey", added:"2026-11-30", subtyp:"SO4w3",
+    heading:"Rianne van Rompaey – Sozialer Typ 4",
+    teaser:"SO4w3 · geb. 1996. Niederländisches Model und Schauspielerin: vom Schulkind aus Wageningen an die Spitze der Modewelt, danach der Weg zu einem Wert, der nicht vom letzten Shooting abhängt. Tierentsprechung: Gürteltier.",
+    land:"Niederlande", tags:["Mode"], gender:"f"},
+  { route:"beruehmte-lisa-maria-potthoff", name:"Lisa Maria Potthoff", added:"2026-11-30", subtyp:"SX6w7",
+    heading:"Lisa Maria Potthoff – Sexueller Typ 6",
+    teaser:"SX6w7 · geb. 1978. Deutsche Schauspielerin, die liebenswerte Susi ebenso wie eine Ermittlerin, die zuschlagen kann. Eine Wölfin ohne Heldenpose. Tierentsprechung: Wolf.",
+    land:"Deutschland", tags:["Schauspiel","Film"], gender:"f"},
+  { route:"beruehmte-saffron-burrows", name:"Saffron Burrows", added:"2026-11-30", subtyp:"SX6w7",
+    heading:"Saffron Burrows – Sexueller Typ 6",
+    teaser:"SX6w7 · geb. 1972. Britisch-amerikanische Schauspielerin und frühere Model: mit elf in einer Gruppe gegen Rassismus, mit elf im Schauspielunterricht. Die Wölfin aus Stoke Newington. Tierentsprechung: Wolf.",
+    land:"Großbritannien", tags:["Schauspiel","Film"], gender:"f"},
+  { route:"beruehmte-reeve-collins", name:"Reeve Collins", added:"2026-11-30", subtyp:"SO7w6",
+    heading:"Reeve Collins – Sozialer Typ 7",
+    teaser:"SO7w6 · US-amerikanischer Internet- und Blockchain-Unternehmer, Mitgründer von Tether. Er half, den US-Dollar auf die Blockchain zu bringen, und baut seither eine Firma nach der anderen. Der Biber der digitalen Gewässer. Tierentsprechung: Biber.",
+    land:"USA", tags:["Wirtschaft","Technologie"], gender:"m"},
+  { route:"beruehmte-ed-yardeni", name:"Ed Yardeni", added:"2026-11-30", subtyp:"SO5w6",
+    heading:"Ed Yardeni – Sozialer Typ 5",
+    teaser:"SO5w6 · geb. 1950. US-amerikanischer Ökonom und Marktstratege: Er gab den ›Anleihen-Wächtern‹ ihren Namen und ordnet seit Jahrzehnten für andere, was an den Märkten geschieht. Der Oktopus am Datenmeer. Tierentsprechung: Oktopus.",
+    land:"USA", tags:["Wirtschaft"], gender:"m"},
+  { route:"beruehmte-paulina-krasa", name:"Paulina Krasa", added:"2026-11-30", subtyp:"SO1w2",
+    heading:"Paulina Krasa – Sozialer Typ 1",
+    teaser:"SO1w2 · Deutsche Journalistin, Podcasterin (›Mordlust‹) und Moderatorin. Sie erzählt von Verbrechen und fragt dabei, wie es dazu kam, was danach geschieht und ob die Betroffenen gehört werden. Die Gans, die auf die Lücke aufmerksam macht. Tierentsprechung: Gans.",
+    land:"Deutschland", tags:["Medien"], gender:"f"},
+  { route:"beruehmte-stefan-loibl", name:"Stefan Loibl", added:"2026-11-30", subtyp:"SX5w6",
+    heading:"Stefan Loibl – Sexueller Typ 5",
+    teaser:"SX5w6 · Unternehmer, Autor und Podcaster, Mitgründer von immocation. Ein Wirtschaftsinformatiker rechnet seine Zweifel an Immobilien durch und macht aus dem Gelernten eine Lernplattform. Der Igel, der erst nachrechnet. Tierentsprechung: Igel.",
+    land:"Deutschland", tags:["Wirtschaft","Medien"], gender:"m"},
+  { route:"beruehmte-wolfgang-voelz", name:"Wolfgang V\u00f6lz", added:"2026-11-26", subtyp:"SO8w7",
+    heading:"Wolfgang V\u00f6lz \u2013 Sozialer Typ 8",
+    teaser:"SO8w7 \u00b7 1930\u20132018. Schauspieler und Synchronsprecher: K\u00e4pt\u2019n Blaub\u00e4r, Majestix, Mario de Monti in \u203aRaumpatrouille Orion\u2039, die deutsche Stimme von Walter Matthau und Mel Brooks. Der L\u00f6we, der bei aller Brummigkeit f\u00fcr sein Rudel da ist. Tierentsprechung: L\u00f6we.",
+    land:"Deutschland", tags:["Schauspiel","Film"], gender:"m"},
   { route:"beruehmte-oliver-reed", name:"Oliver Reed", added:"2026-11-12", subtyp:"SO8w9",
     heading:"Oliver Reed \u2013 Sozialer Typ 8",
     teaser:"SO8w9 \u00b7 1938\u20131999. Schauspieler, \u203aHellraiser\u2039 mit Wucht und Verletzlichkeit: Bill Sikes in \u203aOliver!\u2039, Gerald Crich in \u203aWomen in Love\u2039, Proximo in \u203aGladiator\u2039. Der L\u00f6we, der in der Runde Hof hielt. Tierentsprechung: L\u00f6we.",
@@ -27761,9 +27820,9 @@ const BERUEHMT_PORTRAITS = [
     heading:"Alexander Duda \u2013 Selbsterhaltender Typ 2",
     teaser:"SE2w1 \u00b7 geb. 1955 in M\u00fcnchen. Schauspieler, Theaterregisseur und Synchronsprecher, seit 2006 Polizeidirektor Gert Achtziger in \u203aDie Rosenheim-Cops\u2039. Das Flusspferd, das an seinem Platz bleibt. Tierentsprechung: Flusspferd.",
     land:"Deutschland", tags:["Schauspiel","Fernsehen","Theater"], gender:"m"},
-  { route:"beruehmte-max-mueller", name:"Max M\u00fcller", added:"2026-11-15", subtyp:"SO7w6",
-    heading:"Max M\u00fcller \u2013 Sozialer Typ 7",
-    teaser:"SO7w6 \u00b7 geb. 1965 in Klagenfurt. Schauspieler und Bariton, seit 2002 Polizeihauptmeister Michi Mohr in \u203aDie Rosenheim-Cops\u2039. Der Biber, der aus der zweiten Reihe dem Ganzen dient. Tierentsprechung: Biber.",
+  { route:"beruehmte-max-mueller", name:"Max M\u00fcller", added:"2026-11-15", subtyp:"SE6w7",
+    heading:"Max M\u00fcller \u2013 Selbsterhaltender Typ 6",
+    teaser:"SE6w7 \u00b7 geb. 1965 in Klagenfurt. Schauspieler und Bariton, seit 2002 Polizeihauptmeister Michi Mohr in \u203aDie Rosenheim-Cops\u2039. Das Kaninchen, das im vertrauten Ensemble Halt findet und anderen Halt gibt. Tierentsprechung: Kaninchen.",
     land:"\u00d6sterreich", tags:["Schauspiel","Fernsehen","Musik"], gender:"m"},
   { route:"beruehmte-jan-josef-liefers", name:"Jan Josef Liefers", added:"2026-11-15", subtyp:"SO7w6",
     heading:"Jan Josef Liefers \u2013 Sozialer Typ 7",
@@ -27889,9 +27948,9 @@ const BERUEHMT_PORTRAITS = [
     heading:"Sting \u2013 Selbsterhaltender Typ 1",
     teaser:"SE1w9 \u00b7 \u201eDer Adler\u201d, geb. 1951. S\u00e4nger, Bassist, Komponist. The Police und eine beispiellose Solokarriere \u2013 von Jazz bis Laute, von Shakespeare bis Rainforest Foundation. Handwerk als Gewissen, Stille als zweite Natur. Tierentsprechung: Adler.",
     land:"Großbritannien", tags:["Musik"], gender:"m"},
-  { route:"beruehmte-ludwig-wittgenstein", name:"Ludwig Wittgenstein", added:"2026-08-28", subtyp:"SE1w9",
-    heading:"Ludwig Wittgenstein – Selbsterhaltender Typ 1",
-    teaser:"SE1w9 · 1889–1951. Philosoph, Verfasser des Tractatus logico-philosophicus und der Philosophischen Untersuchungen. Verschenkte sein gesamtes Vermögen, lebte asketisch, arbeitete zeitweise als Dorfschullehrer und Klostergärtner. Tierentsprechung: Adler.",
+  { route:"beruehmte-ludwig-wittgenstein", name:"Ludwig Wittgenstein", added:"2026-08-28", subtyp:"SX1w9",
+    heading:"Ludwig Wittgenstein – Sexueller Typ 1",
+    teaser:"SX1w9 · 1889–1951. Philosoph, Verfasser des Tractatus logico-philosophicus und der Philosophischen Untersuchungen. Verschenkte sein gesamtes Vermögen, lebte asketisch, arbeitete zeitweise als Dorfschullehrer und Klostergärtner. Tierentsprechung: Schwarze Mamba.",
     land:"Österreich/Vereinigtes Königreich", tags:["Philosophie","Wissenschaft"], gender:"m"},
   { route:"beruehmte-gianna-nannini", name:"Gianna Nannini", added:"2026-08-29", subtyp:"SE1w9",
     heading:"Gianna Nannini – Selbsterhaltender Typ 1",
@@ -28001,9 +28060,9 @@ const BERUEHMT_PORTRAITS = [
     heading:"Michael Douglas – Sozialer Typ 1",
     teaser:"SO1w9 · geb. 1944 in New Brunswick. Amerikanischer Schauspieler und Produzent (›Wall Street‹, ›Einer flog über das Kuckucksnest‹), UN-Friedensbotschafter seit 1998. Die Gans, die Geschichten über Institutionen und Gewissen auf die Leinwand brachte.",
     land:"USA", tags:["Schauspiel","Film"], gender:"m"},
-  { route:"beruehmte-heino", name:"Heino", added:"2026-10-28", subtyp:"SX3w2",
-    heading:"Heino – Sexueller Typ 3",
-    teaser:"SX3w2 · geb. 1938 in Düsseldorf. Deutscher Sänger (›Blau blüht der Enzian‹), über 55 Millionen Tonträger, Kunstfigur mit Sonnenbrille. Der Pfau, der sein Publikum zum Mitsingen einlädt und mit 87 Jahren weiter auf Tournee geht.",
+  { route:"beruehmte-heino", name:"Heino", added:"2026-10-28", subtyp:"SX7w8",
+    heading:"Heino – Sexueller Typ 7",
+    teaser:"SX7w8 · geb. 1938 in Düsseldorf. Deutscher Sänger (›Blau blüht der Enzian‹), über 55 Millionen Tonträger, Kunstfigur mit Sonnenbrille. Der Schimpanse, der sein Publikum zum Mitsingen einlädt und mit 87 Jahren weiter auf Tournee geht.",
     land:"Deutschland", tags:["Musik"], gender:"m"},
   { route:"beruehmte-john-brown", name:"John Brown", added:"2026-10-28", subtyp:"SX1w9",
     heading:"John Brown – Sexueller Typ 1",
@@ -28408,6 +28467,34 @@ const BERUEHMT_PORTRAITS = [
     heading:"John Travolta \u2013 Sexueller Typ 7",
     teaser:"SX7w8 \u00b7 geb. 1954. Amerikanischer Schauspieler, T\u00e4nzer und Pilot (\u203aSaturday Night Fever\u2039, \u203aGrease\u2039, \u203aPulp Fiction\u2039). Der Schimpanse, dessen Tanz ansteckt und der nach dem Absturz durchh\u00e4lt.",
     land:"USA", tags:["Schauspiel","Film","Musik"], gender:"m"},
+  { route:"beruehmte-victor-hugo", name:"Victor Hugo", added:"2026-11-30", subtyp:"SE1w9",
+    heading:"Victor Hugo \u2013 Selbsterhaltender Typ 1",
+    teaser:"SE1w9 \u00b7 1802\u20131885. Franz\u00f6sischer Dichter, Romancier und Politiker (\u203aLes Mis\u00e9rables\u2039). Der Adler, der Dauersorge in Anklage und Pflicht verwandelt. Tierentsprechung: Adler.",
+    land:"Frankreich", tags:["Literatur","Politik","Geschichte"], gender:"m"},
+  { route:"beruehmte-lisa-kauff", name:"Lisa Kauff", added:"2026-11-30", subtyp:"SE1w2",
+    heading:"Lisa Kauff \u2013 Selbsterhaltender Typ 1",
+    teaser:"SE1w2 \u00b7 Gr\u00fcnderin von Monkey Yoga, Yogalehrerin und Unternehmerin aus Nagold im Schwarzwald. Der Adler, der aus Sorge Struktur macht. Tierentsprechung: Adler.",
+    land:"Deutschland", tags:["Sport","Unternehmen"], gender:"w"},
+  { route:"beruehmte-lewis-howes", name:"Lewis Howes", added:"2026-11-30", subtyp:"SO2w3",
+    heading:"Lewis Howes \u2013 Sozialer Typ 2",
+    teaser:"SO2w3 \u00b7 geb. 1980 in Ohio. Unternehmer und Podcaster. Der Golden Retriever, der eine ganze Gemeinschaft zusammenrufen will. Tierentsprechung: Golden Retriever.",
+    land:"USA", tags:["Medien","Coaching","Sport"], gender:"m"},
+  { route:"beruehmte-abdul-hayy-holdijk", name:"Abdul Hayy Holdijk", added:"2026-11-30", subtyp:"SO5w4",
+    heading:"Abdul Hayy Holdijk \u2013 Sozialer Typ 5",
+    teaser:"SO5w4 \u00b7 Niederl\u00e4ndischer Sufi-Scheich, Hom\u00f6opath und Enneagramm-Lehrer. Der Oktopus, der Wissenstraditionen miteinander vernetzt. Tierentsprechung: Oktopus.",
+    land:"Niederlande", tags:["Spiritualit\u00e4t","Medizin","Religion"], gender:"m"},
+  { route:"beruehmte-joerg-kachelmann", name:"J\u00f6rg Kachelmann", added:"2026-11-30", subtyp:"SO9w1",
+    heading:"J\u00f6rg Kachelmann \u2013 Sozialer Typ 9",
+    teaser:"SO9w1 \u00b7 geb. 1958 in L\u00f6rrach. Schweizer Meteorologe und Moderator. Der B\u00fcffel, der in der Herde das Wetter erkl\u00e4rt und sich einmischt. Tierentsprechung: B\u00fcffel.",
+    land:"Schweiz", tags:["Medien","Wissenschaft","Fernsehen"], gender:"m"},
+  { route:"beruehmte-michael-caine", name:"Sir Michael Caine", added:"2026-12-02", subtyp:"SX4w3",
+    heading:"Sir Michael Caine \u2013 Sexueller Typ 4",
+    teaser:"SX4w3 \u00b7 1933\u20132026. Britischer Schauspieler (\u203aThe Ipcress File\u2039, \u203aAlfie\u2039, \u203aHannah and Her Sisters\u2039), zwei Oscars. Der Chihuahua aus Rotherhithe, der als Arbeiterkind nicht klein bleiben wollte. Tierentsprechung: Chihuahua.",
+    land:"Gro\u00dfbritannien", tags:["Schauspiel","Film"], gender:"m"},
+  { route:"beruehmte-jack-nicholson", name:"Jack Nicholson", added:"2026-11-30", subtyp:"SX7w8",
+    heading:"Jack Nicholson \u2013 Sexueller Typ 7",
+    teaser:"SX7w8 \u00b7 geb. 1937 in Neptune, New Jersey. Amerikanischer Schauspieler (\u203aEasy Rider\u2039, \u203aChinatown\u2039, \u203aOne Flew Over the Cuckoo\u2019s Nest\u2039, \u203aThe Shining\u2039), zw\u00f6lf Oscar-Nominierungen. Der Schimpanse, der in seinen Figuren verschwindet und Charme und Gefahr in einem Gesicht h\u00e4lt. Tierentsprechung: Schimpanse.",
+    land:"USA", tags:["Schauspiel","Film","Regie"], gender:"m"},
   { route:"beruehmte-michael-greger", name:"Michael Greger", added:"2026-10-22", subtyp:"SE6w5",
     heading:"Michael Greger \u2013 Selbsterhaltender Typ 6",
     teaser:"SE6w5 \u00b7 geb. 1972. Amerikanischer Arzt und Autor (\u203aHow Not to Die\u2039, NutritionFacts.org). Das Kaninchen, das aus der Angst vor dem Verlust ein System aus Vorsorge und belegtem Wissen macht.",
@@ -29328,9 +29415,9 @@ const BERUEHMT_PORTRAITS = [
     heading:"Sadhguru \u2013 Selbsterhaltender Typ 3",
     teaser:"SE3w2 \u00b7 geb. 1957. Yogi, Guru, Bestsellerautor. Gr\u00fcnder der Isha Foundation. Neun Millionen Freiwillige, 'Inner Engineering', Save Soil \u2013 der Waschb\u00e4r, der die W\u00fcste bepflanzt.",
     tags:["Sonstiges"], gender:"m"},
-  { route:"beruehmte-vincenzo-califano", name:"Vincenzo Califano", added:"2026-09-21", subtyp:"SE3w2",
-    heading:"Vincenzo Califano \u2013 Selbsterhaltender Typ 3",
-    teaser:"SE3w2 \u00b7 Spiritueller Lehrer (Advaita/Direkter Weg), Z\u00fcrich. Ehemaliger Unternehmer, \u00fcbersetzte die eigene Erwachens-Erfahrung in ein strukturiertes Lehrangebot \u2013 1:1-Begleitung, Inner Circle, w\u00f6chentliche Satsangs. Der Waschbär, der auch die Lehre von der Aufl\u00f6sung des Selbst als verl\u00e4ssliches System aufbaut.",
+  { route:"beruehmte-vincenzo-califano", name:"Vincenzo Califano", added:"2026-09-21", subtyp:"SO3w2",
+    heading:"Vincenzo Califano \u2013 Sozialer Typ 3",
+    teaser:"SO3w2 \u00b7 Spiritueller Lehrer (Advaita/Direkter Weg), Z\u00fcrich. Ehemaliger Unternehmer, \u00fcbersetzte die eigene Erwachens-Erfahrung in ein strukturiertes Lehrangebot \u2013 1:1-Begleitung, Inner Circle, w\u00f6chentliche Satsangs. Der Gepard, der mit der eigenen Erfahrung vor Menschen tritt.",
     land:"Schweiz", tags:["Sonstiges"], gender:"m"},
   { route:"beruehmte-susan-link", name:"Susan Link", added:"2026-09-12", subtyp:"SE3w2",
     heading:"Susan Link \u2013 Selbsterhaltender Typ 3",
@@ -29924,9 +30011,9 @@ const BERUEHMT_PORTRAITS = [
     heading:"Gustav Mahler \u2013 Sozialer Typ 4",
     teaser:"SO4w5 \u00b7 1860\u20131911. \u00d6sterreichischer Komponist und Dirigent, Direktor der Wiener Hofoper. Sinfonien, Kindertotenlieder, Das Lied von der Erde. Das G\u00fcrteltier, das existenzielles Leid in monumentale, alles umfassende Klangwelten \u00fcbersetzte.",
     land:"Österreich", tags:["Musik"], gender:"m"},
-  { route:"beruehmte-reinhard-mey", name:"Reinhard Mey", added:"2026-08-25", subtyp:"SO4w5",
-    heading:"Reinhard Mey – Sozialer Typ 4",
-    teaser:"SO4w5 · geb. 1942. Deutscher Liedermacher, seit über fünf Jahrzehnten auf der Bühne. Außenseiter im Musikgeschäft, der mehrere Generationen erreichte, penible Vorbereitung und nie nachlassendes Lampenfieber, extrem geschütztes Privatleben, textlastige, ironisch-sanfte Lieder gegen Bürokratie und Krieg. Das Gürteltier mit Fünferflügel: harter Panzer, Empfindsamkeit darunter und genaue Vorbereitung.",
+  { route:"beruehmte-reinhard-mey", name:"Reinhard Mey", added:"2026-08-25", subtyp:"SO2w1",
+    heading:"Reinhard Mey – Sozialer Typ 2",
+    teaser:"SO2w1 · geb. 1942. Deutscher Liedermacher, seit über fünf Jahrzehnten auf der Bühne, mehr als 500 Lieder über Alltag, Familie und Behörden. Seit 1977 verheiratet, bis heute in Berlin-Frohnau. Pilot mit Instrumentenflugberechtigung, Pazifist, Vegetarier, engagiert für den Tierschutz. Der Golden Retriever mit Einserflügel: sanft im Ton, fest in der Sache.",
     land:"Deutschland", tags:["Musik"], gender:"m"},
   { route:"beruehmte-marcel-proust", name:"Marcel Proust", added:"2026-08-09", subtyp:"SO4w5",
     heading:"Marcel Proust \u2013 Sozialer Typ 4",
@@ -33438,6 +33525,24 @@ window.translateReview = function(btn) {
   } catch(e) { btn.textContent = '\ud83c\udf10 \u00dcbersetzen'; }
 }
 
+// Wetter oben auf der Startseite (Wetter-API des Verlagshauses; Standort grob aus der IP, keine Abfrage)
+function _wetterLaden() {
+  var el = document.getElementById('kompass-wetter');
+  if (!el || el.dataset.geladen) return;
+  el.dataset.geladen = '1';
+  var icon = function(c){ return c===0?'\u2600\ufe0f':c===1?'\ud83c\udf24\ufe0f':c===2?'\u26c5':c===3?'\u2601\ufe0f':(c===45||c===48)?'\ud83c\udf2b\ufe0f':(c>=51&&c<=55)?'\ud83c\udf26\ufe0f':(c>=61&&c<=65)?'\ud83c\udf27\ufe0f':((c>=66&&c<=77)||c===89)?'\ud83c\udf28\ufe0f':(c>=80&&c<=82)?'\ud83c\udf26\ufe0f':c>=95?'\u26c8\ufe0f':'\ud83c\udf25\ufe0f'; };
+  fetch('https://rathmer-wetter.9rathmer.workers.dev/api/biowetter?lang=de')
+    .then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(w){
+      if (!w || !w.ok) return;
+      var wd = function(x){ return new Date(x + 'T12:00:00').toLocaleDateString('de', { weekday: 'short' }); };
+      el.innerHTML = '<span><b style="font-size:1.05rem;color:var(--ink);">' + icon(w.code) + ' ' + w.temp + ' \u00b0C</b> \u00b7 ' + _escHtml(w.text) + '</span>'
+        + '<span>\ud83e\udded ' + w.druck + ' hPa</span>'
+        + w.tage.slice(1, 4).map(function(x){ return '<span>' + wd(x.d) + ' ' + icon(x.c) + ' ' + x.min + '\u2013' + x.max + '\u00b0</span>'; }).join('');
+      el.style.display = 'flex';
+    }).catch(function(){});
+}
+
 function _bewertungSterneInit() {
 
 // Freigegebene Bewertungen laden
@@ -33462,6 +33567,9 @@ function _bewertungSterneInit() {
           '<button onclick="translateReview(this)" data-translated="0" style="margin-top:0.5rem;background:none;border:none;color:var(--gold-dark,#a07830);font-size:0.75rem;cursor:pointer;padding:0;">\ud83c\udf10 \u00dcbersetzen</button>' +
           '</div>';
       }).join('');
+      const _an = document.getElementById('community-anzahl'); if (_an) _an.textContent = ' (' + liste.length + ')';
+      const _dt = document.getElementById('community-details'), _hw = document.getElementById('community-hinweis');
+      if (_dt && _hw) _dt.addEventListener('toggle', function(){ _hw.textContent = _dt.open ? _hw.dataset.open : _hw.dataset.closed; });
       section.style.display = 'block';
     }).catch(function() {});
   const sterne = document.querySelectorAll('#bwrt-sterne span');
@@ -33539,11 +33647,11 @@ function updatesPage() {
   const entries = (typeof CHANGELOG !== "undefined" ? CHANGELOG : []);
   const rows = entries.map(e => {
     const dateStr = _formatGermanDate(e.date);
-    if (unlocked) {
+    if (unlocked || e.open) {
       return `<li style="display:flex;gap:1rem;align-items:baseline;padding:0.9rem 0;border-bottom:1px solid var(--border);">
         <span style="flex-shrink:0;width:6.5rem;font-size:0.78rem;color:var(--muted);font-family:-apple-system,sans-serif;">${dateStr}</span>
         ${e.route
-          ? `<a href="#" onclick="event.preventDefault();go('${e.route}')" style="color:var(--ink);text-decoration:underline;text-decoration-color:var(--copper);text-underline-offset:2px;font-size:0.92rem;">${e.text}</a>`
+          ? `<a href="${e.href ? e.href : '#'}"${e.href ? ' target="_blank" rel="noopener"' : ''} onclick="${e.href ? '' : "event.preventDefault();go('" + e.route + "')"}" style="color:var(--ink);text-decoration:underline;text-decoration-color:var(--copper);text-underline-offset:2px;font-size:0.92rem;">${e.text}</a>`
           : `<span style="font-size:0.92rem;color:var(--ink);">${e.text}</span>`}
       </li>`;
     }
@@ -33580,11 +33688,11 @@ function neuigkeitenSection() {
   const latest = CHANGELOG.reduce((a, b) => a.date > b.date ? a : b).date;
   const unlocked = hasHeilwissen();
   const items = neu.map(e => {
-    if (unlocked) {
+    if (unlocked || e.open) {
       return `<li style="display:flex;align-items:baseline;gap:0.5rem;margin-bottom:0.35rem;">
       <span style="color:var(--copper,#b87830);flex-shrink:0;">\u2726</span>
       ${e.route
-        ? `<a href="#" onclick="event.preventDefault();go('${e.route}')" style="color:var(--ink,#2c2824);text-decoration:underline;text-decoration-color:var(--copper,#b87830);text-underline-offset:2px;">${e.text}</a>`
+        ? `<a href="${e.href ? e.href : '#'}"${e.href ? ' target="_blank" rel="noopener"' : ''} onclick="${e.href ? '' : "event.preventDefault();go('" + e.route + "')"}" style="color:var(--ink,#2c2824);text-decoration:underline;text-decoration-color:var(--copper,#b87830);text-underline-offset:2px;">${e.text}</a>`
         : `<span>${e.text}</span>`}
     </li>`;
     }
@@ -33610,6 +33718,29 @@ function neuigkeitenSection() {
       </div>
     </section>`;
 }
+
+// Startseite: Klappfaecher merken sich auf dem Geraet, ob sie offen sind
+function _fachOffen(id, standard) {
+  let v = null;
+  try { v = localStorage.getItem("kompass:fach-" + id); } catch (e) {}
+  if (v === "1") return "open";
+  if (v === "0") return "";
+  return standard ? "open" : "";
+}
+function _startHinweisGesehen() {
+  try { return !!localStorage.getItem("kompass:start-neu-gesehen"); } catch (e) { return true; }
+}
+document.addEventListener("click", (e) => {
+  const kopf = e.target.closest("summary");
+  const fach = kopf && kopf.parentElement;
+  if (fach && fach.dataset.fach) {
+    try { localStorage.setItem("kompass:fach-" + fach.dataset.fach, fach.open ? "0" : "1"); } catch (err) {}
+  }
+  if (e.target.closest(".start-hinweis__ok")) {
+    try { localStorage.setItem("kompass:start-neu-gesehen", "1"); } catch (err) {}
+    e.target.closest(".start-hinweis").remove();
+  }
+});
 
 function startPage() {
   const p = state.profile;
@@ -33642,13 +33773,15 @@ function startPage() {
   ` : `
     <button class="primary" data-route="profile">Meinen Subtyp w\u00e4hlen \u2192</button>
     <button class="secondary" data-route="leseprobe">App-Leseprobe ansehen</button>
-    <button class="secondary" data-route="kaufen" style="margin-top:.25rem;">Zugang kaufen \u00b7 ab \u20ac\u202f39 \u2192</button>
+    <button class="ghost-link" data-route="kaufen">Zugang kaufen \u00b7 ab \u20ac\u202f39 \u2192</button>
     <button class="ghost-link" data-route="freischalt" style="margin-top:.5rem;font-size:.85rem;">Bereits gekauft? Zugang hier aktivieren \u2192</button>
   `;
 
   return shell(`
     ${onboardingOverlay()}
+    <p id="kompass-wetter" class="mut" style="display:none;flex-wrap:wrap;gap:2px 14px;align-items:center;justify-content:center;margin:.6rem 1rem 0;font-size:.85rem;color:var(--muted);" title="Wetter an deinem Ort (in Deutschland: Mitte Deutschland). Quellen: Deutscher Wetterdienst (DWD), Open-Meteo"></p>
     <div style="position:absolute;top:calc(0.6rem + env(safe-area-inset-top));right:calc(0.75rem + env(safe-area-inset-right));z-index:10000;display:flex;align-items:center;justify-content:flex-end;gap:6px;"><a href="/en/" class="lang-switcher" title="Switch to English" aria-label="Switch to English" onclick="_switchLangVoice(event, this.href, 'sounds/lang/switch_to_en.mp3')">\ud83c\uddec\ud83c\udde7 EN</a></div>
+    <div class="start-suche"><button class="suche-bar-btn" data-route="suche" aria-label="Suche" style="flex:1;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span>Suchen\u2026</span></button></div>
     <section class="hero">
       <div class="hero__symbol">${compassMark()}</div>
       <p class="eyebrow">${text.meta.modelLine}</p>
@@ -33659,61 +33792,36 @@ function startPage() {
     </section>
 
     <div style="text-align:center;margin:0 0 0.8rem;"><button data-route="impuls-heute" style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.5rem 1.1rem;border-radius:20px;border:1px solid var(--gold,#c4a456);background:transparent;color:var(--gold-dark,#8a6a1a);font-size:0.85rem;font-weight:700;cursor:pointer;letter-spacing:0.02em;">\u25c8 Impuls f\u00fcr heute \u2013 lesen und anh\u00f6ren mit Detlef</button></div>
+    ${new Date() < new Date(2027, 0, 7) ? `<div style="max-width:520px;margin:0 1rem 1rem;margin-left:auto;margin-right:auto;padding:14px 16px;text-align:center;border-radius:16px;border:1px solid #d8b454;background:linear-gradient(160deg,#24503a,#102418);color:#fbf4e2;box-shadow:0 6px 18px rgba(0,0,0,.2);">
+      <p style="margin:0 0 4px;font-weight:700;color:#f9e7ac;">🎄 Ein Geschenk für Sie: der Adventskalender</p>
+      <p style="margin:0 0 10px;font-size:.88rem;line-height:1.45;color:#fbf4e2;">24 Türchen mit Gedanken, Impulsen und stillen Augenblicken. Sie können ihn wie eine kleine App auf Ihren Startbildschirm legen. Die Anleitung für iPhone und Android steht ganz unten im Kalender.</p>
+      <a href="https://www.verlagshausrathmer.com/geschenk/" target="_blank" rel="noopener" style="display:inline-block;padding:9px 20px;border-radius:999px;background:#f4d88a;color:#2a1d02;font-weight:700;font-size:.9rem;text-decoration:none;">🎁 Geschenk öffnen</a>
+    </div>` : ''}
     <div style="text-align:center;margin:0 0 0.8rem;">${_gsLatestUpdateBadgeHTML()}</div>
-    ${neuigkeitenSection()}
+    ${firstVisit && !localStorage.getItem("kompass:changelog-seen") ? "" : neuigkeitenSection()}
 
-    <section style="max-width:680px;margin:0 auto 0;padding:0 1rem 0.8rem;">
-      <div style="text-align:center;margin-bottom:0.8rem;">
-        ${_wegweiserPremiumActive ? `
-        <button class="wegweiser-premium-open" style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.5rem 1.1rem;border-radius:20px;
-                  border:1px solid var(--copper,#a5652f);background:var(--copper,#a5652f);color:#fff;
-                  font-size:0.85rem;font-weight:700;cursor:pointer;letter-spacing:0.02em;">
-          ✨ Premium aktiv – Zum Wegweiser
-        </button>` : `
-        <button data-route="wegweiser-premium" style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.5rem 1.1rem;border-radius:20px;
-                  border:1px solid var(--copper,#a5652f);background:transparent;color:var(--copper,#a5652f);
-                  font-size:0.85rem;font-weight:700;cursor:pointer;letter-spacing:0.02em;">
-          ✨ Wegweiser Premium – Zugriff auf 40+ Bücher entdecken
-        </button>`}
+    ${(!firstVisit && !_startHinweisGesehen()) ? `<div class="start-hinweis"><span>Die Startseite ist neu geordnet. Es ist alles noch da, vieles jetzt in den Fächern weiter unten.</span><button type="button" class="start-hinweis__ok">Verstanden</button></div>` : ''}
+    <details class="start-fach start-fach--neu" data-fach="neu" ${_fachOffen("neu", firstVisit)}>
+      <summary>Neu hier? So fangen Sie an</summary>
+      <div class="start-fach__innen">
+        <ol class="start-neu">
+          <li><button type="button" class="ghost-link" data-route="profile">Ihren Typ wählen oder finden →</button></li>
+          <li>In Ihrem Profil zunächst nur einen Abschnitt lesen</li>
+          <li><button type="button" class="ghost-link" data-route="impuls-heute">Den Impuls für heute ansehen →</button></li>
+        </ol>
+        <p><strong>Alles andere darf warten.</strong></p>
+        <a href="./vorstellung.html#video" target="_blank" rel="noopener" class="ghost-link">🎬 2½-Minuten-Video ansehen</a>
       </div>
-      <div style="display:flex;gap:0.6rem;justify-content:center;flex-wrap:wrap;">
-        <a href="https://www.verlagshausrathmer.com" target="_blank" rel="noopener"
-           style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.45rem 1rem;border-radius:20px;
-                  border:1px solid var(--gold,#c4a456);background:transparent;color:var(--gold-dark,#8a6a1a);
-                  font-size:0.82rem;font-weight:600;text-decoration:none;letter-spacing:0.02em;">
-          \ud83d\udcda Verlagshaus Rathmer
-        </a>
-        <a href="https://psychologische-homoeopathie.de" target="_blank" rel="noopener"
-           style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.45rem 1rem;border-radius:20px;
-                  border:1px solid var(--gold,#c4a456);background:transparent;color:var(--gold-dark,#8a6a1a);
-                  font-size:0.82rem;font-weight:600;text-decoration:none;letter-spacing:0.02em;">
-          \ud83c\udf3f Naturheilpraxis Rathmer
-        </a>
-        <a href="https://enneascholars.de" target="_blank" rel="noopener"
-           style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.45rem 1rem;border-radius:20px;
-                  border:1px solid var(--gold,#c4a456);background:transparent;color:var(--gold-dark,#8a6a1a);
-                  font-size:0.82rem;font-weight:600;text-decoration:none;letter-spacing:0.02em;">
-          \ud83c\udf93 Ennea Scholars
-        </a>
-      </div>
-      <div style="text-align:center;margin-top:0.7rem;">
-        <button class="support-trigger-btn" style="background:none;border:none;color:var(--gold-dark,#8a6a1a);font-size:0.82rem;font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:0.3rem;">\ud83d\udc9b Projekt-F\u00f6rderer werden</button>
-      </div>
-    </section>
+    </details>
 
-    <section class="start-paths">
-      <div class="start-path start-path--known">
-        <div class="start-path__icon">\u25ce</div>
-        <h2 class="start-path__title">Ich kenne meinen Subtyp</h2>
-        <p class="start-path__body">W\u00e4hlen Sie Ihren Subtyp und erkunden Sie Heilmittel, TCM-Zuordnung, Kindheitspr\u00e4gung, Musik und pers\u00f6nliche Entwicklungswege.</p>
-        <button class="start-path__btn" data-route="profile">Subtyp w\u00e4hlen \u2192</button>
-        <p style="font-size:0.78rem;color:var(--muted);margin:0.8rem 0 0;">Lieber im pers\u00f6nlichen Gespr\u00e4ch? <a href="javascript:void(0)" data-route="gesichts-scan" style="color:var(--copper,#a5603d);">Typberatung bei Detlef oder David Rathmer vereinbaren \u2192</a></p>
-      </div>
-      <div class="start-path start-path--unknown">
-        <div class="start-path__icon">\u25c7</div>
-        <h2 class="start-path__title">Ich kenne meinen Typ noch nicht</h2>
-        <p class="start-path__body">F\u00fcr eine genaue Typbestimmung empfehlen wir einen der nachfolgenden Tests oder eine pers\u00f6nliche Typberatung.</p>
-        <div class="start-path__actions">
+    <div class="start-tafeln">
+    <button type="button" class="start-tafel start-tafel--haupt" data-route="profile"><span class="start-tafel__icon" aria-hidden="true">◎</span><span class="start-tafel__titel">Ich kenne meinen Subtyp</span><span class="start-tafel__sub">Subtyp wählen und loslegen</span></button>
+    <details class="start-fach" data-fach="suche" ${_fachOffen("suche")}>
+      <summary class="start-tafel"><span class="start-tafel__icon" aria-hidden="true">◇</span><span class="start-tafel__titel">Ich suche meinen Typ</span><span class="start-tafel__sub">Kurze Tests, auch kostenlos</span></summary>
+      <div class="start-fach__innen">
+    <p class="start-path__body">F\u00fcr eine genaue Typbestimmung empfehlen wir einen der nachfolgenden Tests oder eine pers\u00f6nliche Typberatung.</p>
+
+    <div class="start-path__actions">
           <div class="start-path__test-row">
             <button class="start-path__btn start-path__btn--test" style="background:var(--gold);border-color:var(--gold-dark,#A8872D);" data-route="tierquiz"><span class="start-path__test-label" style="color:var(--anthracite,#2c2c2c);">&#129471; Welches Tier bin ich?</span><span class="start-path__test-sub" style="color:var(--anthracite,#2c2c2c);">Kurztest &middot; 3 Fragen &middot; 1 Minute</span></button>
             <button class="start-path__btn start-path__btn--test" data-route="motivations-schnelltest">
@@ -33724,6 +33832,8 @@ function startPage() {
               <span class="start-path__test-label">Meinen Typ finden</span>
               <span class="start-path__test-sub">Suchen &amp; Rubriken &middot; Sätze sammeln &middot; ohne Fragebogen</span>
             </button>
+            <details class="start-mehr" data-fach="tests" ${_fachOffen("tests")}><summary>Weitere Tests</summary>
+            <div class="start-path__test-row">
             <button class="start-path__btn start-path__btn--test start-path__btn--diag${hasHeilwissen() ? "" : " is-locked"}" data-route="${hasHeilwissen() ? "diagnosetest" : "freischalt/heilwissen"}">
               <span class="start-path__test-label">Diagnose-Test${hasHeilwissen() ? "" : " \ud83d\udd12"}</span>
               <span class="start-path__test-sub">Schnelleinstieg \u00b7 9 Profile</span>
@@ -33740,44 +33850,13 @@ function startPage() {
               <span class="start-path__test-label">Bewusstseinsgrad-Selbsttest${hasHeilwissen() ? "" : " \ud83d\udd12"}</span>
               <span class="start-path__test-sub">Wo stehe ich gerade? \u00b7 Spiegel f\u00fcr Fortgeschrittene</span>
             </button>
+            </div></details>
           </div>
-        </div>
-        <div class="start-path__berater">
-          <div class="start-path__berater-card">
-            <strong class="start-path__berater-name">Detlef Rathmer</strong>
-            <ul class="start-path__berater-list">
-              <li>Therapeut</li>
-              <li>Enneagrammtypisierung</li>
-              <li>Bewusstseins-<br>entwicklung</li>
-            </ul>
-            <a class="start-path__web" href="https://www.psychologische-homoeopathie.de" target="_blank" rel="noopener">Naturheilpraxis Detlef Rathmer \u2192 psychologische-homoeopathie.de</a>
-            <a class="start-path__btn" href="https://www.psychologische-homoeopathie.de/enneagramm-foto-typisierung.html" target="_blank" rel="noopener" style="display:block;margin:0.6rem 0;background:var(--gold,#c4a456);border-color:var(--gold-dark,#8a6a1a);color:var(--anthracite,#2c2c2c);font-weight:700;">\ud83d\udcf7 Foto-Typisierung online buchen \u2013 119\u00a0\u20ac</a>
-            <div class="start-path__berater-actions">
-              <a class="start-path__btn" href="mailto:detlefrathmer@t-online.de?subject=Typisierungsberatung%20anfragen">\u2709 E-Mail</a>
-              <a class="start-path__btn start-path__btn--wa" href="https://wa.me/4915758786201?text=Ich%20m%C3%B6chte%20eine%20Typisierungsberatung%20anfragen." target="_blank" rel="noopener">WhatsApp</a>
-            </div>
-          </div>
-          <div class="start-path__berater-card">
-            <strong class="start-path__berater-name">David L. Rathmer</strong>
-            <ul class="start-path__berater-list">
-              <li>Enneagramm-Profiling</li>
-              <li>Enneagrammtypisierung</li>
-              <li>Ennea Scholars</li>
-            </ul>
-            <a class="start-path__web" href="https://www.enneascholars.de" target="_blank" rel="noopener">Enneagramm-Profiling f\u00fcr F\u00fchrungskr\u00e4fte &amp; Unternehmen \u2192 enneascholars.de</a>
-            <div class="start-path__berater-actions">
-              <a class="start-path__btn" href="mailto:rathmer.david.business@gmail.com?subject=Typisierungsberatung%20anfragen">\u2709 E-Mail</a>
-              <a class="start-path__btn start-path__btn--wa" href="https://wa.me/4915901902479?text=Ich%20m%C3%B6chte%20eine%20Typisierungsberatung%20anfragen." target="_blank" rel="noopener">WhatsApp</a>
-            </div>
-          </div>
-        </div>
-        <div style="text-align:center;margin-top:1.2rem;">
-          <button class="start-path__btn" data-route="gesichts-scan" style="background:var(--gold,#c4a456);border-color:var(--gold-dark,#8a6a1a);">\ud83d\udcf7 Optional: Gesichts-Scan oder Video f\u00fcr Ihre Beratung vorbereiten</button>
-          <p style="font-size:0.78rem;color:var(--muted);margin:0.5rem 0 0;">Freiwillig \u2013 keine Voraussetzung, um einen Beratungstermin zu vereinbaren.</p>
-        </div>
       </div>
-    </section>
-
+    </details>
+    <details class="start-fach" data-fach="verstehen" ${_fachOffen("verstehen")}>
+      <summary class="start-tafel"><span class="start-tafel__icon" aria-hidden="true">📖</span><span class="start-tafel__titel">Verstehen und erklärt bekommen</span><span class="start-tafel__sub">Erklärungen und Videos</span></summary>
+      <div class="start-fach__innen">
     <section style="max-width:680px;margin:0 auto;padding:2rem 1rem 0.5rem;">
       <details style="border:1px solid var(--border);border-radius:12px;overflow:hidden;">
         <summary style="display:flex;align-items:center;gap:0.75rem;padding:1rem 1.2rem;cursor:pointer;
@@ -33845,6 +33924,94 @@ function startPage() {
       </div>
     </section>
 
+    <section style="max-width:680px;margin:2rem auto 0;padding:0 1rem;">
+      <h2 style="font-size:1rem;font-weight:700;color:var(--ink);margin-bottom:0.8rem;">\ud83c\udfac Der Kompass ausf\u00fchrlich erkl\u00e4rt</h2>
+      <div style="position:relative;width:100%;padding-top:56.25%;border-radius:12px;overflow:hidden;background:#000;box-shadow:0 8px 24px rgba(0,0,0,0.18);">
+        <iframe src="https://www.youtube.com/embed/z-x9k4jdJfY?playsinline=1" title="Enneagramm-Heilungskompass \u2013 Ausf\u00fchrliche Erkl\u00e4rung" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
+      </div>
+      <p style="font-size:0.82rem;color:var(--muted);margin-top:0.6rem;">10 Minuten \u2013 ein ausf\u00fchrlicher Rundgang durch alle Bereiche des Kompass.</p>
+    </section>
+      </div>
+    </details>
+    <details class="start-fach" data-fach="beratung" ${_fachOffen("beratung")}>
+      <summary class="start-tafel"><span class="start-tafel__icon" aria-hidden="true">💬</span><span class="start-tafel__titel">Persönliche Beratung</span><span class="start-tafel__sub">Mit Detlef oder David</span></summary>
+      <div class="start-fach__innen">
+    <p style="font-size:0.78rem;color:var(--muted);margin:0.8rem 0 0;">Lieber im pers\u00f6nlichen Gespr\u00e4ch? <a href="javascript:void(0)" data-route="gesichts-scan" style="color:var(--copper,#a5603d);">Typberatung bei Detlef oder David Rathmer vereinbaren \u2192</a></p>
+
+    <div class="start-beratung"><div class="start-path__berater">
+          <div class="start-path__berater-card">
+            <strong class="start-path__berater-name">Detlef Rathmer</strong>
+            <ul class="start-path__berater-list">
+              <li>Therapeut</li>
+              <li>Enneagrammtypisierung</li>
+              <li>Bewusstseins-<br>entwicklung</li>
+            </ul>
+            <a class="start-path__web" href="https://www.psychologische-homoeopathie.de" target="_blank" rel="noopener">Naturheilpraxis Detlef Rathmer \u2192 psychologische-homoeopathie.de</a>
+            <a class="start-path__btn" href="https://www.psychologische-homoeopathie.de/enneagramm-foto-typisierung.html" target="_blank" rel="noopener" style="display:block;margin:0.6rem 0;background:var(--gold,#c4a456);border-color:var(--gold-dark,#8a6a1a);color:var(--anthracite,#2c2c2c);font-weight:700;">\ud83d\udcf7 Foto-Typisierung online buchen \u2013 119\u00a0\u20ac</a>
+            <div class="start-path__berater-actions">
+              <a class="start-path__btn" href="mailto:detlefrathmer@t-online.de?subject=Typisierungsberatung%20anfragen">\u2709 E-Mail</a>
+              <a class="start-path__btn start-path__btn--wa" href="https://wa.me/4915758786201?text=Ich%20m%C3%B6chte%20eine%20Typisierungsberatung%20anfragen." target="_blank" rel="noopener">WhatsApp</a>
+            </div>
+          </div>
+          <div class="start-path__berater-card">
+            <strong class="start-path__berater-name">David L. Rathmer</strong>
+            <ul class="start-path__berater-list">
+              <li>Enneagramm-Profiling</li>
+              <li>Enneagrammtypisierung</li>
+              <li>Ennea Scholars</li>
+            </ul>
+            <a class="start-path__web" href="https://www.enneascholars.de" target="_blank" rel="noopener">Enneagramm-Profiling f\u00fcr F\u00fchrungskr\u00e4fte &amp; Unternehmen \u2192 enneascholars.de</a>
+            <div class="start-path__berater-actions">
+              <a class="start-path__btn" href="mailto:rathmer.david.business@gmail.com?subject=Typisierungsberatung%20anfragen">\u2709 E-Mail</a>
+              <a class="start-path__btn start-path__btn--wa" href="https://wa.me/4915901902479?text=Ich%20m%C3%B6chte%20eine%20Typisierungsberatung%20anfragen." target="_blank" rel="noopener">WhatsApp</a>
+            </div>
+          </div>
+        </div>
+        <div style="text-align:center;margin-top:1.2rem;">
+          <button class="start-path__btn" data-route="gesichts-scan" style="background:var(--gold,#c4a456);border-color:var(--gold-dark,#8a6a1a);">\ud83d\udcf7 Optional: Gesichts-Scan oder Video f\u00fcr Ihre Beratung vorbereiten</button>
+          <p style="font-size:0.78rem;color:var(--muted);margin:0.5rem 0 0;">Freiwillig \u2013 keine Voraussetzung, um einen Beratungstermin zu vereinbaren.</p></div>
+      </div>
+    </details>
+    <details class="start-fach" data-fach="apps" ${_fachOffen("apps")}>
+      <summary class="start-tafel"><span class="start-tafel__icon" aria-hidden="true">⚓</span><span class="start-tafel__titel">Weitere Apps und Verlag</span><span class="start-tafel__sub">Apps, Verlag, Praxis</span></summary>
+      <div class="start-fach__innen">
+    <section id="begegnung-frei" style="max-width:680px;margin:2rem auto 0;padding:0 1rem;">
+      <a href="https://www.verlagshausrathmer.com/enneagrammbegegnung.html" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;border:2px solid var(--gold,#c4a456);border-radius:14px;padding:1.1rem 1.2rem;background:var(--ivory);">
+        <span style="display:inline-block;background:var(--gold,#c4a456);color:#10201d;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:2px 10px;border-radius:10px;font-size:.72rem;">Kostenlos</span>
+        <h2 style="font-size:1.05rem;font-weight:700;color:var(--ink);margin:.55rem 0 .4rem;">Der Enneagramm-Partner</h2>
+        <p style="font-size:.9rem;line-height:1.55;color:var(--ink);margin:0 0 .6rem;">Unsere zweite App ist wirklich kostenlos: der Enneagramm-Partner. Er ist f\u00fcr Freundschaft, Austausch und Partnerschaft, f\u00fcr Menschen, die das Enneagramm kennen oder kennenlernen wollen.</p>
+        <p style="font-size:.85rem;color:var(--muted);margin:0 0 .8rem;">Daf\u00fcr ist kein Kauf n\u00f6tig. Sie ist f\u00fcr alle da, auch f\u00fcr alle, die den Kompass nutzen.</p>
+        <span style="display:inline-block;background:var(--gold,#c4a456);color:var(--anthracite,#2c2c2c);font-weight:700;font-size:.9rem;padding:.6rem 1.2rem;border-radius:8px;">Enneagramm-Partner kostenlos \u00f6ffnen \u2192</span>
+      </a>
+    </section>
+
+    <div style="margin-top:2.2rem;">${verlagsAppsSection({nofree:true})}</div>
+
+    <div style="display:flex;gap:0.6rem;justify-content:center;flex-wrap:wrap;">
+        <a href="https://www.verlagshausrathmer.com" target="_blank" rel="noopener"
+           style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.45rem 1rem;border-radius:20px;
+                  border:1px solid var(--gold,#c4a456);background:transparent;color:var(--gold-dark,#8a6a1a);
+                  font-size:0.82rem;font-weight:600;text-decoration:none;letter-spacing:0.02em;">
+          \ud83d\udcda Verlagshaus Rathmer
+        </a>
+        <a href="https://psychologische-homoeopathie.de" target="_blank" rel="noopener"
+           style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.45rem 1rem;border-radius:20px;
+                  border:1px solid var(--gold,#c4a456);background:transparent;color:var(--gold-dark,#8a6a1a);
+                  font-size:0.82rem;font-weight:600;text-decoration:none;letter-spacing:0.02em;">
+          \ud83c\udf3f Naturheilpraxis Rathmer
+        </a>
+        <a href="https://enneascholars.de" target="_blank" rel="noopener"
+           style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.45rem 1rem;border-radius:20px;
+                  border:1px solid var(--gold,#c4a456);background:transparent;color:var(--gold-dark,#8a6a1a);
+                  font-size:0.82rem;font-weight:600;text-decoration:none;letter-spacing:0.02em;">
+          \ud83c\udf93 Ennea Scholars
+        </a>
+      </div>
+      </div>
+    </details>
+    <details class="start-fach" data-fach="modell" ${_fachOffen("modell")}>
+      <summary class="start-tafel"><span class="start-tafel__icon" aria-hidden="true">✦</span><span class="start-tafel__titel">Über das Modell, Stimmen und Tipps</span><span class="start-tafel__sub">Hintergrund, Bewertungen</span></summary>
+      <div class="start-fach__innen">
     <section class="model-credit">
       <p class="model-credit__label">Hinter dem Modell</p>
       <p class="model-credit__text">Der Enneagramm-Kompass beruht auf der \u00fcber Jahre gemeinsam entwickelten Arbeit von <strong>Detlef Rathmer</strong> (Therapie &amp; Heilung) und <strong>David L. Rathmer</strong> (Enneagramm-Profiling f\u00fcr F\u00fchrungskr\u00e4fte &amp; Unternehmen).</p>
@@ -33890,17 +34057,35 @@ function startPage() {
     </section>` : ''}
 
     <section id="community-bewertungen" style="max-width:680px;margin:1.5rem auto 0;padding:0 1rem;display:none;">
-      <h2 style="font-size:1rem;font-weight:700;color:var(--ink);margin-bottom:1rem;">Stimmen aus der Community</h2>
-      <div id="community-liste" style="display:flex;flex-direction:column;gap:0.8rem;"></div>
+      <details id="community-details" style="background:var(--ivory);border:1px solid var(--border);border-radius:12px;padding:0.2rem 1rem;">
+        <summary style="cursor:pointer;list-style:none;padding:0.8rem 0;font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:0.6rem;">
+          <span>Stimmen aus der Community<span id="community-anzahl" style="font-weight:400;color:var(--muted);"></span></span>
+          <span id="community-hinweis" data-open="Einklappen ▴" data-closed="Ansehen ▾" style="font-size:0.8rem;font-weight:600;color:var(--gold-dark,#a07830);white-space:nowrap;">Ansehen ▾</span>
+        </summary>
+        <div id="community-liste" style="display:flex;flex-direction:column;gap:0.8rem;padding:0.2rem 0 1rem;"></div>
+      </details>
     </section>
 
-    <section style="max-width:680px;margin:2rem auto 0;padding:0 1rem;">
-      <h2 style="font-size:1rem;font-weight:700;color:var(--ink);margin-bottom:0.8rem;">\ud83c\udfac Der Kompass ausf\u00fchrlich erkl\u00e4rt</h2>
-      <div style="position:relative;width:100%;padding-top:56.25%;border-radius:12px;overflow:hidden;background:#000;box-shadow:0 8px 24px rgba(0,0,0,0.18);">
-        <iframe src="https://www.youtube.com/embed/z-x9k4jdJfY?playsinline=1" title="Enneagramm-Heilungskompass \u2013 Ausf\u00fchrliche Erkl\u00e4rung" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
+    <div style="text-align:center;margin-top:0.7rem;">
+        <button class="support-trigger-btn" style="background:none;border:none;color:var(--gold-dark,#8a6a1a);font-size:0.82rem;font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:0.3rem;">\ud83d\udc9b Projekt-F\u00f6rderer werden</button>
       </div>
-      <p style="font-size:0.82rem;color:var(--muted);margin-top:0.6rem;">10 Minuten \u2013 ein ausf\u00fchrlicher Rundgang durch alle Bereiche des Kompass.</p>
-    </section>
+      </div>
+    </details>
+    </div>
+
+    <div class="start-wegweiser"><div style="text-align:center;margin-bottom:0.8rem;">
+        ${_wegweiserPremiumActive ? `
+        <button class="wegweiser-premium-open" style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.5rem 1.1rem;border-radius:20px;
+                  border:1px solid var(--copper,#a5652f);background:var(--copper,#a5652f);color:#fff;
+                  font-size:0.85rem;font-weight:700;cursor:pointer;letter-spacing:0.02em;">
+          ✨ Premium aktiv – Zum Wegweiser
+        </button>` : `
+        <button data-route="wegweiser-premium" style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.5rem 1.1rem;border-radius:20px;
+                  border:1px solid var(--copper,#a5652f);background:transparent;color:var(--copper,#a5652f);
+                  font-size:0.85rem;font-weight:700;cursor:pointer;letter-spacing:0.02em;">
+          ✨ Wegweiser Premium – Zugriff auf 40+ Bücher entdecken
+        </button>`}
+      </div></div>
 
     ${legalFooter()}
   `);
@@ -34907,6 +35092,7 @@ function praxistippsHeilpraktikerPage() {
     { slug:"kino-erwachen", titel:"Rote Pille, blauer Avatar: Was Matrix, Avatar, Inception und The Game über die Enneagramm-Fixierung verraten", teaser:"Vier Filme, ein Gedanke: Das Muster ist ein Betriebssystem, nicht das Wesen. Mit Kacheln zu Matrix, Avatar, Inception und The Game, den neun Programmen der Typen und einer kleinen Totem-Übung für den Alltag.", img:"", kategorie:"geist" },
     { slug:"was-ist-liebe", titel:"Was ist Liebe? Vom Ersatzhandel zur Essenz", teaser:"Wie sich der Liebesbegriff gewandelt hat, womit die neun Typen Liebe ersetzen (Liebe statt Perfektion, Geben, Erfolg \u2026), was Mystik und Eckhart Tolle unter Liebe verstehen \u2013 mit einer kleinen Übung und dem Kurzfilm.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/was-ist-liebe/was-ist-liebe.jpg", kategorie:"geist" },
     { slug:"weniger-ist-mehr", titel:"Weniger ist mehr: Impulse brauchen Zeit", teaser:"Bachblüten, Schüßler-Salze und homöopathische Mittel gelten als harmlos. Warum es sich lohnt, bei der Häufigkeit zurückhaltend zu sein: Information statt Stoff, Bachs eigene Regel, ein auffälliger Widerspruch und Hinweise zur Sensibilität im Alltag.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/weniger-ist-mehr/weniger-ist-mehr-2.jpg", kategorie:"koerper" },
+    { slug:"innerer-panzer-horchen", titel:"Dem Panzer zuhören: Wie das Horchen auf feine Spannungen den Gedankenfluss beruhigt", teaser:"Jeder Gedanke hinterlässt eine feine Spur im Körper. Wer diese Spur absichtslos wahrnimmt, statt sie zu lösen, erlebt oft, dass das Denken leiser wird. Mit Reichs Charakterpanzer, einer Übung ohne Atemlenkung und der Abgrenzung zum Kontrollieren.", img:"./assets/praxistipps/innerer-panzer-horchen.jpg", kategorie:"geist" },
     { slug:"ausatmen-beruhigung", titel:"Der Beruhigungsschalter: länger ausatmen, summen, Sicherheit melden", teaser:"Eine kurze Atemübung für unter einer Minute: Die Ausatmung doppelt so lang wie die Einatmung, ein leises Summen und körperliche Sicherheitssignale. Mit Bild, Hinweisen und dem Bezug zu Übung 1 aus »7 Wege zu dir selbst«.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/ausatmen-beruhigung/ausatmen-beruhigung-1.jpg", kategorie:"geist" },
     { slug:"gute-stimmung-vier-schalter", titel:"Vier kleine Schalter für die Stimmung: Abschließen, Würdigen, Lachen, Verbinden", teaser:"Vier einfache Alltagsübungen für wenige Minuten: Kleines abschließen, sich selbst würdigen, lachen und einem Menschen persönlich schreiben. Mit Überblick, Tagesplan und Hinweisen.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/gute-stimmung-vier-schalter/gute-stimmung-vier-schalter-1.jpg", kategorie:"geist" },
     { slug:"morgenroutine-fuenf-gewohnheiten", titel:"Fünf Gewohnheiten vor neun Uhr: der gute Start in den Tag", teaser:"Fünf kleine Morgengewohnheiten ohne frühes Aufstehen: fünf Minuten ohne Handy, Tageslicht, kurze Bewegung, ein echter Kontakt und eine Absicht für den Tag. Mit Überblick und Morgenplan.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/morgenroutine-fuenf-gewohnheiten/morgenroutine-fuenf-gewohnheiten-1-de.jpg", kategorie:"geist" },
@@ -34915,7 +35101,10 @@ function praxistippsHeilpraktikerPage() {
     { slug:"gluck-keine-ankunft", titel:"Glück ist keine Ankunft: warum ›Wenn erst …‹ nicht trägt", teaser:"Der häufigste Denkfehler beim Glück: es an eine künftige Bedingung zu knüpfen. Warum das Gehirn dabei mitspielt und wie sich die Aufmerksamkeit zurück in die Gegenwart lenken lässt, mit konkreter Dankbarkeit und einer einfachen Frage.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/gluck-keine-ankunft/gluck-keine-ankunft-1.jpg", kategorie:"geist" },
     { slug:"reize-fasten-ruhetag", titel:"Reize fasten: ein ruhiger Tag als Neustart für Antrieb und Aufmerksamkeit", teaser:"Wenn alles flach wirkt und das Handy spannender ist als die eigenen Ziele: ein ruhiger Tag mit wenig Reizen, sanften Tätigkeiten und der Reihenfolge Aufwand vor Belohnung, dazu Anregungen für den Alltag.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/reize-fasten-ruhetag/reize-fasten-ruhetag-1-de.jpg", kategorie:"geist" },
     { slug:"gluecklich-drei-gewohnheiten", titel:"Glück entsteht im Kleinen: Erfolge sammeln, Gutes auskosten, sich freuen", teaser:"Warum sich Zufriedenheit so schwer halten lässt und wie drei kleine Gewohnheiten helfen: drei kleine Erfolge am Abend, gute Momente 20 Sekunden festhalten, eine Vorfreude pro Woche.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/gluecklich-drei-gewohnheiten/gluecklich-drei-gewohnheiten-1.jpg", kategorie:"geist" },
+    { slug:"tiefe-leidenschaft-resonanz", titel:"Tiefe Leidenschaft, Urtrauma und dekompensierte Resonanz: Eine homöopathisch-enneagrammatische Synthese für die Typen 1 bis 9 im Spiegel der Instinktvarianten (SE, SO, SX)", teaser:"Neun Leidenschaften, die Wunde darunter und neun homöopathische Mittelbilder – für jeden Enneagrammtyp in SE, SO und SX durchgespielt.", img:"./assets/schaubilder/tiefe-leidenschaft-resonanz/tiefe-leidenschaft-resonanz.jpg", kategorie:"geist" },
     { slug:"zwei-wege-ego-selbsterkenntnis", titel:"Zwei Wege mit dem Enneagramm: vom Ego-Aufbau zur Selbsterkenntnis", teaser:"Warum Selbstoptimierung mit dem Enneagramm an Grenzen stößt: der Ego-Weg der ersten Lebenshälfte, die Wende der Lebensmitte und der Weg der Selbsterkenntnis.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/zwei-wege-ego-selbsterkenntnis/zwei-wege-ego-selbsterkenntnis-1.jpg", kategorie:"geist" },
+    { slug:"acht-gewohnheiten-glueck", titel:"Acht kleine Gewohnheiten für mehr Freude – und was das Enneagramm dazu zeigt", teaser:"Von der ersten Minute am Morgen bis zum Schlaf: acht Gewohnheiten und drei stille Fallen, weitergedacht mit den neun Enneagrammtypen.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/acht-gewohnheiten-glueck/acht-gewohnheiten-glueck-1.jpg", kategorie:"geist" },
+    { slug:"tugenden-alchemistischer-weg", titel:"Die Tugenden des Enneagramms: Ein alchemistischer Weg jenseits moderner Begriffsverflachung", teaser:"Warum Gelassenheit, Demut und Mut mehr sind als Stimmungen: die neun Tugenden als innere Alchemie, die Verwandlung der Leidenschaft jedes Typs durch Beobachten, Erkennen und Bewusstwerden, ein Weg ohne Ziellinie.", img:"./assets/schaubilder/tugenden-alchemistischer-weg/tugenden-alchemistischer-weg.jpg", kategorie:"geist" },
   ];
   const TIPP_KATEGORIEN = [
     { id:"koerper", label:"K\u00f6rper & Bewegung", icon:"\ud83e\udded" },
@@ -34993,6 +35182,9 @@ function praxistippsHeilpraktikerPage() {
   if (param === "weniger-ist-mehr") {
     return wenigerIstMehrPage();
   }
+  if (param === "innerer-panzer-horchen") {
+    return innererPanzerHorchenPage();
+  }
   if (param === "ausatmen-beruhigung") {
     return ausatmenBeruhigungPage();
   }
@@ -35017,8 +35209,17 @@ function praxistippsHeilpraktikerPage() {
   if (param === "gluecklich-drei-gewohnheiten") {
     return gluecklichDreiGewohnheitenPage();
   }
+  if (param === "tugenden-alchemistischer-weg") {
+    return tugendenAlchemistischerWegPage();
+  }
+  if (param === "tiefe-leidenschaft-resonanz") {
+    return tiefeLeidenschaftResonanzPage();
+  }
   if (param === "zwei-wege-ego-selbsterkenntnis") {
     return zweiWegeEgoSelbsterkenntnisPage();
+  }
+  if (param === "acht-gewohnheiten-glueck") {
+    return achtGewohnheitenGlueckPage();
   }
 
   return shell(`
@@ -37078,7 +37279,7 @@ function zahlenFaktenPage() {
 }
 
 // Apps des Verlagshauses (Bibliothek): zur Laufzeit aus der zentralen Liste, letzter Stand in localStorage
-function verlagsAppsSection() {
+function verlagsAppsSection(opts) {
   const KEY = "kompass_verlagsapps_v1", BASE = "https://www.verlagshausrathmer.com/";
   const EN = false;
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -37107,7 +37308,7 @@ function verlagsAppsSection() {
       const kicon = K.icon ? `<img src="${esc(BASE + K.icon)}" alt="" loading="lazy" width="56" height="56" style="width:56px;height:56px;flex-shrink:0;border-radius:12px;object-fit:contain;background:#f4efe3;padding:5px;box-sizing:border-box;" onerror="this.style.display='none'">` : "";
       if (kh) free = `<a href="${esc(/^https?:/.test(kh) ? kh : BASE + kh)}" target="_blank" rel="noopener" style="display:flex;gap:1rem;align-items:center;max-width:720px;margin:1.2rem auto;padding:1rem 1.2rem;border:2px solid #c9a227;border-radius:14px;color:inherit;text-decoration:none;background:rgba(201,162,39,.08);">${kicon}<div><span style="display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#c9a227;color:#fff;border-radius:999px;padding:.1rem .6rem;margin-bottom:.35rem;">Kostenlos · weltweit</span><h2 style="margin:.1rem 0;">${esc(kn)}${ks ? ` <small style="font-size:.6em;font-style:italic;font-weight:400;opacity:.75;white-space:nowrap;">⚓ ${esc(ks)}</small>` : ""}</h2><p style="margin:.2rem 0.4rem;">${esc(kk)}</p><span class="deepen-link">Kostenlos ansehen →</span></div></a>`;
     }
-    return `<div class="narrow centered" id="verlags-apps"><h2>Die Apps des Verlagshauses</h2><p class="lead-small">Das Verlagshaus Rathmer bietet mehrere Apps zum Enneagramm, zur Selbsterkenntnis und zur Heilkunde an. Jede ist ein eigenes Werkzeug, aus einem Buch entstanden. Tippen Sie auf eine App, um sie zu öffnen.</p></div>${free}<div class="narrow centered"><h3>Unsere Apps an Bord</h3></div><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem;max-width:1100px;margin:0 auto;padding:0 1rem;">${cards}</div>`;
+    return `<div class="narrow centered" id="verlags-apps"><h2>Die Apps des Verlagshauses</h2><p class="lead-small">Das Verlagshaus Rathmer bietet mehrere Apps zum Enneagramm, zur Selbsterkenntnis und zur Heilkunde an. Jede ist ein eigenes Werkzeug, aus einem Buch entstanden. Tippen Sie auf eine App, um sie zu öffnen.</p></div>${(opts && opts.nofree) ? "" : free}<div class="narrow centered"><h3>Unsere Apps an Bord</h3></div><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem;max-width:1100px;margin:0 auto;padding:0 1rem;">${cards}</div>`;
   };
   let cached = null;
   try { cached = JSON.parse(localStorage.getItem(KEY) || "null"); } catch (e) {}
@@ -38683,7 +38884,7 @@ const DYNAMIK_TYPE_NAMES = {
 };
 
 function dynamikDerTypenPage() {
-  const typeColors = ["","#7B7B52","#6B8E6B","#8B5E3C","#4A6670","#5A6E8C","#8B7355","#6B8E8C","#8B3A3A","#5A7A5A"];
+  const typeColors = ["","#5f5f5f","#7a2fa8","#1fa688","#3cbf1f","#124fcc","#8a5222","#d4a800","#a00802","#cc6e00"];
   const cards = Object.entries(DYNAMIK_VIDEOS).map(([num, vid]) => {
     const n = parseInt(num);
     const col = typeColors[n] || "var(--copper)";
@@ -40959,8 +41160,8 @@ function typentestMotivationalPage() {
     const top3 = sorted.slice(0, 3);
 
     const typColors = {
-      1:"#7d593d",2:"#a5603d",3:"#30483d",4:"#5a4070",
-      5:"#243948",6:"#607468",7:"#d4900a",8:"#8b2020",9:"#556b2f"
+      1:"#5f5f5f",2:"#7a2fa8",3:"#1fa688",4:"#3cbf1f",
+      5:"#124fcc",6:"#8a5222",7:"#d4a800",8:"#a00802",9:"#cc6e00"
     };
     const typColor = typColors[topType] || "var(--copper)";
 
@@ -41411,7 +41612,7 @@ function diagnosetestPage() {
         <div class="typentest-card typentest-card--result">
           <div class="diag-result__heading">
             <p class="eyebrow">Ihr Ergebnis</p>
-            <div class="diag-result__typ">Typ ${winner.typ} &ndash; ${winner.name}</div>
+            <div class="diag-result__typ" style="color:${typeColor(winner.typ)}">Typ ${winner.typ} &ndash; ${winner.name}</div>
             <p class="typentest-intro">Von ${winner.total} Aussagen haben Sie <strong>${winner.score}</strong> als zutreffend angekreuzt.</p>
             ${TYPKURZ[winner.typ] ? `<p style="font-size:0.95rem;line-height:1.6;color:var(--ink);margin:0.8rem 0 0;font-style:italic;">${TYPKURZ[winner.typ]}</p>` : ""}
           </div>
@@ -46505,12 +46706,12 @@ const KRANKHEITSMUSTERKOMPASS = {
   SE1: {
     tier: "Adler",
     kernthema: "Der Körper als letzter Ort, an dem sich zeigt, was der Wille nicht mehr kontrollieren kann – oft nach Jahrzehnten äußerer Disziplin.",
-    beispiele: ["Konrad Adenauer", "Anthony Hopkins", "Astrid Lindgren", "Robert De Niro", "Ludwig Wittgenstein", "Phil Collins", "Alain Delon", "Arnold Schwarzenegger", "Johannes Paul II.", "Michael Schumacher"],
+    beispiele: ["Konrad Adenauer", "Anthony Hopkins", "Astrid Lindgren", "Robert De Niro", "Phil Collins", "Alain Delon", "Arnold Schwarzenegger", "Johannes Paul II.", "Michael Schumacher"],
     fingerabdruecke: [
       {
         titel: "Kontrollverlust an einer Stelle, die sich der Willenskraft entzieht",
         beschreibung: "Die selbsterhaltende Eins hält ihr Leben lang eine hohe Selbstdisziplin aufrecht – Krankheit trifft sie oft dort, wo genau diese Kontrolle objektiv unmöglich wird: Sehkraft, Zellwachstum, Sucht.",
-        beleg: "Astrid Lindgren, die im hohen Alter nahezu vollständig erblindete – ein schleichender Verlust, den keine Disziplin aufhalten konnte; Anthony Hopkins, der seine Alkoholerkrankung erst durch einen radikalen, bis heute nie unterbrochenen Rückzug in völlige Abstinenz seit 1975 in den Griff bekam; Ludwig Wittgenstein, dessen Prostatakrebs mit Wirbelsäulen-Metastasen 1949 als unheilbar diagnostiziert wurde, woraufhin er bis zuletzt an seinen letzten philosophischen Notizen arbeitete.; Phil Collins, dessen Nervenschädigung an den Händen 2007 das Schlagzeugspielen beendete und dessen Wirbelsäulenverletzung 2015 ihn zeitweise gehunfähig machte – ausgerechnet die körperlichen Werkzeuge seiner disziplinierten Präzision versagten ihm.; Johannes Paul II., dessen fortschreitende Parkinson-Erkrankung ihm ausgerechnet Stimme, Mimik und freie Bewegung nahm – jene Fähigkeiten, auf denen seine gesamte Wirkung als Prediger und Weltreisender beruhte –, und der dennoch bis zur stummen Geste am Krankenhausfenster im Amt blieb, statt zurückzutreten.; Michael Schumacher, dessen gesamte Karriere auf einem außergewöhnlich präzisen, hochtrainierten Kopf beruhte und der ausgerechnet dieses Organ 2013 bei einem Skisturz schwer verletzte – ein einziger, abrupter Einschnitt statt eines schleichenden Verlusts, einzigartig unter den SE1-Fällen dieses Kompasses.; Alain Delon, dessen Schlaganfall 2019 und spätere Leukämie-Diagnose ausgerechnet jene körperliche Beherrschung angriffen, auf der sein gesamtes öffentliches Bild beruhte – er reagierte mit Rückzug auf sein Anwesen statt mit öffentlicher Klage; Konrad Adenauer, dessen Gesicht ein schwerer Autounfall 1917 lebenslang veränderte und der noch mit 91 Jahren, im Frühjahr 1967, zwei Herzinfarkte erlitt, ohne sein Amt vorher öffentlich infrage zu stellen; Robert De Niro, der seine 2003 diagnostizierte Prostatakrebs-Erkrankung – dieselbe Diagnose wie bei seinem Subtyp-Pendant Ludwig Wittgenstein – weitgehend privat behandeln ließ und nur knapp öffentlich kommentierte.; Arnold Schwarzenegger, der mit einem angeborenen Herzklappenfehler drei offene Operationen (1997, 2018, 2020) und 2024 einen Herzschrittmacher durchlief – bei jedem Eingriff wählte er konsequent die am wenigsten einschränkende Option, bis eine geplante minimalinvasive Prozedur 2018 zur Notoperation wurde."
+        beleg: "Astrid Lindgren, die im hohen Alter nahezu vollständig erblindete – ein schleichender Verlust, den keine Disziplin aufhalten konnte; Anthony Hopkins, der seine Alkoholerkrankung erst durch einen radikalen, bis heute nie unterbrochenen Rückzug in völlige Abstinenz seit 1975 in den Griff bekam; Phil Collins, dessen Nervenschädigung an den Händen 2007 das Schlagzeugspielen beendete und dessen Wirbelsäulenverletzung 2015 ihn zeitweise gehunfähig machte – ausgerechnet die körperlichen Werkzeuge seiner disziplinierten Präzision versagten ihm.; Johannes Paul II., dessen fortschreitende Parkinson-Erkrankung ihm ausgerechnet Stimme, Mimik und freie Bewegung nahm – jene Fähigkeiten, auf denen seine gesamte Wirkung als Prediger und Weltreisender beruhte –, und der dennoch bis zur stummen Geste am Krankenhausfenster im Amt blieb, statt zurückzutreten.; Michael Schumacher, dessen gesamte Karriere auf einem außergewöhnlich präzisen, hochtrainierten Kopf beruhte und der ausgerechnet dieses Organ 2013 bei einem Skisturz schwer verletzte – ein einziger, abrupter Einschnitt statt eines schleichenden Verlusts, einzigartig unter den SE1-Fällen dieses Kompasses.; Alain Delon, dessen Schlaganfall 2019 und spätere Leukämie-Diagnose ausgerechnet jene körperliche Beherrschung angriffen, auf der sein gesamtes öffentliches Bild beruhte – er reagierte mit Rückzug auf sein Anwesen statt mit öffentlicher Klage; Konrad Adenauer, dessen Gesicht ein schwerer Autounfall 1917 lebenslang veränderte und der noch mit 91 Jahren, im Frühjahr 1967, zwei Herzinfarkte erlitt, ohne sein Amt vorher öffentlich infrage zu stellen; Robert De Niro, der seine 2003 diagnostizierte Prostatakrebs-Erkrankung weitgehend privat behandeln ließ und nur knapp öffentlich kommentierte.; Arnold Schwarzenegger, der mit einem angeborenen Herzklappenfehler drei offene Operationen (1997, 2018, 2020) und 2024 einen Herzschrittmacher durchlief – bei jedem Eingriff wählte er konsequent die am wenigsten einschränkende Option, bis eine geplante minimalinvasive Prozedur 2018 zur Notoperation wurde."
       }
     ]
   },
@@ -46534,7 +46735,7 @@ const KRANKHEITSMUSTERKOMPASS = {
   SX1: {
     tier: "Schwarze Mamba",
     kernthema: "Unterdrückte Spannung, die sich meist seelisch statt körperlich entlädt – wiederkehrende Depressionen, Sucht und psychische Krisen dominieren diese Gruppe auffällig, daneben steht eine kleinere Gruppe rein körperlicher Erkrankungen, denen mit derselben unnachgiebigen Beharrlichkeit begegnet wird.",
-    beispiele: ["Johann Sebastian Bach", "Martin Luther", "Robbie Williams", "Jamie Lee Curtis", "Klaus Kinski", "Gunther von Hagens"],
+    beispiele: ["Johann Sebastian Bach", "Martin Luther", "Robbie Williams", "Jamie Lee Curtis", "Klaus Kinski", "Gunther von Hagens", "Ludwig Wittgenstein"],
     fingerabdruecke: [
       {
         titel: "Die Anfechtung: innerer Druck, der sich seelisch statt körperlich entlädt",
@@ -47123,7 +47324,7 @@ function lebensmusterkompassPage() {
 
         <blockquote class="vb-blockquote" style="margin-bottom:1.8rem;">
           <p class="vb-intro">Diese Rubrik verfolgt ein einfaches Ziel: Statt nur allgemeine Charakterbeschreibungen zu liefern, sucht sie nach <strong>konkreten, wiederkehrenden Mustern im Lebenslauf</strong> &ndash; Handlungen, Entscheidungen, \xfcberraschende Wendepunkte &ndash;, die sich bei mehreren, unabh\xe4ngig voneinander typisierten Personen desselben Subtyps \xe4hnlich zeigen. Diese &bdquo;biografischen Fingerabdr\xfccke&ldquo; sollen helfen, eine Typisierung nicht nur anhand der bisher \xfcblichen Kriterien (etwa Blickqualit\xe4t oder Bauchgef\xfchl) vorzunehmen, sondern zus\xe4tzlich \xfcber konkrete Lebenslauflinien zu \xfcberpr\xfcfen und zu best\xe4tigen. Das ist im Rahmen dieses Kompasses ein neuer Ansatz, den es in dieser Form bislang nicht gab: neben zentralen, oft entscheidenden Kriterien wie der Blickqualit\xe4t treten damit Kriterien, die sich wie ein roter Faden durch ein ganzes Leben ziehen &ndash; und die erst sichtbar werden, wenn man sich f\xfcr einen Menschen wirklich Zeit nimmt, so wie es im Rahmen einer ausf\xfchrlichen Erstanalyse in der Enneagramm-Hom\xf6opathie geschieht.</p>
-          <p class="vb-intro"><strong>Wichtiger Hinweis zur Methode:</strong> Diese Muster sind keine au\xdfenstehend verifizierte, wissenschaftliche Beweisf\xfchrung. Sie wurden aus der internen Analyse der eigenen Fallportr\xe4ts dieses Kompasses gewonnen &ndash; und diese Portr\xe4ts wurden bereits mit einem bestimmten Blick auf den jeweiligen Subtyp geschrieben. Dieser Blick speist sich nicht nur aus den Portr\xe4ttexten selbst, sondern aus \xfcber drei\xdfig Jahren praktischer Erfahrung im Umgang mit Menschen der 27 Subtypen &ndash; Beobachtungen, die fortlaufend in die Portr\xe4ts eingeflossen sind. Es besteht daher ein methodisches Zirkularit\xe4tsrisiko: Die Muster k\xf6nnten eigene Vorannahmen widerspiegeln, statt sie unabh\xe4ngig zu best\xe4tigen. Verstehen Sie diese Rubrik als ein internes, kontinuierlich wachsendes Beobachtungsinstrument, gespeist aus jahrzehntelanger Praxiserfahrung &ndash; nicht als absolut objektiven, au\xdfenstehenden Beweis. Alle 27 Subtypen sind inzwischen ausgearbeitet &ndash; die Rubrik wird laufend aktualisiert, sobald neue Portr\xe4ts erscheinen.</p>
+          <p class="vb-intro"><strong>Hinweis:</strong> Die Lebensmuster sind aus den Fallporträts dieses Kompasses und aus mehr als dreißig Jahren Praxiserfahrung mit den 27 Subtypen gewachsen. Sie sind Beobachtungen zur Orientierung und zur Selbstreflexion, keine Diagnose. Alle 27 Subtypen sind inzwischen ausgearbeitet &ndash; die Rubrik wird laufend aktualisiert, sobald neue Porträts erscheinen.</p>
         </blockquote>
 
         <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:0.8rem;margin:2rem 0;">
@@ -52173,7 +52374,6 @@ function josefVonArimathaeaPage() {
         {route:"enneagramm-bibel", label:"Alle Bibel-Porträts"},
         {route:"subtype/se1", label:"SE1 – Der Adler: Subtyp-Profil"},
         {route:"beruehmte-queen-elizabeth-ii", label:"Portrait: Queen Elizabeth II. (SE1w9)"},
-        {route:"beruehmte-ludwig-wittgenstein", label:"Portrait: Ludwig Wittgenstein (SE1w9)"},
         {route:"bibel-ruben-schriftgelehrter", label:"Bibel-Porträt: Ruben, der Schriftgelehrte (SO1w2)"},
       ])}
     </div>
@@ -60385,7 +60585,7 @@ function limericksPage() {
   return shell(`
     ${pageHeader("limericks")}
     <div style="max-width:680px;margin:0 auto;padding:0 1rem 3rem;">
-      <p class="eyebrow">Schaubilder &middot; Interessante Erkenntnisse</p>
+      <p class="eyebrow">Schaubilder &middot; Gedichte</p>
       <h1 class="section-title">Die 9 Enneagramm-Limericks</h1>
       <p class="psycho-intro">Ein Limerick ist ein kurzes, rhythmisches F\u00fcnfzeiler-Gedicht mit festem Reim und meist humorvoller oder gar transformierender Pointe \u2014 und damit ein \u00fcberraschend pr\u00e4zises Gef\u00e4\u00df f\u00fcr die neun Typen.</p>
       <img
@@ -60395,6 +60595,13 @@ function limericksPage() {
       />
 
       <p style="font-size:0.92rem;color:var(--gray-mid);line-height:1.7;margin-bottom:2rem;">Der Name geht sehr wahrscheinlich auf die irische Stadt Limerick zur\u00fcck. Dort gab es im 18. und fr\u00fchen 19. Jahrhundert ein geselliges Trink- und Spottlied-Spiel \u2014 nach jeder improvisierten Strophe sang die Runde einen Refrain: <em>\u201eWill you come up to Limerick?"</em> Daraus wurde eine Gedichtform. Hier tr\u00e4gt sie die neun Typen \u2014 jeder in f\u00fcnf Zeilen, jeder mit einer Wendung am Ende.</p>
+
+      <h2 style="font-family:'EB Garamond',serif;font-size:1.4rem;color:var(--anthracite);margin:2rem 0 0.75rem;">So ist ein Limerick gebaut</h2>
+      <p style="font-size:0.95rem;line-height:1.75;color:var(--anthracite);margin:0 0 0.9rem;">Fünf Zeilen, zwei Reime: Die erste, zweite und fünfte Zeile gehören zusammen, die kürzere dritte und vierte bilden ein Paar. Man nennt das Reimschema AABBA.</p>
+      <p style="font-size:0.95rem;line-height:1.75;color:var(--anthracite);margin:0 0 0.9rem;">Die ersten beiden Zeilen stellen meist eine Figur vor. In den beiden kurzen Zeilen geschieht etwas, und die letzte Zeile bringt die Wendung. Dieser Weg passt gut zum Enneagramm: ein Muster, ein Augenblick des Innehaltens, ein neuer Schritt.</p>
+      <h2 style="font-family:'EB Garamond',serif;font-size:1.4rem;color:var(--anthracite);margin:2rem 0 0.75rem;">Von Edward Lear bis heute</h2>
+      <p style="font-size:0.95rem;line-height:1.75;color:var(--anthracite);margin:0 0 0.9rem;">Bekannt gemacht hat die Form vor allem der englische Maler und Dichter Edward Lear mit seinem „Book of Nonsense“ (1846). Den Namen „Limerick“ verwendete er dafür noch nicht. Er ist erst gegen Ende des 19. Jahrhunderts belegt, und seine Herkunft ist bis heute nicht sicher geklärt.</p>
+      <h2 style="font-family:'EB Garamond',serif;font-size:1.4rem;color:var(--anthracite);margin:2rem 0 0.75rem;">Die 9 Limericks</h2>
 
       ${[
         ["1", "Der Reformer", "Es lebte ein Mensch, der nach Klarheit stets strebte,", "weil Ordnung im Innern nach Reinheit sich sehnte.", "Er milderte Pflicht,", "lie\u00df W\u00e4rme ins Licht \u2014", "und fand: G\u00fcte tr\u00e4gt weiter als strenger Zwang."],
@@ -60407,8 +60614,8 @@ function limericksPage() {
         ["8", "Der Herausforderer", "Es stand eine Kraft unbeugsam und klar,", "die sch\u00fctzte, was schwach und gef\u00e4hrdet oft war.", "Als Herz sich gezeigt,", "ward St\u00e4rke geweicht \u2014", "und Macht wurde Liebe, die tragender war."],
         ["9", "Der Friedvolle", "Es ruhte ein Mensch still im weiten Dazwischen,", "wo Gegens\u00e4tze leise sich l\u00f6sen und mischen.", "Er fand seine Spur,", "ward wach in sich nur \u2014", "und Frieden begann, als er aufh\u00f6rte, sich zu verwischen."],
       ].map(([nr, titel, z1, z2, z3, z4, z5]) => `
-        <div style="background:var(--cream);border-left:3px solid var(--gold);border-radius:0 8px 8px 0;padding:1.25rem 1.5rem;margin-bottom:1.5rem;">
-          <p style="font-size:0.72rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--gold-dark);margin:0 0 0.3rem;">Typ ${nr} &middot; ${titel}</p>
+        <div style="background:var(--cream);border-left:5px solid ${typeColor(nr)};border-radius:0 8px 8px 0;padding:1.25rem 1.5rem;margin-bottom:1.5rem;">
+          <p style="font-size:0.82rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:${typeColor(nr)};margin:0 0 0.3rem;">Typ ${nr} &middot; ${titel}</p>
           <p style="font-family:'EB Garamond',serif;font-size:1.05rem;line-height:1.85;color:var(--anthracite);margin:0;font-style:italic;">
             ${z1}<br>${z2}<br>${z3}<br>${z4}<br>${z5}
           </p>
@@ -60417,6 +60624,7 @@ function limericksPage() {
 
       ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer ganzen Tiefe &ndash; von der Leidenschaft bis zur Essenz.", "Wer du wirklich bist")}
       ${relatedLinks([
+        {route:"haiku-der-9-typen", label:"Haiku der 9 Typen"},
         {route:"interessante-erkenntnisse", label:"Interessante Erkenntnisse"},
         {route:"hunderassen", label:"Die Enneagrammtypen auf den Hund gekommen"},
         {route:"grundformel", label:"Grundformel der Typen"},
@@ -61369,7 +61577,7 @@ function differenzierungPage() {
 }
 
 function krisenkompassPage() {
-  const typeColors = {"1":"#8b6f47","2":"#7a2d90","3":"#c8860a","4":"#5b4fa0","5":"#2e7d6e","6":"#4a6fa5","7":"#b5870a","8":"#8b2014","9":"#5a7a3a"};
+  const typeColors = {"1":"#5f5f5f","2":"#7a2fa8","3":"#1fa688","4":"#3cbf1f","5":"#124fcc","6":"#8a5222","7":"#d4a800","8":"#a00802","9":"#cc6e00"};
   const typeNames = {"1":"Der Reformer","2":"Der Helfer","3":"Der Dynamiker","4":"Der Individualist","5":"Der Beobachter","6":"Der Loyale","7":"Der Enthusiast","8":"Der Herausforderer","9":"Der Friedensstifter"};
 
   const KRISEN = {
@@ -61947,7 +62155,7 @@ function claudioNaranjoLehrerPage() {
         <p style="font-size:0.98rem;line-height:1.75;margin:0 0 0.9rem;">Unser Austausch war kein großes Seminar, sondern Briefe, E-Mails, Zoom-Gespräche. Besonders über Musik und Komponisten haben wir gesprochen, über ihre Zuordnung zu Enneagrammtypen und Subtypen. Uns verband ohnehin die gemeinsame Liebe zur Musik, eine Leidenschaft, die wir beide teilten und die unsere Gespräche mit zusätzlicher Wärme und Lebendigkeit erfüllte. Er schlug Namen vor – Beethoven mit seinem Drang, Brahms mit seinem inneren Ringen, Bach mit seiner kontemplativen Struktur. So entstand ein Schaubild in meinem Buch, in dem die Musik eine Sprache des Enneagramms wurde.</p>
         <p style="font-size:0.98rem;line-height:1.75;margin:0 0 0.9rem;">In diesen Gesprächen lernte ich nicht nur über Subtypen, sondern über Haltung: Wie man Wissen weitergibt, ohne es zu verabsolutieren; wie man forschend bleibt; wie man das Symbol nicht zum Spiegel macht, in den man sich selbst bequem reflektiert, sondern zum Spiegel, der dich herausfordert, tiefer zu blicken.</p>
         <p style="font-size:0.98rem;line-height:1.75;margin:0 0 0.9rem;"><strong>Claudio Naranjo</strong> bleibt für mich eine Stimme, nicht eine von außen, sondern eine, die in meiner Arbeit, in meinem Denken, in jedem Schaubild und in jeder Begegnung nachklingt. Dafür bin ich ihm bis heute zutiefst dankbar.</p>
-        <p style="font-size:0.98rem;line-height:1.75;margin:0 0 0.9rem;">Was mich immer wieder beeindruckt hat, war diese seltene Kombination: ein sozialer Typ Fünf mit einem Vierer-Flügel im Enneagramm – also die geistige Klarheit, die analytische Tiefe, die Zurückhaltung einer Fünf, verbunden mit der Emotionalität, der Sensibilität und der kreativen Dimension einer Vier. Daraus entsteht etwas, das man kaum in Worte fassen kann: Er war zugleich ein scharfer Beobachter und ein einfühlsamer Begleiter, jemand, der präzise benennen konnte, ohne je zu verletzen, und der mit großer innerer Wärme auf Menschen zuging.</p>
+        <p style="font-size:0.98rem;line-height:1.75;margin:0 0 0.9rem;">Was mich immer wieder beeindruckt hat, war diese seltene Kombination: ein sozialer Typ Fünf mit einem Viererflügel im Enneagramm – also die geistige Klarheit, die analytische Tiefe, die Zurückhaltung einer Fünf, verbunden mit der Emotionalität, der Sensibilität und der kreativen Dimension einer Vier. Daraus entsteht etwas, das man kaum in Worte fassen kann: Er war zugleich ein scharfer Beobachter und ein einfühlsamer Begleiter, jemand, der präzise benennen konnte, ohne je zu verletzen, und der mit großer innerer Wärme auf Menschen zuging.</p>
         <p style="font-size:0.98rem;line-height:1.75;margin:0 0 0.9rem;">Mich hat das zutiefst beeindruckt. Diese Authentizität, diese Empathie, diese Tiefe – sie war in allem spürbar, was er tat: in seinen Seminaren, in seinen Schriften, in den Gesprächen, die ich mit ihm führen durfte, und sogar in den stundenlangen Videoaufzeichnungen, die ich immer wieder studiert habe. Man konnte spüren, dass er sich nie hinter akademischen Fassaden versteckte. Er lebte, was er lehrte.</p>
         <p style="font-size:0.98rem;line-height:1.75;margin:0 0 0.9rem;">Und dieser Einfluss wirkt bis heute. In meiner Arbeit mit dem Enneagramm, in meinen eigenen Texten, in meinen Schaubildern – überall klingt etwas von ihm nach. Nicht als fertiges System, nicht als starres Wissen, sondern als Haltung: Bleib ehrlich. Bleib forschend. Reduziere niemanden auf eine Kategorie. Sieh den Menschen. Hab den Mut, tief zu gehen.</p>
         <p style="font-size:0.98rem;line-height:1.75;margin:0 0 0.9rem;">Darum empfinde ich für <strong>Claudio Naranjo</strong> eine tiefe Dankbarkeit, die über fachliche Inspiration weit hinausgeht. Er war Lehrer, ohne sich je über andere zu stellen; er war Mentor, ohne Rollen zu inszenieren; er war Mensch, und gerade das machte seine Lehre so glaubwürdig. Dass ich von ihm lernen durfte – über das Enneagramm, über die Subtypen, über Menschen überhaupt –, ist für mich bis heute ein Geschenk, das meine Arbeit und mein Leben prägt.</p>
@@ -61959,7 +62167,7 @@ function claudioNaranjoLehrerPage() {
         <figure style="margin:0 0 1.2rem;"><img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/naranjo/naranjo-seite-162.jpg" alt="Bedeutung für das Enneagramm: Systematisierung, Subtypen, Verkörperung, Ethik" loading="lazy" style="width:100%;height:auto;border-radius:12px;display:block;" /></figure>
         <figure style="margin:0 0 1.2rem;"><img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/naranjo/naranjo-seite-163.jpg" alt="Kulturelle Vision und Literaturhinweise zu Naranjo" loading="lazy" style="width:100%;height:auto;border-radius:12px;display:block;" /></figure>
         <figure style="margin:0 0 1.2rem;"><img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/naranjo/naranjo-seite-164.jpg" alt="Persönlicher Nachklang: das Lernen aus den Videoaufzeichnungen und der Austausch 2014/2015" loading="lazy" style="width:100%;height:auto;border-radius:12px;display:block;" /></figure>
-        <figure style="margin:0 0 1.2rem;"><img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/naranjo/naranjo-seite-165.jpg" alt="Persönlicher Nachklang: ein sozialer Fünfer mit Vierer-Flügel, der Einfluss bis heute" loading="lazy" style="width:100%;height:auto;border-radius:12px;display:block;" /></figure>
+        <figure style="margin:0 0 1.2rem;"><img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/naranjo/naranjo-seite-165.jpg" alt="Persönlicher Nachklang: ein sozialer Fünfer mit Viererflügel, der Einfluss bis heute" loading="lazy" style="width:100%;height:auto;border-radius:12px;display:block;" /></figure>
         <figure style="margin:0 0 1.2rem;"><img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/naranjo/naranjo-seite-166.jpg" alt="Persönlicher Nachklang: Dankbarkeit und die Einladung zu mehr Menschlichkeit" loading="lazy" style="width:100%;height:auto;border-radius:12px;display:block;" /></figure>
         </div></details>
       </div>
@@ -62055,48 +62263,48 @@ function tugendenEnneagrammPage() {
         <div class="tug-intro"><h2>Was ist eine Tugend im Enneagramm?</h2><ul><li>Sie ist <strong>nicht</strong> das moralische Gegenstück zur Leidenschaft, sondern eine <strong>Qualität des Seins</strong>, die durch innere Arbeit und Bewusstheit von selbst entsteht.</li><li>Sie ist die <strong>verwandelte Kraft</strong> der jeweiligen Leidenschaft (Passion) oder Fixierung.</li><li>Die Beschreibungen von <strong>Claudio Naranjo</strong>, dem Enneagramm-Lehrer des Autors, geben den Leidenschaften lebendige Bilder und machen so den Weg zur Tugend klarer.</li></ul></div>
         <h2 class="vb-section tug-h2">Neun Leidenschaften, neun Tugenden</h2>
         <div class="tug-grid">
-          <article class="tug-card" style="--tc:#607468;">
+          <article class="tug-card" style="--tc:#5f5f5f;">
             <div class="tug-card__top"><span class="tug-card__num">1</span><span class="tug-card__role">Der Reformer</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Anger">Zorn, Groll</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Gelassenheit · Souveränität</span></div>
             <p class="tug-card__text">In Frieden mit sich selbst sein, auch wenn Ärger und der Drang nach Perfektion da sind, und nicht ständig dagegen ankämpfen.</p>
           </article>
-          <article class="tug-card" style="--tc:#c47f6b;">
+          <article class="tug-card" style="--tc:#7a2fa8;">
             <div class="tug-card__top"><span class="tug-card__num">2</span><span class="tug-card__role">Der Helfer</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Pride">Stolz, Hochmut</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Demut</span></div>
             <p class="tug-card__text">Liebe geben, ohne es zu merken und ohne verglichen zu werden: ein weises Loslassen des Bedürfnisses, selbst geliebt zu werden.</p>
           </article>
-          <article class="tug-card" style="--tc:#c9a84c;">
-            <div class="tug-card__top"><span class="tug-card__num">3</span><span class="tug-card__role">Der Macher</span></div>
+          <article class="tug-card" style="--tc:#1fa688;">
+            <div class="tug-card__top"><span class="tug-card__num" style="color:#1c1c1c;">3</span><span class="tug-card__role">Der Macher</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Vanity">Eitelkeit, Selbsttäuschung</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Wahrhaftigkeit · Authentizität</span></div>
             <p class="tug-card__text">Die Maske ablegen und leben, wer man ist, jenseits von Image, Erfolgsgesten und Zuschreibungen.</p>
           </article>
-          <article class="tug-card" style="--tc:#7a5c8a;">
-            <div class="tug-card__top"><span class="tug-card__num">4</span><span class="tug-card__role">Der Individualist</span></div>
+          <article class="tug-card" style="--tc:#3cbf1f;">
+            <div class="tug-card__top"><span class="tug-card__num" style="color:#1c1c1c;">4</span><span class="tug-card__role">Der Individualist</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Envy">Neid, Missgunst</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Gleichmut</span></div>
             <p class="tug-card__text">Tief fühlen können, ohne überflutet zu werden. Das ist keine Gleichgültigkeit, sondern Freiheit von der Tyrannei der Stimmungen und von der Illusion, dass mir etwas Wesentliches fehlt.</p>
           </article>
-          <article class="tug-card" style="--tc:#4a7f91;">
+          <article class="tug-card" style="--tc:#124fcc;">
             <div class="tug-card__top"><span class="tug-card__num">5</span><span class="tug-card__role">Der Beobachter</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Avarice">Geiz, Habgier</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Nicht-Anhaftung · Gelassenheit</span></div>
             <p class="tug-card__text">Mit innerer Weite beobachten, ohne in Gedanken zu verharren: im Wissen sein, ohne sich in der Welt der Konzepte zu verlieren.</p>
           </article>
-          <article class="tug-card" style="--tc:#8a6a3f;">
+          <article class="tug-card" style="--tc:#8a5222;">
             <div class="tug-card__top"><span class="tug-card__num">6</span><span class="tug-card__role">Der Loyale</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Fear">Angst, Zweifel, Misstrauen</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Mut</span></div>
             <p class="tug-card__text">Mut ist nicht das Fehlen von Angst, sondern die Fähigkeit, trotz Angst den nächsten Schritt zu tun, im Vertrauen auf sich selbst und das Leben.</p>
           </article>
-          <article class="tug-card" style="--tc:#d98c3a;">
-            <div class="tug-card__top"><span class="tug-card__num">7</span><span class="tug-card__role">Der Enthusiast</span></div>
+          <article class="tug-card" style="--tc:#d4a800;">
+            <div class="tug-card__top"><span class="tug-card__num" style="color:#1c1c1c;">7</span><span class="tug-card__role">Der Enthusiast</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Gluttony">Völlerei, Maßlosigkeit</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Enthaltsamkeit · Nüchternheit</span></div>
             <p class="tug-card__text">Den Augenblick ruhig erleben, ohne zu fliehen. So lässt sich das Leben genießen, ohne darin unterzugehen.</p>
           </article>
-          <article class="tug-card" style="--tc:#a5433a;">
+          <article class="tug-card" style="--tc:#a00802;">
             <div class="tug-card__top"><span class="tug-card__num">8</span><span class="tug-card__role">Der Herausforderer</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Lust">Wollust, Gier, Kontrolle</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Unschuld · Reinheit des Herzens</span></div>
             <p class="tug-card__text">Kraftvoll sein, ohne andere zu dominieren: ein starkes Herz, das im Mitgefühl verwurzelt bleibt.</p>
           </article>
-          <article class="tug-card" style="--tc:#6b8f5a;">
-            <div class="tug-card__top"><span class="tug-card__num">9</span><span class="tug-card__role">Der Vermittler</span></div>
+          <article class="tug-card" style="--tc:#cc6e00;">
+            <div class="tug-card__top"><span class="tug-card__num" style="color:#1c1c1c;">9</span><span class="tug-card__role">Der Vermittler</span></div>
             <div class="tug-flow"><span class="tug-pill tug-pill--passion" title="Naranjo: Sloth">Trägheit, Selbstvergessenheit</span><span class="tug-arrow" aria-hidden="true">→</span><span class="tug-pill tug-pill--virtue">Tatkraft · Aktion</span></div>
             <p class="tug-card__text">Bewusst handeln aus innerer Präsenz: sich erheben, ohne Pause, in der Begegnung, ohne die eigene Mitte zu verlieren.</p>
           </article>
@@ -62115,7 +62323,7 @@ function tugendenEnneagrammPage() {
         <h2 class="vb-section tug-h2">Innehalten im Alltag: neun Beispiele</h2>
         <p style="font-size:0.98rem;line-height:1.75;margin:0 0 0.9rem;">Der Fokus liegt auf dem Moment des Innehaltens, in dem ein Typ seine Fixierung erkennt, nicht automatisch reagiert und sich damit den Weg in die Tugend öffnet. Auf einen Typ tippen, um das Beispiel zu öffnen.</p>
         <div class="tug-ex-grid">
-          <details class="tug-ex" style="--tc:#607468;">
+          <details class="tug-ex" style="--tc:#5f5f5f;">
             <summary><span class="tug-card__num">1</span><span class="tug-ex__title">Der Reformer<small>Tugend: Gelassenheit · Souveränität</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixierung:</strong> Perfektionismus, Rechthaberei, unterdrückte Wut</p>
@@ -62124,7 +62332,7 @@ function tugendenEnneagrammPage() {
               <p><strong>Wirkung:</strong> Plötzlich ist Frieden. Du hörst auf, der Welt dein inneres Regelbuch überzustülpen.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#c47f6b;">
+          <details class="tug-ex" style="--tc:#7a2fa8;">
             <summary><span class="tug-card__num">2</span><span class="tug-ex__title">Der Helfer<small>Tugend: Demut</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixierung:</strong> Bedürftigkeit, Helfersyndrom, Stolz</p>
@@ -62133,8 +62341,8 @@ function tugendenEnneagrammPage() {
               <p><strong>Wirkung:</strong> Du nimmst deine Bedürftigkeit an, ohne dich dafür zu verurteilen. Du hilfst oder nicht, aber frei von verdeckten Erwartungen.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#c9a84c;">
-            <summary><span class="tug-card__num">3</span><span class="tug-ex__title">Der Macher<small>Tugend: Wahrhaftigkeit · Authentizität</small></span></summary>
+          <details class="tug-ex" style="--tc:#1fa688;">
+            <summary><span class="tug-card__num" style="color:#1c1c1c;">3</span><span class="tug-ex__title">Der Macher<small>Tugend: Wahrhaftigkeit · Authentizität</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixierung:</strong> Image, Erfolg, Anpassung</p>
               <p><strong>Beispiel:</strong> Du erzählst in einer Runde von einem beruflichen Erfolg und merkst, dass du ein bisschen übertreibst. Du tust cooler, als du bist.</p>
@@ -62142,8 +62350,8 @@ function tugendenEnneagrammPage() {
               <p><strong>Wirkung:</strong> Du bist bereit, dich so zu zeigen, wie du bist, auch mit Schwächen. Es fühlt sich echter an, und näher.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#7a5c8a;">
-            <summary><span class="tug-card__num">4</span><span class="tug-ex__title">Der Individualist<small>Tugend: Gleichmut</small></span></summary>
+          <details class="tug-ex" style="--tc:#3cbf1f;">
+            <summary><span class="tug-card__num" style="color:#1c1c1c;">4</span><span class="tug-ex__title">Der Individualist<small>Tugend: Gleichmut</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixierung:</strong> Neid, Mangelgefühl, Selbstinszenierung</p>
               <p><strong>Beispiel:</strong> Du scrollst durch Instagram, siehst eine Kollegin auf Lesereise und denkst: „Toll. Die kriegt alles. Und ich? Bleibe wieder zurück.“</p>
@@ -62151,7 +62359,7 @@ function tugendenEnneagrammPage() {
               <p><strong>Wirkung:</strong> Du spürst das Ziehen im Herzen, gehst aber nicht hinein, sondern bleibst bewusst. Und merkst: Du bist vollständig. Jetzt.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#4a7f91;">
+          <details class="tug-ex" style="--tc:#124fcc;">
             <summary><span class="tug-card__num">5</span><span class="tug-ex__title">Der Beobachter<small>Tugend: Nicht-Anhaftung · Gelassenheit</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixierung:</strong> Rückzug, Geiz an Energie, Isolation</p>
@@ -62160,7 +62368,7 @@ function tugendenEnneagrammPage() {
               <p><strong>Wirkung:</strong> Du nimmst die innere Abwehr wahr. Vielleicht rufst du zurück, vielleicht nicht, aber du entscheidest frei und nicht aus Reflex.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#8a6a3f;">
+          <details class="tug-ex" style="--tc:#8a5222;">
             <summary><span class="tug-card__num">6</span><span class="tug-ex__title">Der Loyale<small>Tugend: Mut</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixierung:</strong> Angst, Zweifel, Kontrolle</p>
@@ -62169,8 +62377,8 @@ function tugendenEnneagrammPage() {
               <p><strong>Wirkung:</strong> Der Mut ist da, still, aber da. Du spürst die Angst und gehst trotzdem weiter. Keine Sicherheit, aber Klarheit.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#d98c3a;">
-            <summary><span class="tug-card__num">7</span><span class="tug-ex__title">Der Enthusiast<small>Tugend: Enthaltsamkeit · Nüchternheit</small></span></summary>
+          <details class="tug-ex" style="--tc:#d4a800;">
+            <summary><span class="tug-card__num" style="color:#1c1c1c;">7</span><span class="tug-ex__title">Der Enthusiast<small>Tugend: Enthaltsamkeit · Nüchternheit</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixierung:</strong> Ablenkung, Planen, Vermeidung von Schmerz</p>
               <p><strong>Beispiel:</strong> Du hast eine unangenehme Nachricht bekommen. Dein Impuls: etwas Schönes planen, ablenken, Netflix, Chat, einen Trip buchen.</p>
@@ -62178,7 +62386,7 @@ function tugendenEnneagrammPage() {
               <p><strong>Wirkung:</strong> Du bleibst da. Es tut weh, und es vergeht. Kein Fluchtweg, aber innerer Raum entsteht.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#a5433a;">
+          <details class="tug-ex" style="--tc:#a00802;">
             <summary><span class="tug-card__num">8</span><span class="tug-ex__title">Der Herausforderer<small>Tugend: Unschuld · Reinheit des Herzens</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixierung:</strong> Kontrolle, Härte, Dominanz</p>
@@ -62187,8 +62395,8 @@ function tugendenEnneagrammPage() {
               <p><strong>Wirkung:</strong> Du bleibst stark, aber weich. Du musst nicht kämpfen, du kannst verbinden. Du verlierst nichts, du gewinnst Nähe.</p>
             </div>
           </details>
-          <details class="tug-ex" style="--tc:#6b8f5a;">
-            <summary><span class="tug-card__num">9</span><span class="tug-ex__title">Der Vermittler<small>Tugend: Tatkraft · Aktion</small></span></summary>
+          <details class="tug-ex" style="--tc:#cc6e00;">
+            <summary><span class="tug-card__num" style="color:#1c1c1c;">9</span><span class="tug-ex__title">Der Vermittler<small>Tugend: Tatkraft · Aktion</small></span></summary>
             <div class="tug-ex__body">
               <p class="tug-ex__fix"><strong>Fixierung:</strong> Selbstvergessenheit, Trägheit, Vermeidung von Konflikt</p>
               <p><strong>Beispiel:</strong> Du merkst, dass du schon wieder stundenlang im Internet versunken bist. Deine Aufgaben türmen sich. Du denkst: „Ach, später …“</p>
@@ -63004,14 +63212,14 @@ function mikroimpresionenPage() {
       sx:"Weich, aber mit einer unterschwelligen Anziehung. Der Blick sucht Verbindung, zieht an ohne zu fordern. K\xf6rpersprache ist einladend, charmant-passiv. Wer genauer schaut, entdeckt darunter eine ruhige, aber echte Intensit\xe4t." },
   ];
 
-  const farben = { 1:"#8b5e3c", 2:"#9e4a6a", 3:"#7a6a30", 4:"#5a7058", 5:"#3a6b8a", 6:"#6a5a8a", 7:"#8a6a2a", 8:"#7a3a3a", 9:"#4a7a6a" };
+  const farben = { 1:"#5f5f5f", 2:"#7a2fa8", 3:"#1fa688", 4:"#3cbf1f", 5:"#124fcc", 6:"#8a5222", 7:"#d4a800", 8:"#a00802", 9:"#cc6e00" };
 
   const cards = typen.map(t => {
     const col = farben[t.nr] || "var(--copper)";
     return `
       <div style="margin-bottom:3rem;">
         <div style="display:flex;align-items:center;gap:.7rem;margin-bottom:1rem;">
-          <span style="display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;border-radius:50%;background:${col};color:#fff;font-weight:800;font-size:.9rem;flex-shrink:0;">${t.nr}</span>
+          <span style="display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;border-radius:50%;background:${col};color:${[3,4,7,9].includes(t.nr)?"#1c1c1c":"#fff"};font-weight:800;font-size:.9rem;flex-shrink:0;">${t.nr}</span>
           <h2 style="font-size:1.1rem;font-weight:700;color:var(--ink);margin:0;">Typ\xa0${t.nr} &ndash; ${t.name}</h2>
         </div>
         <img src="${R2_CDN}assets/mikroimpressionen-${t.nr}.jpg"
@@ -64885,7 +65093,7 @@ function showTagesimpuls(force) {
       <p class="tagesimpuls-card__impuls"><em>${impuls.impuls}</em></p>
       <p class="tagesimpuls-card__autor">\u2014 Detlef Rathmer</p>
       <button class="tagesimpuls-card__share tagesimpuls-card__audio" hidden style="width:100%;margin-top:0.6rem;display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;font-size:1.02rem"><img src="assets/detlef-rund2.jpg" alt="" width="40" height="40" style="width:40px;height:40px;border-radius:50%;object-fit:cover;border:1px solid currentColor;flex:none"><span class="tagesimpuls-card__lbl">Anh\u00f6ren mit Detlef</span></button>
-      <p class="tagesimpuls-card__voice" hidden style="font-size:0.78rem;opacity:0.7;margin:0.4rem 0 0">Vorgelesen von Detlef Rathmer, digital vertont, mit Zustimmung des Autors.</p>
+      <p class="tagesimpuls-card__voice" hidden style="font-size:0.78rem;opacity:0.7;margin:0.4rem 0 0">Vorgelesen von Detlef Rathmer, digital vertont, mit Zustimmung des Autors. Kleine Betonungsfehler sind möglich, kein Anspruch auf Perfektion.</p>
       <div class="tagesimpuls-card__actions">
         <button class="tagesimpuls-card__btn">Den Impuls merken \u2726</button>
         <button class="tagesimpuls-card__share">\u2197 Teilen</button>
@@ -68450,7 +68658,7 @@ const ROUTES = {
       "beruehmte-ludwig-wittgenstein": ludwigWittgensteinPortraitPage,
       "beruehmte-robert-de-niro": robertDeNiroPortraitPage,
       "beruehmte-henning-baum": henningBaumPortraitPage,
-      "beruehmte-katharina-koenig": katharinaKoenigPortraitPage, "beruehmte-hong-chau": hongChauPortraitPage, "beruehmte-lance-oppenheim": lanceOppenheimPortraitPage, "beruehmte-darren-aronofsky": darrenAronofskyPortraitPage, "beruehmte-robert-mccollum": robertMcCollumPortraitPage, "beruehmte-sheila-de-liz": sheilaDeLizPortraitPage, "beruehmte-wolfgang-niedecken": wolfgangNiedeckenPortraitPage, "beruehmte-johann-lechner": johannLechnerPortraitPage, "beruehmte-hagen-rether": hagenRetherPortraitPage, "beruehmte-thylane-blondeau": thylaneBlondeauPortraitPage, "beruehmte-vitali-klitschko": vitaliKlitschkoPortraitPage, "beruehmte-wladimir-klitschko": wladimirKlitschkoPortraitPage, "beruehmte-henry-maske": henryMaskePortraitPage, "beruehmte-patrick-stewart": patrickStewartPortraitPage, "beruehmte-mike-tyson": mikeTysonPortraitPage, "beruehmte-max-schmeling": maxSchmelingPortraitPage, "beruehmte-julia-koschitz": juliaKoschitzPortraitPage, "beruehmte-dominik-krause": dominikKrausePortraitPage, "beruehmte-curtis-yarvin": curtisYarvinPortraitPage, "beruehmte-peter-thiel": peterThielPortraitPage, "beruehmte-karolina-lodyga": karolinaLodygaPortraitPage, "beruehmte-christiane-hoerbiger": christianeHoerbigerPortraitPage, "beruehmte-danielle-vasinova": danielleVasinovaPortraitPage, "beruehmte-franziska-van-almsick": franziskaVanAlmsickPortraitPage, "beruehmte-johannes-b-kerner": johannesBKernerPortraitPage, "beruehmte-joerg-pilawa": joergPilawaPortraitPage, "beruehmte-sven-platte": svenPlattePortraitPage, "beruehmte-bruce-lee": bruceLeePortraitPage, "beruehmte-falco": falcoPortraitPage, "beruehmte-sarah-paulson": sarahPaulsonPortraitPage, "beruehmte-romina-palm": rominaPalmPortraitPage, "beruehmte-roger-akelius": rogerAkeliusPortraitPage, "beruehmte-larry-sanger": larrySangerPortraitPage, "beruehmte-jimmy-wales": jimmyWalesPortraitPage, "beruehmte-juliane-koepcke": julianeKoepckePortraitPage, "beruehmte-simone-menne": simoneMennePortraitPage, "beruehmte-bradley-cooper": bradleyCooperPortraitPage, "beruehmte-richy-mueller": richyMuellerPortraitPage, "beruehmte-dagi-bee": dagiBeePortraitPage, "beruehmte-viggo-mortensen": viggoMortensenPortraitPage, "beruehmte-jon-erik-hexum": jonErikHexumPortraitPage, "beruehmte-sidney-lumet": sidneyLumetPortraitPage, "beruehmte-vicky-leandros": vickyLeandrosPortraitPage, "beruehmte-christina-plate": christinaPlatePortraitPage, "beruehmte-rolf-zuckowski": rolfZuckowskiPortraitPage, "beruehmte-atze-schroeder": atzeSchroederPortraitPage, "beruehmte-heinz-rudolf-kunze": heinzRudolfKunzePortraitPage, "beruehmte-joshua-richards": joshuaRichardsPortraitPage, "beruehmte-knossi": knossiPortraitPage, "beruehmte-rudi-carrell": rudiCarrellPortraitPage, "beruehmte-johannes-heesters": johannesHeestersPortraitPage, "beruehmte-volker-rosin": volkerRosinPortraitPage, "beruehmte-christian-kohlund": christianKohlundPortraitPage, "beruehmte-isabell-gerschke": isabellGerschkePortraitPage, "beruehmte-ulrich-selz": ulrichSelzPortraitPage, "beruehmte-andreas-gruber": andreasGruberPortraitPage, "beruehmte-duncan-haldane": duncanHaldanePortraitPage, "beruehmte-helene-spilling-odegaard": heleneSpillingOedegaardPortraitPage, "beruehmte-wietske-van-tongeren": wietskeVanTongerenPortraitPage, "beruehmte-john-travolta": johnTravoltaPortraitPage, "beruehmte-michael-greger": michaelGregerPortraitPage, "beruehmte-thomas-schmelzer": thomasSchmelzerPortraitPage, "beruehmte-milan-peschel": milanPeschelPortraitPage, "beruehmte-carlo-masala": carloMasalaPortraitPage, "beruehmte-kevin-kuehnert": kevinKuehnertPortraitPage, "beruehmte-gerald-hoerhan": geraldHoerhanPortraitPage, "beruehmte-heiko-maas": heikoMaasPortraitPage, "beruehmte-fabrice-luchini": fabriceLuchiniPortraitPage, "beruehmte-catherine-deneuve": catherineDeneuvePortraitPage, "beruehmte-6ix9ine": sixNinePortraitPage, "beruehmte-hans-sigl": hansSiglPortraitPage, "beruehmte-don-king": donKingPortraitPage, "beruehmte-dieter-lange": dieterLangePortraitPage, "beruehmte-russell-means": russellMeansPortraitPage, "beruehmte-nick-nolte": nickNoltePortraitPage, "beruehmte-dietrich-mateschitz": dietrichMateschitzPortraitPage, "beruehmte-wolfgang-grupp": wolfgangGruppPortraitPage, "beruehmte-dany-boon": danyBoonPortraitPage, "beruehmte-wayne-dyer": wayneDyerPortraitPage, "beruehmte-auguste-rodin": augusteRodinPortraitPage, "beruehmte-harry-houdini": harryHoudiniPortraitPage, "beruehmte-ada-lovelace": adaLovelacePortraitPage, "beruehmte-camille-claudel": camilleClaudelPortraitPage, "beruehmte-charlie-chaplin": charlieChaplinPortraitPage, "beruehmte-franz-peter-tebartz-van-elst": franzPeterTebartzVanElstPortraitPage, "beruehmte-juergen-klinsmann": juergenKlinsmannPortraitPage, "beruehmte-harrison-ford": harrisonFordPortraitPage, "beruehmte-prince-rogers-nelson": princeRogersNelsonPortraitPage, "beruehmte-gert-postel": gertPostelPortraitPage,
+      "beruehmte-katharina-koenig": katharinaKoenigPortraitPage, "beruehmte-hong-chau": hongChauPortraitPage, "beruehmte-lance-oppenheim": lanceOppenheimPortraitPage, "beruehmte-darren-aronofsky": darrenAronofskyPortraitPage, "beruehmte-robert-mccollum": robertMcCollumPortraitPage, "beruehmte-sheila-de-liz": sheilaDeLizPortraitPage, "beruehmte-wolfgang-niedecken": wolfgangNiedeckenPortraitPage, "beruehmte-johann-lechner": johannLechnerPortraitPage, "beruehmte-hagen-rether": hagenRetherPortraitPage, "beruehmte-thylane-blondeau": thylaneBlondeauPortraitPage, "beruehmte-vitali-klitschko": vitaliKlitschkoPortraitPage, "beruehmte-wladimir-klitschko": wladimirKlitschkoPortraitPage, "beruehmte-henry-maske": henryMaskePortraitPage, "beruehmte-patrick-stewart": patrickStewartPortraitPage, "beruehmte-mike-tyson": mikeTysonPortraitPage, "beruehmte-max-schmeling": maxSchmelingPortraitPage, "beruehmte-julia-koschitz": juliaKoschitzPortraitPage, "beruehmte-dominik-krause": dominikKrausePortraitPage, "beruehmte-curtis-yarvin": curtisYarvinPortraitPage, "beruehmte-peter-thiel": peterThielPortraitPage, "beruehmte-karolina-lodyga": karolinaLodygaPortraitPage, "beruehmte-christiane-hoerbiger": christianeHoerbigerPortraitPage, "beruehmte-danielle-vasinova": danielleVasinovaPortraitPage, "beruehmte-franziska-van-almsick": franziskaVanAlmsickPortraitPage, "beruehmte-johannes-b-kerner": johannesBKernerPortraitPage, "beruehmte-joerg-pilawa": joergPilawaPortraitPage, "beruehmte-sven-platte": svenPlattePortraitPage, "beruehmte-bruce-lee": bruceLeePortraitPage, "beruehmte-falco": falcoPortraitPage, "beruehmte-sarah-paulson": sarahPaulsonPortraitPage, "beruehmte-romina-palm": rominaPalmPortraitPage, "beruehmte-roger-akelius": rogerAkeliusPortraitPage, "beruehmte-larry-sanger": larrySangerPortraitPage, "beruehmte-jimmy-wales": jimmyWalesPortraitPage, "beruehmte-juliane-koepcke": julianeKoepckePortraitPage, "beruehmte-simone-menne": simoneMennePortraitPage, "beruehmte-bradley-cooper": bradleyCooperPortraitPage, "beruehmte-richy-mueller": richyMuellerPortraitPage, "beruehmte-dagi-bee": dagiBeePortraitPage, "beruehmte-viggo-mortensen": viggoMortensenPortraitPage, "beruehmte-jon-erik-hexum": jonErikHexumPortraitPage, "beruehmte-sidney-lumet": sidneyLumetPortraitPage, "beruehmte-vicky-leandros": vickyLeandrosPortraitPage, "beruehmte-christina-plate": christinaPlatePortraitPage, "beruehmte-rolf-zuckowski": rolfZuckowskiPortraitPage, "beruehmte-atze-schroeder": atzeSchroederPortraitPage, "beruehmte-heinz-rudolf-kunze": heinzRudolfKunzePortraitPage, "beruehmte-joshua-richards": joshuaRichardsPortraitPage, "beruehmte-knossi": knossiPortraitPage, "beruehmte-rudi-carrell": rudiCarrellPortraitPage, "beruehmte-johannes-heesters": johannesHeestersPortraitPage, "beruehmte-volker-rosin": volkerRosinPortraitPage, "beruehmte-christian-kohlund": christianKohlundPortraitPage, "beruehmte-isabell-gerschke": isabellGerschkePortraitPage, "beruehmte-ulrich-selz": ulrichSelzPortraitPage, "beruehmte-andreas-gruber": andreasGruberPortraitPage, "beruehmte-duncan-haldane": duncanHaldanePortraitPage, "beruehmte-helene-spilling-odegaard": heleneSpillingOedegaardPortraitPage, "beruehmte-wietske-van-tongeren": wietskeVanTongerenPortraitPage, "beruehmte-john-travolta": johnTravoltaPortraitPage, "beruehmte-jack-nicholson": jackNicholsonPortraitPage, "beruehmte-michael-caine": michaelCainePortraitPage, "beruehmte-victor-hugo": victorHugoPortraitPage, "beruehmte-lisa-kauff": lisaKauffPortraitPage, "beruehmte-lewis-howes": lewisHowesPortraitPage, "beruehmte-abdul-hayy-holdijk": abdulHayyHoldijkPortraitPage, "beruehmte-joerg-kachelmann": joergKachelmannPortraitPage, "beruehmte-michael-greger": michaelGregerPortraitPage, "beruehmte-thomas-schmelzer": thomasSchmelzerPortraitPage, "beruehmte-milan-peschel": milanPeschelPortraitPage, "beruehmte-carlo-masala": carloMasalaPortraitPage, "beruehmte-kevin-kuehnert": kevinKuehnertPortraitPage, "beruehmte-gerald-hoerhan": geraldHoerhanPortraitPage, "beruehmte-heiko-maas": heikoMaasPortraitPage, "beruehmte-fabrice-luchini": fabriceLuchiniPortraitPage, "beruehmte-catherine-deneuve": catherineDeneuvePortraitPage, "beruehmte-6ix9ine": sixNinePortraitPage, "beruehmte-hans-sigl": hansSiglPortraitPage, "beruehmte-don-king": donKingPortraitPage, "beruehmte-dieter-lange": dieterLangePortraitPage, "beruehmte-russell-means": russellMeansPortraitPage, "beruehmte-nick-nolte": nickNoltePortraitPage, "beruehmte-dietrich-mateschitz": dietrichMateschitzPortraitPage, "beruehmte-wolfgang-grupp": wolfgangGruppPortraitPage, "beruehmte-dany-boon": danyBoonPortraitPage, "beruehmte-wayne-dyer": wayneDyerPortraitPage, "beruehmte-auguste-rodin": augusteRodinPortraitPage, "beruehmte-harry-houdini": harryHoudiniPortraitPage, "beruehmte-ada-lovelace": adaLovelacePortraitPage, "beruehmte-camille-claudel": camilleClaudelPortraitPage, "beruehmte-charlie-chaplin": charlieChaplinPortraitPage, "beruehmte-franz-peter-tebartz-van-elst": franzPeterTebartzVanElstPortraitPage, "beruehmte-juergen-klinsmann": juergenKlinsmannPortraitPage, "beruehmte-harrison-ford": harrisonFordPortraitPage, "beruehmte-prince-rogers-nelson": princeRogersNelsonPortraitPage, "beruehmte-gert-postel": gertPostelPortraitPage,
       "beruehmte-herman-van-veen": hermanVanVeenPortraitPage,
       "beruehmte-magnus-carlsen": magnusCarlsenPortraitPage,
       "beruehmte-peter-sharpe": peterSharpePortraitPage,
@@ -69060,7 +69268,7 @@ const ROUTES = {
       "beruehmte-soeren-kierkegaard": soerenKierkegaardPortraitPage,
       "beruehmte-queen-elizabeth-ii": queenElizabethIIPortraitPage,
       "beruehmte-phil-collins": philCollinsPortraitPage,
-      "beruehmte-oliver-reed": oliverReedPortraitPage, "beruehmte-michael-fassbender": michaelFassbenderPortraitPage, "beruehmte-paul-dano": paulDanoPortraitPage, "beruehmte-axel-prahl": axelPrahlPortraitPage, "beruehmte-marisa-burger": marisaBurgerPortraitPage, "beruehmte-igor-jeftic": igorJefticPortraitPage, "beruehmte-alexander-duda": alexanderDudaPortraitPage, "beruehmte-max-mueller": maxMuellerPortraitPage, "beruehmte-jan-josef-liefers": janJosefLiefersPortraitPage, "beruehmte-anna-loos": annaLoosPortraitPage, "beruehmte-otto-waalkes": ottoWaalkesPortraitPage, "beruehmte-tim-cook": timCookPortraitPage, "beruehmte-hubert-aiwanger": hubertAiwangerPortraitPage, "beruehmte-lewis-capaldi": lewisCapaldiPortraitPage, "beruehmte-paul-ronzheimer": paulRonzheimerPortraitPage, "beruehmte-grandma-moses": grandmaMosesPortraitPage, "beruehmte-ilse-aigner": ilseAignerPortraitPage, "beruehmte-bruce-darnell": bruceDarnellPortraitPage, "beruehmte-lea-bosco": leaBoscoPortraitPage, "beruehmte-roland-trettl": rolandTrettlPortraitPage, "beruehmte-kida-khodr-ramadan": kidaKhodrRamadanPortraitPage, "beruehmte-maryam-zaree": maryamZareePortraitPage, "beruehmte-rauand-taleb": rauandTalebPortraitPage, "beruehmte-steven-krueger": stevenKruegerPortraitPage, "beruehmte-carmen-herrera": carmenHerreraPortraitPage, "beruehmte-harland-sanders": harlandSandersPortraitPage, "beruehmte-henri-rousseau": henriRousseauPortraitPage, "beruehmte-rainer-hunold": rainerHunoldPortraitPage, "beruehmte-heinz-erhardt": heinzErhardtPortraitPage, "beruehmte-claus-theo-gaertner": clausTheoGaertnerPortraitPage, "beruehmte-leonie-benesch": leonieBeneschPortraitPage, "beruehmte-maria-hasbolat": mariaHasbolatPortraitPage,
+      "beruehmte-anna-nicole-smith": annaNicoleSmithPortraitPage, "beruehmte-lais-ribeiro": laisRibeiroPortraitPage, "beruehmte-rianne-van-rompaey": rianneVanRompaeyPortraitPage, "beruehmte-lisa-maria-potthoff": lisaMariaPotthoffPortraitPage, "beruehmte-saffron-burrows": saffronBurrowsPortraitPage, "beruehmte-reeve-collins": reeveCollinsPortraitPage, "beruehmte-ed-yardeni": edYardeniPortraitPage, "beruehmte-paulina-krasa": paulinaKrasaPortraitPage, "beruehmte-stefan-loibl": stefanLoiblPortraitPage, "beruehmte-wolfgang-voelz": wolfgangVoelzPortraitPage, "beruehmte-oliver-reed": oliverReedPortraitPage, "beruehmte-michael-fassbender": michaelFassbenderPortraitPage, "beruehmte-paul-dano": paulDanoPortraitPage, "beruehmte-axel-prahl": axelPrahlPortraitPage, "beruehmte-marisa-burger": marisaBurgerPortraitPage, "beruehmte-igor-jeftic": igorJefticPortraitPage, "beruehmte-alexander-duda": alexanderDudaPortraitPage, "beruehmte-max-mueller": maxMuellerPortraitPage, "beruehmte-jan-josef-liefers": janJosefLiefersPortraitPage, "beruehmte-anna-loos": annaLoosPortraitPage, "beruehmte-otto-waalkes": ottoWaalkesPortraitPage, "beruehmte-tim-cook": timCookPortraitPage, "beruehmte-hubert-aiwanger": hubertAiwangerPortraitPage, "beruehmte-lewis-capaldi": lewisCapaldiPortraitPage, "beruehmte-paul-ronzheimer": paulRonzheimerPortraitPage, "beruehmte-grandma-moses": grandmaMosesPortraitPage, "beruehmte-ilse-aigner": ilseAignerPortraitPage, "beruehmte-bruce-darnell": bruceDarnellPortraitPage, "beruehmte-lea-bosco": leaBoscoPortraitPage, "beruehmte-roland-trettl": rolandTrettlPortraitPage, "beruehmte-kida-khodr-ramadan": kidaKhodrRamadanPortraitPage, "beruehmte-maryam-zaree": maryamZareePortraitPage, "beruehmte-rauand-taleb": rauandTalebPortraitPage, "beruehmte-steven-krueger": stevenKruegerPortraitPage, "beruehmte-carmen-herrera": carmenHerreraPortraitPage, "beruehmte-harland-sanders": harlandSandersPortraitPage, "beruehmte-henri-rousseau": henriRousseauPortraitPage, "beruehmte-rainer-hunold": rainerHunoldPortraitPage, "beruehmte-heinz-erhardt": heinzErhardtPortraitPage, "beruehmte-claus-theo-gaertner": clausTheoGaertnerPortraitPage, "beruehmte-leonie-benesch": leonieBeneschPortraitPage, "beruehmte-maria-hasbolat": mariaHasbolatPortraitPage,
       "beruehmte-harald-v": haraldVPortraitPage,
       "beruehmte-carl-xvi-gustaf": carlXVIGustafPortraitPage,
       "beruehmte-johannes-paul-ii": johannesPaulIIPortraitPage,
@@ -69670,7 +69878,7 @@ function render(opts) {
     }
     if (base === "admin") { adminPage(); requestAnimationFrame(() => requestAnimationFrame(() => { app.style.opacity = "1"; })); return; }
     if (base === "admin-wegweiser") { adminWegweiserCodePage(); requestAnimationFrame(() => requestAnimationFrame(() => { app.style.opacity = "1"; })); return; }
-    if (base === "start") requestAnimationFrame(_bewertungSterneInit);
+    if (base === "start") { requestAnimationFrame(_bewertungSterneInit); requestAnimationFrame(_wetterLaden); }
     if (base === "laenderzuordnungen") {
       requestAnimationFrame(window._llInitVideoObserver);
       setTimeout(function(){ requestAnimationFrame(window._llLazyLoadStep); }, 400);
@@ -70572,7 +70780,7 @@ document.addEventListener("click", async (e) => {
 let _pdfMod = null;
 function _pdfMount() {
   if (!document.querySelector('.krim-portrait-wrap:not([data-pdf])')) return;
-  (_pdfMod || (_pdfMod = import("./data/pdf-share.js?v=19"))).then(m => m.mountPdfButton("de")).catch(() => {});
+  (_pdfMod || (_pdfMod = import("./data/pdf-share.js?v=32"))).then(m => m.mountPdfButton("de")).catch(() => {});
 }
 let _sbMod = null;
 function _sbMount() {

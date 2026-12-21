@@ -2,7 +2,7 @@ const { shell, pageHeader, relatedLinks, bookTip } = window.__kh;
 
 const IMG = "https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/kino-erwachen/kino-erwachen.jpg";
 const FARBEN = ["#c0392b", "#c9a84c", "#4f86a8", "#8a6aa8", "#607468"];
-const TYP_FARBEN = ["#a2483a", "#c47f6b", "#d9a441", "#8a6aa8", "#4f86a8", "#7a8f9e", "#c9a84c", "#b5542f", "#8aa06a"];
+const TYP_FARBEN = ["#5f5f5f", "#7a2fa8", "#1fa688", "#3cbf1f", "#124fcc", "#8a5222", "#d4a800", "#a00802", "#cc6e00"];
 
 // Vier Filmkacheln plus Platons Höhle als Urahn. Teile: h + p | l (Liste) | u (Übung)
 const FILME = [

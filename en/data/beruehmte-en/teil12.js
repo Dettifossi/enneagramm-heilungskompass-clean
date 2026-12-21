@@ -3225,52 +3225,53 @@ export function maxMuellerPortraitPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-max-mueller-portrait.jpg" alt="Max Müller – Portrait" class="krim-portrait-img" loading="lazy" onerror="this.onerror=null;this.src='/assets/portraits/beruehmte-max-mueller-portrait.jpg'" />
         </div>
         <p class="krim-portrait-name">Max Müller</p>
-        <p class="krim-portrait-typ">SO7w6 &middot; Social Type 7 with a Six-Wing</p>
-        <p class="krim-portrait-subtitle">Actor and singer, b. 1965 in Klagenfurt &ndash; Animal correspondence: Beaver</p>
+        <p class="krim-portrait-typ">SE6w7 &middot; Self-Preservation Type 6 with a Seven-Wing</p>
+        <p class="krim-portrait-subtitle">Actor and singer, b. 1965 in Klagenfurt &ndash; Animal correspondence: Rabbit</p>
       </div>
       <div class="page-content">
 
-        <h2 class="vb-section">1. The Beaver from Carinthia: A Baritone Becomes a Beat Cop</h2>
+        <h2 class="vb-section">1. The Rabbit from Carinthia: A Baritone Becomes a Beat Cop</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>beaver</strong> builds tirelessly, not for itself alone but for the community that lives in its territory. Max Müller was born on 12 March 1965 in Klagenfurt am Wörthersee. According to profiles, he studied acting and singing at the University of Music and Performing Arts in Vienna. He is a trained opera singer with a baritone voice; he made his debut as a lyric baritone in 2002 at the Carinthischer Sommer (›Carinthian Summer‹) festival.</p>
+          <p class="vb-intro">The <strong>rabbit</strong> likes to have its burrow close to familiar paths and prefers to come out when it knows its way around. Max Müller was born on 12 March 1965 in Klagenfurt am Wörthersee. According to profiles, he studied acting and singing at the University of Music and Performing Arts in Vienna. He is a trained opera singer with a baritone voice; he made his debut as a lyric baritone in 2002 at the Carinthischer Sommer (›Carinthian Summer‹) festival.</p>
           <p class="vb-intro">The wide television audience knows him as Police Sergeant Michael ›Michi‹ Mohr in the ZDF series ›Die Rosenheim-Cops‹ (›The Rosenheim Cops‹), a role he has played since the series began in 2002. The sources differ slightly here: one already names the year 2000 for the first shooting.</p>
         </blockquote>
 
-        <h2 class="vb-section">2. The Social Seven: Joie de Vivre in the Service of the Group</h2>
+        <h2 class="vb-section">2. The Self-Preservation Six: Footing in the Familiar</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>social Seven</strong> is regarded as the <em>counter-type</em> of the Seven: instead of seeking enjoyment and pleasure for itself, it places zest for life, commitment and planning in the service of a community. Claudio Naranjo spoke here of <em>sacrifice</em>: the pleasure-seeker gives up his own pleasure in order to belong and to be needed. In this app&rsquo;s Life Pattern Compass, this is the beaver: restless building in the service of a larger whole.</p>
-          <p class="vb-intro">Müller embodies this trait in his role and in his profession. Mohr is the man of the beat and the territory, the police sergeant, not the inspector and not the star, a man of duty and community who serves the whole from the second row.</p>
+          <p class="vb-intro">The Six seeks security because it knows how quickly it can be missing. Claudio Naranjo called the <strong>self-preservation Six (SE6)</strong> the subtype of <em>warmth</em>: it finds support in a manageable circle of people and in reliable routines, and it gains that support by being warm and dependable itself.</p>
+          <p class="vb-intro">With Müller this shows in his role and in his profession. A series with a fixed ensemble, a familiar beat, recurring routines: he has been at home there for more than two decades. Mohr is the man of the beat, the police sergeant, not the inspector and not the star, someone the others can rely on.</p>
         </blockquote>
 
-        <h2 class="vb-section">3. The Six-Wing: Loyalty and Reliability</h2>
+        <h2 class="vb-section">3. The Seven-Wing: Lightness and a Second World</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>Six-wing (w6)</strong> brings loyalty, commitment and the need for solid ground. This shows in his fidelity to a single series over more than two decades and in a notable decision media reported in 2026: Müller is reducing his shooting days in order to care more for his mother, who lives in a care home near Vienna. His father has died, and his mother needs him now. The character Michi Mohr is nevertheless to continue appearing in the series. Reliability toward the job and toward the family lie side by side here.</p>
+          <p class="vb-intro">The <strong>Seven-wing (w7)</strong> gives the cautious Six agility, friendliness and a delight in more than one possibility. With Müller, his musical side fits this: he is a trained baritone, plays piano and guitar and cultivates this second world alongside the series. The warmth with which he plays his character belongs here too.</p>
         </blockquote>
 
-        <h2 class="vb-section">4. The Substance: Making the Role of a Lifetime From a Supporting Part</h2>
+        <h2 class="vb-section">4. The Substance: Making the Role of a Lifetime From a Small Part</h2>
         <blockquote class="vb-blockquote">
           <p class="vb-intro">According to media reports, Müller originally applied for a quite different role, that of the inspector beside Joseph Hannesschläger, and was instead offered the initially small role of a police officer. He turned it into a character that has carried over a quarter of a century: a policeman who acts as a dependable support in the ensemble. That is no trivial craft. Keeping a character who is not at the centre of the plot alive over years demands precision in small things: timing, warmth and a sense of when one may simply be there in the frame.</p>
-          <p class="vb-intro">Added to this is his musical side: as a trained baritone who plays piano and guitar, he brings a second world that he cultivates alongside the series. In 2017, together with his colleagues <a href="javascript:void(0)" data-route="beruehmte-marisa-burger">Marisa Burger</a> and <a href="javascript:void(0)" data-route="beruehmte-alexander-duda">Alexander Duda</a>, he received the Bavarian State Medal for Internal Security (›Stern der Sicherheit‹, ›Star of Security‹), and in 2019, according to reports, also an award from the Police Union in Hesse.</p>
+          <p class="vb-intro">In 2017, together with his colleagues <a href="javascript:void(0)" data-route="beruehmte-marisa-burger">Marisa Burger</a> and <a href="javascript:void(0)" data-route="beruehmte-alexander-duda">Alexander Duda</a>, he received the Bavarian State Medal for Internal Security (›Stern der Sicherheit‹, ›Star of Security‹), and in 2019, according to reports, also an award from the Police Union in Hesse.</p>
         </blockquote>
 
-        <h2 class="vb-section">5. The Sacrifice for Family</h2>
+        <h2 class="vb-section">5. Being There for Family</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">For a social Seven it is telling that his most visible renunciation is directed not at the group on set but at the family: he deliberately steps back so that he can be with his mother. The Seven, who otherwise loves freedom and possibilities, chooses attachment here. He himself justifies it simply by necessity.</p>
+          <p class="vb-intro">In 2026 media reported that Müller is reducing his shooting days in order to care more for his mother, who lives in a care home near Vienna. His father has died, and his mother needs him now. The character Michi Mohr is nevertheless to continue appearing in the series.</p>
+          <p class="vb-intro">This shows what carries the self-preservation Six: for this subtype, attachment is reliability put into practice. He does not give up the familiar ground of his work, and at the same time he is where his family needs him. He himself explains it simply by necessity.</p>
         </blockquote>
 
-        <h2 class="vb-section">6. Light and Shadow of the Social Seven with a Six-Wing</h2>
+        <h2 class="vb-section">6. Light and Shadow of the Self-Preservation Six with a Seven-Wing</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The light lies in the warmth, helpfulness and loyalty with which Müller serves a character and a community. The shadow of the social Seven is to hold back one&rsquo;s own wishes and pleasure for too long so that no one is disappointed, and to gloss over the unpleasant with friendliness.</p>
+          <p class="vb-intro">The light lies in the warmth, loyalty and reliability with which Müller stays connected to a character, an ensemble and his family. The Seven-wing adds lightness. In general, the shadow of the self-preservation Six is to hold on to the familiar out of caution for longer than is good, and to hide one&rsquo;s own worry behind friendliness.</p>
         </blockquote>
 
-        <h2 class="vb-section">7. Parallels in the Same Subtype: Rowan Atkinson and Paul Ronzheimer</h2>
+        <h2 class="vb-section">7. Parallels in the Same Type: Katie Couric and Milan Peschel</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-rowan-atkinson">Rowan Atkinson</a> (SO7w6) shares with Müller the Six-wing and the pattern of ›belonging instead of breaking out‹, except that Atkinson turns it into comedy. <a href="javascript:void(0)" data-route="beruehmte-paul-ronzheimer">Paul Ronzheimer</a> (SO7w6) shows the beaver who builds where others cannot reach: likewise no man of the limelight for its own sake but a servant of the work. <a href="javascript:void(0)" data-route="beruehmte-jan-josef-liefers">Jan Josef Liefers</a> (SO7w6), finally, as Boerne in the Münster ›Tatort‹, has likewise been part of a fixed series tandem for over twenty years.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-katie-couric">Katie Couric</a> (SE6w7) shows how concern for one&rsquo;s own people turns into action in this subtype: after her husband died of colon cancer, she publicly championed early screening. <a href="javascript:void(0)" data-route="beruehmte-milan-peschel">Milan Peschel</a> (SE6w5), also an actor, found a home for many years in the ensemble of the Berlin Volksbühne and calls his family a foundation of his life. With the Five-wing he is the sober observer; Müller, with the Seven-wing, is the warmer and more buoyant one.</p>
         </blockquote>
 
         <h2 class="vb-section">8. Status in November 2026</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Müller continues to play Michi Mohr, with reduced shooting days since 2026. The ensemble also includes <a href="javascript:void(0)" data-route="beruehmte-igor-jeftic">Igor Jeftić</a> as Chief Inspector Sven Hansen. Müller is a social Seven with a Six-wing (SO7w6), as his life story and role show in the Enneagram profiling system of David L. Rathmer. The start of shooting and individual awards are not given consistently in the sources.</p>
+          <p class="vb-intro">Müller continues to play Michi Mohr, with reduced shooting days since 2026. The ensemble also includes <a href="javascript:void(0)" data-route="beruehmte-igor-jeftic">Igor Jeftić</a> as Chief Inspector Sven Hansen. Müller is a self-preservation Six with a Seven-wing (SE6w7), as his life story and role show in the Enneagram profiling system of David L. Rathmer. The start of shooting and individual awards are not given consistently in the sources.</p>
         </blockquote>
 
       </div>
@@ -3279,14 +3280,81 @@ export function maxMuellerPortraitPage() {
       ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 character profiles compared – how the subtypes of the same type differ from one another.", "The 27 Personalities of the Enneagram")}
       ${relatedLinks([
         {route:"beruehmte-persoenlichkeiten", label:"All Famous Personalities"},
-        {route:"subtype/so7", label:"SO7 – The Beaver: Subtype Profile"},
-        {route:"lebensmusterkompass/so7", label:"Life Pattern Compass: SO7 – Beaver"},
-        {route:"beruehmte-rowan-atkinson", label:"Portrait: Rowan Atkinson (SO7w6)"},
-        {route:"beruehmte-paul-ronzheimer", label:"Portrait: Paul Ronzheimer (SO7w6)"},
+        {route:"subtype/se6", label:"SE6 – The Rabbit: Subtype Profile"},
+        {route:"lebensmusterkompass/se6", label:"Life Pattern Compass: SE6 – Rabbit"},
+        {route:"beruehmte-katie-couric", label:"Portrait: Katie Couric (SE6w7)"},
+        {route:"beruehmte-milan-peschel", label:"Portrait: Milan Peschel (SE6w5)"},
         {route:"beruehmte-marisa-burger", label:"Portrait: Marisa Burger (SX3w2)"},
         {route:"beruehmte-alexander-duda", label:"Portrait: Alexander Duda (SE2w1)"},
         {route:"beruehmte-igor-jeftic", label:"Portrait: Igor Jeftić (SO1w2)"},
         {route:"beruehmte-axel-prahl", label:"Portrait: Axel Prahl (SP9w8) – Detective Thiel in the Münster Tatort"},
+      ])}
+    </div>
+  `);
+}
+
+export function michaelCainePortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Famous Personalities")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-michael-caine-portrait.jpg" alt="Michael Caine – Portrait" class="krim-portrait-img" loading="lazy" onerror="this.onerror=null;this.src='/assets/portraits/beruehmte-michael-caine-portrait.jpg'" />
+        </div>
+        <p class="krim-portrait-name">Sir Michael Caine</p>
+        <p class="krim-portrait-typ">SX4w3 &middot; Sexual Type 4 with a Three-Wing</p>
+        <p class="krim-portrait-subtitle">British actor, 1933&ndash;2026 &ndash; &lsquo;The Ipcress File&rsquo;, &lsquo;Alfie&rsquo;, &lsquo;Hannah and Her Sisters&rsquo; &ndash; Animal correspondence: Chihuahua</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. The Chihuahua from Rotherhithe: The Working-Class Boy Who Did Not Want to Stay Small</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The <strong>chihuahua</strong> is small, yet it walks in as if the room belonged to it. Michael Caine was born on 14 March 1933 as Maurice Joseph Micklewhite at St Olave&rsquo;s Hospital in Rotherhithe, in east London. His father was a porter at the fish market, his mother a charwoman. The family lived in poverty in the south of the city, and during the war the child was evacuated to the countryside. National service took him into the Korean War; afterwards he performed on stage in the provinces. The stage name that made him famous he took from a cinema poster for ›The Caine Mutiny‹; he had first called himself Michael Scott, but that name was already taken.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. The Sexual Four: The Fight for One&rsquo;s Own Place</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The Four feels different and seeks the expression that makes this difference visible. Claudio Naranjo called the <strong>sexual Four (SX4)</strong> the subtype of ›competition‹: it compares itself with those who seem to have more and answers with an intensity that knows no half measures. In Caine this is the will to hold his own in a profession where class decided the role. He came as a Cockney, a son of London&rsquo;s working-class districts, into a world of refined accents, and he kept his speech until it became a trademark.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. The Three-Wing: Diligence, Impact and Success</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The <strong>Three-wing (w3)</strong> gives the Four purposefulness and an eye for impact. Caine was no dreamer of the outsider role: he worked, according to reports in about 160 films over six decades, and he said openly that the alternative to his profession would have been the factory. He wrote memoirs, gave a teaching series on acting for the camera (›Acting in Film‹) and in 1976 became a partner with Peter Langan in the London brasserie ›Langan&rsquo;s‹. The outsider wanted to belong without bending himself out of shape.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. The Substance: Restraint in Front of the Camera</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">What sets Caine apart is the art of leaving things out. In ›Zulu‹ (1964) he played Lieutenant Bromhead, in ›The Ipcress File‹ (1965) the agent Harry Palmer, a spy with glasses and a working-class background who cooks and grumbles about bureaucracy, the counter-image to James Bond. ›Alfie‹ (1966) made him internationally known: as a womaniser he turns directly to the camera and tells the audience his life until the laughter sticks in the throat (Oscar nomination). Then came the cold gangster in ›Get Carter‹ (1971), the duel with Laurence Olivier in ›Sleuth‹ (1972), ›The Man Who Would Be King‹ (1975) alongside Sean Connery and the teacher in ›Educating Rita‹ (1983).</p>
+          <p class="vb-intro">Twice he won the Oscar as best supporting actor, for ›Hannah and Her Sisters‹ (1986) and ›The Cider House Rules‹ (1999); in all he was nominated six times. In his later career he was the butler Alfred in Christopher Nolan&rsquo;s ›Batman‹ trilogy and a regular in Nolan&rsquo;s films such as ›The Prestige‹, ›Inception‹ and ›Interstellar‹. His well-known advice to young actors, not to blink in front of the camera and to keep the scene small, sums up his technique: the effect comes from stillness. In 2000 he was knighted.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Parallels in the Same Subtype: Charlie Chaplin, James Dean and Prince</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The closest parallel is <a href="javascript:void(0)" data-route="beruehmte-charlie-chaplin">Charlie Chaplin</a> (SX4w3): he too came out of poor London and turned his origins into impact. <a href="javascript:void(0)" data-route="beruehmte-james-dean">James Dean</a> (SX4w3) made his otherness into a rebel figure, <a href="javascript:void(0)" data-route="beruehmte-prince-rogers-nelson">Prince</a> (SX4w3) set a world of his own against the pressure of competition. Caine is the quietest of this line: where the others are loudly different, he turns being different into casualness.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Light and Shadow of the Sexual Four with a Three-Wing</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The light lies in the humour with which Caine spoke about himself and his origins, and in loyalty: in 1973 he married Shakira Baksh, and the marriage lasted until his death, over fifty years. His daughter Dominique comes from a first marriage to the actress Patricia Haines. The shadow of the Four is the feeling of not belonging, and the Three-wing turns it into achievement. His half-brother David, who suffered from epilepsy, lived for years in an institution, which the family kept quiet; Caine later made this public. He also did not conceal that in his younger years he smoked and drank heavily.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Death and Assessment</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">After ›The Great Escaper‹ (2023) Caine announced his retirement from acting. Sir Michael Caine died on 1 December 2026 at the age of 93 at home in London, peacefully according to a statement from his family and surrounded by his wife Shakira, his children and grandchildren. The boy from Rotherhithe who did not want to stay small turned his Four into achievement and kept his humour on the way.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "The nine types in depth – protective patterns, passions, and the path to essence.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 subtypes: passions, protective strategies, and healing paths from therapeutic practice.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 character profiles compared – how the subtypes of the same type differ from one another.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"All Famous Personalities"},
+        {route:"subtype/sx4", label:"SX4 – The Chihuahua: Subtype Profile"},
+        {route:"lebensmusterkompass/sx4", label:"Life Pattern Compass: SX4 – Chihuahua"},
+        {route:"beruehmte-charlie-chaplin", label:"Portrait: Charlie Chaplin (SX4w3)"},
+        {route:"beruehmte-james-dean", label:"Portrait: James Dean (SX4w3)"},
+        {route:"beruehmte-prince-rogers-nelson", label:"Portrait: Prince (SX4w3)"},
       ])}
     </div>
   `);

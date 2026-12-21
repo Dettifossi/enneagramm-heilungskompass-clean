@@ -3268,3 +3268,74 @@ export function annaLoosPortraitPage() {
     </div>
   `);
 }
+
+export function jackNicholsonPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Famous Personalities")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-jack-nicholson-portrait.jpg" alt="Jack Nicholson – Portrait" class="krim-portrait-img" loading="lazy" onerror="this.onerror=null;this.src='/assets/portraits/beruehmte-jack-nicholson-portrait.jpg'" />
+        </div>
+        <p class="krim-portrait-name">Jack Nicholson</p>
+        <p class="krim-portrait-typ">SX7w8 &middot; Sexual Type 7 with an Eight-Wing</p>
+        <p class="krim-portrait-subtitle">American actor, b. 1937 in Neptune, New Jersey &ndash; &lsquo;Easy Rider&rsquo;, &lsquo;Chinatown&rsquo;, &lsquo;The Shining&rsquo; &ndash; Animal correspondence: Chimpanzee</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. The Chimpanzee from Neptune: The Child with a Family Secret</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The <strong>chimpanzee</strong> is curious, agile and always where something is happening. Jack Nicholson was born on 22 April 1937 in Neptune, New Jersey, and grew up in a household where the truth about his origins stayed hidden: the woman he took for his older sister, June, was his mother, and his grandparents John and Ethel May passed as his parents. The grandmother ran the house as a hairdresser and painter, the grandfather worked as a window dresser. Nicholson learned the truth only in 1974, when a researcher for ›Time‹ magazine came across the birth records while preparing a profile. By then June and Ethel May had both died. Who his father really was has never been settled with certainty.</p>
+          <p class="vb-intro">After high school he moved to California in 1954, to his older &lsquo;sister&rsquo; Lorraine (in truth his aunt), and found work as an office boy in MGM&rsquo;s animation department. From there the path led into acting classes and to Roger Corman, the producer of fast, low-budget films: ›The Cry Baby Killer‹ (1958), ›The Little Shop of Horrors‹ (1960), ›The Raven‹ (1963). For ten years he remained a supporting player and wrote screenplays on the side, among them ›The Trip‹ (1967) and ›Head‹ (1968). The breakthrough came in 1969 with ›Easy Rider‹ as the drunken, good-natured lawyer George Hanson, earning a first Oscar nomination as best supporting actor at the age of 32.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. The Sexual Seven: Surrender to the Moment</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The Seven wants fullness instead of lack and evades pain through mobility. Claudio Naranjo called the <strong>sexual Seven (SX7)</strong> the subtype of ›suggestibility‹ (being swept up by the fascination of the moment): it throws itself so completely into a person, a role or an idea that nothing else counts, and carries others along. In Nicholson this shows in the totality with which he inhabits his characters: he does not play above them, he disappears into them.</p>
+          <p class="vb-intro">His private life also follows the pattern of fascination. His relationship with Anjelica Huston lasted seventeen years (1973 to 1990), he has five children from several relationships, and for decades he has sat courtside at the Los Angeles Lakers, a place where community, tension and lightness come together. The dark sunglasses he wears almost everywhere belong to it: they let him see without being seen and turn a man into a figure.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. The Eight-Wing: The Grin with Teeth</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The <strong>Eight-wing (w8)</strong> gives the Seven weight, dominance and a menace the light Seven lacks. In Nicholson it is visible in the gaze beneath the raised eyebrows and in the grin that invites and warns at once. The characters that made him famous are not meek: Randle McMurphy in ›One Flew Over the Cuckoo&rsquo;s Nest‹ (1975), who rebels against the head nurse in a psychiatric ward; Jack Torrance in ›The Shining‹ (1980), the writer who slides into madness in a lonely hotel; the Joker in ›Batman‹ (1989), to whom he gave a laughing, relishing malice.</p>
+          <p class="vb-intro">The Eight-wing also shows in the refusal to be pinned down: Nicholson directed himself (›Drive, He Said‹, 1971; ›Goin&rsquo; South‹, 1978; ›The Two Jakes‹, 1990), took roles against the star image and used his standing to pick uncomfortable characters. The famous line ›Here&rsquo;s Johnny!‹ in ›The Shining‹, as Torrance smashes the bathroom door, was the actor&rsquo;s own idea: he quoted the announcer&rsquo;s introduction of the American ›Tonight Show‹ and turned a television catchphrase into a nightmare.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. The Substance: Controlled Chaos</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">What sets Nicholson apart is the ability to hold charm and danger in the same character. In ›Chinatown‹ (1974, directed by Roman Polanski) he plays the private detective J. J. Gittes, a witty, self-assured man whom the plot leads step by step into defeat without the character losing his ease; in ›Five Easy Pieces‹ (1970) the oil-rig worker Bobby Dupea, who as the son of a family of musicians runs from his own origins and arrives nowhere. He works with the voice, which comes out drawn-out and soft and suddenly turns sharp, with the play of the brows, with a smile that detaches itself from what is said. The audience never knows whether the next moment brings a joke or violence.</p>
+          <p class="vb-intro">The Academy of Motion Picture Arts and Sciences nominated him twelve times for the Oscar, more often than any other male performer; he won three times: as best actor for ›One Flew Over the Cuckoo&rsquo;s Nest‹ (1975) and ›As Good as It Gets‹ (1997), as best supporting actor for ›Terms of Endearment‹ (1983). Added to this are the AFI Life Achievement Award (1994), the Golden Globes&rsquo; Cecil B. DeMille Award (1999) and the Kennedy Center Honors (2001). A scene from ›A Few Good Men‹ (1992), the outburst ›You can&rsquo;t handle the truth!‹, belongs to film memory.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Parallels in the Same Subtype: Brandauer, Travolta and Stewart</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Among the portraits in this compass there are several SX7w8 actors, and the comparison shows how the totality of the sexual Seven combines with the hardness of the Eight-wing. <a href="javascript:void(0)" data-route="beruehmte-klaus-maria-brandauer">Klaus Maria Brandauer</a> (SX7w8) throws himself just as completely into his roles and gives them the same mixture of seduction and hardness. <a href="javascript:void(0)" data-route="beruehmte-john-travolta">John Travolta</a> (SX7w8) infects with movement where Nicholson infects with tension; both held on through professional low points and returned, Travolta with ›Pulp Fiction‹, Nicholson early on with ›Easy Rider‹. <a href="javascript:void(0)" data-route="beruehmte-patrick-stewart">Sir Patrick Stewart</a> (SX7w8) turned a difficult background into devotion to transformation, a trait that also shapes Nicholson&rsquo;s path from the hidden family secret to a wealth of characters.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Light and Shadow of the Sexual Seven with an Eight-Wing</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The light lies in generosity, in humour and in the curiosity with which Nicholson inspired colleagues and directors for decades. The shadow of the Seven is evading pain: a child who experiences the truth about his own origins being withheld learns early that mobility protects. That Nicholson later told the story openly and without bitterness shows the strength of the Eight-wing, which names things when they can no longer be hidden.</p>
+          <p class="vb-intro">The shadow of the Eight-wing lies in hardness toward closeness: the actor&rsquo;s relationships changed, and he married only once, from 1962 to 1968, to the actress Sandra Knight. The sexual Seven&rsquo;s pattern of seeking ever new fascination has its price as well: closeness that stays demands something other than enthusiasm.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Status in November 2026</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Nicholson is 89 years old. His last feature film was ›How Do You Know‹ (2010, directed by James L. Brooks); he has never formally announced a retirement. According to press reports he lives in seclusion in Los Angeles and was last seen in February 2025 at the anniversary show ›SNL50‹; there is no reliable information about his state of health. The SX7w8 typing rests on his life story, his choice of roles and six decades of public appearances, and on David L. Rathmer&rsquo;s Enneagram profiling system.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "The nine types in depth – protective patterns, passions, and the path to essence.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 subtypes: passions, protective strategies, and healing paths from therapeutic practice.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 character profiles compared – how the subtypes of the same type differ from one another.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"All Famous Personalities"},
+        {route:"subtype/sx7", label:"SX7 – The Chimpanzee: Subtype Profile"},
+        {route:"lebensmusterkompass/sx7", label:"Life Pattern Compass: SX7 – Chimpanzee"},
+        {route:"beruehmte-klaus-maria-brandauer", label:"Portrait: Klaus Maria Brandauer (SX7w8)"},
+        {route:"beruehmte-john-travolta", label:"Portrait: John Travolta (SX7w8)"},
+        {route:"beruehmte-patrick-stewart", label:"Portrait: Sir Patrick Stewart (SX7w8)"},
+      ])}
+    </div>
+  `);
+}

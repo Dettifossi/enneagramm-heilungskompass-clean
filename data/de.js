@@ -5264,6 +5264,7 @@ export const uiText = {
         { route: "niesverhalten-der-9-typen", label: "Niesverhalten der 9 Typen" },
         { route: "essverhalten-der-9-typen", label: "Essverhalten der 9 Typen" },
         { route: "arbeitsverhalten-der-9-typen", label: "Arbeitsverhalten der 9 Typen" },
+        { route: "blickqualitaeten-der-9-typen", label: "Blickqualit\u00e4ten der 9 Typen" },
         { route: "verhaeltnis-zu-geld-der-9-typen", label: "Verhältnis zu Geld" },
         { route: "sexualverhalten-der-9-typen", label: "Sexualverhalten der 9 Typen" },
         { route: "kussverhalten-der-9-typen", label: "Kussverhalten der 9 Typen" },

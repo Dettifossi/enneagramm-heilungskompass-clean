@@ -147,7 +147,7 @@ export function anthonyHopkinsKrankheitsportraetPage() {
         {route:"krankheitsportraets-konrad-adenauer", label:"Illness Portrait: Konrad Adenauer (SP1w9) – the same quiet commitment to principle"},
         {route:"beruehmte-heinz-ruehmann", label:"Portrait: Heinz Rühmann (SP1w9) – also an actor, the same quiet discipline"},
         {route:"psychosomatik", label:"Psychosomatics Register"},
-        {route:"subtype/se1", label:"Subtype Profile SP1"},
+        {route:"subtype/sx1", label:"Subtype Profile SX1"},
       ])}
     </div>
   `);
@@ -1869,7 +1869,7 @@ export function konradAdenauerKrankheitsportraetPage() {
         {route:"beruehmte-heinz-ruehmann", label:"Portrait: Heinz Rühmann (SP1w9)"},
         {route:"krankheitsportraets-anthony-hopkins", label:"Anthony Hopkins (SP1w9) – illness portrait"},
         {route:"psychosomatik", label:"Psychosomatics Register"},
-        {route:"subtype/se1", label:"Subtype Profile SP1"},
+        {route:"subtype/sx1", label:"Subtype Profile SX1"},
       ])}
     </div>
   `);
@@ -1885,29 +1885,25 @@ export function ludwigWittgensteinKrankheitsportraetPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-ludwig-wittgenstein-portrait.jpg" alt="Ludwig Wittgenstein" class="krim-portrait-img" loading="lazy" />
         </div>
         <p class="krim-portrait-name">Ludwig Wittgenstein</p>
-        <p class="krim-portrait-typ">SP1w9 · Self-Preservation Type 1 with Nine-wing · 1889–1951</p>
+        <p class="krim-portrait-typ">SX1w9 · Sexual Type 1 with Nine-wing · 1889–1951</p>
         <p class="krim-portrait-subtitle" style="display:flex;align-items:center;justify-content:center;gap:0.5rem;">
-          <span>Animal correspondence: Eagle</span>
+          <span>Animal correspondence: Black Mamba</span>
           <span style="position:relative;width:32px;height:32px;border-radius:50%;overflow:hidden;flex-shrink:0;box-shadow:0 0 0 2px var(--gold);display:inline-block;">
-            <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/tier-avatar-120/se1.jpg" alt="Animal correspondence: Eagle" loading="lazy" style="position:absolute;top:${tierAvatarTop("SP1")};left:${tierAvatarLeft("SP1")};width:140%;height:140%;object-fit:cover;" onerror="this.parentElement.style.display='none'" />
+            <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/tier-avatar-120/sx1.jpg" alt="Animal correspondence: Black Mamba" loading="lazy" style="position:absolute;top:${tierAvatarTop("SX1")};left:${tierAvatarLeft("SX1")};width:140%;height:140%;object-fit:cover;" onerror="this.parentElement.style.display='none'" />
           </span>
         </p>
       </div>
       <p class="psycho-intro">
         <strong>Ludwig Wittgenstein</strong> already has a
         <a href="javascript:void(0)" data-route="beruehmte-ludwig-wittgenstein">portrait under Famous Personalities</a>
-        in this Compass – that page covers his life's work, the Eagle as animal motif, and his type
+        in this Compass – that page covers his life's work, the Black Mamba as animal motif, and his type
         structure in general. Here the emphasis falls on something that page barely mentions: the prostate
         cancer diagnosis of December 1949, the months of unexplained exhaustion beforehand, and
         the final year and a half before his death in 1951.
       </p>
       <div class="vb-section" style="background:rgba(180,120,0,0.07);border-left:3px solid var(--gold);padding:1rem 1.2rem;border-radius:8px;margin-bottom:2rem;max-width:100%;">
         <p style="margin:0;font-size:0.95rem;color:var(--ink);"><strong>Type assignment:</strong>
-        <strong>Wittgenstein</strong> is classified as the <strong>Self-Preservation One with
-        Nine-wing</strong>. The SP1 constantly measures itself against an inner standard of
-        integrity and completeness—for this subtype, illness is not simply a physical event but a
-        kind of proof of one's own imperfection, met with discipline and as little public
-        complaint as possible.</p>
+        <strong>Wittgenstein</strong> is classified as the <strong>Sexual One with Nine-wing</strong>. The SX1 lives from zeal and intensity—illness strikes it not only as a physical event but as a disruption of the drive with which it realizes its truth. The Nine-wing dampens complaint: weakness is processed in seclusion rather than put on display.</p>
       </div>
 
       <div class="vb-section" style="max-width:100%;">
@@ -1945,7 +1941,7 @@ export function ludwigWittgensteinKrankheitsportraetPage() {
         <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">3. Key Characteristics</h3>
         <p class="vb-intro"><strong>a) No public complaint:</strong>
         Even in the face of an incurable diagnosis, Wittgenstein rarely spoke publicly about his
-        suffering—entirely in keeping with the SP1w9 pattern of not putting weakness on display,
+        suffering—entirely in keeping with the retreating quality of his Nine-wing (SX1w9) of not putting weakness on display,
         but processing it in seclusion.</p>
         <p class="vb-intro"><strong>b) Traveling between Vienna, Oxford, and Cambridge:</strong>
         He spent his last two years moving between Vienna, Oxford, and Cambridge—no retreat into
@@ -1973,18 +1969,12 @@ export function ludwigWittgensteinKrankheitsportraetPage() {
 
       <div class="vb-section" style="background:color-mix(in srgb, #4a7f91 8%, var(--paper));border:1.5px solid #4a7f91;border-radius:10px;padding:1.3rem 1.4rem;max-width:100%;">
         <h3 style="font-size:1.1rem;font-weight:700;margin:0 0 1rem;color:#2e5a68;">5. Illness as a Recurring Thread</h3>
-        <p class="vb-intro"><strong>a) Parallel within the same subtype – Robert De Niro (SP1w9):</strong>
-        As with <a href="javascript:void(0)" data-route="krankheitsportraets-robert-de-niro">Robert
-        De Niro</a>, also SP1w9, the same illness—prostate cancer—was processed here in two
-        opposite ways. De Niro had his 2003 diagnosis treated quickly and discreetly and survived;
+        <p class="vb-intro"><strong>a) Parallel within the same type – Robert De Niro (SP1w9):</strong> As with <a href="javascript:void(0)" data-route="krankheitsportraets-robert-de-niro">Robert De Niro</a>, also a Type 1 (there a Self-Preservation One), the same illness—prostate cancer—was processed here in two opposite ways. De Niro had his 2003 diagnosis treated quickly and discreetly and survived;
         Wittgenstein's diagnosis came considerably later, at a point when a cure was no longer
-        possible—two variants of the same SP1 stance of not making physical warning signs a central
+        possible—two variants of the same One stance of not making physical warning signs a central
         concern for as long as possible, only with a different outcome.</p>
         <p class="vb-intro"><strong>b) Health as another field for one's own standard:</strong>
-        For an SP1, one's own body is not a neutral stage but another field on which the inner
-        demand for integrity and completeness is measured. An illness that cannot be controlled or
-        averted through discipline challenges that demand in a way the SP1 finds almost
-        unbearable—and precisely for that reason it is often suppressed or downplayed for a long
+        For an SX1, one's own body is not a neutral stage but the instrument of its drive: it is meant to carry the zeal with which it pursues its cause. An illness that cannot be averted through will and discipline challenges that drive in a way the SX1 finds almost unbearable—and precisely for that reason it is often suppressed or downplayed for a long
         time, until a clear diagnosis leaves no escape.</p>
         <p class="vb-intro"><strong>c) Why the loss of the ability to think, of all things?</strong>
         For a man whose entire self-understanding rested on the sharpness of his own thinking, an
@@ -1992,14 +1982,14 @@ export function ludwigWittgensteinKrankheitsportraetPage() {
         which Wittgenstein had spent his life realizing his own, unforgiving demand for clarity.
         This reading is a plausible interpretation, not a documented historical causal link.</p>
         <p class="vb-intro"><strong>d) A frame without determinism:</strong>
-        This does not mean that the pattern of the Self-Preservation One inevitably leads to
+        This does not mean that the pattern of the Sexual One inevitably leads to
         cancer—<strong>anyone can develop any illness, regardless of subtype.</strong> What
         Wittgenstein's case can show is a pattern in dealing with unclear physical warning signs
-        that recurs in a pronounced Self-Preservation One—one of many possible explanations, not a
+        that recurs in a pronounced Sexual One with a Nine-wing—one of many possible explanations, not a
         verdict.</p>
         <p class="vb-intro" style="margin-bottom:0;"><strong>e) The unconscious fixation as its own factor:</strong>
         Wittgenstein did not know his own Enneagram pattern—the concept did not yet exist in his
-        lifetime. The SP1 tendency not to make weakness a central concern carried no built-in
+        lifetime. The SX1w9 tendency not to make weakness a central concern carried no built-in
         warning mechanism that could have moved him toward an earlier, more thorough investigation
         of the months of exhaustion. Whoever does not know their own pattern of avoiding complaint
         cannot break it in time either—for Wittgenstein, it remained an open question to the end
@@ -2010,18 +2000,17 @@ export function ludwigWittgensteinKrankheitsportraetPage() {
         <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 0.75rem;color:var(--ink);">6. Conclusion</h3>
         <p class="vb-intro" style="margin-bottom:0;">
         The course of his illness reflects, once more, <strong>Wittgenstein's</strong>
-        Self-Preservation One with Nine-wing: months of downplayed exhaustion, a late, incurable
+        Sexual One with Nine-wing: months of downplayed exhaustion, a late, incurable
         diagnosis, and a final phase of life that, despite everything, was marked by work,
         movement, and a deliberately chosen, dignified farewell—down to his own, carefully chosen
-        last words. The Eagle that kept circling alone to the very end, even once its own body
-        could no longer keep pace.</p>
+        last words. The Black Mamba that stayed focused on its one goal to the very end, even once its own body could no longer keep pace.</p>
       </div>
 
       ${relatedLinks([
         {route:"krankheitsportraets", label:"All Illness Portraits"},
-        {route:"beruehmte-ludwig-wittgenstein", label:"Portrait: Ludwig Wittgenstein (SP1w9) – life's work"},
-        {route:"krankheitsportraets-robert-de-niro", label:"Illness Portrait: Robert De Niro (SP1w9) – same subtype, same illness"},
-        {route:"subtype/se1", label:"Subtype Profile SP1"},
+        {route:"beruehmte-ludwig-wittgenstein", label:"Portrait: Ludwig Wittgenstein (SX1w9) – life's work"},
+        {route:"krankheitsportraets-robert-de-niro", label:"Illness Portrait: Robert De Niro (SP1w9) – same illness, different subtype"},
+        {route:"subtype/sx1", label:"Subtype Profile SX1"},
       ])}
     </div>
   `);
@@ -2702,11 +2691,11 @@ export function robertDeNiroKrankheitsportraetPage() {
         {route:"beruehmte-robert-de-niro", label:"Portrait: Robert De Niro (SP1w9)"},
         {route:"krankheitsportraets-konrad-adenauer", label:"Illness Portrait: Konrad Adenauer (SP1w9) – same subtype"},
         {route:"krankheitsportraets-astrid-lindgren", label:"Illness Portrait: Astrid Lindgren (SP1w9) – same subtype"},
-        {route:"krankheitsportraets-ludwig-wittgenstein", label:"Illness Portrait: Ludwig Wittgenstein (SP1w9) – same subtype, same illness"},
+        {route:"krankheitsportraets-ludwig-wittgenstein", label:"Illness Portrait: Ludwig Wittgenstein (SX1w9) – same illness, different subtype"},
         {route:"krankheitsportraets-johannes-paul-ii", label:"John Paul II (SP1w9) – illness portrait"},
         {route:"krankheitsportraets-phil-collins", label:"Phil Collins (SP1w9) – illness portrait"},
         {route:"psychosomatik", label:"Psychosomatics Register"},
-        {route:"subtype/se1", label:"Subtype Profile SP1"},
+        {route:"subtype/sx1", label:"Subtype Profile SX1"},
       ])}
     </div>
   `);
@@ -4893,7 +4882,7 @@ export function johannesPaulIIKrankheitsportraetPage() {
         {route:"krankheitsportraets-astrid-lindgren", label:"Illness Portrait: Astrid Lindgren (SP1w9) – same subtype"},
         {route:"krankheitsportraets-robert-de-niro", label:"Illness Portrait: Robert De Niro (SP1w9) – same subtype"},
         {route:"psychosomatik", label:"Psychosomatics Register"},
-        {route:"subtype/se1", label:"Subtype Profile SP1"},
+        {route:"subtype/sx1", label:"Subtype Profile SX1"},
       ])}
     </div>
   `);
