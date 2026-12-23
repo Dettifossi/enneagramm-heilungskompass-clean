@@ -11,7 +11,7 @@ _LAZY_DATA.beziehungen = { spec: "../data/beziehungspaarungen.js", assign: m => 
 import { DIFFERENZIERUNGEN } from "../data/differenzierungen.js?v=5";
 let SITUATIONSKOMPASS = null;
 _LAZY_DATA.situationskompass = { spec: "../data/situationskompass.js", assign: m => { SITUATIONSKOMPASS = m.SITUATIONSKOMPASS; } };
-import { registerEntries, registerEntriesEN } from "../data/register.js?v=551";
+import { registerEntries, registerEntriesEN } from "../data/register.js?v=552";
 import { psychogrammErklaerung, psychogrammDaten } from "../data/psychogramme-erklaerung.js?v=3";
 import { TIERENTSPRECHUNGEN_EN as TIERENTSPRECHUNGEN } from "../data/tierentsprechungen_en.js?v=1";
 import { VERHALTEN_EN as VERHALTEN } from "../data/verhalten_en.js?v=1";
@@ -2308,7 +2308,7 @@ const BERUEHMT_PORTRAITS = [
     land:"Russland/USA", tags:["Literatur","Wissenschaft"], gender:"f"},
   { route:"beruehmte-clint-eastwood", name:"Clint Eastwood", added:"2026-10-29", subtyp:"SO1w9",
     heading:"Clint Eastwood – Social Type 1",
-    teaser:"SO1w9 · b. 1930. American actor and director (‘Dirty Harry’, ‘Unforgiven’, ‘Million Dollar Baby’). The goose that quietly says ‘Go ahead’ and shoots with few takes.",
+    teaser:"SO1w9 · 1930–2026. American actor and director (‘Dirty Harry’, ‘Unforgiven’, ‘Million Dollar Baby’). The goose that quietly said ‘Go ahead’ and shot with few takes.",
     land:"USA", tags:["Film","Regie"], gender:"m"},
 { route:"beruehmte-nina-ruge", name:"Nina Ruge", added:"2026-10-28", subtyp:"SX6w7",
     heading:"Nina Ruge – Sexual Type 6",
@@ -50722,7 +50722,7 @@ document.addEventListener("click", async (e) => {
 let _pdfMod = null;
 function _pdfMount() {
   if (!document.querySelector('.krim-portrait-wrap:not([data-pdf])')) return;
-  (_pdfMod || (_pdfMod = import("../data/pdf-share.js?v=32"))).then(m => m.mountPdfButton("en")).catch(() => {});
+  (_pdfMod || (_pdfMod = import("../data/pdf-share.js?v=33"))).then(m => m.mountPdfButton("en")).catch(() => {});
 }
 let _sbMod = null;
 function _sbMount() {
