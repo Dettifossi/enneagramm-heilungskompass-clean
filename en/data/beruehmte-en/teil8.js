@@ -1343,45 +1343,46 @@ export function reinhardMeyPortraitPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-reinhard-mey-v2-portrait.jpg" alt="Reinhard Mey" class="krim-portrait-img" loading="lazy" />
         </div>
         <p class="krim-portrait-name">Reinhard Mey</p>
-        <p class="krim-portrait-typ">SE4w5 &middot; Self-Preservation Type 4 with Five-Wing</p>
-        <p class="krim-portrait-subtitle">German singer-songwriter, b. 1942 in Berlin &ndash; Animal correspondence: Domestic Pigeon</p>
+        <p class="krim-portrait-typ">SX9w1 &middot; Sexual Type 9 with One-wing</p>
+        <p class="krim-portrait-subtitle">German singer-songwriter, b. 1942 in Berlin &ndash; Animal correspondence: Sloth</p>
       </div>
       <div class="page-content">
 
-        <h2 class="vb-section">1. The Domestic Pigeon with a Guitar</h2>
+        <h2 class="vb-section">1. The Sloth with a Guitar</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>domestic pigeon</strong> is the animal of the self-preservation Four: it carries its longing quietly, feels more deeply than it shows, and keeps finding its way back to its own protected space. Reinhard Mey has stood on stage with his guitar for over five decades, without show and without grand gestures. His songs are about everyday life and family, trouble with officialdom, and the farewell after an evening together; what really matters, his inner life, lies beneath.</p>
+          <p class="vb-intro">The <strong>sloth</strong> is the animal of the sexual Nine: it saves its strength for what really matters, and when it connects, it does so completely. Reinhard Mey has stood on stage with his guitar for over five decades, without show and without grand gestures: one man, one instrument, one song. His songs are about everyday life and family, trouble with officialdom, and the farewell after an evening together.</p>
           <p class="vb-intro">Reinhard Mey was born on 21 December 1942 in Berlin and in 1963 passed both the Abitur and the Baccalauréat at the French Gymnasium (a secondary school with French as its language of instruction). In France he performed as Frédérik Mey and recorded several albums there. In Germany his breakthrough came in 1971 with a live record and the song "Der Mörder ist immer der Gärtner" ("The Murderer Is Always the Gardener"). "Über den Wolken" ("Above the Clouds," 1974) ranked fourth in the 2005 ZDF poll of the best songs of the century. In all he wrote more than 500 songs.</p>
         </blockquote>
 
-        <h2 class="vb-section">2. The Self-Preservation Four: Fearlessness in Silence</h2>
+        <h2 class="vb-section">2. The Sexual Nine: Connection with the One</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Dr. Claudio Naranjo assigned the self-preservation Four dauntlessness: suffering is not put on display but endured, often with a daring that at first sight does not seem to fit so sensitive a person. In Mey this shows on stage and in the air. He describes stage fright as a driving force: "It is there every evening. It is the engine that drives me … the contest with myself, the free fall, the triumph over fear." He faces the fear instead of avoiding it, and carries it alone evening after evening.</p>
-          <p class="vb-intro">Flying fits this, and it led him to "Über den Wolken": in 1973 he acquired a private pilot's licence, three years later the instrument rating, in 1982 the helicopter licence and in 1984 the aerobatics rating. It is courage, but courage with a safety net: with procedures, rules and training for the emergency. His home, too, is the protected space of the self-preservation Four: in 1977 he married Hella Mey, children and family were at the centre of his songs until the early 1990s, and the couple still lives in Berlin-Frohnau.</p>
+          <p class="vb-intro">Dr. Claudio Naranjo called the sexual Nine the subtype of union: it seeks not the group but a single counterpart, a person or a work, and merges into it. In Mey this is loyalty to a few great bonds. In 1977 he married Hella Mey, the couple still lives in Berlin-Frohnau, and children and family were at the centre of his songs until the early 1990s. He does not dissolve into the business but into his cause: the guitar, the song, the text.</p>
+          <p class="vb-intro">Flying, which led him to "Über den Wolken," is such a devotion too: he did not want merely to sing about it but to fly himself. In 1973 he acquired a private pilot's licence, three years later the instrument rating, in 1982 the helicopter licence and in 1984 the aerobatics rating. That he stayed all his life with what matters to him, without becoming loud or pushy, is the nature of the Nine.</p>
+          <p class="vb-intro">Even stage fright he carries as if it were part of the bond with his audience: "It is there every evening. It is the engine that drives me … the contest with myself, the free fall, the triumph over fear."</p>
         </blockquote>
 
-        <h2 class="vb-section">3. The Five-Wing: Distance, Precision and Preparation</h2>
+        <h2 class="vb-section">3. The One-Wing: Standard, Precision and Preparation</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>Five-wing</strong> gives the Four distance and the tendency to penetrate and master a matter before it goes outward. In Mey this can be read from his preparation: according to recordings of him, he arrives about five hours before a big performance, does a thorough soundcheck and then plays the whole programme through once, alone. He steps in front of the audience only when everything has been checked. Instrument flying demands exactly the same: following fixed procedures and rules precisely.</p>
-          <p class="vb-intro">The precision of his lyrics fits this, with their often long lines and play with language, as does the independence of his convictions. Pacifist songs such as "Nein, meine Söhne geb' ich nicht" ("No, I Won't Give Up My Sons") run through his work, more and more often since the 1990s. He lives vegetarian, campaigns for animal welfare and wrote songs such as "Die Würde des Schweins ist unantastbar" ("The Dignity of the Pig Is Inviolable"). With "Die Kinder von Izieu" ("The Children of Izieu") he remembers children who were victims of Nazi crimes.</p>
+          <p class="vb-intro">The <strong>One-wing</strong> gives the Nine an inner standard of right and wrong and the wish to do a thing properly. In Mey it shows in his preparation: according to recordings of him, he arrives about five hours before a big performance, does a thorough soundcheck and then plays the whole programme through once, alone. He steps in front of the audience only when everything has been checked. Instrument flying demands the same: following fixed procedures and rules precisely.</p>
+          <p class="vb-intro">The same standard shows in his convictions. Pacifist songs such as "Nein, meine Söhne geb' ich nicht" ("No, I Won't Give Up My Sons") run through his work, more and more often since the 1990s. He lives vegetarian, campaigns for animal welfare and wrote songs such as "Die Würde des Schweins ist unantastbar" ("The Dignity of the Pig Is Inviolable"). With "Die Kinder von Izieu" ("The Children of Izieu") he remembers children who were victims of Nazi crimes.</p>
         </blockquote>
 
         <h2 class="vb-section">4. Gentle in Tone, Firm in Substance</h2>
         <blockquote class="vb-blockquote">
           <p class="vb-intro">After his gold record in 1971 some considered Mey commercial, and left-wing critics called him a "Rückzugslyriker" (a poet of withdrawal). He answered in 1972 with the song "Mein Achtel Lorbeerblatt" ("My Eighth of a Bay Leaf"), not with a justification. He delivers even his mockery of tradesmen, experimental theatre and politicians with quiet irony.</p>
-          <p class="vb-intro">Where his standard is touched, he does not give way. With his song "Sei wachsam" ("Be Vigilant") he did not cut a controversial line and for that reason withdrew for several years as host of "Songs an einem Sommerabend" ("Songs on a Summer Evening"). This is how the self-preservation Four with a Five-wing works: gentle outwardly, tough and unswerving inside.</p>
+          <p class="vb-intro">Where his standard is touched, he does not give way. With his song "Sei wachsam" ("Be Vigilant") he did not cut a controversial line and for that reason withdrew for several years as host of "Songs an einem Sommerabend" ("Songs on a Summer Evening"). This is how the sexual Nine with a One-wing works: relaxed and easy-going as long as minor matters are at stake, and immovable when a principle is touched.</p>
         </blockquote>
 
         <h2 class="vb-section">5. The Loss of a Son</h2>
         <blockquote class="vb-blockquote">
           <p class="vb-intro">Mey's son Maximilian, born in 1982, lay in a coma for about five years and died in May 2014 at age 32. In 2010 Mey released the album "Mairegen" ("May Rain") without any promotion because of his son's illness. In doing so he gave up what is customary in the music business and put the family before the public.</p>
-          <p class="vb-intro">Here the domestic pigeon shows itself at its strongest: he carries the burden quietly, without complaint to the outside. Mey kept performing in those years and released the album "dann mach's gut" ("Then Take Care") in 2013. The pain goes into the art, not into the public eye.</p>
+          <p class="vb-intro">Here the bond of the sexual Nine shows in its deepest form: he holds on to the person even when he can no longer reach him, and carries the burden quietly, without complaint to the outside. Mey kept performing in those years and released the album "dann mach's gut" ("Then Take Care") in 2013. The pain goes into the art, not into the public eye.</p>
         </blockquote>
 
-        <h2 class="vb-section">6. Parallels and a Counterpart</h2>
+        <h2 class="vb-section">6. Parallels in the Same Subtype</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-paul-simon">Paul Simon</a> (SE4w5) shares subtype and wing: he too is a songwriter who puts deep grief quietly into songs and shows the audience not his wound but the finished work.</p>
-          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-leonard-cohen">Leonard Cohen</a> (SO4w5) shares the Five-wing with Mey and the text at the centre, but is a social Four: with him the question of belonging stands more in the foreground, with Mey the quiet enduring in his own protected space.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-art-garfunkel">Art Garfunkel</a> (SX9w1) shares subtype and wing: he too is a singer who moves calmly, dissolves completely into the connection with a counterpart, there in the duo, in Mey in the song and in the family, and stays quiet while doing so.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-rod-stewart">Rod Stewart</a> (SX9w1) is likewise a singer who takes his time and whose voice makes a song his own. In Mey the personal lies in voice and text, in Stewart in the adoption of other people's songs.</p>
         </blockquote>
 
       </div>
@@ -1390,9 +1391,9 @@ export function reinhardMeyPortraitPage() {
       ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 personalities, 27 inner logics &ndash; the handbook for precise self- and other-awareness in the Enneagram.", "Die 27 Persönlichkeiten des Enneagramms")}
       ${relatedLinks([
         {route:"beruehmte-persoenlichkeiten", label:"All Famous Personalities"},
-        {route:"subtype/se4", label:"SE4 – The Domestic Pigeon: subtype profile"},
-        {route:"beruehmte-paul-simon", label:"Portrait: Paul Simon (SE4w5) – same subtype"},
-        {route:"beruehmte-leonard-cohen", label:"Portrait: Leonard Cohen (SO4w5)"},
+        {route:"subtype/sx9", label:"SX9 – The Sloth: subtype profile"},
+        {route:"beruehmte-art-garfunkel", label:"Portrait: Art Garfunkel (SX9w1) – same subtype"},
+        {route:"beruehmte-rod-stewart", label:"Portrait: Rod Stewart (SX9w1)"},
       ])}
     </div>
   `);
