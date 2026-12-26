@@ -1,6 +1,7 @@
 // Automatisch erzeugt (06.11.2026): Porträts verstorbener Personen, die als PDF weitergegeben werden dürfen.
 // Nicht eindeutig zuordenbare Personen fehlen absichtlich (dann kein PDF-Knopf). Neue Porträts: Route hier ergänzen, wenn die Person verstorben ist.
 export const VERSTORBEN = new Set([
+  "beruehmte-clint-eastwood",
   "beruehmte-ada-lovelace",
   "beruehmte-michael-caine",
   "beruehmte-victor-hugo",

@@ -11,7 +11,7 @@ _LAZY_DATA.beziehungen = { spec: "../data/beziehungspaarungen.js", assign: m => 
 import { DIFFERENZIERUNGEN } from "../data/differenzierungen.js?v=5";
 let SITUATIONSKOMPASS = null;
 _LAZY_DATA.situationskompass = { spec: "../data/situationskompass.js", assign: m => { SITUATIONSKOMPASS = m.SITUATIONSKOMPASS; } };
-import { registerEntries, registerEntriesEN } from "../data/register.js?v=550";
+import { registerEntries, registerEntriesEN } from "../data/register.js?v=552";
 import { psychogrammErklaerung, psychogrammDaten } from "../data/psychogramme-erklaerung.js?v=3";
 import { TIERENTSPRECHUNGEN_EN as TIERENTSPRECHUNGEN } from "../data/tierentsprechungen_en.js?v=1";
 import { VERHALTEN_EN as VERHALTEN } from "../data/verhalten_en.js?v=1";
@@ -212,6 +212,7 @@ const reizeFastenRuhetagPage = () => _lazyPage("./data/praxistipps-en/reize-fast
 const gluecklichDreiGewohnheitenPage = () => _lazyPage("./data/praxistipps-en/gluecklich-drei-gewohnheiten.js", "gluecklichDreiGewohnheitenPage");
 const tugendenAlchemistischerWegPage = () => _lazyPage("./data/praxistipps-en/tugenden-alchemistischer-weg.js", "tugendenAlchemistischerWegPage");
 const zweiWegeEgoSelbsterkenntnisPage = () => _lazyPage("./data/praxistipps-en/zwei-wege-ego-selbsterkenntnis.js", "zweiWegeEgoSelbsterkenntnisPage");
+const tiefeLeidenschaftResonanzPage = () => _lazyPage("./data/praxistipps-en/tiefe-leidenschaft-resonanz.js", "tiefeLeidenschaftResonanzPage");
 const achtGewohnheitenGlueckPage = () => _lazyPage("./data/praxistipps-en/acht-gewohnheiten-glueck.js", "achtGewohnheitenGlueckPage");
 const kinoErwachenPage = () => _lazyPage("./data/praxistipps-en/kino-erwachen.js", "kinoErwachenPage");
 const albertBrooksPortraitPage = () => _lazyPage("./data/beruehmte-en/teil18.js", "albertBrooksPortraitPage");
@@ -2307,7 +2308,7 @@ const BERUEHMT_PORTRAITS = [
     land:"Russland/USA", tags:["Literatur","Wissenschaft"], gender:"f"},
   { route:"beruehmte-clint-eastwood", name:"Clint Eastwood", added:"2026-10-29", subtyp:"SO1w9",
     heading:"Clint Eastwood – Social Type 1",
-    teaser:"SO1w9 · b. 1930. American actor and director (‘Dirty Harry’, ‘Unforgiven’, ‘Million Dollar Baby’). The goose that quietly says ‘Go ahead’ and shoots with few takes.",
+    teaser:"SO1w9 · 1930–2026. American actor and director (‘Dirty Harry’, ‘Unforgiven’, ‘Million Dollar Baby’). The goose that quietly said ‘Go ahead’ and shot with few takes.",
     land:"USA", tags:["Film","Regie"], gender:"m"},
 { route:"beruehmte-nina-ruge", name:"Nina Ruge", added:"2026-10-28", subtyp:"SX6w7",
     heading:"Nina Ruge – Sexual Type 6",
@@ -10277,6 +10278,7 @@ function praxistippsHeilpraktikerPage() {
     { slug:"zwei-wege-ego-selbsterkenntnis", titel:"Two Paths with the Enneagram: From Building the Ego to Self-Knowledge", teaser:"Why self-optimization with the Enneagram reaches its limits: the ego path of the first half of life, the turning point of midlife and the path of self-knowledge.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/zwei-wege-ego-selbsterkenntnis/zwei-wege-ego-selbsterkenntnis-1.jpg", kategorie:"geist" },
     { slug:"acht-gewohnheiten-glueck", titel:"Eight Small Habits for More Joy – and What the Enneagram Adds", teaser:"From the first minute of the morning to sleep: eight habits and three quiet traps, taken further with the nine Enneagram types.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/acht-gewohnheiten-glueck/acht-gewohnheiten-glueck-1.jpg", kategorie:"geist" },
     { slug:"tugenden-alchemistischer-weg", titel:"The Virtues of the Enneagram: An Alchemical Path Beyond the Flattening of Words", teaser:"Why serenity, humility and courage are more than moods: the nine virtues as inner alchemy, the transformation of each type&rsquo;s passion through observing, recognising and becoming aware, a path without a finish line.", img:"../assets/schaubilder/tugenden-alchemistischer-weg/tugenden-alchemistischer-weg.jpg", kategorie:"geist" },
+    { slug:"tiefe-leidenschaft-resonanz", titel:"Deep Passion, Primal Trauma and Decompensated Resonance: A Homeopathic-Enneagram Synthesis for Types 1 to 9 in the Mirror of the Instinctual Variants (SP, SO, SX)", teaser:"Nine passions, the wounds beneath them and nine homeopathic remedy pictures, seen through the three instincts.", img:"../assets/schaubilder/tiefe-leidenschaft-resonanz/tiefe-leidenschaft-resonanz.jpg", kategorie:"geist" },
   ];
   const TIPP_KATEGORIEN = [
     { id:"koerper", label:"Body & Movement", icon:"🧭" },
@@ -10377,6 +10379,9 @@ function praxistippsHeilpraktikerPage() {
   }
   if (param === "tugenden-alchemistischer-weg") {
     return tugendenAlchemistischerWegPage();
+  }
+  if (param === "tiefe-leidenschaft-resonanz") {
+    return tiefeLeidenschaftResonanzPage();
   }
   if (param === "zwei-wege-ego-selbsterkenntnis") {
     return zweiWegeEgoSelbsterkenntnisPage();
@@ -50717,7 +50722,7 @@ document.addEventListener("click", async (e) => {
 let _pdfMod = null;
 function _pdfMount() {
   if (!document.querySelector('.krim-portrait-wrap:not([data-pdf])')) return;
-  (_pdfMod || (_pdfMod = import("../data/pdf-share.js?v=32"))).then(m => m.mountPdfButton("en")).catch(() => {});
+  (_pdfMod || (_pdfMod = import("../data/pdf-share.js?v=33"))).then(m => m.mountPdfButton("en")).catch(() => {});
 }
 let _sbMod = null;
 function _sbMount() {

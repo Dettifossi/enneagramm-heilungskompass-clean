@@ -15,7 +15,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HOME = os.path.expanduser("~/Projects/verlagshaus-rathmer-homepage/verknuepfungen.json")
 V = json.load(open(HOME, encoding="utf8"))
 # Erscheinungsdatum neuer Apps (für "Ganz neu erschienen"); neueste zuerst in der Rotation
-NEU = {"balken": "2026-12-18", "typenblick": "2026-12-18", "schlafgut": "2026-12-09", "gegenwart": "2026-12-08", "bitcoin": "2026-12-03", "eltern": "2026-12-02", "tritypen": "2026-12-01", "heilung": "2026-11-28", "weltreise": "2026-11-27", "lexikon": "2026-11-26", "zoo": "2026-11-25", "klangkompass": "2026-11-25", "fuehrung": "2026-11-16", "chrono": "2026-11-17", "meta": "2026-11-17", "code": "2026-11-17"}
+NEU = {"biblisch": "2026-12-24", "balken": "2026-12-18", "typenblick": "2026-12-18", "schlafgut": "2026-12-09", "gegenwart": "2026-12-08", "bitcoin": "2026-12-03", "eltern": "2026-12-02", "tritypen": "2026-12-01", "heilung": "2026-11-28", "weltreise": "2026-11-27", "lexikon": "2026-11-26", "zoo": "2026-11-25", "klangkompass": "2026-11-25", "fuehrung": "2026-11-16", "chrono": "2026-11-17", "meta": "2026-11-17", "code": "2026-11-17"}
 apps = []
 for k in V["reihenfolge_apps"]:
     p = V["produkte"].get(k)
@@ -24,6 +24,11 @@ for k in V["reihenfolge_apps"]:
     H = "https://www.verlagshausrathmer.com/"
     ab = lambda h: h if str(h).startswith("http") else H + str(h)
     apps.append({"k": k, "h": ab(p.get("href", "")), "he": ab(p.get("href_en") or p.get("href", "")), "n": p["name"], "ne": p.get("name_en") or p["name"], "t": p.get("kurz") or p.get("text"), "te": p.get("kurz_en") or p.get("text_en") or p.get("kurz") or p.get("text"), "neu": NEU.get(k)})
+# eigener Wortlaut statt der Standardzeile, solange die App neu ist
+EIGEN = {"biblisch": ("Wie zeigt sich Ihr Subtyp in einer biblischen Gestalt? Im neuen App-Hörbuch begegnen Sie Marta, Judas, Maria Magdalena und 24 weiteren. Gestalt 1 können Sie kostenlos lesen und hören.",
+                      "How does your subtype show in a biblical figure? In the new audio app you meet Martha, Judas, Mary Magdalene and 24 others. You can read and hear figure 1 for free.")}
+for a in apps:
+    if a["k"] in EIGEN: a["w"], a["we"] = EIGEN[a["k"]]
 apps.sort(key=lambda a: (a["neu"] or "0000"), reverse=True)
 
 s = open(os.path.join(ROOT, "data/de.js"), encoding="utf8").read()
@@ -56,8 +61,8 @@ js = """// Erzeugt von tools/wochenhinweise.py (%s). Jeden Mittwoch ein App-Hinw
     if (dow === 3) {
       var a = APPS[wk %% APPS.length], recent = a.neu && (t - Date.parse(a.neu)) <= 28 * DAY;
       e = { version: "wh-" + iso(t), date: iso(t), route: "library", open: true, href: a.h, href_en: a.he,
-        text: (recent ? "Ganz neu erschienen: " : "App-Hinweis: ") + a.n + " \\u2013 " + a.t + " In der Bibliothek unter \\u201eApps\\u201c finden Sie die Beschreibung und den Link.",
-        text_en: (recent ? "Just released: " : "App note: ") + a.ne + " \\u2013 " + a.te + " In the Library under \\u201cApps\\u201d you will find the description and the link." };
+        text: recent && a.w ? a.w : (recent ? "Ganz neu erschienen: " : "App-Hinweis: ") + a.n + " \\u2013 " + a.t + " In der Bibliothek unter \\u201eApps\\u201c finden Sie die Beschreibung und den Link.",
+        text_en: recent && a.we ? a.we : (recent ? "Just released: " : "App note: ") + a.ne + " \\u2013 " + a.te + " In the Library under \\u201cApps\\u201d you will find the description and the link." };
     } else {
       var b = BOOKS[wk %% BOOKS.length];
       e = { version: "wh-" + iso(t), date: iso(t), route: "library", open: true, href: b.h, href_en: b.h,

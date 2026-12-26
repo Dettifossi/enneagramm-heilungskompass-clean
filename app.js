@@ -1,6 +1,6 @@
 // Register der nachladbaren Datenblöcke (muss vor den Einträgen in _LAZY_DATA stehen)
 const _LAZY_DATA = {};
-import { registerEntries, registerEntriesEN } from "./data/register.js?v=550";
+import { registerEntries, registerEntriesEN } from "./data/register.js?v=551";
 import { psychogrammErklaerung, psychogrammDaten } from "./data/psychogramme-erklaerung.js?v=3";
 
 // ── Porträt-Seiten werden erst beim Aufruf geladen (statt alle beim Start) ─────────
@@ -28050,7 +28050,7 @@ const BERUEHMT_PORTRAITS = [
     land:"Russland/USA", tags:["Literatur","Wissenschaft"], gender:"f"},
   { route:"beruehmte-clint-eastwood", name:"Clint Eastwood", added:"2026-10-29", subtyp:"SO1w9",
     heading:"Clint Eastwood – Sozialer Typ 1",
-    teaser:"SO1w9 · geb. 1930. Amerikanischer Schauspieler und Regisseur (›Dirty Harry‹, ›Unforgiven‹, ›Million Dollar Baby‹). Die Gans, die leise ›Go ahead‹ sagt und mit wenigen Takes dreht.",
+    teaser:"SO1w9 · 1930–2026. Amerikanischer Schauspieler und Regisseur (›Dirty Harry‹, ›Unforgiven‹, ›Million Dollar Baby‹). Die Gans, die leise ›Go ahead‹ sagte und mit wenigen Takes drehte.",
     land:"USA", tags:["Film","Regie"], gender:"m"},
   { route:"beruehmte-nina-ruge", name:"Nina Ruge", added:"2026-10-28", subtyp:"SX6w7",
     heading:"Nina Ruge – Sexueller Typ 6",
@@ -70780,7 +70780,7 @@ document.addEventListener("click", async (e) => {
 let _pdfMod = null;
 function _pdfMount() {
   if (!document.querySelector('.krim-portrait-wrap:not([data-pdf])')) return;
-  (_pdfMod || (_pdfMod = import("./data/pdf-share.js?v=32"))).then(m => m.mountPdfButton("de")).catch(() => {});
+  (_pdfMod || (_pdfMod = import("./data/pdf-share.js?v=33"))).then(m => m.mountPdfButton("de")).catch(() => {});
 }
 let _sbMod = null;
 function _sbMount() {
