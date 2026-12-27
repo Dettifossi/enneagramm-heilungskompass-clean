@@ -1,6 +1,6 @@
 // Register der nachladbaren Datenblöcke (muss vor den Einträgen in _LAZY_DATA stehen)
 const _LAZY_DATA = {};
-import { registerEntries, registerEntriesEN } from "./data/register.js?v=554";
+import { registerEntries, registerEntriesEN } from "./data/register.js?v=555";
 import { psychogrammErklaerung, psychogrammDaten } from "./data/psychogramme-erklaerung.js?v=3";
 
 // ── Porträt-Seiten werden erst beim Aufruf geladen (statt alle beim Start) ─────────
@@ -194,6 +194,7 @@ const gefuehleAnnehmenAlteLastenPage = () => _lazyPage("./data/praxistipps-de/ge
 const glueckKeineAnkunftPage = () => _lazyPage("./data/praxistipps-de/gluck-keine-ankunft.js", "glueckKeineAnkunftPage");
 const sonntagsgeschichtePage = () => _lazyPage("./data/sonntagsgeschichte-de.js", "sonntagsgeschichtePage");
 const stresslinienSymmetriePage = () => _lazyPage("./data/stresslinien-symmetrie-de.js", "stresslinienSymmetriePage");
+const melancholieInstinktePage = () => _lazyPage("./data/melancholie-instinkte-de.js", "melancholieInstinktePage");
 const reizeFastenRuhetagPage = () => _lazyPage("./data/praxistipps-de/reize-fasten-ruhetag.js", "reizeFastenRuhetagPage");
 const gluecklichDreiGewohnheitenPage = () => _lazyPage("./data/praxistipps-de/gluecklich-drei-gewohnheiten.js", "gluecklichDreiGewohnheitenPage");
 const tugendenAlchemistischerWegPage = () => _lazyPage("./data/praxistipps-de/tugenden-alchemistischer-weg.js", "tugendenAlchemistischerWegPage");
@@ -17323,6 +17324,7 @@ const uiText = {
       { heading: "Subtypen, Typenvergleiche und Erkennungsmerkmale" },
         { route: "auffaellige-merkmale-der-9-typen", label: "Auff\u00e4llige Merkmale der 9 Typen" },
       { route: "bedeutung-27-subtypen", label: "Bedeutung der 27 Subtypen" },
+      { route: "melancholie-instinkte", label: "Melancholie und die drei Instinkte" },
       { route: "blickqualitaet", label: "Blickqualit\u00e4t" },
       { route: "drei-finger-regel", label: "Drei-Finger-Regel (Subtypenvarianten)" },
         { route: "frisuren-der-9-typen", label: "Frisuren der 9 Typen" },
@@ -68643,6 +68645,7 @@ const ROUTES = {
     "tugenden-enneagramm": tugendenEnneagrammPage,
     "sonntagsgeschichte": sonntagsgeschichtePage,
     "stresslinien-symmetrie": stresslinienSymmetriePage,
+    "melancholie-instinkte": melancholieInstinktePage,
     "enneagramm-ayurveda": enneagrammAyurvedaPage,
     "spirituelles-enneagramm": spirituellesEnneagrammPage,
     "kindheitspraegungen-enneagramm": kindheitspraegungenPage,

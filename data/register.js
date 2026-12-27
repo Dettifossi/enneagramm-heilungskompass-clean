@@ -1,6 +1,7 @@
 // Alphabetisches Register aller Begriffe, Themen und Subtypen der App
 // route: Hash-Route (ohne #), description: kurze Erläuterung
 export const registerEntries = [
+  { term: "Wo die Schwermut wohnt: Melancholie und die drei Instinkte", route: "melancholie-instinkte", description: "Wissen: Schwermut bei selbsterhaltenden, sexuellen und sozialen Subtypen" },
 
   // Astrologie-Portraits
   { term: "Albert Einstein (Astrologie)",   route: "astrologie-albert-einstein",    description: "Astrologie-Portrait: Steinbock, Fische-Aszendent, Enneagrammtyp 5 · Genie, Relativität & innere Freiheit" },
@@ -1909,6 +1910,7 @@ export const registerEntries = [
 ];
 
 export const registerEntriesEN = [
+  { term: "Where Heaviness Lives: Melancholy and the Three Instincts", route: "melancholie-instinkte", description: "Knowledge: melancholy in self-preservation, sexual and social subtypes" },
 
   { term: "Communication Guide", route: "kommunikationsguide", description: "How do I best relate to each subtype in daily life, relationships, and leadership – from Die Sprache unserer Beziehungen & Führung mit Fundament" },
   { term: "Planets & Moons of the Solar System", route: "planetenzuordnungen", description: "Knowledge: Mercury to Pluto, each celestial body assigned to an Enneagram type" },

@@ -11,7 +11,7 @@ _LAZY_DATA.beziehungen = { spec: "../data/beziehungspaarungen.js", assign: m => 
 import { DIFFERENZIERUNGEN } from "../data/differenzierungen.js?v=5";
 let SITUATIONSKOMPASS = null;
 _LAZY_DATA.situationskompass = { spec: "../data/situationskompass.js", assign: m => { SITUATIONSKOMPASS = m.SITUATIONSKOMPASS; } };
-import { registerEntries, registerEntriesEN } from "../data/register.js?v=553";
+import { registerEntries, registerEntriesEN } from "../data/register.js?v=554";
 import { psychogrammErklaerung, psychogrammDaten } from "../data/psychogramme-erklaerung.js?v=3";
 import { TIERENTSPRECHUNGEN_EN as TIERENTSPRECHUNGEN } from "../data/tierentsprechungen_en.js?v=1";
 import { VERHALTEN_EN as VERHALTEN } from "../data/verhalten_en.js?v=1";
@@ -208,6 +208,7 @@ const gefuehleAnnehmenAlteLastenPage = () => _lazyPage("./data/praxistipps-en/ge
 const glueckKeineAnkunftPage = () => _lazyPage("./data/praxistipps-en/gluck-keine-ankunft.js", "glueckKeineAnkunftPage");
 const sonntagsgeschichtePage = () => _lazyPage("./data/sonntagsgeschichte-en.js", "sonntagsgeschichtePage");
 const stresslinienSymmetriePage = () => _lazyPage("./data/stresslinien-symmetrie-en.js", "stresslinienSymmetriePage");
+const melancholieInstinktePage = () => _lazyPage("./data/melancholie-instinkte-en.js", "melancholieInstinktePage");
 const reizeFastenRuhetagPage = () => _lazyPage("./data/praxistipps-en/reize-fasten-ruhetag.js", "reizeFastenRuhetagPage");
 const gluecklichDreiGewohnheitenPage = () => _lazyPage("./data/praxistipps-en/gluecklich-drei-gewohnheiten.js", "gluecklichDreiGewohnheitenPage");
 const tugendenAlchemistischerWegPage = () => _lazyPage("./data/praxistipps-en/tugenden-alchemistischer-weg.js", "tugendenAlchemistischerWegPage");
@@ -6669,6 +6670,7 @@ text.nav = [
     { route: "haendedrucke-der-9-typen", label: "Handshakes of the 9 Types" },
     { route: "lookalike-typen", label: "Lookalike Types" },
     { route: "bedeutung-27-subtypen", label: "Meaning of the 27 Subtypes" },
+    { route: "melancholie-instinkte", label: "Melancholy and the Three Instincts" },
     { route: "mikroimpressionen", label: "Micro-Impressions" },
     { route: "nonverbale-signale", label: "Nonverbal Signals" },
     { route: "portrait-typ-1", label: "Portrait Type 1 (9 Types / 27 Subtypes)" },
@@ -48504,6 +48506,7 @@ function subtypeSchaubilderPage() {
     "tugenden-enneagramm": tugendenEnneagrammPage,
     "sonntagsgeschichte": sonntagsgeschichtePage,
     "stresslinien-symmetrie": stresslinienSymmetriePage,
+    "melancholie-instinkte": melancholieInstinktePage,
     "enneagramm-ayurveda": enneagrammAyurvedaPage,
     "spirituelles-enneagramm": spirituellesEnneagrammPage,
     "kindheitspraegungen-enneagramm": kindheitspraegungenPage,
