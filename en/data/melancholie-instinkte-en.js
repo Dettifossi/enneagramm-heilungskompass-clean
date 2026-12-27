@@ -9,6 +9,10 @@ export function melancholieInstinktePage() {
       <h1 class="h1--tip">Where Heaviness Lives: Melancholy and the Three Instincts</h1>
       <p class="lead-small">When people think of sadness in the Enneagram, many think of type Four first. A look at the instincts shows that melancholy also depends on what a person mainly watches: their own safety, the whole, or one other person.</p>
 
+      <div class="psycho-img-wrap" style="margin-top:1rem;">
+        <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/melancholie-instinkte/melancholie-instinkte-1.jpg" alt="A woman sits at a wooden table by the window of a reading café and looks thoughtfully out at the rainy square, with an open notebook, a cup of coffee and a book in front of her" class="psycho-img" loading="lazy">
+      </div>
+
       <div class="vb-section" style="max-width:100%;margin-top:1.4rem;background:rgba(180,120,0,0.07);border-left:3px solid var(--gold);padding:1rem 1.2rem;border-radius:8px;">
         <h2 style="font-size:1.15rem;font-weight:700;margin:0 0 .8rem;color:var(--ink);">Important note</h2>
         <p class="vb-intro" style="margin-bottom:0;">These thoughts are an interpretation for self-observation, not a diagnosis and not a research finding. Anyone can become deeply sad, whatever their type or subtype. If low mood persists, please seek medical or psychotherapeutic help. In a crisis, contact a local crisis line or the emergency services.</p>
