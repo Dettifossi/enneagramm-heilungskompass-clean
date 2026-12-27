@@ -16,7 +16,7 @@ export function pauschaleRatschlaegePage() {
       <div class="vb-section" style="max-width:100%;margin-top:1.4rem;">
         <h2 style="font-size:1.15rem;font-weight:700;margin:0 0 .8rem;color:var(--ink);">1. The well-meant advice</h2>
         <p class="vb-intro" style="margin-top:.8rem;">Anyone who knows the Enneagram likes to derive advice directly from the passion, the basic entanglement of a type. The Nine should get moving, the Six should be braver, the Four should not sink so deep into suffering. It sounds logical and yet often misses in practice.</p>
-        <p class="vb-intro" style="margin-top:.8rem;margin-bottom:0;">The reason lies in the three subtypes: self-preservation (SP), social (SO) and sexual (SX). The leading instinct helps decide where the passion plays out and how it appears to others. Three people of the same type can therefore come across very differently and need different things.</p>
+        <p class="vb-intro" style="margin-top:.8rem;margin-bottom:0;">The reason lies in the three instinctual variants of each basic type: self-preservation (SP), social (SO) and sexual (SX). The leading instinct helps decide where the passion plays out and how it appears to others. Three people of the same type can therefore come across very differently and need different things.</p>
       </div>
       <div class="vb-section" style="max-width:100%;margin-top:1.4rem;">
         <h2 style="font-size:1.15rem;font-weight:700;margin:0 0 .8rem;color:var(--ink);">2. Three forms of the passion</h2>

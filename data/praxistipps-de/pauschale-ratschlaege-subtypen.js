@@ -16,7 +16,7 @@ export function pauschaleRatschlaegePage() {
       <div class="vb-section" style="max-width:100%;margin-top:1.4rem;">
         <h2 style="font-size:1.15rem;font-weight:700;margin:0 0 .8rem;color:var(--ink);">1. Der gut gemeinte Rat</h2>
         <p class="vb-intro" style="margin-top:.8rem;">Wer das Enneagramm kennt, leitet Ratschläge gern direkt aus der Leidenschaft ab, der Grundverstrickung eines Typs. Die Neun soll in die Gänge kommen, die Sechs mutiger sein, die Vier nicht so im Leid versinken. Das klingt logisch und geht in der Praxis doch oft daneben.</p>
-        <p class="vb-intro" style="margin-top:.8rem;margin-bottom:0;">Der Grund liegt in den drei Subtypen: selbsterhaltend (SE), sozial (SO) und sexuell (SX). Der führende Instinkt bestimmt mit, wo sich die Leidenschaft abspielt und wie sie nach außen erscheint. Drei Menschen desselben Typs können deshalb sehr verschieden wirken und brauchen Verschiedenes.</p>
+        <p class="vb-intro" style="margin-top:.8rem;margin-bottom:0;">Der Grund liegt in den drei Instinkt-Varianten der jeweiligen Grundtypen: selbsterhaltend (SE), sozial (SO) und sexuell (SX). Der führende Instinkt bestimmt mit, wo sich die Leidenschaft abspielt und wie sie nach außen erscheint. Drei Menschen desselben Typs können deshalb sehr verschieden wirken und brauchen Verschiedenes.</p>
       </div>
       <div class="vb-section" style="max-width:100%;margin-top:1.4rem;">
         <h2 style="font-size:1.15rem;font-weight:700;margin:0 0 .8rem;color:var(--ink);">2. Drei Spielarten der Leidenschaft</h2>
