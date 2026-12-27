@@ -8,7 +8,7 @@ export function pauschaleRatschlaegePage() {
       <p class="eyebrow">Tools · Practical tips from the Heilpraktiker</p>
       <h1 class="h1--tip">Why Blanket Advice Often Fails: Intensified Type, Normal Type and Countertype</h1>
       <p class="lead-small">Advice that helps one person can lead the next one deeper into their pattern, even when both share the same Enneagram type. An overview of all nine types and their 27 subtypes.</p>
-      <div class="psycho-img-wrap" style="margin-top:1rem;"><img src="../assets/praxistipps/pauschale-ratschlaege-subtypen.jpg" alt="People walking in the morning sun on a stone square with a circle and star pattern, each in a different direction" style="width:100%;border-radius:12px;" /></div>
+      <div class="psycho-img-wrap" style="margin-top:1rem;"><img src="../assets/praxistipps/pauschale-ratschlaege-subtypen-2.jpg" alt="Many people walking, sitting and talking in the morning sun on a stone square with a circle and star pattern" style="width:100%;border-radius:12px;" /></div>
       <div class="vb-section" style="max-width:100%;margin-top:1.4rem;background:rgba(180,120,0,0.07);border-left:3px solid var(--gold);padding:1rem 1.2rem;border-radius:8px;">
         <h2 style="font-size:1.15rem;font-weight:700;margin:0 0 .8rem;color:var(--ink);">Important note</h2>
         <p class="vb-intro" style="margin-bottom:0;">These descriptions are meant for self-observation. They are not a diagnosis and do not replace treatment by a doctor, Heilpraktiker or psychotherapist. With lasting low mood, anxiety or overload, the conversation belongs in professional hands.</p>

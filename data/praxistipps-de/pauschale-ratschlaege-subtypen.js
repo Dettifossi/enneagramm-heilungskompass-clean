@@ -8,7 +8,7 @@ export function pauschaleRatschlaegePage() {
       <p class="eyebrow">Werkzeuge · Praxistipps vom Heilpraktiker</p>
       <h1 class="h1--tip">Warum pauschale Ratschläge oft scheitern: Verstärkungstyp, Normaltyp und Kontratyp</h1>
       <p class="lead-small">Ein Rat, der einem Menschen hilft, kann den nächsten noch tiefer in sein Muster führen, auch wenn beide denselben Enneagrammtyp haben. Eine Übersicht für alle neun Typen und ihre 27 Subtypen.</p>
-      <div class="psycho-img-wrap" style="margin-top:1rem;"><img src="./assets/praxistipps/pauschale-ratschlaege-subtypen.jpg" alt="Menschen gehen in der Morgensonne auf einem steinernen Platz mit Kreis und Sternmuster, jeder in eine andere Richtung" style="width:100%;border-radius:12px;" /></div>
+      <div class="psycho-img-wrap" style="margin-top:1rem;"><img src="./assets/praxistipps/pauschale-ratschlaege-subtypen-2.jpg" alt="Viele Menschen gehen, sitzen und sprechen in der Morgensonne auf einem steinernen Platz mit Kreis und Sternmuster" style="width:100%;border-radius:12px;" /></div>
       <div class="vb-section" style="max-width:100%;margin-top:1.4rem;background:rgba(180,120,0,0.07);border-left:3px solid var(--gold);padding:1rem 1.2rem;border-radius:8px;">
         <h2 style="font-size:1.15rem;font-weight:700;margin:0 0 .8rem;color:var(--ink);">Wichtiger Hinweis</h2>
         <p class="vb-intro" style="margin-bottom:0;">Die Einordnungen dienen der Selbstbeobachtung. Sie sind keine Diagnose und ersetzen weder ärztliche noch heilpraktische oder psychotherapeutische Behandlung. Bei anhaltender Niedergeschlagenheit, Angst oder Überlastung gehört das Gespräch in fachliche Hände.</p>
