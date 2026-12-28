@@ -3266,10 +3266,10 @@ export function dietherKrebsPortraitPage() {
           <p class="vb-intro">Der Schatten gehört zum selben Muster: Wer in vielen Rollen aufgeht und dabei mit hohem Anspruch arbeitet, kann sich leicht überfordern. Das Bild des Workaholics passt zu einer Neun mit starkem Einserflügel, die ihre eigenen Bedürfnisse hinter der Arbeit für die Gemeinschaft zurückstellt. Dazu gehört auch, dass er nach der Herzoperation von 1998, die die Presse mit der Belastung durch die Dreharbeiten in Verbindung brachte, nicht lange pausierte, sondern weiterarbeitete.</p>
         </blockquote>
 
-        <h2 class="vb-section">6. Drei Gesichter der Neun im deutschen Fernsehen: Krebs, Heck und Waalkes</h2>
+        <h2 class="vb-section">6. Drei Gesichter der sozialen Neun im deutschen Fernsehen: Krebs, Heck und Riewa</h2>
         <blockquote class="vb-blockquote">
           <p class="vb-intro">Mit <a href="javascript:void(0)" data-route="beruehmte-dieter-thomas-heck">Dieter Thomas Heck</a> (SO9w1) verbindet Krebs der Subtyp: Beide haben das Fernsehen der Bundesrepublik geprägt, Heck als Moderator, Krebs als Komiker, beide als vertraute Gesichter, die ein Millionenpublikum begleiteten.</p>
-          <p class="vb-intro">Als Gegenbild eignet sich <a href="javascript:void(0)" data-route="beruehmte-otto-waalkes">Otto Waalkes</a> (SO7w6): Auch er ist Komiker, aber als soziale Sieben lebt er von Einfällen, Tempo und dem Spiel mit der Gruppe als Publikum, während Krebs als soziale Neun in der Gruppe aufgeht und seine Pointen aus dem Zusammenspiel zieht.</p>
+          <p class="vb-intro">Auch <a href="javascript:void(0)" data-route="beruehmte-jens-riewa">Jens Riewa</a> (SO9w1) gehört in diese Reihe: Als Chefsprecher der Tagesschau ist er das ruhige Gesicht der Nachrichten, während Krebs sie in ›Rudis Tagesshow‹ parodierte. Beide wirken auf ihre Weise als vertraute Gestalten, die Zuschauer über Jahrzehnte begleiteten.</p>
           ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
           ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
           ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
@@ -3281,7 +3281,7 @@ export function dietherKrebsPortraitPage() {
         {route:"subtype/so9", label:"SO9 – Der Büffel: Subtyp-Profil"},
         {route:"lebensmusterkompass/so9", label:"Lebensmusterkompass: SO9 – Büffel"},
         {route:"beruehmte-dieter-thomas-heck", label:"Porträt: Dieter Thomas Heck (SO9w1) – derselbe Subtyp"},
-        {route:"beruehmte-otto-waalkes", label:"Porträt: Otto Waalkes (SO7w6) – Komiker, anderer Subtyp"},
+        {route:"beruehmte-jens-riewa", label:"Porträt: Jens Riewa (SO9w1) – derselbe Subtyp, Nachrichten statt Sketch"},
         {route:"beruehmte-bill-murray", label:"Porträt: Bill Murray (SO9w1) – derselbe Subtyp, Komik im Ensemble"},
       ])}
     </div>

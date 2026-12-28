@@ -3372,10 +3372,10 @@ export function dietherKrebsPortraitPage() {
           <p class="vb-intro">The shadow belongs to the same pattern: someone who loses himself in many roles while working to high standards can easily overstretch. The picture of the workaholic fits a Nine with a strong One-wing who puts his own needs behind work for the community. That includes the fact that after the 1998 heart operation, which the press linked to the strain of filming, he did not pause for long but kept working.</p>
         </blockquote>
 
-        <h2 class="vb-section">6. Three Faces of the Nine in German Television: Krebs, Heck and Waalkes</h2>
+        <h2 class="vb-section">6. Three Faces of the Social Nine in German Television: Krebs, Heck and Riewa</h2>
         <blockquote class="vb-blockquote">
           <p class="vb-intro">What links Krebs with <a href="javascript:void(0)" data-route="beruehmte-dieter-thomas-heck">Dieter Thomas Heck</a> (SO9w1) is the subtype: both shaped West German television, Heck as a presenter, Krebs as a comedian, both as familiar faces who accompanied millions of viewers.</p>
-          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-otto-waalkes">Otto Waalkes</a> (SO7w6) makes a fitting counter-image: he is a comedian too, but as a social Seven he lives on ideas, speed and playing with the group as an audience, whereas Krebs as a social Nine dissolves into the group and draws his punchlines from the interplay.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-jens-riewa">Jens Riewa</a> (SO9w1) belongs in this row too: as chief anchor of the Tagesschau he is the calm face of the news, while Krebs parodied it in &lsquo;Rudis Tagesshow&rsquo;. Each in his own way was a familiar figure who accompanied viewers for decades.</p>
           ${bookTip("wer-du-wirklich-bist-band-1", "The nine types in their depth – defense patterns, passions, and the path to essence.", "Wer du wirklich bist – Band 1")}
           ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 subtypes: passions, protective strategies, and paths to healing from therapeutic practice.", "Die verborgene Dynamik der 27 Subtypen")}
           ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 personalities, 27 inner logics &ndash; the handbook for precise self- and other-awareness in the Enneagram.", "Die 27 Persönlichkeiten des Enneagramms")}
@@ -3387,7 +3387,7 @@ export function dietherKrebsPortraitPage() {
         {route:"subtype/so9", label:"SO9 – The Buffalo: Subtype Profile"},
         {route:"lebensmusterkompass/so9", label:"Life Pattern Compass: SO9 – Buffalo"},
         {route:"beruehmte-dieter-thomas-heck", label:"Portrait: Dieter Thomas Heck (SO9w1) – same subtype"},
-        {route:"beruehmte-otto-waalkes", label:"Portrait: Otto Waalkes (SO7w6) – comedian, different subtype"},
+        {route:"beruehmte-jens-riewa", label:"Portrait: Jens Riewa (SO9w1) – same subtype, news instead of sketch"},
         {route:"beruehmte-bill-murray", label:"Portrait: Bill Murray (SO9w1) – same subtype, comedy in the ensemble"},
       ])}
     </div>
