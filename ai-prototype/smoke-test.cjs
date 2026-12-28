@@ -611,6 +611,8 @@ const ROUTES = [
   { hash: "en/#beruehmte-juliette-binoche", label: "Neues EN-Porträt: Juliette Binoche" },
   { hash: "#beruehmte-olaf-scholz", label: "Neues Porträt: Olaf Scholz" },
   { hash: "en/#beruehmte-olaf-scholz", label: "Neues EN-Porträt: Olaf Scholz" },
+  { hash: "#beruehmte-bill-murray", label: "Neues Porträt: Bill Murray" },
+  { hash: "en/#beruehmte-bill-murray", label: "Neues EN-Porträt: Bill Murray" },
 ];
 
 function startServer() {

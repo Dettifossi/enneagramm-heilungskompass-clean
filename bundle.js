@@ -1,6 +1,6 @@
 // Register der nachladbaren Datenblöcke (muss vor den Einträgen in _LAZY_DATA stehen)
 const _LAZY_DATA = {};
-import { registerEntries, registerEntriesEN } from "./data/register.js?v=559";
+import { registerEntries, registerEntriesEN } from "./data/register.js?v=560";
 import { psychogrammErklaerung, psychogrammDaten } from "./data/psychogramme-erklaerung.js?v=3";
 
 // ── Porträt-Seiten werden erst beim Aufruf geladen (statt alle beim Start) ─────────
@@ -498,6 +498,7 @@ const sandraHuellerPortraitPage = () => _lazyPage("./data/beruehmte-de/teil8.js"
 const sonoyaMizunoPortraitPage = () => _lazyPage("./data/beruehmte-de/teil8.js", "sonoyaMizunoPortraitPage");
 const julietteBinochePortraitPage = () => _lazyPage("./data/beruehmte-de/teil14.js", "julietteBinochePortraitPage");
 const olafScholzPortraitPage = () => _lazyPage("./data/beruehmte-de/teil2.js", "olafScholzPortraitPage");
+const billMurrayPortraitPage = () => _lazyPage("./data/beruehmte-de/teil5.js", "billMurrayPortraitPage");
 const taddlPortraitPage = () => _lazyPage("./data/beruehmte-de/teil8.js", "taddlPortraitPage");
 const tuttyTranPortraitPage = () => _lazyPage("./data/beruehmte-de/teil8.js", "tuttyTranPortraitPage");
 const winifredCharlesworthPortraitPage = () => _lazyPage("./data/beruehmte-de/teil8.js", "winifredCharlesworthPortraitPage");
@@ -29721,6 +29722,10 @@ const BERUEHMT_PORTRAITS = [
     heading:"Olaf Scholz \u2013 Sozialer Typ 9",
     teaser:"SO9w1 \u00b7 geb. 1958. SPD-Politiker, Hamburger B\u00fcrgermeister, Bundesfinanzminister und von 2021 bis 2025 Bundeskanzler an der Spitze der Ampelkoalition. Der B\u00fcffel mit Einserfl\u00fcgel: Politik als Teilhabe am Ganzen, getragen von Sachlichkeit und Ausdauer. Tierentsprechung: B\u00fcffel.",
     land:"Deutschland", tags:["Politik"], gender:"m"},
+  { route:"beruehmte-bill-murray", name:"Bill Murray", added:"2026-12-28", subtyp:"SO9w1",
+    heading:"Bill Murray \u2013 Sozialer Typ 9",
+    teaser:"SO9w1 \u00b7 geb. 1950. US-Schauspieler und Komiker (\u203aGhostbusters\u2039, \u203aUnd t\u00e4glich gr\u00fc\u00dft das Murmeltier\u2039, \u203aLost in Translation\u2039), Oscar-nominiert, Mark-Twain-Preistr\u00e4ger. Der B\u00fcffel mit Einserfl\u00fcgel: trockene Gelassenheit, Ensemble statt Rampenlicht. Tierentsprechung: B\u00fcffel.",
+    land:"USA", tags:["Schauspiel","Film"], gender:"m"},
   { route:"beruehmte-laurie-marker", name:"Dr. Laurie Marker", added:"2026-08-17", subtyp:"SO3w4",
     heading:"Dr. Laurie Marker \u2013 Soziale Typ 3",
     teaser:"SO3w4 \u00b7 geb. 1954. Verhaltensforscherin, Gr\u00fcnderin des Cheetah Conservation Fund. Wurde selbst Farmerin in Namibia, um Farmer vom Gepardenschutz zu \u00fcberzeugen \u2013 TIME \u201eHero for the Planet\u201c. Tierentsprechung: Gepard.",
@@ -69485,6 +69490,7 @@ const ROUTES = {
       "beruehmte-sonoya-mizuno": sonoyaMizunoPortraitPage,
       "beruehmte-juliette-binoche": julietteBinochePortraitPage,
       "beruehmte-olaf-scholz": olafScholzPortraitPage,
+      "beruehmte-bill-murray": billMurrayPortraitPage,
       "kriminalpsychologie": kriminalpsychologiePage,
       "enneagramm-bibel": enneagrammBibelPage,
       "bibel-josef-von-arimathaea": josefVonArimathaeaPage,

@@ -3252,3 +3252,70 @@ export function annaLoosPortraitPage() {
     </div>
   `);
 }
+
+export function billMurrayPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-bill-murray-portrait.jpg" alt="Bill Murray – Porträt" class="krim-portrait-img" loading="lazy" onerror="this.onerror=null;this.src='/assets/portraits/beruehmte-bill-murray-portrait.jpg'" />
+        </div>
+        <p class="krim-portrait-name">Bill Murray</p>
+        <p class="krim-portrait-typ">SO9w1 &middot; Sozialer Typ 9 mit Einserflügel</p>
+        <p class="krim-portrait-subtitle">US-amerikanischer Schauspieler und Komiker, geb. 1950 &ndash; Tierentsprechung: Büffel</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Der Büffel, der mit der Herde zieht</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Büffel braucht kein Podium. Er steht mitten in der Herde, gelassen und unbeeindruckt, und gerade das macht ihn auffällig. Das ist das Bild der sozialen Neun, die ihre Wirkung aus dem Mitwirken im Ensemble bezieht und nicht aus dem Griff nach dem Rampenlicht.</p>
+          <p class="vb-intro">Bill Murray wurde am 21. September 1950 geboren und wuchs als eines von neun Kindern einer irisch-katholischen Familie in Wilmette bei Chicago auf. Sein Vater verkaufte Bauholz, seine Mutter arbeitete in der Poststelle einer Firma für Krankenhausbedarf. Auf Einladung seines älteren Bruders Brian Doyle-Murray kam er zur Improvisationstruppe The Second City in Chicago und lernte dort bei Del Close. Danach wirkte er in der ›National Lampoon Radio Hour‹ mit, und 1977 trat er als Nachfolger von Chevy Chase in die Besetzung von ›Saturday Night Live‹ ein, wo er bis 1980 blieb und einen Emmy für das Schreiben gewann.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Die soziale Neun: Teil eines Ensembles</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Die <strong>soziale Neun (SO9)</strong> findet nach Naranjo ihre Identität im Mitwirken an einem Gemeinsamen. Murrays Laufbahn liest sich wie eine Kette solcher Gemeinschaften: die Improvisationsbühne, an der alles gemeinsam entsteht, das ›SNL‹-Ensemble um Aykroyd, Belushi und Radner, die ›Ghostbusters‹-Gruppe mit Harold Ramis und Dan Aykroyd und später der feste Kreis um Regisseure wie Wes Anderson, Sofia Coppola und Jim Jarmusch. Mit Anderson hat er bis heute in zehn Filmen gearbeitet, beginnend mit ›Rushmore‹ (1998).</p>
+          <p class="vb-intro">Auch im Spiel selbst ist er oft derjenige, der den anderen die Bühne lässt. Seine Figuren reagieren, schauen zu und kommentieren trocken, statt die Szene an sich zu reißen. Das ist die Haltung einer Neun, die sich in der Gruppe wohlfühlt und von dort aus wirkt.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Der Einserflügel: Reduktion und Genauigkeit</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der <strong>Einserflügel</strong> gibt der Neun Genauigkeit und ein Gefühl für das Richtige. Bei Murray zeigt er sich in der extremen Sparsamkeit seines Spiels. Sein Markenzeichen ist die trockene, unbewegte Miene, eine Pointe, die oft nur aus einem Blick oder einer halben Silbe besteht. Das ist kein Zufall und keine Faulheit, sondern ein präzises Handwerk: Wer so wenig tut, muss genau wissen, wann.</p>
+          <p class="vb-intro">Das passt zu einem Schauspieler, der sich in der Wahl seiner Rollen und Regisseure erkennbar auf Qualität und Stimmigkeit verlässt. Die Ruhe der Neun bekommt durch den Einserflügel Form und Kontur.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Die Substanz: Vom Klamauk zur stillen Tragikomik</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Murray wurde in den Komödien der Siebziger- und Achtzigerjahre bekannt: ›Meatballs‹ (1979), ›Caddyshack‹ (1980), ›Stripes‹ (1981), ›Tootsie‹ (1982) und ›Ghostbusters‹ (1984). In ›Und täglich grüßt das Murmeltier‹ (›Groundhog Day‹, 1993) spielte er einen Wettermoderator, der denselben Tag immer wieder erlebt und dabei zu einem anderen Menschen wird, ein Film, der bis heute als eines der Hauptwerke der Komödie gilt.</p>
+          <p class="vb-intro">Der zweite Abschnitt seiner Karriere begann mit ›Rushmore‹ und führte zu den leiseren, tragikomischen Rollen: ›Lost in Translation‹ (2003) von Sofia Coppola brachte ihm einen Golden Globe, einen BAFTA und eine Oscar-Nominierung als bester Hauptdarsteller ein, später folgten unter anderem ›Broken Flowers‹ (2005) von Jim Jarmusch und die Fernsehserie ›Olive Kitteridge‹, für die er einen weiteren Emmy erhielt. 2016 wurde er mit dem Mark-Twain-Preis für amerikanischen Humor ausgezeichnet. Daneben schrieb er ein Buch über Golf, spielt regelmäßig beim Pebble-Beach-Pro-Am und veröffentlichte 2017 mit dem Cellisten Jan Vogel das Album ›New Worlds‹.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Licht und Schatten der sozialen Neun mit Einserflügel</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Die Stärke liegt in einer Gelassenheit, die ansteckend ist. Murray wirkt auf viele Zuschauer wie jemand, der die Hektik der Branche nicht mitmacht, und er hat daraus ein Markenzeichen gemacht, das Wärme und Distanz zugleich ausstrahlt.</p>
+          <p class="vb-intro">Der Schatten gehört zum selben Muster. Die Neun hält Abstand, wo Nähe anstrengend würde, und das kann nach außen wie Unerreichbarkeit wirken. Murray gilt als schwer zu erreichen und soll Berichten zufolge ohne Agenten arbeiten. Seine Rollen als müde, melancholische Männer, die in ihrem Leben nicht recht angekommen sind, zeigen dieselbe Seite von innen: die Neun, die sich zurückzieht, statt sich zu zeigen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Drei Gesichter der Gelassenheit: Murray, Hanks und Riewa</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Mit <a href="javascript:void(0)" data-route="beruehmte-tom-hanks">Tom Hanks</a> (SO9w1) verbindet Murray der Subtyp: Beide sind Schauspieler, denen das Publikum Vertrauen entgegenbringt. Hanks tut es mit Wärme und Verlässlichkeit, Murray mit trockener Gelassenheit und einer Prise Melancholie.</p>
+          <p class="vb-intro">Auch <a href="javascript:void(0)" data-route="beruehmte-jens-riewa">Jens Riewa</a> (SO9w1) gehört in diese Reihe: Er wirkt als Nachrichtensprecher durch Ruhe und Beständigkeit, Murray als Komiker durch Gelassenheit und Reduktion. Beide zeigen, wie viel eine soziale Neun mit wenig Aufwand bewirken kann.</p>
+          ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+          ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+          ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+        </blockquote>
+
+      </div>
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/so9", label:"SO9 – Der Büffel: Subtyp-Profil"},
+        {route:"lebensmusterkompass/so9", label:"Lebensmusterkompass: SO9 – Büffel"},
+        {route:"beruehmte-tom-hanks", label:"Porträt: Tom Hanks (SO9w1) – derselbe Subtyp, Vertrauen als Markenzeichen"},
+        {route:"beruehmte-jens-riewa", label:"Porträt: Jens Riewa (SO9w1) – derselbe Subtyp"},
+        {route:"beruehmte-olaf-scholz", label:"Porträt: Olaf Scholz (SO9w1) – derselbe Subtyp, Politik statt Bühne"},
+      ])}
+    </div>
+  `);
+}

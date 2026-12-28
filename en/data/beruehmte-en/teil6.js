@@ -3349,3 +3349,70 @@ export function janJosefLiefersPortraitPage() {
     </div>
   `);
 }
+
+export function billMurrayPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Famous Personalities")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-bill-murray-portrait.jpg" alt="Bill Murray – portrait" class="krim-portrait-img" loading="lazy" onerror="this.onerror=null;this.src='/assets/portraits/beruehmte-bill-murray-portrait.jpg'" />
+        </div>
+        <p class="krim-portrait-name">Bill Murray</p>
+        <p class="krim-portrait-typ">SO9w1 &middot; Social Type 9 with a One-Wing</p>
+        <p class="krim-portrait-subtitle">American actor and comedian, b. 1950 &ndash; Animal match: Buffalo</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. The Buffalo That Moves With the Herd</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The buffalo needs no podium. It stands in the middle of the herd, calm and unimpressed, and that is exactly what makes it stand out. That is the image of the social Nine, who draws effect from taking part in an ensemble rather than from reaching for the spotlight.</p>
+          <p class="vb-intro">Bill Murray was born on 21 September 1950 and grew up in Wilmette near Chicago as one of nine children in an Irish Catholic family. His father sold lumber, and his mother worked in the mailroom of a hospital-supply company. At the invitation of his older brother Brian Doyle-Murray he joined the improvisation troupe The Second City in Chicago and studied there under Del Close. He then worked on the National Lampoon Radio Hour, and in 1977 he joined the cast of Saturday Night Live as the successor to Chevy Chase, staying until 1980 and winning an Emmy for writing.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. The Social Nine: Part of an Ensemble</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The <strong>social Nine (SO9)</strong> finds identity, according to Naranjo, in taking part in something shared. Murray&rsquo;s career reads like a chain of such communities: the improv stage where everything is made together, the SNL ensemble around Aykroyd, Belushi and Radner, the Ghostbusters group with Harold Ramis and Dan Aykroyd, and later the regular circle around directors such as Wes Anderson, Sofia Coppola and Jim Jarmusch. He has worked with Anderson on ten films, beginning with Rushmore (1998).</p>
+          <p class="vb-intro">In the acting itself he is often the one who leaves the stage to the others. His characters react, watch and comment drily instead of seizing the scene. That is the stance of a Nine who feels at home in the group and works from there.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. The One-Wing: Reduction and Precision</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The <strong>One-wing</strong> gives the Nine precision and a sense of what is right. In Murray it shows in the extreme economy of his acting. His trademark is the dry, unmoving face, a punchline that often consists of a look or half a syllable. This is neither accident nor laziness but exact craft: whoever does so little must know precisely when.</p>
+          <p class="vb-intro">That fits an actor who relies visibly on quality and fit in the choice of roles and directors. The One-wing gives the Nine&rsquo;s calm shape and contour.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. The Substance: From Slapstick to Quiet Tragicomedy</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Murray became known through the comedies of the 1970s and 1980s: Meatballs (1979), Caddyshack (1980), Stripes (1981), Tootsie (1982) and Ghostbusters (1984). In Groundhog Day (1993) he played a weatherman who lives the same day over and over and becomes a different man in the process, a film still regarded as one of the high points of comedy.</p>
+          <p class="vb-intro">The second part of his career began with Rushmore and led to quieter, tragicomic roles: Sofia Coppola&rsquo;s Lost in Translation (2003) earned him a Golden Globe, a BAFTA and an Oscar nomination for best actor, followed among others by Jim Jarmusch&rsquo;s Broken Flowers (2005) and the TV miniseries Olive Kitteridge, for which he won another Emmy. In 2016 he received the Mark Twain Prize for American Humor. Besides that, he wrote a book about golf, regularly plays at the Pebble Beach Pro-Am and released the album New Worlds with the cellist Jan Vogel in 2017.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Light and Shadow of the Social Nine with a One-Wing</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The strength lies in a calm that is contagious. To many viewers Murray seems like someone who does not join in the hurry of the business, and he has turned that into a trademark that radiates warmth and distance at once.</p>
+          <p class="vb-intro">The shadow belongs to the same pattern. The Nine keeps distance where closeness would become strenuous, and from outside this can look like unreachability. Murray is known for being hard to reach and is reported to work without an agent. His roles as tired, melancholy men who have not quite arrived in their lives show the same side from within: the Nine who withdraws instead of showing himself.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Three Faces of Composure: Murray, Hanks and Riewa</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">What links Murray with <a href="javascript:void(0)" data-route="beruehmte-tom-hanks">Tom Hanks</a> (SO9w1) is the subtype: both are actors to whom audiences extend trust. Hanks does it with warmth and reliability, Murray with dry composure and a touch of melancholy.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-jens-riewa">Jens Riewa</a> (SO9w1) belongs in this row too: as a news anchor he works through calm and constancy, Murray as a comedian through composure and reduction. Both show how much a social Nine can achieve with little effort.</p>
+          ${bookTip("wer-du-wirklich-bist-band-1", "The nine types in their depth – defense patterns, passions, and the path to essence.", "Wer du wirklich bist – Band 1")}
+          ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 subtypes: passions, protective strategies, and paths to healing from therapeutic practice.", "Die verborgene Dynamik der 27 Subtypen")}
+          ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 personalities, 27 inner logics &ndash; the handbook for precise self- and other-awareness in the Enneagram.", "Die 27 Persönlichkeiten des Enneagramms")}
+        </blockquote>
+
+      </div>
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"All Famous Personalities"},
+        {route:"subtype/so9", label:"SO9 – The Buffalo: Subtype Profile"},
+        {route:"lebensmusterkompass/so9", label:"Life Pattern Compass: SO9 – Buffalo"},
+        {route:"beruehmte-tom-hanks", label:"Portrait: Tom Hanks (SO9w1) – same subtype, trust as a trademark"},
+        {route:"beruehmte-jens-riewa", label:"Portrait: Jens Riewa (SO9w1) – same subtype"},
+        {route:"beruehmte-olaf-scholz", label:"Portrait: Olaf Scholz (SO9w1) – same subtype, politics instead of stage"},
+      ])}
+    </div>
+  `);
+}
