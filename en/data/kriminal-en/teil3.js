@@ -2975,41 +2975,60 @@ export function edmundKemperPortraitPage() {
       </div>
 
       <div class="vb-section" style="max-width:100%;">
-        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">2. Background: separation, cellar, withdrawal</h3>
-        <p class="vb-intro"><strong>a) Family:</strong> Kemper grew up as the middle child and only son. His parents separated in 1957 and divorced in 1961. His mother Clarnell punished harshly and often made him sleep in a locked basement.</p>
-        <p class="vb-intro"><strong>b) Early warning signs:</strong> At ten and at thirteen he killed a family cat.</p>
-        <p class="vb-intro"><strong>c) Flight to his father:</strong> At fourteen he ran away to his father in Van Nuys and was then sent to his paternal grandparents’ ranch near North Fork.</p>
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">2. The background: cellar, rejection, fantasy</h3>
+        <p class="vb-intro"><strong>a) Family:</strong> Kemper was the middle child and only son. His parents separated in 1957 and divorced in 1961. He described his mother Clarnell as domineering and abusive; she often locked him in the basement at night. He felt his father had dropped him in favour of a new family.</p>
+        <p class="vb-intro"><strong>b) Early warning signs:</strong> At ten and at thirteen he killed a family cat and beheaded it. He told nobody what was going on inside him. Violence was first rehearsed in his head, for a long time and alone.</p>
+        <p class="vb-intro"><strong>c) To the grandparents:</strong> At fourteen he ran away to his father in Van Nuys. From there he was sent to his grandparents' ranch near North Fork, where he again felt controlled and belittled.</p>
       </div>
 
       <div class="vb-section" style="max-width:100%;">
-        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">3. 1964 and the years at Atascadero</h3>
-        <p class="vb-intro"><strong>a) The grandparents:</strong> On 27 August 1964 he shot his grandmother Maude and then his grandfather. He then phoned his mother, who told him to call the police.</p>
-        <p class="vb-intro"><strong>b) Hospital:</strong> He was sent to Atascadero State Hospital. Court psychiatrists diagnosed paranoid schizophrenia; Youth Authority staff disagreed and saw a personality disorder. His IQ was measured at 136, later 145.</p>
-        <p class="vb-intro"><strong>c) Release:</strong> On his 21st birthday, 18 December 1969, he was paroled to his mother in Aptos despite some psychiatrists’ concerns. In November 1972, when he had already killed again, his juvenile record was expunged after a favourable report.</p>
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">3. 1964: the first killings and the years in Atascadero</h3>
+        <p class="vb-intro"><strong>a) The grandparents:</strong> On 27 August 1964, after an argument, the fifteen-year-old shot his grandmother Maude in the head and back and then stabbed her. When his grandfather came home he shot him too, so that, as he put it, he would not have to see what had happened. He said he had wanted to know what it felt like to kill his grandmother. Then he phoned his mother and waited for the police. That sentence shows the core: a feeling that is not felt but investigated like an experiment.</p>
+        <p class="vb-intro"><strong>b) The hospital as a school:</strong> Court psychiatrists diagnosed paranoid schizophrenia; the experts at Atascadero disagreed and saw a personality disorder. His IQ was measured at 136, later 145. He was regarded as a model inmate, was allowed to test fellow patients and learned how assessments work. He later said he used that knowledge to deceive psychiatrists.</p>
+        <p class="vb-intro"><strong>c) Release:</strong> On his 21st birthday, 18 December 1969, he was paroled and, despite some experts' concerns, moved back in with his mother in Aptos. The quarrels began again.</p>
       </div>
 
       <div class="vb-section" style="max-width:100%;">
-        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">4. The crimes: 1972 and 1973</h3>
-        <p class="vb-intro"><strong>a) 1972:</strong> On 7 May he killed the eighteen-year-old students Mary Ann Pesce and Anita Luchessa, whom he had picked up as hitchhikers, and on 14 September fifteen-year-old Aiko Koo.</p>
-        <p class="vb-intro"><strong>b) Early 1973:</strong> Cynthia Schall (18) died in January, Rosalind Thorpe (23) and Alice Liu (20) on 5 February. He also desecrated his victims after death; the details are deliberately not set out here.</p>
-        <p class="vb-intro"><strong>c) April 1973:</strong> On 20 April he killed his mother, and the following day her friend Sara ‘Sally’ Hallett (59).</p>
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">4. What happened in 1972 and 1973</h3>
+        <p class="vb-intro"><strong>a) The method:</strong> Kemper picked up young hitchhikers, appeared calm and helpful, and then turned off unnoticed into remote areas. Afterwards he took the bodies to his apartment or his mother's house, abused them, beheaded and dismembered them and buried or scattered the remains. He photographed, sorted and planned as if completing a task.</p>
+        <p class="vb-intro"><strong>b) 7 May 1972, Mary Ann Pesce and Anita Luchessa (both 18):</strong> The students got into his car in Berkeley. He locked Anita in the trunk, handcuffed Mary Ann, stabbed and strangled her, and then killed Anita the same way. Shortly afterwards a police officer stopped him for a broken tail light while the dead were in the car. The officer noticed nothing.</p>
+        <p class="vb-intro"><strong>c) 14 September 1972, Aiko Koo (15):</strong> The girl was on her way to a dance class. He threatened her with a pistol, then accidentally locked himself out of the car, and she let him back in. He suffocated and abused her. On the way home he had a few beers in a bar. Only days later he sat before two psychiatrists who declared him no danger.</p>
+        <p class="vb-intro"><strong>d) 7 January 1973, Cynthia Schall (18):</strong> He shot her with a .22 pistol, kept the body overnight at his mother's house and dismembered it there. He buried the head of one victim in the garden, facing his mother's bedroom window: she had always wanted people to look up to her, he said.</p>
+        <p class="vb-intro"><strong>e) 5 February 1973, Rosalind Thorpe (23) and Alice Liu (20):</strong> Students had by then been warned to accept rides only from cars with a university sticker. He had obtained one through his mother's job at the university. While still on campus he shot both of them in the car.</p>
       </div>
 
       <div class="vb-section" style="max-width:100%;">
-        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">5. The dynamics of the Five with a Four wing</h3>
-        <p class="vb-intro">The self-preservation Five protects itself through withdrawal and keeps feelings locked away. In its unredeemed form the inner world can become a counter-world in which closeness is only conceived as possession and control. The Four wing fits the long-nurtured sense of rejection, especially by his mother. This describes an inner colouring, not the cause of the crimes: the vast majority of people with this pattern live peaceful, thoughtful and often very sensitive lives.</p>
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">5. The poker face: a double life without visible emotion</h3>
+        <p class="vb-intro">Outwardly Kemper was a polite, bookish giant. At the Jury Room, a bar popular with police, he sat at the counter as a friendly nuisance and kept up acquaintances with officers who were searching for the killer. No trembling, no breakdown, nothing that would have given him away.</p>
+        <p class="vb-intro">Here the Five appears in its most extreme distortion: experience is cut off from feeling and processed further in the head. He observes, calculates, improves. In 1984 he said it had become easier and easier and he had become less and less detectable.</p>
       </div>
 
       <div class="vb-section" style="max-width:100%;">
-        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">6. Confession, verdict, imprisonment</h3>
-        <p class="vb-intro"><strong>a) Confession:</strong> Kemper drove to Pueblo, Colorado, phoned the police from there and was arrested on 24 April 1973.</p>
-        <p class="vb-intro"><strong>b) Trial:</strong> The defence pleaded insanity. On 8 November 1973 the jury found him sane and guilty on eight counts. He received eight concurrent sentences of seven years to life.</p>
-        <p class="vb-intro"><strong>c) Prison:</strong> At the California Medical Facility in Vacaville he recorded audiobooks for the visually impaired. FBI investigators such as John Douglas and Robert Ressler interviewed him. Parole has been denied repeatedly, most recently in 2024; the next hearing is due in 2031.</p>
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">6. April 1973: the mother, the flight, the confession</h3>
+        <p class="vb-intro"><strong>a) The mother:</strong> In the early hours of 20 April, Good Friday, he killed the sleeping Clarnell with a hammer, cut her throat and beheaded her. He desecrated her head as well. Only at the very end did he strike the woman his hatred was really aimed at. He said himself that the young women had stood in for her and that he went searching after quarrels with her.</p>
+        <p class="vb-intro"><strong>b) Sally Hallett (59):</strong> He then invited his mother's friend over and strangled her. He left a note for the police and drove east.</p>
+        <p class="vb-intro"><strong>c) The call:</strong> From a phone booth in Pueblo, Colorado, he rang the Santa Cruz police. At first they did not take him seriously. He called again, asked for an officer he knew and confessed. The original purpose was gone, he explained later, so he simply called it all off. That is how someone speaks of a finished project, not of ten human lives.</p>
+        <p class="vb-intro"><strong>d) Under questioning:</strong> Kemper spoke calmly, factually and in great detail, led investigators to the sites and was cooperative. His composure hardly seemed to fit the monstrous things he described. At trial, too, he showed little emotion.</p>
       </div>
 
       <div class="vb-section" style="max-width:100%;">
-        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">7. Assessment</h3>
-        <p class="vb-intro">Kemper could put his inner life into words with unusual clarity. Therein lies a lesson for the Five: understanding in the head is not yet transformation. Healing begins where knowledge is joined with body and heart and help is accepted in time.</p>
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">7. The subtype in action: the self-preservation Five, intensified and frozen</h3>
+        <p class="vb-intro"><strong>a) Head instead of heart:</strong> The self-preservation Five is the most withdrawn form of the Five and the furthest from its feelings. In Kemper this access is lost to an extreme degree: he can explain, structure and interpret his deeds, but explaining replaces feeling. The victims' suffering does not appear in his inner calculation.</p>
+        <p class="vb-intro"><strong>b) Wanting to possess:</strong> In court he said he had wanted the women for himself, like possessions. The passion of the Five, avarice, usually secures time, knowledge and space. Here it turns on people who can no longer leave and can no longer demand anything. In 1984 he called the beheadings a bit like a trophy.</p>
+        <p class="vb-intro"><strong>c) Knowledge as a fortress:</strong> Psychological tests, police work, his own psyche: he acquires whatever makes him unassailable. In prison he told an FBI agent that the guard would not be back soon and that he could harm him; later he called it a joke. That too is control from a cool distance.</p>
+        <p class="vb-intro"><strong>d) The Four wing:</strong> It feeds the sense of being rejected and different, and a runaway imagination. Feeling was not completely extinguished: in an interview about the night he killed his mother he broke down in tears. Split off does not mean gone. What found no expression for years discharged itself destructively.</p>
+        <p class="vb-intro">This describes <em>what form</em> this derailment took, not <em>why</em> a person kills. The vast majority of self-preservation Fives live peacefully, thoughtfully and often with great sensitivity.</p>
+      </div>
+
+      <div class="vb-section" style="max-width:100%;">
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">8. Verdict and prison</h3>
+        <p class="vb-intro"><strong>a) Trial:</strong> The defence pleaded insanity; three court psychiatrists found him sane. On 8 November 1973 he was convicted on eight counts and given eight concurrent sentences of seven years to life.</p>
+        <p class="vb-intro"><strong>b) Prison:</strong> In Vacaville he recorded audiobooks for the visually impaired and spoke at length with FBI investigators such as John Douglas and Robert Ressler. Parole has been refused repeatedly, most recently in 2024; the next hearing is due in 2031.</p>
+      </div>
+
+      <div class="vb-section" style="max-width:100%;">
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">9. In perspective</h3>
+        <p class="vb-intro">Kemper could put his inner life into words with unusual clarity. Therein lies a lesson for the Five: understanding in the head is not yet transformation. Healing begins where knowledge is connected with body and heart, and where someone accepts help in time.</p>
       </div>
 
       <div class="vb-section" style="max-width:100%;margin-top:2rem;">

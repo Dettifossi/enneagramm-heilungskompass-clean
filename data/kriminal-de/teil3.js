@@ -4968,40 +4968,59 @@ export function edmundKemperPortraitPage() {
       </div>
 
       <div class="vb-section" style="max-width:100%;">
-        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">2. Die Vorgeschichte: Trennung, Keller, Rückzug</h3>
-        <p class="vb-intro"><strong>a) Familie:</strong> Kemper wuchs als mittleres Kind und einziger Sohn auf. Die Eltern trennten sich 1957 und wurden 1961 geschieden. Die Mutter Clarnell strafte hart und ließ ihn oft im verschlossenen Keller schlafen.</p>
-        <p class="vb-intro"><strong>b) Frühe Warnzeichen:</strong> Mit zehn und mit dreizehn Jahren tötete er jeweils eine Katze der Familie.</p>
-        <p class="vb-intro"><strong>c) Flucht zum Vater:</strong> Mit vierzehn lief er zum Vater nach Van Nuys fort. Von dort wurde er auf die Ranch der Großeltern väterlicherseits bei North Fork geschickt.</p>
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">2. Die Vorgeschichte: Keller, Zurückweisung, Fantasie</h3>
+        <p class="vb-intro"><strong>a) Familie:</strong> Kemper wuchs als mittleres Kind und einziger Sohn auf. Die Eltern trennten sich 1957 und wurden 1961 geschieden. Die Mutter Clarnell beschrieb er als herrisch und misshandelnd; oft schloss sie ihn nachts in den Keller ein. Vom Vater fühlte er sich zugunsten von dessen neuer Familie fallengelassen.</p>
+        <p class="vb-intro"><strong>b) Frühe Warnzeichen:</strong> Mit zehn und mit dreizehn Jahren tötete er jeweils eine Katze der Familie und enthauptete die Tiere. Was in ihm vorging, teilte er niemandem mit. Die Gewalt wurde zuerst im Kopf durchgespielt, lange und allein.</p>
+        <p class="vb-intro"><strong>c) Zu den Großeltern:</strong> Mit vierzehn lief er zum Vater nach Van Nuys fort. Von dort wurde er auf die Ranch der Großeltern bei North Fork geschickt, wo er sich erneut bevormundet und klein gemacht fühlte.</p>
       </div>
 
       <div class="vb-section" style="max-width:100%;">
-        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">3. 1964 und die Jahre in Atascadero</h3>
-        <p class="vb-intro"><strong>a) Die Großeltern:</strong> Am 27. August 1964 erschoss er seine Großmutter Maude und danach seinen Großvater. Dann rief er seine Mutter an, die ihm riet, die Polizei zu verständigen.</p>
-        <p class="vb-intro"><strong>b) Klinik:</strong> Er kam in das Atascadero State Hospital. Gerichtspsychiater diagnostizierten eine paranoide Schizophrenie, Fachleute der Jugendbehörde widersprachen und sahen eine Persönlichkeitsstörung. Sein IQ wurde mit 136, später mit 145 gemessen.</p>
-        <p class="vb-intro"><strong>c) Entlassung:</strong> An seinem 21. Geburtstag, dem 18. Dezember 1969, kam er gegen Bedenken einzelner Psychiater auf Bewährung zur Mutter nach Aptos. Im November 1972, als er bereits wieder getötet hatte, wurde seine Jugendakte nach einem günstigen Gutachten gelöscht.</p>
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">3. 1964: Die erste Tat und die Jahre in Atascadero</h3>
+        <p class="vb-intro"><strong>a) Die Großeltern:</strong> Am 27. August 1964 schoss der Fünfzehnjährige nach einem Streit seiner Großmutter Maude in den Kopf und in den Rücken und stach anschließend auf sie ein. Als der Großvater heimkam, erschoss er auch ihn, nach eigener Darstellung, damit dieser nicht sehen müsse, was geschehen war. Er habe wissen wollen, wie es sich anfühle, die Großmutter zu töten. Dann rief er die Mutter an und wartete auf die Polizei. Der Satz zeigt den Kern: ein Gefühl, das nicht gespürt, sondern wie ein Versuch erforscht wird.</p>
+        <p class="vb-intro"><strong>b) Die Klinik als Lehrstätte:</strong> Gerichtspsychiater diagnostizierten eine paranoide Schizophrenie, die Fachleute in Atascadero widersprachen und sahen eine Persönlichkeitsstörung. Sein IQ wurde mit 136, später mit 145 gemessen. Er galt als Musterinsasse, durfte Mitpatienten testen und lernte dabei, wie Gutachten funktionieren. Später sagte er, dieses Wissen habe er genutzt, um Psychiater zu täuschen.</p>
+        <p class="vb-intro"><strong>c) Entlassung:</strong> An seinem 21. Geburtstag, dem 18. Dezember 1969, kam er auf Bewährung frei und zog gegen Bedenken einzelner Fachleute wieder zur Mutter nach Aptos. Die Streitigkeiten begannen von Neuem.</p>
       </div>
 
       <div class="vb-section" style="max-width:100%;">
-        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">4. Die Taten: 1972 und 1973</h3>
-        <p class="vb-intro"><strong>a) 1972:</strong> Am 7. Mai tötete er die achtzehnjährigen Studentinnen Mary Ann Pesce und Anita Luchessa, die er als Anhalterinnen mitgenommen hatte, am 14. September die fünfzehnjährige Aiko Koo.</p>
-        <p class="vb-intro"><strong>b) Anfang 1973:</strong> Im Januar starb Cynthia Schall (18), am 5. Februar starben Rosalind Thorpe (23) und Alice Liu (20). Auch nach dem Tod schändete er die Opfer; Einzelheiten werden hier bewusst nicht ausgebreitet.</p>
-        <p class="vb-intro"><strong>c) April 1973:</strong> Am 20. April tötete er seine Mutter, am Tag darauf deren Freundin Sara ›Sally‹ Hallett (59).</p>
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">4. Der Tathergang 1972 und 1973</h3>
+        <p class="vb-intro"><strong>a) Die Methode:</strong> Kemper nahm junge Anhalterinnen mit, gab sich ruhig und hilfsbereit und bog dann unbemerkt in abgelegene Gegenden ab. Nach den Taten brachte er die Leichen in seine Wohnung oder ins Haus der Mutter, verging sich an ihnen, enthauptete und zerstückelte sie und verscharrte oder verstreute die Überreste. Er fotografierte, ordnete und plante, als erledige er eine Aufgabe.</p>
+        <p class="vb-intro"><strong>b) 7. Mai 1972, Mary Ann Pesce und Anita Luchessa (beide 18):</strong> Die Studentinnen stiegen in Berkeley ein. Er sperrte Anita in den Kofferraum, fesselte Mary Ann mit Handschellen, erstach und erdrosselte sie und tötete danach Anita auf dieselbe Weise. Wenig später hielt ihn ein Polizist wegen eines defekten Rücklichts an, während die Toten im Wagen lagen. Der Beamte bemerkte nichts.</p>
+        <p class="vb-intro"><strong>c) 14. September 1972, Aiko Koo (15):</strong> Das Mädchen war auf dem Weg zum Tanzunterricht. Er bedrohte sie mit einer Pistole, sperrte sich dann versehentlich selbst aus dem Wagen aus, und sie ließ ihn wieder ein. Er erstickte sie und missbrauchte sie. Auf der Heimfahrt trank er in einer Bar ein paar Bier. Nur wenige Tage später saß er zwei Psychiatern gegenüber, die ihn für ungefährlich erklärten.</p>
+        <p class="vb-intro"><strong>d) 7. Januar 1973, Cynthia Schall (18):</strong> Er erschoss sie mit einer Pistole vom Kaliber .22, bewahrte die Leiche über Nacht im Haus der Mutter auf und zerlegte sie dort. Den Kopf eines Opfers vergrub er im Garten, mit dem Gesicht zum Schlafzimmerfenster der Mutter: Diese habe immer gewollt, dass man zu ihr aufschaue.</p>
+        <p class="vb-intro"><strong>e) 5. Februar 1973, Rosalind Thorpe (23) und Alice Liu (20):</strong> Studentinnen waren inzwischen gewarnt, nur in Wagen mit Universitätsplakette zu steigen. Eine solche hatte er sich über die Stelle der Mutter an der Universität besorgt. Noch auf dem Gelände erschoss er beide im Wagen.</p>
       </div>
 
       <div class="vb-section" style="max-width:100%;">
-        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">5. Die Dynamik der Fünf mit Vierer-Flügel</h3>
-        <p class="vb-intro">Die selbsterhaltende Fünf schützt sich durch Rückzug und hält Gefühle unter Verschluss. In unerlöster Form kann die Innenwelt zur Gegenwelt werden, in der Nähe nur noch als Besitz und Kontrolle gedacht wird. Der Vierer-Flügel passt zu dem lang genährten Empfinden von Zurückweisung, besonders gegenüber der Mutter. Das beschreibt eine innere Färbung, nicht die Ursache der Verbrechen: Die weit überwiegende Mehrheit der Menschen mit diesem Muster lebt friedlich, nachdenklich und oft sehr feinsinnig.</p>
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">5. Das Pokerface: ein Doppelleben ohne sichtbare Regung</h3>
+        <p class="vb-intro">Nach außen war Kemper ein höflicher, belesen wirkender Hüne. In der Bar ›Jury Room‹, einem Treffpunkt von Polizisten, saß er als leutselige Nervensäge am Tresen und pflegte Bekanntschaften mit Beamten, die nach dem Täter suchten. Kein Zittern, kein Zusammenbruch, keine Regung, die ihn verraten hätte.</p>
+        <p class="vb-intro">Hier zeigt sich die Fünf in ihrer äußersten Verzerrung: Das Erleben wird vom Gefühl abgetrennt und im Kopf weiterverarbeitet. Er beobachtet, berechnet, verbessert. 1984 sagte er, es sei ihm zunehmend leichter gefallen und er sei immer schwerer zu entdecken gewesen.</p>
       </div>
 
       <div class="vb-section" style="max-width:100%;">
-        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">6. Geständnis, Urteil, Haft</h3>
-        <p class="vb-intro"><strong>a) Geständnis:</strong> Kemper fuhr nach Pueblo in Colorado, rief von dort die Polizei an und wurde am 24. April 1973 festgenommen.</p>
-        <p class="vb-intro"><strong>b) Prozess:</strong> Die Verteidigung berief sich auf Schuldunfähigkeit. Am 8. November 1973 befanden die Geschworenen ihn für zurechnungsfähig und in acht Fällen schuldig. Er erhielt acht gleichzeitig laufende Strafen von sieben Jahren bis lebenslang.</p>
-        <p class="vb-intro"><strong>c) Haft:</strong> In der California Medical Facility in Vacaville sprach er Hörbücher für Sehbehinderte ein. FBI-Ermittler wie John Douglas und Robert Ressler befragten ihn. Bewährung wurde wiederholt abgelehnt, zuletzt 2024; die nächste Anhörung ist für 2031 vorgesehen.</p>
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">6. April 1973: Die Mutter, die Flucht, das Geständnis</h3>
+        <p class="vb-intro"><strong>a) Die Mutter:</strong> In der Nacht zum 20. April, Karfreitag, erschlug er die schlafende Clarnell mit einem Hammer, schnitt ihr die Kehle durch und enthauptete sie. Auch ihren Kopf schändete er. Erst ganz am Ende traf er die Frau, der sein Hass eigentlich galt. Er selbst sagte, die jungen Frauen hätten stellvertretend für sie gestanden, und nach Streitigkeiten mit ihr sei er auf die Suche gegangen.</p>
+        <p class="vb-intro"><strong>b) Sally Hallett (59):</strong> Anschließend lud er die Freundin der Mutter ein und erdrosselte sie. Er hinterließ eine Notiz für die Polizei und fuhr nach Osten.</p>
+        <p class="vb-intro"><strong>c) Der Anruf:</strong> Aus einer Telefonzelle in Pueblo, Colorado, meldete er sich bei der Polizei in Santa Cruz. Man nahm ihn zunächst nicht ernst. Er rief erneut an, verlangte einen ihm bekannten Beamten und gestand. Der ursprüngliche Zweck sei weggefallen, erklärte er später; da habe er das Ganze eben abgeblasen. So spricht jemand über ein beendetes Vorhaben, nicht über zehn Menschenleben.</p>
+        <p class="vb-intro"><strong>d) In den Verhören:</strong> Kemper sprach ruhig, sachlich und bis ins Einzelne, führte die Ermittler zu den Fundorten und zeigte sich kooperativ. Die Nüchternheit war so groß, dass sie zu dem Ungeheuerlichen, das er schilderte, kaum passen wollte. Auch im Prozess ließ er wenig Regung erkennen.</p>
       </div>
 
       <div class="vb-section" style="max-width:100%;">
-        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">7. Einordnung</h3>
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">7. Der Subtyp im Tun: die selbsterhaltende Fünf, verstärkt und erstarrt</h3>
+        <p class="vb-intro"><strong>a) Kopf statt Herz:</strong> Die selbsterhaltende Fünf ist die zurückgezogenste Gestalt der Fünf und von ihren Gefühlen am weitesten entfernt. Bei Kemper ist dieser Zugang in extremem Maß verloren: Er kann seine Taten erklären, gliedern und deuten, aber das Erklären ersetzt das Fühlen. Das Leid der Opfer kommt in seiner inneren Rechnung nicht vor.</p>
+        <p class="vb-intro"><strong>b) Habenwollen:</strong> Vor Gericht sagte er, er habe die Frauen für sich haben wollen, wie Besitz. Die Leidenschaft der Fünf, die Habsucht, sichert sich sonst Zeit, Wissen und Raum. Hier richtet sie sich auf Menschen, die nicht mehr fortgehen und nichts mehr fordern können. Die Enthauptungen nannte er 1984 ein wenig wie eine Trophäe.</p>
+        <p class="vb-intro"><strong>c) Wissen als Schutzburg:</strong> Testverfahren, Polizeiarbeit, seine eigene Psyche: Er eignet sich an, was ihn unangreifbar macht. Einem FBI-Ermittler sagte er im Gefängnis, der Wärter komme nicht so bald und er könne ihm etwas antun; später nannte er es einen Scherz. Auch das ist Kontrolle aus kühler Distanz.</p>
+        <p class="vb-intro"><strong>d) Der Vierer-Flügel:</strong> Er nährt das Empfinden, zurückgewiesen und anders zu sein, und eine ausufernde Fantasie. Ganz erloschen war das Gefühl nicht: In einem Interview über die Nacht, in der er die Mutter tötete, brach er in Tränen aus. Abgespalten heißt nicht verschwunden. Was jahrelang keinen Ausdruck fand, entlud sich zerstörerisch.</p>
+        <p class="vb-intro">Das beschreibt, <em>wie</em> diese Entgleisung aussah, nicht <em>warum</em> ein Mensch tötet. Die weit überwiegende Mehrheit der selbsterhaltenden Fünfen lebt friedlich, nachdenklich und oft sehr feinsinnig.</p>
+      </div>
+
+      <div class="vb-section" style="max-width:100%;">
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">8. Urteil und Haft</h3>
+        <p class="vb-intro"><strong>a) Prozess:</strong> Die Verteidigung berief sich auf Schuldunfähigkeit, drei Gerichtspsychiater hielten ihn für zurechnungsfähig. Am 8. November 1973 wurde er in acht Fällen schuldig gesprochen und zu acht gleichzeitig laufenden Strafen von sieben Jahren bis lebenslang verurteilt.</p>
+        <p class="vb-intro"><strong>b) Haft:</strong> In Vacaville sprach er Hörbücher für Sehbehinderte ein und gab FBI-Ermittlern wie John Douglas und Robert Ressler ausführlich Auskunft. Bewährung wurde wiederholt abgelehnt, zuletzt 2024; die nächste Anhörung ist für 2031 vorgesehen.</p>
+      </div>
+
+      <div class="vb-section" style="max-width:100%;">
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">9. Einordnung</h3>
         <p class="vb-intro">Kemper konnte sein Inneres ungewöhnlich klar in Worte fassen. Gerade darin liegt eine Lehre für die Fünf: Verstehen im Kopf ist noch keine Wandlung. Heilung beginnt dort, wo Wissen mit dem Körper und dem Herzen verbunden wird und jemand rechtzeitig Hilfe annimmt.</p>
       </div>
 
