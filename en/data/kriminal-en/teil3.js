@@ -2956,6 +2956,9 @@ export function edmundKemperPortraitPage() {
       ${pageHeader("Edmund Kemper – Criminal Psychology")}
       <div id="js-back-target" data-route="kriminalpsychologie" style="display:none;"></div>
       <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/kriminalpsychologie-edmund-kemper-portrait.jpg" alt="Edmund Kemper – Portrait" class="krim-portrait-img" loading="lazy" />
+        </div>
         <p class="krim-portrait-name">Edmund Kemper</p>
         <p class="krim-portrait-typ">SE5w4 · Self-Preservation Type 5 with a Four wing</p>
       </div>
