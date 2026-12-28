@@ -4942,3 +4942,83 @@ export function rexHeuermannPortraitPage() {
     </div>
   `);
 }
+
+export function edmundKemperPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Edmund Kemper – Kriminalpsychologie")}
+      <div id="js-back-target" data-route="kriminalpsychologie" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <p class="krim-portrait-name">Edmund Kemper</p>
+        <p class="krim-portrait-typ">SE5w4 · Selbsterhaltender Typ 5 mit Vierer-Flügel</p>
+      </div>
+      <p class="psycho-intro">
+        <strong>Edmund Emil Kemper III</strong>, geboren am 18. Dezember 1948 in Burbank, Kalifornien, tötete 1964 als Fünfzehnjähriger seine Großeltern. Nach seiner Entlassung tötete er 1972 und 1973 sechs junge Frauen und Mädchen, anschließend seine Mutter und deren Freundin. Er wurde 1973 wegen achtfachen Mordes verurteilt. Sein Fall ist der eines hochintelligenten, äußerlich ruhigen Mannes, der sehr genau über sich sprechen konnte und dennoch nicht innehielt.
+      </p>
+      <div class="vb-section" style="background:rgba(139,0,0,0.06);border-left:3px solid #8b0000;padding:1rem 1.2rem;border-radius:8px;margin-bottom:2rem;max-width:100%;">
+        <p style="margin:0;font-size:0.95rem;color:var(--ink);"><strong>Typzuordnung:</strong> <strong>Edmund Kemper</strong> lässt sich dem <strong>selbsterhaltenden Typ 5 mit Vierer-Flügel</strong> zuordnen. Die selbsterhaltende Fünf zieht sich in einen eigenen, abgeschirmten Raum zurück und lebt stark in der Innenwelt. Der Vierer-Flügel bringt das Gefühl, anders und zurückgewiesen zu sein, und eine intensive Fantasie hinzu. Die Typisierung behauptet nicht, dass ein Subtyp zu Gewalt neige, und sie erklärt die Taten nicht.</p>
+      </div>
+
+      <div class="vb-section" style="max-width:100%;">
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">1. Tierentsprechung: Die Eule</h3>
+        <p class="vb-intro">Die <strong>Eule</strong> der selbsterhaltenden Fünf beobachtet aus der Deckung, still und aufmerksam. Bei Kemper zeigt sich das in der genauen Menschenbeobachtung: In der Klinik durfte er sogar psychologische Tests an Mitpatienten durchführen. Das Tier ist ein Bild für das Muster, kein Urteil und keine Erklärung.</p>
+      </div>
+
+      <div class="vb-section" style="max-width:100%;">
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">2. Die Vorgeschichte: Trennung, Keller, Rückzug</h3>
+        <p class="vb-intro"><strong>a) Familie:</strong> Kemper wuchs als mittleres Kind und einziger Sohn auf. Die Eltern trennten sich 1957 und wurden 1961 geschieden. Die Mutter Clarnell strafte hart und ließ ihn oft im verschlossenen Keller schlafen.</p>
+        <p class="vb-intro"><strong>b) Frühe Warnzeichen:</strong> Mit zehn und mit dreizehn Jahren tötete er jeweils eine Katze der Familie.</p>
+        <p class="vb-intro"><strong>c) Flucht zum Vater:</strong> Mit vierzehn lief er zum Vater nach Van Nuys fort. Von dort wurde er auf die Ranch der Großeltern väterlicherseits bei North Fork geschickt.</p>
+      </div>
+
+      <div class="vb-section" style="max-width:100%;">
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">3. 1964 und die Jahre in Atascadero</h3>
+        <p class="vb-intro"><strong>a) Die Großeltern:</strong> Am 27. August 1964 erschoss er seine Großmutter Maude und danach seinen Großvater. Dann rief er seine Mutter an, die ihm riet, die Polizei zu verständigen.</p>
+        <p class="vb-intro"><strong>b) Klinik:</strong> Er kam in das Atascadero State Hospital. Gerichtspsychiater diagnostizierten eine paranoide Schizophrenie, Fachleute der Jugendbehörde widersprachen und sahen eine Persönlichkeitsstörung. Sein IQ wurde mit 136, später mit 145 gemessen.</p>
+        <p class="vb-intro"><strong>c) Entlassung:</strong> An seinem 21. Geburtstag, dem 18. Dezember 1969, kam er gegen Bedenken einzelner Psychiater auf Bewährung zur Mutter nach Aptos. Im November 1972, als er bereits wieder getötet hatte, wurde seine Jugendakte nach einem günstigen Gutachten gelöscht.</p>
+      </div>
+
+      <div class="vb-section" style="max-width:100%;">
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">4. Die Taten: 1972 und 1973</h3>
+        <p class="vb-intro"><strong>a) 1972:</strong> Am 7. Mai tötete er die achtzehnjährigen Studentinnen Mary Ann Pesce und Anita Luchessa, die er als Anhalterinnen mitgenommen hatte, am 14. September die fünfzehnjährige Aiko Koo.</p>
+        <p class="vb-intro"><strong>b) Anfang 1973:</strong> Im Januar starb Cynthia Schall (18), am 5. Februar starben Rosalind Thorpe (23) und Alice Liu (20). Auch nach dem Tod schändete er die Opfer; Einzelheiten werden hier bewusst nicht ausgebreitet.</p>
+        <p class="vb-intro"><strong>c) April 1973:</strong> Am 20. April tötete er seine Mutter, am Tag darauf deren Freundin Sara ›Sally‹ Hallett (59).</p>
+      </div>
+
+      <div class="vb-section" style="max-width:100%;">
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">5. Die Dynamik der Fünf mit Vierer-Flügel</h3>
+        <p class="vb-intro">Die selbsterhaltende Fünf schützt sich durch Rückzug und hält Gefühle unter Verschluss. In unerlöster Form kann die Innenwelt zur Gegenwelt werden, in der Nähe nur noch als Besitz und Kontrolle gedacht wird. Der Vierer-Flügel passt zu dem lang genährten Empfinden von Zurückweisung, besonders gegenüber der Mutter. Das beschreibt eine innere Färbung, nicht die Ursache der Verbrechen: Die weit überwiegende Mehrheit der Menschen mit diesem Muster lebt friedlich, nachdenklich und oft sehr feinsinnig.</p>
+      </div>
+
+      <div class="vb-section" style="max-width:100%;">
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">6. Geständnis, Urteil, Haft</h3>
+        <p class="vb-intro"><strong>a) Geständnis:</strong> Kemper fuhr nach Pueblo in Colorado, rief von dort die Polizei an und wurde am 24. April 1973 festgenommen.</p>
+        <p class="vb-intro"><strong>b) Prozess:</strong> Die Verteidigung berief sich auf Schuldunfähigkeit. Am 8. November 1973 befanden die Geschworenen ihn für zurechnungsfähig und in acht Fällen schuldig. Er erhielt acht gleichzeitig laufende Strafen von sieben Jahren bis lebenslang.</p>
+        <p class="vb-intro"><strong>c) Haft:</strong> In der California Medical Facility in Vacaville sprach er Hörbücher für Sehbehinderte ein. FBI-Ermittler wie John Douglas und Robert Ressler befragten ihn. Bewährung wurde wiederholt abgelehnt, zuletzt 2024; die nächste Anhörung ist für 2031 vorgesehen.</p>
+      </div>
+
+      <div class="vb-section" style="max-width:100%;">
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">7. Einordnung</h3>
+        <p class="vb-intro">Kemper konnte sein Inneres ungewöhnlich klar in Worte fassen. Gerade darin liegt eine Lehre für die Fünf: Verstehen im Kopf ist noch keine Wandlung. Heilung beginnt dort, wo Wissen mit dem Körper und dem Herzen verbunden wird und jemand rechtzeitig Hilfe annimmt.</p>
+      </div>
+
+      <div class="vb-section" style="max-width:100%;margin-top:2rem;">
+        ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Wege der Heilung aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+        ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Persönlichkeiten, 27 innere Logiken &ndash; das Handbuch zur Selbst- und Menschenkenntnis.", "Die 27 Persönlichkeiten des Enneagramms")}
+        ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Abwehrmuster, Leidenschaften und der Weg zum Wesen.", "Wer du wirklich bist – Band 1")}
+      </div>
+      <div style="margin-top:2rem;padding:1rem;background:var(--surface);border-radius:8px;max-width:100%;">
+        <p style="margin:0;font-size:0.85rem;color:var(--muted);line-height:1.6;">
+        Das Enneagramm erklärt, es rechtfertigt nicht. Zehn Menschen haben ihr Leben verloren. Die Typisierung dient dem Verständnis eines Musters, ersetzt weder ein Gutachten noch ein Urteil und stellt keine Diagnose dar. Sie beruht auf öffentlich zugänglichen Quellen.
+        </p>
+      </div>
+
+      ${relatedLinks([
+        {route:"kriminalpsychologie-joachim-kroll", label:"Joachim Kroll (SE5w6) – derselbe Subtyp, anderer Flügel"},
+        {route:"kriminalpsychologie-fritz-honka", label:"Fritz Honka (SE5w6) – derselbe Subtyp, radikaler Rückzug"},
+        {route:"kriminalmusterkompass/se5", label:"Kriminalmusterkompass: SE5 – Eule"},
+        {route:"kriminalpsychologie", label:"Kriminalpsychologie – alle Porträts"},
+      ])}
+    </div>
+  `);
+}

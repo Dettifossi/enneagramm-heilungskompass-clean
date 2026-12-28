@@ -1,6 +1,6 @@
 // Register der nachladbaren Datenblöcke (muss vor den Einträgen in _LAZY_DATA stehen)
 const _LAZY_DATA = {};
-import { registerEntries, registerEntriesEN } from "./data/register.js?v=556";
+import { registerEntries, registerEntriesEN } from "./data/register.js?v=557";
 import { psychogrammErklaerung, psychogrammDaten } from "./data/psychogramme-erklaerung.js?v=3";
 
 // ── Porträt-Seiten werden erst beim Aufruf geladen (statt alle beim Start) ─────────
@@ -1048,6 +1048,7 @@ const biancaCensoriPortraitPage = () => _lazyPage("./data/beruehmte-de/teil18.js
 const carlXVIGustafPortraitPage = () => _lazyPage("./data/beruehmte-de/teil18.js", "carlXVIGustafPortraitPage");
 const ilkaBessinPortraitPage = () => _lazyPage("./data/beruehmte-de/teil18.js", "ilkaBessinPortraitPage");
 const rodneyAlcalaPortraitPage = () => _lazyPage("./data/kriminal-de/teil1.js", "rodneyAlcalaPortraitPage");
+const edmundKemperPortraitPage = () => _lazyPage("./data/kriminal-de/teil3.js", "edmundKemperPortraitPage");
 const adolfEichmannPortraitPage = () => _lazyPage("./data/kriminal-de/teil1.js", "adolfEichmannPortraitPage");
 const alfonsSchuhbeckPortraitPage = () => _lazyPage("./data/kriminal-de/teil1.js", "alfonsSchuhbeckPortraitPage");
 const andrewCunananPortraitPage = () => _lazyPage("./data/kriminal-de/teil1.js", "andrewCunananPortraitPage");
@@ -27515,6 +27516,7 @@ const KRIMINAL_PORTRAITS = [
   { route:"kriminalpsychologie-adolf-hitler",        name:"Adolf Hitler",                        subtyp:"SX4w3",  heading:"Adolf Hitler \u2013 Sexueller Typ 4",                                      teaser:"SX4w3 \u2013 Diktator, 1889\u20131945. Hauptverantwortlicher f\xfcr Holocaust und Weltkrieg. Die sexuelle Vier mit Dreierfl\xfcgel in ihrer dunkelsten Auspr\xe4gung: Neid als Vernichtungswille." , land:"Österreich/Deutschland", tags:["Terror"], gender:"m"},
   { route:"kriminalpsychologie-joachim-kroll",        name:"Joachim Kroll",                       subtyp:"SE5w6",  heading:"Joachim Kroll \u2013 Selbsterhaltender Typ 5",                             teaser:"SE5w6 \u2013 Kanalarbeiter und Serienm\xf6rder, 1933\u20131991. Mindestens 8 Opfer im Ruhrgebiet zwischen 1955 und 1976. Der \u201eRuhrkannibale\u201c: radikaler R\xfcckzug, extreme Ressourcenknappheit und die dunkelste Auspr\xe4gung der selbsterhaltenden F\xfcnf." , land:"Deutschland", tags:["Serienmord"], gender:"m"},
   { route:"kriminalpsychologie-fritz-honka",          name:"Fritz Honka",                         subtyp:"SE5w6",  heading:"Fritz Honka \u2013 Selbsterhaltender Typ 5",                               teaser:"SE5w6 \u2013 Serienm\xf6rder, 1935\u20131998. Mindestens 4 Opfer im Hamburger Rotlichtmilieu 1970\u20131975 (\u201eGoldener Handschuh\u201c). Entstelltes Gesicht, radikaler R\xfcckzug in eine winzige, abgeschottete Wohnung \u2013 Leichenteile im eigenen Zuhause verborgen statt entsorgt." , land:"Deutschland", tags:["Serienmord"], gender:"m"},
+  { route:"kriminalpsychologie-edmund-kemper", name:"Edmund Kemper", subtyp:"SE5w4", heading:"Edmund Kemper \u2013 Selbsterhaltender Typ 5", teaser:"SE5w4 – 1948 geboren, 1973 wegen acht Morden verurteilt. Hohe Intelligenz, tiefer Rückzug und eine abgeschottete Innenwelt. Tierentsprechung: Eule.", land:"USA", tags:["Serienmord"], gender:"m"},
   { route:"kriminalpsychologie-ted-kaczynski",      name:"Dr. Ted Kaczynski",                        subtyp:"SO5w4",  heading:"Ted Kaczynski \u2013 Sozialer Typ 5",                                       teaser:"SO5w4 \u2013 'Unabomber', 1942\u20132023. Bombenanschl\xe4ge 1978\u20131995, 3 Tote, 23 Verletzte \u2013 die soziale F\xfcnf mit Viererfl\xfcgel: Wissen als Weltgericht, intellektuelle \xdcberlegenheit als Sendungsauftrag. Tierentsprechung: Oktopus." , land:"USA", tags:["Terror"], gender:"m"},
   { route:"kriminalpsychologie-harold-shipman",    name:"Dr. Harold Shipman",                      subtyp:"SO5w6",  heading:"Harold Shipman \u2013 Sozialer Typ 5",                                      teaser:"SO5w6 \u2013 Hausarzt und Serienm\u00f6rder, 1946\u20132004. Mindestens 218 Opfer \u2013 der t\u00f6dlichste Einzelt\u00e4ter der britischen Kriminalgeschichte. Der Oktopus: Wissen als Kontrolle, stille Herrschaft \u00fcber Leben und Tod hinter der Fassade des vertrauensw\u00fcrdigen Doktors." , land:"Großbritannien", tags:["Serienmord"], gender:"m"},
   { route:"kriminalpsychologie-jeffrey-dahmer",      name:"Jeffrey Dahmer",                      subtyp:"SX5w4",  heading:"Jeffrey Dahmer \u2013 Sexueller Typ 5",                                    teaser:"SX5w4 \u2013 Serienm\xf6rder, 1960\u20131994. 17 Opfer, radikale Verschmelzungsfantasien \u2013 die sexuelle F\xfcnf mit Viererfl\xfcgel in ihrer dunkelsten Auspr\xe4gung: Gier als Vereinnahmung." , land:"USA", tags:["Serienmord","Missbrauch"], gender:"m"},
@@ -47756,7 +47758,7 @@ const KRIMINALMUSTERKOMPASS = {
   SE5: {
     tier: "Eule",
     kernthema: "Der eigene, radikal verkleinerte Lebensraum als letzte Bastion der Kontrolle – extreme, über Jahre aufrechterhaltene Geheimhaltung und Isolation von der Außenwelt.",
-    beispiele: ["Joachim Kroll", "Fritz Honka"],
+    beispiele: ["Joachim Kroll", "Fritz Honka", "Edmund Kemper"],
     fingerabdruecke: [
       {
         titel: "Extreme, über Jahre aufrechterhaltene Geheimhaltung im eigenen Rückzugsraum",
@@ -47767,6 +47769,11 @@ const KRIMINALMUSTERKOMPASS = {
         titel: "Zwei sehr unterschiedliche emotionale Temperaturen derselben Fluchtburg-Logik (Sechserflügel)",
         beschreibung: "Der Sechserflügel kann sich bei diesem Subtyp auf sehr verschiedene Weise äußern: als nahezu vollständige emotionale Leere und Gleichmut oder als chronische, spürbare Angst und Anspannung, die sich irgendwann gewaltsam entlädt.",
         beleg: "Joachim Kroll wirkte auf alle, die mit ihm sprachen, leer und emotionslos, ohne erkennbare Scham oder Erregung – seine Taten entsprangen einer fast vollständigen Abwesenheit von Empathie; Fritz Honka dagegen trug erkennbare, chronische Angst und Verzweiflung in sich, ausgelöst durch ein durch eine Jugendverletzung entstelltes Gesicht und die Überzeugung, nie begehrt zu werden – seine Gewaltausbrüche entluden sich jeweils plötzlich, wenn Zurückweisung oder Spott diese Angst unerträglich werden ließen. Wichtig: Beide Fälle sind seltene, extreme Ausnahmen unter den SE5-Porträts dieses Kompasses, keine typische Ausprägung."
+      },
+      {
+        titel: "Klare Worte über das eigene Innere, ohne dass daraus Umkehr wurde",
+        beschreibung: "Das eigene Erleben kann genau beschrieben und beobachtet werden, während es vom Fühlen abgetrennt bleibt – Verstehen im Kopf ist noch keine Wandlung.",
+        beleg: "Edmund Kemper konnte in Befragungen ungewöhnlich klar über sich sprechen und hatte dennoch zuvor nicht innegehalten. Wichtig: ein seltener Einzelfall, kein Merkmal dieses Subtyps."
       }
     ]
   },
@@ -69680,7 +69687,7 @@ const ROUTES = {
       "kriminalpsychologie-oj-simpson": ojSimpsonPortraitPage,
       "kriminalpsychologie-vincenzo-peruggia": vincenzoPeruggiaPortraitPage,
       "kriminalpsychologie-wade-wilson": wadeWilsonPortraitPage, "kriminalpsychologie-frank-hanebuth": frankHanebuthPortraitPage,
-      "kriminalpsychologie-bryan-kohberger": bryanKohbergerPortraitPage, "kriminalpsychologie-gert-postel": gertPostelKriminalPortraitPage, "kriminalpsychologie-beate-zschaepe": beateZschaepePortraitPage, "kriminalpsychologie-lindsay-clancy": lindsayClancyPortraitPage, "kriminalpsychologie-rodney-alcala": rodneyAlcalaPortraitPage, "kriminalpsychologie-rex-heuermann": rexHeuermannPortraitPage,
+      "kriminalpsychologie-bryan-kohberger": bryanKohbergerPortraitPage, "kriminalpsychologie-gert-postel": gertPostelKriminalPortraitPage, "kriminalpsychologie-beate-zschaepe": beateZschaepePortraitPage, "kriminalpsychologie-lindsay-clancy": lindsayClancyPortraitPage, "kriminalpsychologie-rodney-alcala": rodneyAlcalaPortraitPage, "kriminalpsychologie-edmund-kemper": edmundKemperPortraitPage, "kriminalpsychologie-rex-heuermann": rexHeuermannPortraitPage,
       "kriminalpsychologie-werner-gladow": wernerGladowPortraitPage,
             "kriminalpsychologie-elliot-rodger": elliotRodgerPortraitPage,
       "kriminalpsychologie-adolf-hitler": adolfHitlerPortraitPage,

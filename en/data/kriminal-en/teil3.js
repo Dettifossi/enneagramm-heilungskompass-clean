@@ -2949,3 +2949,83 @@ export function lindsayClancyPortraitPage() {
     </div>
   `);
 }
+
+export function edmundKemperPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Edmund Kemper – Criminal Psychology")}
+      <div id="js-back-target" data-route="kriminalpsychologie" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <p class="krim-portrait-name">Edmund Kemper</p>
+        <p class="krim-portrait-typ">SE5w4 · Self-Preservation Type 5 with a Four wing</p>
+      </div>
+      <p class="psycho-intro">
+        <strong>Edmund Emil Kemper III</strong>, born on 18 December 1948 in Burbank, California, killed his grandparents in 1964 at the age of fifteen. After his release he killed six young women and girls in 1972 and 1973, then his mother and her friend. In 1973 he was convicted of eight murders. His is the case of a highly intelligent, outwardly calm man who could talk about himself with great precision and still did not stop.
+      </p>
+      <div class="vb-section" style="background:rgba(139,0,0,0.06);border-left:3px solid #8b0000;padding:1rem 1.2rem;border-radius:8px;margin-bottom:2rem;max-width:100%;">
+        <p style="margin:0;font-size:0.95rem;color:var(--ink);"><strong>Type assignment:</strong> <strong>Edmund Kemper</strong> can be assigned to the <strong>self-preservation Type 5 with a Four wing</strong>. The self-preservation Five withdraws into a sheltered space of its own and lives strongly in its inner world. The Four wing adds a sense of being different and rejected, and an intense imagination. This typing does not claim that any subtype tends towards violence, and it does not explain the crimes.</p>
+      </div>
+
+      <div class="vb-section" style="max-width:100%;">
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">1. Animal correspondence: The Owl</h3>
+        <p class="vb-intro">The <strong>Owl</strong> of the self-preservation Five watches from cover, quiet and attentive. In Kemper this shows in his close observation of people: in hospital he was even allowed to administer psychological tests to fellow patients. The animal is an image for the pattern, not a verdict and not an explanation.</p>
+      </div>
+
+      <div class="vb-section" style="max-width:100%;">
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">2. Background: separation, cellar, withdrawal</h3>
+        <p class="vb-intro"><strong>a) Family:</strong> Kemper grew up as the middle child and only son. His parents separated in 1957 and divorced in 1961. His mother Clarnell punished harshly and often made him sleep in a locked basement.</p>
+        <p class="vb-intro"><strong>b) Early warning signs:</strong> At ten and at thirteen he killed a family cat.</p>
+        <p class="vb-intro"><strong>c) Flight to his father:</strong> At fourteen he ran away to his father in Van Nuys and was then sent to his paternal grandparents’ ranch near North Fork.</p>
+      </div>
+
+      <div class="vb-section" style="max-width:100%;">
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">3. 1964 and the years at Atascadero</h3>
+        <p class="vb-intro"><strong>a) The grandparents:</strong> On 27 August 1964 he shot his grandmother Maude and then his grandfather. He then phoned his mother, who told him to call the police.</p>
+        <p class="vb-intro"><strong>b) Hospital:</strong> He was sent to Atascadero State Hospital. Court psychiatrists diagnosed paranoid schizophrenia; Youth Authority staff disagreed and saw a personality disorder. His IQ was measured at 136, later 145.</p>
+        <p class="vb-intro"><strong>c) Release:</strong> On his 21st birthday, 18 December 1969, he was paroled to his mother in Aptos despite some psychiatrists’ concerns. In November 1972, when he had already killed again, his juvenile record was expunged after a favourable report.</p>
+      </div>
+
+      <div class="vb-section" style="max-width:100%;">
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">4. The crimes: 1972 and 1973</h3>
+        <p class="vb-intro"><strong>a) 1972:</strong> On 7 May he killed the eighteen-year-old students Mary Ann Pesce and Anita Luchessa, whom he had picked up as hitchhikers, and on 14 September fifteen-year-old Aiko Koo.</p>
+        <p class="vb-intro"><strong>b) Early 1973:</strong> Cynthia Schall (18) died in January, Rosalind Thorpe (23) and Alice Liu (20) on 5 February. He also desecrated his victims after death; the details are deliberately not set out here.</p>
+        <p class="vb-intro"><strong>c) April 1973:</strong> On 20 April he killed his mother, and the following day her friend Sara ‘Sally’ Hallett (59).</p>
+      </div>
+
+      <div class="vb-section" style="max-width:100%;">
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">5. The dynamics of the Five with a Four wing</h3>
+        <p class="vb-intro">The self-preservation Five protects itself through withdrawal and keeps feelings locked away. In its unredeemed form the inner world can become a counter-world in which closeness is only conceived as possession and control. The Four wing fits the long-nurtured sense of rejection, especially by his mother. This describes an inner colouring, not the cause of the crimes: the vast majority of people with this pattern live peaceful, thoughtful and often very sensitive lives.</p>
+      </div>
+
+      <div class="vb-section" style="max-width:100%;">
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">6. Confession, verdict, imprisonment</h3>
+        <p class="vb-intro"><strong>a) Confession:</strong> Kemper drove to Pueblo, Colorado, phoned the police from there and was arrested on 24 April 1973.</p>
+        <p class="vb-intro"><strong>b) Trial:</strong> The defence pleaded insanity. On 8 November 1973 the jury found him sane and guilty on eight counts. He received eight concurrent sentences of seven years to life.</p>
+        <p class="vb-intro"><strong>c) Prison:</strong> At the California Medical Facility in Vacaville he recorded audiobooks for the visually impaired. FBI investigators such as John Douglas and Robert Ressler interviewed him. Parole has been denied repeatedly, most recently in 2024; the next hearing is due in 2031.</p>
+      </div>
+
+      <div class="vb-section" style="max-width:100%;">
+        <h3 style="font-size:1.05rem;font-weight:700;margin:0 0 1rem;color:var(--ink);">7. Assessment</h3>
+        <p class="vb-intro">Kemper could put his inner life into words with unusual clarity. Therein lies a lesson for the Five: understanding in the head is not yet transformation. Healing begins where knowledge is joined with body and heart and help is accepted in time.</p>
+      </div>
+
+      <div class="vb-section" style="max-width:100%;margin-top:2rem;">
+        ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 subtypes: passions, protective strategies, and paths to healing from therapeutic practice.", "Die verborgene Dynamik der 27 Subtypen")}
+        ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 personalities, 27 inner logics &ndash; the handbook for precise self- and other-awareness in the Enneagram.", "Die 27 Persönlichkeiten des Enneagramms")}
+        ${bookTip("wer-du-wirklich-bist-band-1", "The nine types in their depth – defense patterns, passions, and the path to essence.", "Wer du wirklich bist – Band 1")}
+      </div>
+      <div style="margin-top:2rem;padding:1rem;background:var(--surface);border-radius:8px;max-width:100%;">
+        <p style="margin:0;font-size:0.85rem;color:var(--muted);line-height:1.6;">
+        The Enneagram explains, it does not justify. Ten people lost their lives. The typing serves the understanding of a pattern, replaces neither an expert report nor a court verdict, and is not a diagnosis. It is based on publicly available sources.
+        </p>
+      </div>
+
+      ${relatedLinks([
+        {route:"kriminalpsychologie-joachim-kroll", label:"Joachim Kroll (SE5w6) – same subtype, other wing"},
+        {route:"kriminalpsychologie-fritz-honka", label:"Fritz Honka (SE5w6) – same subtype, radical withdrawal"},
+        {route:"kriminalmusterkompass/se5", label:"Criminal Pattern Compass: SE5 – Owl"},
+        {route:"kriminalpsychologie", label:"Criminal Psychology – all portraits"},
+      ])}
+    </div>
+  `);
+}

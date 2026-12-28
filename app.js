@@ -1,6 +1,6 @@
 // Register der nachladbaren Datenblöcke (muss vor den Einträgen in _LAZY_DATA stehen)
 const _LAZY_DATA = {};
-import { registerEntries, registerEntriesEN } from "./data/register.js?v=551";
+import { registerEntries, registerEntriesEN } from "./data/register.js?v=557";
 import { psychogrammErklaerung, psychogrammDaten } from "./data/psychogramme-erklaerung.js?v=3";
 
 // ── Porträt-Seiten werden erst beim Aufruf geladen (statt alle beim Start) ─────────
@@ -186,6 +186,7 @@ const endeDerSuchePage = () => _lazyPage("./data/praxistipps-de/ende-der-suche.j
 const wasIstLiebePage = () => _lazyPage("./data/praxistipps-de/was-ist-liebe.js", "wasIstLiebePage");
 const wenigerIstMehrPage = () => _lazyPage("./data/praxistipps-de/weniger-ist-mehr.js", "wenigerIstMehrPage");
 const innererPanzerHorchenPage = () => _lazyPage("./data/praxistipps-de/innerer-panzer-horchen.js", "innererPanzerHorchenPage");
+const pauschaleRatschlaegePage = () => _lazyPage("./data/praxistipps-de/pauschale-ratschlaege-subtypen.js", "pauschaleRatschlaegePage");
 const ausatmenBeruhigungPage = () => _lazyPage("./data/praxistipps-de/ausatmen-beruhigung.js", "ausatmenBeruhigungPage");
 const guteStimmungVierSchalterPage = () => _lazyPage("./data/praxistipps-de/gute-stimmung-vier-schalter.js", "guteStimmungVierSchalterPage");
 const morgenroutineFuenfGewohnheitenPage = () => _lazyPage("./data/praxistipps-de/morgenroutine-fuenf-gewohnheiten.js", "morgenroutineFuenfGewohnheitenPage");
@@ -194,6 +195,7 @@ const gefuehleAnnehmenAlteLastenPage = () => _lazyPage("./data/praxistipps-de/ge
 const glueckKeineAnkunftPage = () => _lazyPage("./data/praxistipps-de/gluck-keine-ankunft.js", "glueckKeineAnkunftPage");
 const sonntagsgeschichtePage = () => _lazyPage("./data/sonntagsgeschichte-de.js", "sonntagsgeschichtePage");
 const stresslinienSymmetriePage = () => _lazyPage("./data/stresslinien-symmetrie-de.js", "stresslinienSymmetriePage");
+const melancholieInstinktePage = () => _lazyPage("./data/melancholie-instinkte-de.js", "melancholieInstinktePage");
 const reizeFastenRuhetagPage = () => _lazyPage("./data/praxistipps-de/reize-fasten-ruhetag.js", "reizeFastenRuhetagPage");
 const gluecklichDreiGewohnheitenPage = () => _lazyPage("./data/praxistipps-de/gluecklich-drei-gewohnheiten.js", "gluecklichDreiGewohnheitenPage");
 const tugendenAlchemistischerWegPage = () => _lazyPage("./data/praxistipps-de/tugenden-alchemistischer-weg.js", "tugendenAlchemistischerWegPage");
@@ -1046,6 +1048,7 @@ const biancaCensoriPortraitPage = () => _lazyPage("./data/beruehmte-de/teil18.js
 const carlXVIGustafPortraitPage = () => _lazyPage("./data/beruehmte-de/teil18.js", "carlXVIGustafPortraitPage");
 const ilkaBessinPortraitPage = () => _lazyPage("./data/beruehmte-de/teil18.js", "ilkaBessinPortraitPage");
 const rodneyAlcalaPortraitPage = () => _lazyPage("./data/kriminal-de/teil1.js", "rodneyAlcalaPortraitPage");
+const edmundKemperPortraitPage = () => _lazyPage("./data/kriminal-de/teil3.js", "edmundKemperPortraitPage");
 const adolfEichmannPortraitPage = () => _lazyPage("./data/kriminal-de/teil1.js", "adolfEichmannPortraitPage");
 const alfonsSchuhbeckPortraitPage = () => _lazyPage("./data/kriminal-de/teil1.js", "alfonsSchuhbeckPortraitPage");
 const andrewCunananPortraitPage = () => _lazyPage("./data/kriminal-de/teil1.js", "andrewCunananPortraitPage");
@@ -17323,6 +17326,7 @@ const uiText = {
       { heading: "Subtypen, Typenvergleiche und Erkennungsmerkmale" },
         { route: "auffaellige-merkmale-der-9-typen", label: "Auff\u00e4llige Merkmale der 9 Typen" },
       { route: "bedeutung-27-subtypen", label: "Bedeutung der 27 Subtypen" },
+      { route: "melancholie-instinkte", label: "Melancholie und die drei Instinkte" },
       { route: "blickqualitaet", label: "Blickqualit\u00e4t" },
       { route: "drei-finger-regel", label: "Drei-Finger-Regel (Subtypenvarianten)" },
         { route: "frisuren-der-9-typen", label: "Frisuren der 9 Typen" },
@@ -17400,6 +17404,7 @@ const uiText = {
       { route: "zentrale-fragen", label: "Zentrale Fragen" },
       { heading: "Verhalten im Alltag und in Beziehungen" },
         { route: "arbeitsverhalten-der-9-typen", label: "Arbeitsverhalten der 9 Typen" },
+        { route: "blickqualitaeten-der-9-typen", label: "Blickqualit\u00e4ten der 9 Typen" },
       { route: "beziehungen-schaubild", label: "Beziehungen" },
       { route: "erfolgsverhalten", label: "Erfolgsverhalten der 9 Typen" },
         { route: "essverhalten-der-9-typen", label: "Essverhalten der 9 Typen" },
@@ -27192,16 +27197,18 @@ const FB_CONFIG = {
 };
 let fbAuth = null;
 let fbSignIn = null;
+let fbSignInToken = null;
 let fbSignOut = null;
 
 (async () => {
   try {
     const { initializeApp } = await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js");
-    const { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged } =
+    const { getAuth, signInWithEmailAndPassword, signInWithCustomToken, signOut, onAuthStateChanged } =
       await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js");
     const fbApp = initializeApp(FB_CONFIG);
     fbAuth = getAuth(fbApp);
     fbSignIn = signInWithEmailAndPassword;
+    fbSignInToken = signInWithCustomToken;
     fbSignOut = signOut;
     onAuthStateChanged(fbAuth, async (user) => {
       if (!user) return;
@@ -27219,6 +27226,14 @@ let fbSignOut = null;
         }
       }
     });
+    // Einstieg aus dem App-Regal: kurzlebiges Anmelde-Token in der Adresse (?ct=), sofort wieder entfernen
+    try {
+      const ct = new URLSearchParams(location.search).get("ct");
+      if (ct) {
+        history.replaceState(null, "", location.pathname + location.hash);
+        await signInWithCustomToken(fbAuth, ct);
+      }
+    } catch (e) { console.warn("Regal-Login:", e); }
   } catch (e) { console.warn("Firebase init:", e); }
 })();
 // \u2500\u2500 Ende Firebase \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500
@@ -27501,6 +27516,7 @@ const KRIMINAL_PORTRAITS = [
   { route:"kriminalpsychologie-adolf-hitler",        name:"Adolf Hitler",                        subtyp:"SX4w3",  heading:"Adolf Hitler \u2013 Sexueller Typ 4",                                      teaser:"SX4w3 \u2013 Diktator, 1889\u20131945. Hauptverantwortlicher f\xfcr Holocaust und Weltkrieg. Die sexuelle Vier mit Dreierfl\xfcgel in ihrer dunkelsten Auspr\xe4gung: Neid als Vernichtungswille." , land:"Österreich/Deutschland", tags:["Terror"], gender:"m"},
   { route:"kriminalpsychologie-joachim-kroll",        name:"Joachim Kroll",                       subtyp:"SE5w6",  heading:"Joachim Kroll \u2013 Selbsterhaltender Typ 5",                             teaser:"SE5w6 \u2013 Kanalarbeiter und Serienm\xf6rder, 1933\u20131991. Mindestens 8 Opfer im Ruhrgebiet zwischen 1955 und 1976. Der \u201eRuhrkannibale\u201c: radikaler R\xfcckzug, extreme Ressourcenknappheit und die dunkelste Auspr\xe4gung der selbsterhaltenden F\xfcnf." , land:"Deutschland", tags:["Serienmord"], gender:"m"},
   { route:"kriminalpsychologie-fritz-honka",          name:"Fritz Honka",                         subtyp:"SE5w6",  heading:"Fritz Honka \u2013 Selbsterhaltender Typ 5",                               teaser:"SE5w6 \u2013 Serienm\xf6rder, 1935\u20131998. Mindestens 4 Opfer im Hamburger Rotlichtmilieu 1970\u20131975 (\u201eGoldener Handschuh\u201c). Entstelltes Gesicht, radikaler R\xfcckzug in eine winzige, abgeschottete Wohnung \u2013 Leichenteile im eigenen Zuhause verborgen statt entsorgt." , land:"Deutschland", tags:["Serienmord"], gender:"m"},
+  { route:"kriminalpsychologie-edmund-kemper", name:"Edmund Kemper", subtyp:"SE5w4", heading:"Edmund Kemper \u2013 Selbsterhaltender Typ 5", teaser:"SE5w4 – 1948 geboren, 1973 wegen acht Morden verurteilt. Hohe Intelligenz, tiefer Rückzug und eine abgeschottete Innenwelt. Tierentsprechung: Eule.", land:"USA", tags:["Serienmord"], gender:"m"},
   { route:"kriminalpsychologie-ted-kaczynski",      name:"Dr. Ted Kaczynski",                        subtyp:"SO5w4",  heading:"Ted Kaczynski \u2013 Sozialer Typ 5",                                       teaser:"SO5w4 \u2013 'Unabomber', 1942\u20132023. Bombenanschl\xe4ge 1978\u20131995, 3 Tote, 23 Verletzte \u2013 die soziale F\xfcnf mit Viererfl\xfcgel: Wissen als Weltgericht, intellektuelle \xdcberlegenheit als Sendungsauftrag. Tierentsprechung: Oktopus." , land:"USA", tags:["Terror"], gender:"m"},
   { route:"kriminalpsychologie-harold-shipman",    name:"Dr. Harold Shipman",                      subtyp:"SO5w6",  heading:"Harold Shipman \u2013 Sozialer Typ 5",                                      teaser:"SO5w6 \u2013 Hausarzt und Serienm\u00f6rder, 1946\u20132004. Mindestens 218 Opfer \u2013 der t\u00f6dlichste Einzelt\u00e4ter der britischen Kriminalgeschichte. Der Oktopus: Wissen als Kontrolle, stille Herrschaft \u00fcber Leben und Tod hinter der Fassade des vertrauensw\u00fcrdigen Doktors." , land:"Großbritannien", tags:["Serienmord"], gender:"m"},
   { route:"kriminalpsychologie-jeffrey-dahmer",      name:"Jeffrey Dahmer",                      subtyp:"SX5w4",  heading:"Jeffrey Dahmer \u2013 Sexueller Typ 5",                                    teaser:"SX5w4 \u2013 Serienm\xf6rder, 1960\u20131994. 17 Opfer, radikale Verschmelzungsfantasien \u2013 die sexuelle F\xfcnf mit Viererfl\xfcgel in ihrer dunkelsten Auspr\xe4gung: Gier als Vereinnahmung." , land:"USA", tags:["Serienmord","Missbrauch"], gender:"m"},
@@ -30011,9 +30027,9 @@ const BERUEHMT_PORTRAITS = [
     heading:"Gustav Mahler \u2013 Sozialer Typ 4",
     teaser:"SO4w5 \u00b7 1860\u20131911. \u00d6sterreichischer Komponist und Dirigent, Direktor der Wiener Hofoper. Sinfonien, Kindertotenlieder, Das Lied von der Erde. Das G\u00fcrteltier, das existenzielles Leid in monumentale, alles umfassende Klangwelten \u00fcbersetzte.",
     land:"Österreich", tags:["Musik"], gender:"m"},
-  { route:"beruehmte-reinhard-mey", name:"Reinhard Mey", added:"2026-08-25", subtyp:"SO2w1",
-    heading:"Reinhard Mey – Sozialer Typ 2",
-    teaser:"SO2w1 · geb. 1942. Deutscher Liedermacher, seit über fünf Jahrzehnten auf der Bühne, mehr als 500 Lieder über Alltag, Familie und Behörden. Seit 1977 verheiratet, bis heute in Berlin-Frohnau. Pilot mit Instrumentenflugberechtigung, Pazifist, Vegetarier, engagiert für den Tierschutz. Der Golden Retriever mit Einserflügel: sanft im Ton, fest in der Sache.",
+  { route:"beruehmte-reinhard-mey", name:"Reinhard Mey", added:"2026-08-25", subtyp:"SX9w1",
+    heading:"Reinhard Mey – Sexueller Typ 9",
+    teaser:"SX9w1 · geb. 1942. Deutscher Liedermacher, seit über fünf Jahrzehnten auf der Bühne, mehr als 500 Lieder über Alltag, Familie und Behörden. Seit 1977 verheiratet, bis heute in Berlin-Frohnau. Pilot mit Instrumentenflugberechtigung, Pazifist, Vegetarier, engagiert für den Tierschutz. Das Faultier mit Einserflügel: sanft im Ton, fest in der Sache.",
     land:"Deutschland", tags:["Musik"], gender:"m"},
   { route:"beruehmte-marcel-proust", name:"Marcel Proust", added:"2026-08-09", subtyp:"SO4w5",
     heading:"Marcel Proust \u2013 Sozialer Typ 4",
@@ -32298,6 +32314,7 @@ const HEILWISSEN_ROUTES = new Set(["wann-entsteht-der-typ", "kroetenschlucken", 
     "niesverhalten-der-9-typen",
     "essverhalten-der-9-typen",
     "arbeitsverhalten-der-9-typen",
+    "blickqualitaeten-der-9-typen",
     "verhaeltnis-zu-geld-der-9-typen",
     "sexualverhalten-der-9-typen",
     "kussverhalten-der-9-typen",
@@ -33792,7 +33809,7 @@ function startPage() {
     </section>
 
     <div style="text-align:center;margin:0 0 0.8rem;"><button data-route="impuls-heute" style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.5rem 1.1rem;border-radius:20px;border:1px solid var(--gold,#c4a456);background:transparent;color:var(--gold-dark,#8a6a1a);font-size:0.85rem;font-weight:700;cursor:pointer;letter-spacing:0.02em;">\u25c8 Impuls f\u00fcr heute \u2013 lesen und anh\u00f6ren mit Detlef</button></div>
-    ${new Date() < new Date(2027, 0, 7) ? `<div style="max-width:520px;margin:0 1rem 1rem;margin-left:auto;margin-right:auto;padding:14px 16px;text-align:center;border-radius:16px;border:1px solid #d8b454;background:linear-gradient(160deg,#24503a,#102418);color:#fbf4e2;box-shadow:0 6px 18px rgba(0,0,0,.2);">
+    ${new Date() < new Date(2026, 0, 7) ? `<div style="max-width:520px;margin:0 1rem 1rem;margin-left:auto;margin-right:auto;padding:14px 16px;text-align:center;border-radius:16px;border:1px solid #d8b454;background:linear-gradient(160deg,#24503a,#102418);color:#fbf4e2;box-shadow:0 6px 18px rgba(0,0,0,.2);">
       <p style="margin:0 0 4px;font-weight:700;color:#f9e7ac;">🎄 Ein Geschenk für Sie: der Adventskalender</p>
       <p style="margin:0 0 10px;font-size:.88rem;line-height:1.45;color:#fbf4e2;">24 Türchen mit Gedanken, Impulsen und stillen Augenblicken. Sie können ihn wie eine kleine App auf Ihren Startbildschirm legen. Die Anleitung für iPhone und Android steht ganz unten im Kalender.</p>
       <a href="https://www.verlagshausrathmer.com/geschenk/" target="_blank" rel="noopener" style="display:inline-block;padding:9px 20px;border-radius:999px;background:#f4d88a;color:#2a1d02;font-weight:700;font-size:.9rem;text-decoration:none;">🎁 Geschenk öffnen</a>
@@ -35092,6 +35109,7 @@ function praxistippsHeilpraktikerPage() {
     { slug:"kino-erwachen", titel:"Rote Pille, blauer Avatar: Was Matrix, Avatar, Inception und The Game über die Enneagramm-Fixierung verraten", teaser:"Vier Filme, ein Gedanke: Das Muster ist ein Betriebssystem, nicht das Wesen. Mit Kacheln zu Matrix, Avatar, Inception und The Game, den neun Programmen der Typen und einer kleinen Totem-Übung für den Alltag.", img:"", kategorie:"geist" },
     { slug:"was-ist-liebe", titel:"Was ist Liebe? Vom Ersatzhandel zur Essenz", teaser:"Wie sich der Liebesbegriff gewandelt hat, womit die neun Typen Liebe ersetzen (Liebe statt Perfektion, Geben, Erfolg \u2026), was Mystik und Eckhart Tolle unter Liebe verstehen \u2013 mit einer kleinen Übung und dem Kurzfilm.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/was-ist-liebe/was-ist-liebe.jpg", kategorie:"geist" },
     { slug:"weniger-ist-mehr", titel:"Weniger ist mehr: Impulse brauchen Zeit", teaser:"Bachblüten, Schüßler-Salze und homöopathische Mittel gelten als harmlos. Warum es sich lohnt, bei der Häufigkeit zurückhaltend zu sein: Information statt Stoff, Bachs eigene Regel, ein auffälliger Widerspruch und Hinweise zur Sensibilität im Alltag.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/weniger-ist-mehr/weniger-ist-mehr-2.jpg", kategorie:"koerper" },
+    { slug:"pauschale-ratschlaege-subtypen", titel:"Warum pauschale Ratschläge oft scheitern: Verstärkungstyp, Normaltyp und Kontratyp", teaser:"Derselbe Rat hilft dem einen und schadet dem anderen. Alle 27 Subtypen mit einem hilfreicheren Weg und einer Frage zur Selbstbeobachtung." },
     { slug:"innerer-panzer-horchen", titel:"Dem Panzer zuhören: Wie das Horchen auf feine Spannungen den Gedankenfluss beruhigt", teaser:"Jeder Gedanke hinterlässt eine feine Spur im Körper. Wer diese Spur absichtslos wahrnimmt, statt sie zu lösen, erlebt oft, dass das Denken leiser wird. Mit Reichs Charakterpanzer, einer Übung ohne Atemlenkung und der Abgrenzung zum Kontrollieren.", img:"./assets/praxistipps/innerer-panzer-horchen.jpg", kategorie:"geist" },
     { slug:"ausatmen-beruhigung", titel:"Der Beruhigungsschalter: länger ausatmen, summen, Sicherheit melden", teaser:"Eine kurze Atemübung für unter einer Minute: Die Ausatmung doppelt so lang wie die Einatmung, ein leises Summen und körperliche Sicherheitssignale. Mit Bild, Hinweisen und dem Bezug zu Übung 1 aus »7 Wege zu dir selbst«.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/ausatmen-beruhigung/ausatmen-beruhigung-1.jpg", kategorie:"geist" },
     { slug:"gute-stimmung-vier-schalter", titel:"Vier kleine Schalter für die Stimmung: Abschließen, Würdigen, Lachen, Verbinden", teaser:"Vier einfache Alltagsübungen für wenige Minuten: Kleines abschließen, sich selbst würdigen, lachen und einem Menschen persönlich schreiben. Mit Überblick, Tagesplan und Hinweisen.", img:"https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/schaubilder/gute-stimmung-vier-schalter/gute-stimmung-vier-schalter-1.jpg", kategorie:"geist" },
@@ -35181,6 +35199,9 @@ function praxistippsHeilpraktikerPage() {
   }
   if (param === "weniger-ist-mehr") {
     return wenigerIstMehrPage();
+  }
+  if (param === "pauschale-ratschlaege-subtypen") {
+    return pauschaleRatschlaegePage();
   }
   if (param === "innerer-panzer-horchen") {
     return innererPanzerHorchenPage();
@@ -40670,6 +40691,32 @@ function bindEvents() {
   }
 
   // Firebase E-Mail-Login
+  // Nach erfolgreicher Anmeldung (Passwort oder Code): Stufe setzen, Willkommen zeigen
+  const finishFbLogin = async (cred) => {
+      setTier(await tierForUser(cred.user, false));
+      setLizenzName(cred.user.displayName || cred.user.email);
+      playPurchaseWelcome();
+      const card = document.querySelector(".freischalt-card");
+      if (card) {
+        card.innerHTML = `
+          <div style="text-align:center;padding:1rem 0 .5rem;">
+            <div style="font-size:2.5rem;margin-bottom:.75rem;">\u2705</div>
+            <h2 style="font-size:1.4rem;font-weight:700;color:var(--gold);margin-bottom:.5rem;">Herzlich willkommen!</h2>
+            <p style="font-size:1rem;line-height:1.7;margin-bottom:1.5rem;">Ihr Zugang wurde erfolgreich aktiviert.</p>
+          </div>
+          <div style="background:var(--surface,#f9f6f0);border-radius:12px;padding:1.1rem 1.2rem;margin-bottom:1.25rem;text-align:left;">
+            <p style="font-weight:700;font-size:.95rem;margin-bottom:.6rem;color:var(--ink);">\ud83d\udcf1 App auf den Homescreen legen</p>
+            <p style="font-size:.88rem;line-height:1.65;margin-bottom:.7rem;color:var(--ink);"><strong>iPhone / iPad (Safari):</strong><br>Teilen-Symbol \u2b06 \u2192 <em>\u201eZum Home-Bildschirm"</em></p>
+            <p style="font-size:.88rem;line-height:1.65;margin:0;color:var(--ink);"><strong>Android (Chrome):</strong><br>Men\u00fc \u22ee \u2192 <em>\u201eZum Startbildschirm hinzuf\u00fcgen"</em></p>
+          </div>
+          <button class="primary" style="width:100%;font-size:1rem;" id="unlockWeiter">Jetzt loslegen \u2192</button>
+        `;
+        document.querySelector("#unlockWeiter").addEventListener("click", () => go(_afterUnlockRoute()));
+      } else {
+        go(_afterUnlockRoute());
+      }
+  };
+
   const fbLoginBtn = document.querySelector("#fbLoginBtn");
   if (fbLoginBtn) {
     const doFbLogin = async () => {
@@ -40681,28 +40728,7 @@ function bindEvents() {
       msg.textContent = "Anmelden..."; msg.style.color = "var(--muted)";
       try {
         const cred = await fbSignIn(fbAuth, email, pass);
-        setTier(await tierForUser(cred.user, false));
-        setLizenzName(cred.user.displayName || cred.user.email);
-        playPurchaseWelcome();
-        const card = document.querySelector(".freischalt-card");
-        if (card) {
-          card.innerHTML = `
-            <div style="text-align:center;padding:1rem 0 .5rem;">
-              <div style="font-size:2.5rem;margin-bottom:.75rem;">\u2705</div>
-              <h2 style="font-size:1.4rem;font-weight:700;color:var(--gold);margin-bottom:.5rem;">Herzlich willkommen!</h2>
-              <p style="font-size:1rem;line-height:1.7;margin-bottom:1.5rem;">Ihr Zugang wurde erfolgreich aktiviert.</p>
-            </div>
-            <div style="background:var(--surface,#f9f6f0);border-radius:12px;padding:1.1rem 1.2rem;margin-bottom:1.25rem;text-align:left;">
-              <p style="font-weight:700;font-size:.95rem;margin-bottom:.6rem;color:var(--ink);">\ud83d\udcf1 App auf den Homescreen legen</p>
-              <p style="font-size:.88rem;line-height:1.65;margin-bottom:.7rem;color:var(--ink);"><strong>iPhone / iPad (Safari):</strong><br>Teilen-Symbol \u2b06 \u2192 <em>\u201eZum Home-Bildschirm"</em></p>
-              <p style="font-size:.88rem;line-height:1.65;margin:0;color:var(--ink);"><strong>Android (Chrome):</strong><br>Men\u00fc \u22ee \u2192 <em>\u201eZum Startbildschirm hinzuf\u00fcgen"</em></p>
-            </div>
-            <button class="primary" style="width:100%;font-size:1rem;" id="unlockWeiter">Jetzt loslegen \u2192</button>
-          `;
-          document.querySelector("#unlockWeiter").addEventListener("click", () => go(_afterUnlockRoute()));
-        } else {
-          go(_afterUnlockRoute());
-        }
+        await finishFbLogin(cred);
       } catch (e) {
         const map = {
           "auth/invalid-credential": "E-Mail oder Passwort falsch.",
@@ -40717,6 +40743,44 @@ function bindEvents() {
     };
     fbLoginBtn.addEventListener("click", doFbLogin);
     document.querySelector("#fbPass").addEventListener("keydown", (e) => { if (e.key === "Enter") doFbLogin(); });
+  }
+
+  // Anmeldung per Code aus der Mail (ohne Passwort)
+  const toggleMailCode = document.querySelector("#toggleMailCode");
+  if (toggleMailCode) {
+    const KOMPASS_API = "https://enneagramm-heilungskompass.vercel.app/api/code-login";
+    let ticket = "";
+    const mmsg = document.querySelector("#mailCodeMsg");
+    const say = (text, bad) => { mmsg.textContent = text; mmsg.style.color = bad ? "var(--copper)" : "var(--muted)"; };
+    const post = async body => { const r = await fetch(KOMPASS_API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }); return { s: r.status, j: await r.json().catch(() => ({})) }; };
+    toggleMailCode.addEventListener("click", () => {
+      const p = document.querySelector("#panelMailCode");
+      p.style.display = p.style.display === "none" ? "" : "none";
+    });
+    document.querySelector("#mailCodeSend").addEventListener("click", async () => {
+      const email = (document.querySelector("#fbEmail").value || "").trim();
+      if (!email) { say("Bitte geben Sie oben Ihre E-Mail-Adresse ein.", true); return; }
+      say("Code wird geschickt...");
+      try {
+        const { s, j } = await post({ action: "request", email });
+        if (s !== 200 || !j.ticket) { say(j.error || "Das hat nicht geklappt. Bitte versuchen Sie es noch einmal.", true); return; }
+        ticket = j.ticket;
+        document.querySelector("#mailCodeStep2").style.display = "";
+        say("Wenn zu dieser Adresse ein Zugang gehört, haben wir Ihnen einen Code geschickt. Schauen Sie auch im Spam-Ordner nach.");
+        document.querySelector("#mailCodeInput").focus();
+      } catch (e) { say("Keine Internetverbindung.", true); }
+    });
+    document.querySelector("#mailCodeGo").addEventListener("click", async () => {
+      const email = (document.querySelector("#fbEmail").value || "").trim();
+      const code = document.querySelector("#mailCodeInput").value || "";
+      if (!fbAuth || !fbSignInToken) { say("Verbindung wird aufgebaut, bitte kurz warten...", true); return; }
+      say("Anmelden...");
+      try {
+        const { s, j } = await post({ action: "verify", email, ticket, code });
+        if (s !== 200 || !j.customToken) { say(j.error || "Code ungültig oder abgelaufen.", true); return; }
+        await finishFbLogin(await fbSignInToken(fbAuth, j.customToken));
+      } catch (e) { console.warn("Code-Login:", e); say("Anmeldung fehlgeschlagen.", true); }
+    });
   }
 
   // Abmelden-Button im Footer
@@ -47694,7 +47758,7 @@ const KRIMINALMUSTERKOMPASS = {
   SE5: {
     tier: "Eule",
     kernthema: "Der eigene, radikal verkleinerte Lebensraum als letzte Bastion der Kontrolle – extreme, über Jahre aufrechterhaltene Geheimhaltung und Isolation von der Außenwelt.",
-    beispiele: ["Joachim Kroll", "Fritz Honka"],
+    beispiele: ["Joachim Kroll", "Fritz Honka", "Edmund Kemper"],
     fingerabdruecke: [
       {
         titel: "Extreme, über Jahre aufrechterhaltene Geheimhaltung im eigenen Rückzugsraum",
@@ -47705,6 +47769,11 @@ const KRIMINALMUSTERKOMPASS = {
         titel: "Zwei sehr unterschiedliche emotionale Temperaturen derselben Fluchtburg-Logik (Sechserflügel)",
         beschreibung: "Der Sechserflügel kann sich bei diesem Subtyp auf sehr verschiedene Weise äußern: als nahezu vollständige emotionale Leere und Gleichmut oder als chronische, spürbare Angst und Anspannung, die sich irgendwann gewaltsam entlädt.",
         beleg: "Joachim Kroll wirkte auf alle, die mit ihm sprachen, leer und emotionslos, ohne erkennbare Scham oder Erregung – seine Taten entsprangen einer fast vollständigen Abwesenheit von Empathie; Fritz Honka dagegen trug erkennbare, chronische Angst und Verzweiflung in sich, ausgelöst durch ein durch eine Jugendverletzung entstelltes Gesicht und die Überzeugung, nie begehrt zu werden – seine Gewaltausbrüche entluden sich jeweils plötzlich, wenn Zurückweisung oder Spott diese Angst unerträglich werden ließen. Wichtig: Beide Fälle sind seltene, extreme Ausnahmen unter den SE5-Porträts dieses Kompasses, keine typische Ausprägung."
+      },
+      {
+        titel: "Klare Worte über das eigene Innere, ohne dass daraus Umkehr wurde",
+        beschreibung: "Das eigene Erleben kann genau beschrieben und beobachtet werden, während es vom Fühlen abgetrennt bleibt – Verstehen im Kopf ist noch keine Wandlung.",
+        beleg: "Edmund Kemper konnte in Befragungen ungewöhnlich klar über sich sprechen und hatte dennoch zuvor nicht innegehalten. Wichtig: ein seltener Einzelfall, kein Merkmal dieses Subtyps."
       }
     ]
   },
@@ -55989,6 +56058,39 @@ function essverhalteDer9TypenPage() {
         {route:"niesverhalten-der-9-typen", label:"Niesverhalten der 9 Typen"},
         {route:"arbeitsverhalten-der-9-typen", label:"Arbeitsverhalten der 9 Typen"},
         {route:"verhaeltnis-zu-geld-der-9-typen", label:"Verh\u00e4ltnis zu Geld"},
+      ])}
+    </div>
+  `);
+}
+
+function blickqualitaetenDer9TypenPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Blickqualitäten der 9 Typen", "Schaubilder · Wahrnehmung")}
+      <p class="psycho-intro">Der Blick eines Menschen verrät oft, wie er die Welt aufnimmt. Die neun Übersichten zeigen zu jedem Enneagrammtyp die Grundqualität des Blicks, die Typen, von denen er sich gut abgrenzen lässt, und feinere Unterschiede zu verwandten Typen. Sie dienen der Information und der Orientierung. Das eigentliche Erkennen von Blickqualitäten ist Sache einer fundierten Ausbildung und lässt sich aus Bildern und Texten allein nicht lernen.</p>
+      <div class="vb-section" style="max-width:100%;">
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Typ 1 – Präzise, ordnend, normbewusst</h3>
+      <img src="./assets/blickqualitaet-typ1.jpg" alt="Blickqualität von Typ 1: Präzise, ordnend, normbewusst" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1.5rem;border-radius:12px;cursor:zoom-in;" />
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Typ 2 – Zuwendend, empfangend, beziehungsnah</h3>
+      <img src="./assets/blickqualitaet-typ2.jpg" alt="Blickqualität von Typ 2: Zuwendend, empfangend, beziehungsnah" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1.5rem;border-radius:12px;cursor:zoom-in;" />
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Typ 3 – Wach, zielgerichtet, wirksam</h3>
+      <img src="./assets/blickqualitaet-typ3.jpg" alt="Blickqualität von Typ 3: Wach, zielgerichtet, wirksam" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1.5rem;border-radius:12px;cursor:zoom-in;" />
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Typ 4 – Tief, suchend, sehnsüchtig</h3>
+      <img src="./assets/blickqualitaet-typ4.jpg" alt="Blickqualität von Typ 4: Tief, suchend, sehnsüchtig" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1.5rem;border-radius:12px;cursor:zoom-in;" />
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Typ 5 – Forschend, abwägend, distanziert</h3>
+      <img src="./assets/blickqualitaet-typ5.jpg" alt="Blickqualität von Typ 5: Forschend, abwägend, distanziert" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1.5rem;border-radius:12px;cursor:zoom-in;" />
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Typ 6 – Wachsam, prüfend, absichernd</h3>
+      <img src="./assets/blickqualitaet-typ6.jpg" alt="Blickqualität von Typ 6: Wachsam, prüfend, absichernd" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1.5rem;border-radius:12px;cursor:zoom-in;" />
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Typ 7 – Beweglich, neugierig, sprühend</h3>
+      <img src="./assets/blickqualitaet-typ7.jpg" alt="Blickqualität von Typ 7: Beweglich, neugierig, sprühend" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1.5rem;border-radius:12px;cursor:zoom-in;" />
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Typ 8 – Direkt, kraftvoll, unerschrocken</h3>
+      <img src="./assets/blickqualitaet-typ8.jpg" alt="Blickqualität von Typ 8: Direkt, kraftvoll, unerschrocken" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1.5rem;border-radius:12px;cursor:zoom-in;" />
+      <h3 style="font-size:1.05rem;font-weight:700;margin:1.8rem 0 .8rem;">Typ 9 – Weit, weich, verweilend</h3>
+      <img src="./assets/blickqualitaet-typ9.jpg" alt="Blickqualität von Typ 9: Weit, weich, verweilend" loading="lazy" style="width:100%;max-width:560px;display:block;margin:0 auto 1.5rem;border-radius:12px;cursor:zoom-in;" />
+      </div>
+      ${relatedLinks([
+        {route:"arbeitsverhalten-der-9-typen", label:"Arbeitsverhalten der 9 Typen"},
+        {route:"schaubilder-als-spiegel", label:"Schaubilder als Spiegel"},
       ])}
     </div>
   `);
@@ -64959,6 +65061,18 @@ function freischaltPage() {
             style="width:100%;box-sizing:border-box;padding:0.7rem 1rem;border:1px solid #ddd;border-radius:8px;font-size:1rem;font-family:inherit;margin-bottom:0.75rem;" />
           <button id="fbLoginBtn" class="primary" style="width:100%;">Anmelden</button>
           <p id="fbMsg" class="freischalt-card__msg"></p>
+          <div style="text-align:center;margin-top:.4rem;">
+            <button id="toggleMailCode" type="button" style="background:none;border:none;color:var(--muted);font-size:.9rem;cursor:pointer;text-decoration:underline;font-family:inherit;">Passwort vergessen? Code per Mail schicken</button>
+          </div>
+          <div id="panelMailCode" style="display:none;margin-top:.6rem;">
+            <button id="mailCodeSend" type="button" class="primary" style="width:100%;">Code an diese E-Mail-Adresse schicken</button>
+            <div id="mailCodeStep2" style="display:none;margin-top:.6rem;">
+              <input id="mailCodeInput" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="9" placeholder="8-stelliger Code aus der Mail" spellcheck="false"
+                style="width:100%;box-sizing:border-box;padding:0.7rem 1rem;border:1px solid #ddd;border-radius:8px;font-size:1.1rem;font-family:inherit;margin-bottom:0.5rem;letter-spacing:.15em;" />
+              <button id="mailCodeGo" type="button" class="primary" style="width:100%;">Mit Code anmelden</button>
+            </div>
+            <p id="mailCodeMsg" class="freischalt-card__msg"></p>
+          </div>
         </div>
 
         <!-- Zugangscode (alte Kunden, ausklappbar) -->
@@ -68543,6 +68657,7 @@ const ROUTES = {
     "tugenden-enneagramm": tugendenEnneagrammPage,
     "sonntagsgeschichte": sonntagsgeschichtePage,
     "stresslinien-symmetrie": stresslinienSymmetriePage,
+    "melancholie-instinkte": melancholieInstinktePage,
     "enneagramm-ayurveda": enneagrammAyurvedaPage,
     "spirituelles-enneagramm": spirituellesEnneagrammPage,
     "kindheitspraegungen-enneagramm": kindheitspraegungenPage,
@@ -69572,7 +69687,7 @@ const ROUTES = {
       "kriminalpsychologie-oj-simpson": ojSimpsonPortraitPage,
       "kriminalpsychologie-vincenzo-peruggia": vincenzoPeruggiaPortraitPage,
       "kriminalpsychologie-wade-wilson": wadeWilsonPortraitPage, "kriminalpsychologie-frank-hanebuth": frankHanebuthPortraitPage,
-      "kriminalpsychologie-bryan-kohberger": bryanKohbergerPortraitPage, "kriminalpsychologie-gert-postel": gertPostelKriminalPortraitPage, "kriminalpsychologie-beate-zschaepe": beateZschaepePortraitPage, "kriminalpsychologie-lindsay-clancy": lindsayClancyPortraitPage, "kriminalpsychologie-rodney-alcala": rodneyAlcalaPortraitPage, "kriminalpsychologie-rex-heuermann": rexHeuermannPortraitPage,
+      "kriminalpsychologie-bryan-kohberger": bryanKohbergerPortraitPage, "kriminalpsychologie-gert-postel": gertPostelKriminalPortraitPage, "kriminalpsychologie-beate-zschaepe": beateZschaepePortraitPage, "kriminalpsychologie-lindsay-clancy": lindsayClancyPortraitPage, "kriminalpsychologie-rodney-alcala": rodneyAlcalaPortraitPage, "kriminalpsychologie-edmund-kemper": edmundKemperPortraitPage, "kriminalpsychologie-rex-heuermann": rexHeuermannPortraitPage,
       "kriminalpsychologie-werner-gladow": wernerGladowPortraitPage,
             "kriminalpsychologie-elliot-rodger": elliotRodgerPortraitPage,
       "kriminalpsychologie-adolf-hitler": adolfHitlerPortraitPage,
@@ -69667,6 +69782,7 @@ const ROUTES = {
     "niesverhalten-der-9-typen": niesverhalteDer9TypenPage,
     "essverhalten-der-9-typen": essverhalteDer9TypenPage,
     "arbeitsverhalten-der-9-typen": arbeitsverhalteDer9TypenPage,
+    "blickqualitaeten-der-9-typen": blickqualitaetenDer9TypenPage,
     "verhaeltnis-zu-geld-der-9-typen": verhaeltnisZuGeldDer9TypenPage,
     "sexualverhalten-der-9-typen": sexualverhaltenDer9TypenPage,
     "kussverhalten-der-9-typen": kussverhaltenDer9TypenPage,

@@ -125,6 +125,8 @@ const ROUTES = [
   { hash: "en/#typ-aendert-sich-nicht", label: "Neuer EN-Wissensartikel: Typ ändert sich nicht" },
   { hash: "#kriminalpsychologie-rex-heuermann", label: "Neues Kriminalporträt: Rex Heuermann" },
   { hash: "en/#kriminalpsychologie-rex-heuermann", label: "Neues EN-Kriminalporträt: Rex Heuermann" },
+  { hash: "#kriminalpsychologie-edmund-kemper", label: "Neues Kriminalporträt: Edmund Kemper" },
+  { hash: "en/#kriminalpsychologie-edmund-kemper", label: "Neues EN-Kriminalporträt: Edmund Kemper" },
   { hash: "#kriminalpsychologie-rodney-alcala", label: "Neues Kriminalporträt: Rodney Alcala" },
   { hash: "en/#kriminalpsychologie-rodney-alcala", label: "Neues EN-Kriminalporträt: Rodney Alcala" },
   { hash: "#kriminalpsychologie-lindsay-clancy", label: "Neues Kriminalporträt: Lindsay Clancy" },
