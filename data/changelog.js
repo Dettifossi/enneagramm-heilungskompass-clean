@@ -2,6 +2,7 @@
 // Format: { date: "JJJJ-MM-TT", text: "Deutscher Text", text_en: "English text" }
 // Neueste Einträge oben. Datum als ISO-String (wird alphabetisch verglichen).
 var CHANGELOG = [
+    { version: "v2841", date: "2026-12-28", text: "Neues Porträt unter Berühmte Persönlichkeiten: Juliette Binoche (SO3w4) – Schauspielerin, Tänzerin und Malerin, Oscar-Preisträgerin und erste Schauspielerin mit den Hauptdarstellerpreisen von Berlin, Cannes und Venedig; von der Geprüften zur Jurypräsidentin.", text_en: "New portrait under Famous Personalities: Juliette Binoche (SO3w4) – actress, dancer and painter, Oscar winner and the first actress to win the leading-actress prizes at Berlin, Cannes and Venice; from being judged to chairing the jury.", route: "beruehmte-juliette-binoche" },
     { version: "v2840", date: "2026-12-28", text: "Neues Kriminalporträt: Edmund Kemper (SE5w4).", text_en: "New criminal portrait: Edmund Kemper (SE5w4).", route: "kriminalpsychologie-edmund-kemper" },
     { version: "v2839", date: "2026-12-27", text: "Neuer Praxistipp: Warum pauschale Ratschläge oft scheitern – alle 27 Subtypen.", text_en: "New practical tip: Why blanket advice often fails – all 27 subtypes.", route: "praxistipps-heilpraktiker/pauschale-ratschlaege-subtypen" },
     { version: "v2838", date: "2026-12-27", text: "Neuer Wissensartikel: Wo die Schwermut wohnt – Melancholie und die drei Instinkte.", text_en: "New knowledge article: Where Heaviness Lives – melancholy and the three instincts.", route: "melancholie-instinkte" },

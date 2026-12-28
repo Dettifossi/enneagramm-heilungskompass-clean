@@ -607,6 +607,8 @@ const ROUTES = [
   { hash: "en/#beruehmte-ilka-bessin", label: "Neues EN-Porträt: Ilka Bessin" },
   { hash: "#beruehmte-olaf-schubert", label: "Neues Porträt: Olaf Schubert" },
   { hash: "en/#beruehmte-olaf-schubert", label: "Neues EN-Porträt: Olaf Schubert" },
+  { hash: "#beruehmte-juliette-binoche", label: "Neues Porträt: Juliette Binoche" },
+  { hash: "en/#beruehmte-juliette-binoche", label: "Neues EN-Porträt: Juliette Binoche" },
 ];
 
 function startServer() {

@@ -1,6 +1,6 @@
 // Register der nachladbaren Datenblöcke (muss vor den Einträgen in _LAZY_DATA stehen)
 const _LAZY_DATA = {};
-import { registerEntries, registerEntriesEN } from "./data/register.js?v=557";
+import { registerEntries, registerEntriesEN } from "./data/register.js?v=558";
 import { psychogrammErklaerung, psychogrammDaten } from "./data/psychogramme-erklaerung.js?v=3";
 
 // ── Porträt-Seiten werden erst beim Aufruf geladen (statt alle beim Start) ─────────
@@ -496,6 +496,7 @@ const pabloPicassoPortraitPage = () => _lazyPage("./data/beruehmte-de/teil8.js",
 const reinhardMeyPortraitPage = () => _lazyPage("./data/beruehmte-de/teil8.js", "reinhardMeyPortraitPage");
 const sandraHuellerPortraitPage = () => _lazyPage("./data/beruehmte-de/teil8.js", "sandraHuellerPortraitPage");
 const sonoyaMizunoPortraitPage = () => _lazyPage("./data/beruehmte-de/teil8.js", "sonoyaMizunoPortraitPage");
+const julietteBinochePortraitPage = () => _lazyPage("./data/beruehmte-de/teil14.js", "julietteBinochePortraitPage");
 const taddlPortraitPage = () => _lazyPage("./data/beruehmte-de/teil8.js", "taddlPortraitPage");
 const tuttyTranPortraitPage = () => _lazyPage("./data/beruehmte-de/teil8.js", "tuttyTranPortraitPage");
 const winifredCharlesworthPortraitPage = () => _lazyPage("./data/beruehmte-de/teil8.js", "winifredCharlesworthPortraitPage");
@@ -29711,6 +29712,10 @@ const BERUEHMT_PORTRAITS = [
     heading:"Sonoya Mizuno \u2013 Sozialer Typ 3",
     teaser:"SO3w4 \u00b7 geb. 1986. Schauspielerin (\u201eEx Machina\u201c, \u201eHouse of the Dragon\u201c) und Ballettt\u00e4nzerin, Absolventin der Royal Ballet School. Der Gepard mit Viererfl\u00fcgel: Anerkennung in den anspruchsvollsten Kreisen, verbunden mit einer echten Auseinandersetzung mit der eigenen Andersartigkeit. Tierentsprechung: Gepard.",
     land:"UK/Japan", tags:["Schauspiel","Tanz"], gender:"f"},
+  { route:"beruehmte-juliette-binoche", name:"Juliette Binoche", added:"2026-12-28", subtyp:"SO3w4",
+    heading:"Juliette Binoche \u2013 Sozialer Typ 3",
+    teaser:"SO3w4 \u00b7 geb. 1964. Schauspielerin (\u203aDrei Farben: Blau\u2039, \u203aDer englische Patient\u2039), T\u00e4nzerin und Malerin, Oscar-Preistr\u00e4gerin und als erste Schauspielerin Gewinnerin der Hauptdarstellerpreise von Berlin, Cannes und Venedig. Der Gepard mit Viererfl\u00fcgel: von der Gepr\u00fcften zur Jurypr\u00e4sidentin, getragen von der Wahrheit des Augenblicks. Tierentsprechung: Gepard.",
+    land:"Frankreich", tags:["Schauspiel","Tanz"], gender:"f"},
   { route:"beruehmte-laurie-marker", name:"Dr. Laurie Marker", added:"2026-08-17", subtyp:"SO3w4",
     heading:"Dr. Laurie Marker \u2013 Soziale Typ 3",
     teaser:"SO3w4 \u00b7 geb. 1954. Verhaltensforscherin, Gr\u00fcnderin des Cheetah Conservation Fund. Wurde selbst Farmerin in Namibia, um Farmer vom Gepardenschutz zu \u00fcberzeugen \u2013 TIME \u201eHero for the Planet\u201c. Tierentsprechung: Gepard.",
@@ -69473,6 +69478,7 @@ const ROUTES = {
       "beruehmte-pharrell-williams": pharrellWilliamsPortraitPage,
       "beruehmte-bella-thorne": bellaThornePage,
       "beruehmte-sonoya-mizuno": sonoyaMizunoPortraitPage,
+      "beruehmte-juliette-binoche": julietteBinochePortraitPage,
       "kriminalpsychologie": kriminalpsychologiePage,
       "enneagramm-bibel": enneagrammBibelPage,
       "bibel-josef-von-arimathaea": josefVonArimathaeaPage,

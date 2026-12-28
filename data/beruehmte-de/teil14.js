@@ -3359,3 +3359,69 @@ export function alexanderDudaPortraitPage() {
     </div>
   `);
 }
+
+export function julietteBinochePortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-juliette-binoche-portrait.jpg" alt="Juliette Binoche – Porträt" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Juliette Binoche</p>
+        <p class="krim-portrait-typ">SO3w4 &middot; Sozialer Typ 3 mit Viererflügel</p>
+        <p class="krim-portrait-subtitle">Schauspielerin, Tänzerin und Malerin, geb. 1964 &ndash; Tierentsprechung: Gepard</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Der Gepard, der in Cannes zur Welt kam</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der <strong>Gepard</strong> bleibt nicht im Rudel zurück, er sucht die offene Fläche, auf der man ihn sieht. Juliette Binoche wurde am 9. März 1964 in Paris geboren, als Tochter des Regisseurs, Schauspielers und Bildhauers Jean-Marie Binoche und der Lehrerin, Regisseurin und Schauspielerin Monique Stalens. Die Eltern trennten sich, als sie vier Jahre alt war; sie kam früh mit Kunst und Theater in Berührung und besuchte zeitweise ein Internat in der Provinz. In den frühen 1980er-Jahren zog sie mit einer Theatertruppe durch Frankreich, Belgien und die Schweiz, unter dem Künstlernamen ›Juliette Adrienne‹; zu ihrer Ausbildung gehört das Conservatoire national supérieur d'art dramatique in Paris.</p>
+          <p class="vb-intro">Ihre erste Filmrolle in ›Liberty Belle‹ (1983) dauerte zwei Drehtage und reichte aus, um den Berufswunsch zu entscheiden. 1985 kam André Téchinés ›Rendez-vous‹ ins Programm von Cannes, mit der damals Einundzwanzigjährigen in der Hauptrolle; der Film gewann dort den Preis für die beste Regie, und Binoche wurde zum Liebling des Festivals. Sie sagt selbst, sie sei gewissermaßen in Cannes geboren (›born at Cannes‹ – in Cannes geboren).</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Die soziale Drei: von den Besten geprüft, später selbst Maßstab</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Die <strong>soziale Drei (SO3)</strong> sucht nach Naranjo Ansehen in einer Gruppe, die selbst als Maßstab gilt: nicht das große Publikum, sondern das Urteil der Besten des eigenen Fachs. Bei Binoche ist diese Linie fast lehrbuchhaft sichtbar. 1993 erhielt sie in Venedig den Coppa Volpi als beste Darstellerin und 1994 den César für ›Drei Farben: Blau‹ von Krzysztof Kieślowski. 1997 folgten für ›Der englische Patient‹ der Oscar als beste Nebendarstellerin, der BAFTA und der Silberne Bär der Berlinale. 2010 gewann sie in Cannes den Preis als beste Darstellerin für ›Certified Copy‹ (›Die Liebesfälscher‹) von Abbas Kiarostami und war damit die erste Schauspielerin, die die Hauptdarstellerpreise der drei großen europäischen Festivals in Berlin, Cannes und Venedig gewann.</p>
+          <p class="vb-intro">Auffällig ist, wohin die Laufbahn danach führte: von der Geprüften zur Prüfenden. 2019 leitete sie die Jury der Berlinale, 2024 wurde sie Präsidentin der Europäischen Filmakademie, 2025 führte sie den Vorsitz der Jury in Cannes, vierzig Jahre nach ihrem ersten Auftritt auf den Stufen des Festivalpalastes. Zu ihrer Ernennung sprach sie von Privileg, Verantwortung und ›the absolute need for humility‹ – der unbedingten Notwendigkeit von Demut. Für die soziale Drei ist das ein stimmiges Bild: Anerkennung kommt hier aus dem Kreis, der die Maßstäbe der Branche selbst setzt, und wer lange genug in diesem Kreis besteht, wird Teil seiner Urteilskraft.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Der Viererflügel: die Wahrheit des Augenblicks statt Virtuosität</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der <strong>Viererflügel</strong> gibt der sozialen Drei Tiefe und den Hang zum Echten. Das Festival von Cannes beschrieb sie bei ihrer Ernennung zur Jurypräsidentin so, dass sie nicht auf Virtuosität setze, sondern allein auf die Emotion und die flüchtige Wahrheit des Augenblicks. Dazu passt ihre eigene Aussage über die Arbeit an einer Rolle: ›Every time it has to be scary‹ – jedes Mal muss es beängstigend sein. Das ist die Vier im Dreier-Gewand: Wer sich zeigt, ohne sich zu schützen, riskiert den Absturz vor den Augen der Besten – und gerade dieses Risiko macht die Wirkung aus.</p>
+          <p class="vb-intro">Auch ihre Neugier lässt sich so lesen. Neben dem Film arbeitet Binoche am Theater (unter anderem mit Ivo van Hove), tanzt seit 2008 in der gemeinsam mit Akram Khan entwickelten Produktion ›in-i‹, die um die Welt tourte, arbeitet musikalisch mit dem Pianisten Alexandre Tharaud zusammen und malt. Die Drei sucht die Bühne; die Vier sucht den eigenen Ausdruck. Bei ihr greifen beide ineinander, ohne dass eine Kunstform die andere bloß verlängert.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Das Werk: das Gesicht, das zuhört</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Was Binoche fachlich einzigartig macht, ist ein Spiel, das fast ohne Behauptung auskommt. In ›Drei Farben: Blau‹ (1993) spielt sie Julie, die nach dem Unfalltod von Mann und Tochter alle Bindungen kappen will; der Film trägt über lange Strecken ihr Gesicht, ihre Stille und die Weigerung zu erzählen. In ›Der englische Patient‹ (1996) verkörpert sie die Krankenschwester Hana, die sich in einem zerstörten Landhaus um einen Schwerverbrannten kümmert, und bringt eine ruhige, zugewandte Aufmerksamkeit auf die Leinwand, für die sie den Oscar erhielt. Für ›Chocolat‹ (2000) wurde sie erneut für den Oscar nominiert. In ›Certified Copy‹ (2010) führt sie in Französisch, Englisch und Italienisch ein Gespräch mit einem Fremden, in dem sich bis zuletzt nicht entscheiden lässt, ob die beiden einander gerade erst begegnet sind oder seit Jahrzehnten verheiratet waren; das Spiel muss zwei Wahrheiten gleichzeitig tragen.</p>
+          <p class="vb-intro">Hinzu kommen Arbeiten wie ›Clouds of Sils Maria‹ (2014) von Olivier Assayas und ›La Passion de Dodin Bouffant‹ (englischer Titel: ›The Taste of Things‹) von 2023, der im Wettbewerb von Cannes lief und in dem Kochen und Zuneigung zu einer gemeinsamen Sprache werden. Binoche arbeitet seit Jahrzehnten mit den Regisseurinnen und Regisseuren, die das europäische Autorenkino prägen, und gibt ihnen, was sie braucht: Sie macht aus einer Figur eine Frage, keine Antwort.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Licht und Schatten der sozialen Drei mit Viererflügel</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Das Licht dieser Kombination zeigt sich bei Binoche in der Verbindung von Spitzenposition und Verletzlichkeit: Sie nutzt ihren Rang, um sich weiter auszusetzen, statt ihn zu verwalten. Das erklärt auch die Wechsel zwischen Autorenkino, Serie, Theater, Tanz und Malerei: Die Drei misst sich in vielen Feldern, die Vier will in jedem etwas Eigenes sagen.</p>
+          <p class="vb-intro">Der Schatten der Drei bleibt als Frage bestehen: Wer seinen Wert aus der Anerkennung der Besten bezieht, hat immer ein nächstes Urteil vor sich, auch dann, wenn er selbst längst zu den Urteilenden gehört. Die Vier gibt dem einen Ton von Sehnsucht, nach dem, was Preise nicht erreichen. Diese Lesart ist eine Einordnung aus öffentlich bekannten Fakten, keine Aussage über das Innenleben der Person.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallelen im selben Subtyp</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Eine verwandte Linie zeigt Sonoya Mizuno (SO3w4): Auch sie bewegt sich durch die angesehensten Häuser ihres Fachs, von der Royal Ballet School bis zu Alex Garland, und trägt eine eigene Auseinandersetzung mit Zugehörigkeit in die Rollen. Bei Binoche ist daraus die ganze Laufbahn geworden: erst Mitglied im Kreis der Besten, dann Stimme in dessen Jury.</p>
+          ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+          ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+          ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+        </blockquote>
+
+        ${relatedLinks([
+          {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+          {route:"subtype/so3", label:"SO3 – Der Gepard: Subtyp-Profil"},
+          {route:"beruehmte-sonoya-mizuno", label:"Porträt: Sonoya Mizuno (SO3w4)"},
+          {route:"beruehmte-sarah-paulson", label:"Porträt: Sarah Paulson (SO3w4)"},
+          {route:"beruehmte-bella-thorne", label:"Porträt: Bella Thorne (SO3w4)"},
+          {route:"beruehmte-karl-lagerfeld", label:"Porträt: Karl Lagerfeld (SO3w4)"},
+        ])}
+      </div>
+    </div>
+  `);
+}

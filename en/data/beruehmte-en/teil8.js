@@ -3308,3 +3308,69 @@ export function oliverReedPortraitPage() {
     </div>
   `);
 }
+
+export function julietteBinochePortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-juliette-binoche-portrait.jpg" alt="Juliette Binoche – Portrait" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Juliette Binoche</p>
+        <p class="krim-portrait-typ">SO3w4 &middot; Social Type 3 with a Four Wing</p>
+        <p class="krim-portrait-subtitle">Actress, Dancer and Painter, born 1964 &ndash; Animal equivalent: Cheetah</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. The Cheetah Who Was Born at Cannes</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The <strong>cheetah</strong> does not stay behind in the pack; it looks for the open ground where it can be seen. Juliette Binoche was born in Paris on 9 March 1964, the daughter of Jean-Marie Binoche, a director, actor and sculptor, and Monique Stalens, a teacher, director and actress. Her parents separated when she was four; she grew up close to art and theatre and spent part of her schooling at a provincial boarding school. In the early 1980s she toured France, Belgium and Switzerland with a theatre troupe under the stage name &lsquo;Juliette Adrienne&rsquo;, and her training includes the Conservatoire national supérieur d'art dramatique in Paris.</p>
+          <p class="vb-intro">Her first film role, in &lsquo;Liberty Belle&rsquo; (1983), took two days of shooting and was enough to settle her choice of profession. In 1985 André Téchiné's &lsquo;Rendez-vous&rsquo;, with the 21-year-old in the lead, premiered at Cannes; the film won the festival's prize for best director, and Binoche became its darling. She herself has often said that she was, in a sense, born at Cannes.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. The Social Three: Examined by the Best, Later a Standard-Setter Herself</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">According to Naranjo, the <strong>social Three (SO3)</strong> seeks standing within a group that itself serves as the measure: not the wide audience, but the verdict of the best in one's own field. In Binoche this line is almost textbook. In 1993 she won the Coppa Volpi for best actress in Venice and in 1994 the César for Krzysztof Kieślowski's &lsquo;Three Colours: Blue&rsquo;. In 1997 &lsquo;The English Patient&rsquo; brought her the Oscar for best supporting actress, the BAFTA and the Silver Bear at the Berlinale. In 2010 she won the best actress prize at Cannes for Abbas Kiarostami's &lsquo;Certified Copy&rsquo;, making her the first actress to win the leading-actress awards at all three major European festivals: Berlin, Cannes and Venice.</p>
+          <p class="vb-intro">What stands out is where the career led afterwards: from being judged to judging. In 2019 she presided over the Berlinale jury, in 2024 she became president of the European Film Academy, and in 2025 she chaired the jury at Cannes, forty years after her first walk up the festival steps. Announcing her appointment she spoke of privilege, responsibility and &lsquo;the absolute need for humility&rsquo;. For the social Three this is a fitting picture: recognition comes from the circle that sets the standards of the profession itself, and whoever stays in that circle long enough becomes part of its judgement.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. The Four Wing: The Truth of the Moment Instead of Virtuosity</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The <strong>Four Wing</strong> gives the social Three depth and a pull toward what is real. When she was named jury president, Cannes described her as an actress who does not seek virtuosity but trusts emotion and the elusive truth of the moment. That fits her own remark about working on a role: &lsquo;Every time it has to be scary.&rsquo; This is the Four dressed as a Three: whoever shows herself without protection risks falling in front of the best, and that very risk creates the effect.</p>
+          <p class="vb-intro">Her curiosity can be read the same way. Besides film, Binoche works in the theatre (among others with Ivo van Hove), has toured the world since 2008 in &lsquo;in-i&rsquo;, a dance production developed with Akram Khan, collaborates musically with the pianist Alexandre Tharaud, and paints. The Three looks for the stage; the Four looks for personal expression. In her the two interlock without one art form merely extending the other.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. The Work: The Face That Listens</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">What makes Binoche professionally unique is acting that gets by almost without assertion. In &lsquo;Three Colours: Blue&rsquo; (1993) she plays Julie, who wants to cut every tie after her husband and daughter die in an accident; for long stretches the film rests on her face, her silence and her refusal to explain. In &lsquo;The English Patient&rsquo; (1996) she embodies the nurse Hana, who tends a badly burned man in a ruined villa, and brings a calm, attentive presence to the screen for which she received the Oscar. For &lsquo;Chocolat&rsquo; (2000) she was nominated for the Oscar again. In &lsquo;Certified Copy&rsquo; (2010) she conducts a conversation in French, English and Italian with a stranger in which it remains undecidable until the end whether the two have just met or have been married for decades; the performance has to carry two truths at once.</p>
+          <p class="vb-intro">Further work includes &lsquo;Clouds of Sils Maria&rsquo; (2014) by Olivier Assayas and &lsquo;La Passion de Dodin Bouffant&rsquo; (English title: &lsquo;The Taste of Things&rsquo;), shown in competition at Cannes in 2023, in which cooking and affection become one shared language. For decades Binoche has worked with the directors who shape European auteur cinema, and she gives them what they need: she turns a character into a question, not an answer.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Light and Shadow of the Social Three with a Four Wing</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The light of this combination shows in Binoche as top rank joined to vulnerability: she uses her standing to expose herself further rather than to manage it. That also explains the shifts between auteur cinema, series, theatre, dance and painting: the Three measures itself in many fields, the Four wants to say something of its own in each.</p>
+          <p class="vb-intro">The Three's shadow remains as a question: whoever draws worth from the recognition of the best always has the next verdict ahead, even when she has long belonged to those who judge. The Four adds a note of longing for what prizes cannot reach. This reading is an interpretation from publicly known facts, not a statement about the person's inner life.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallels Within the Same Subtype</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">A related line appears in Sonoya Mizuno (SO3w4): she too moves through the most respected houses of her field, from the Royal Ballet School to Alex Garland, and brings her own reckoning with belonging into her roles. With Binoche this has become the whole career: first a member of the circle of the best, then a voice on its jury.</p>
+          ${bookTip("wer-du-wirklich-bist-band-1", "The nine types in depth &ndash; protective patterns, passions, and the path to essence.", "Who You Really Are &ndash; Volume 1")}
+          ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 subtypes: passions, protective strategies, and paths to healing from therapeutic practice.", "The Hidden Dynamics of the 27 Subtypes")}
+          ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 character profiles compared &ndash; how the subtypes of the same type differ from one another.", "The 27 Personalities of the Enneagram")}
+        </blockquote>
+
+        ${relatedLinks([
+          {route:"beruehmte-persoenlichkeiten", label:"All Famous Personalities"},
+          {route:"subtype/so3", label:"SO3 &ndash; The Cheetah: Subtype Profile"},
+          {route:"beruehmte-sonoya-mizuno", label:"Portrait: Sonoya Mizuno (SO3w4)"},
+          {route:"beruehmte-sarah-paulson", label:"Portrait: Sarah Paulson (SO3w4)"},
+          {route:"beruehmte-bella-thorne", label:"Portrait: Bella Thorne (SO3w4)"},
+          {route:"beruehmte-karl-lagerfeld", label:"Portrait: Karl Lagerfeld (SO3w4)"},
+        ])}
+      </div>
+    </div>
+  `);
+}

@@ -11,7 +11,7 @@ _LAZY_DATA.beziehungen = { spec: "../data/beziehungspaarungen.js", assign: m => 
 import { DIFFERENZIERUNGEN } from "../data/differenzierungen.js?v=5";
 let SITUATIONSKOMPASS = null;
 _LAZY_DATA.situationskompass = { spec: "../data/situationskompass.js", assign: m => { SITUATIONSKOMPASS = m.SITUATIONSKOMPASS; } };
-import { registerEntries, registerEntriesEN } from "../data/register.js?v=556";
+import { registerEntries, registerEntriesEN } from "../data/register.js?v=557";
 import { psychogrammErklaerung, psychogrammDaten } from "../data/psychogramme-erklaerung.js?v=3";
 import { TIERENTSPRECHUNGEN_EN as TIERENTSPRECHUNGEN } from "../data/tierentsprechungen_en.js?v=1";
 import { VERHALTEN_EN as VERHALTEN } from "../data/verhalten_en.js?v=1";
@@ -518,6 +518,7 @@ const kurtGeorgKiesingerPortraitPage = () => _lazyPage("./data/beruehmte-en/teil
 const lindaEvansPortraitPage = () => _lazyPage("./data/beruehmte-en/teil8.js", "lindaEvansPortraitPage");
 const marcelReichRanickiPortraitPage = () => _lazyPage("./data/beruehmte-en/teil8.js", "marcelReichRanickiPortraitPage");
 const sonoyaMizunoPortraitPage = () => _lazyPage("./data/beruehmte-en/teil8.js", "sonoyaMizunoPortraitPage");
+const julietteBinochePortraitPage = () => _lazyPage("./data/beruehmte-en/teil8.js", "julietteBinochePortraitPage");
 const herfriedMuenklerPortraitPage = () => _lazyPage("./data/beruehmte-en/teil8.js", "herfriedMuenklerPortraitPage");
 const mariaCallasPortraitPage = () => _lazyPage("./data/beruehmte-en/teil8.js", "mariaCallasPortraitPage");
 const henryShukmanPortraitPage = () => _lazyPage("./data/beruehmte-en/teil8.js", "henryShukmanPortraitPage");
@@ -3889,6 +3890,10 @@ const BERUEHMT_PORTRAITS = [
     heading:"Sonoya Mizuno – Social Type 3",
     teaser:"SO3w4 · born 1986. Actress (“Ex Machina”, “House of the Dragon”) and ballet dancer, Royal Ballet School graduate. The cheetah with a Four Wing: recognition within the most demanding circles, paired with a genuine reckoning with her own sense of difference.",
     land:"UK/Japan", tags:["Schauspiel","Tanz"], gender:"f"},
+  { route:"beruehmte-juliette-binoche", name:"Juliette Binoche", added:"2026-12-28", subtyp:"SO3w4",
+    heading:"Juliette Binoche – Social Type 3",
+    teaser:"SO3w4 · born 1964. Actress (“Three Colours: Blue”, “The English Patient”), dancer and painter, Oscar winner and the first actress to win the leading-actress prizes at Berlin, Cannes and Venice. The cheetah with a Four Wing: from being judged to chairing the jury, carried by the truth of the moment.",
+    land:"France", tags:["Schauspiel","Tanz"], gender:"f"},
 { route:"beruehmte-karl-lagerfeld", name:"Karl Lagerfeld", added:"2026-07-20", subtyp:"SO3w4",
     heading:"Karl Lagerfeld – Social Type 3",
     teaser:"SO3w4 · 1933–2019. Fashion icon, creative director of Chanel and Fendi. The cheetah who transformed himself into a symbol - and behind it lived a life of books, aesthetics and hidden depth.",
@@ -49063,6 +49068,7 @@ function subtypeSchaubilderPage() {
       "beruehmte-pharrell-williams": pharrellWilliamsPortraitPage,
       "beruehmte-bella-thorne": bellaThornePage,
       "beruehmte-sonoya-mizuno": sonoyaMizunoPortraitPage,
+      "beruehmte-juliette-binoche": julietteBinochePortraitPage,
       "beruehmte-adele-neuhauser": adeleNeuhauserPortraitPage,
       "beruehmte-sterling-north": sterlingNorthPortraitPage,
       "beruehmte-william-shakespeare": williamShakespearePortraitPage,
