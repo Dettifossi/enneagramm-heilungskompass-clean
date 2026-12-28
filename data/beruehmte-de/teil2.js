@@ -3368,3 +3368,70 @@ export function marisaBurgerPortraitPage() {
     </div>
   `);
 }
+
+export function olafScholzPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-olaf-scholz-portrait.jpg" alt="Olaf Scholz – Porträt" class="krim-portrait-img" loading="lazy" onerror="this.onerror=null;this.src='/assets/portraits/beruehmte-olaf-scholz-portrait.jpg'" />
+        </div>
+        <p class="krim-portrait-name">Olaf Scholz</p>
+        <p class="krim-portrait-typ">SO9w1 &middot; Sozialer Typ 9 mit Einserflügel</p>
+        <p class="krim-portrait-subtitle">Deutscher Politiker (SPD), Bundeskanzler 2021–2025, geb. 1958 &ndash; Tierentsprechung: Büffel</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Der Büffel, der die Herde zusammenhält</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Büffel läuft selten voran, aber wo er steht, bleibt die Herde beisammen. Seine Ruhe ist keine Trägheit, sondern eine Form von Führung durch Standfestigkeit. Das ist das Bild der sozialen Neun, die eine Gemeinschaft trägt, ohne sich in den Vordergrund zu drängen.</p>
+          <p class="vb-intro">Olaf Scholz wurde am 14. Juni 1958 in Osnabrück geboren und wuchs in Hamburg-Rahlstedt auf, wo er 1977 das Abitur ablegte. Schon 1975 trat er in die SPD ein, studierte von 1978 bis 1984 Rechtswissenschaft in Hamburg, leistete Zivildienst in einer staatlichen Pflegeeinrichtung und arbeitete ab 1985 als Rechtsanwalt, später als Fachanwalt für Arbeitsrecht. Von 1998 bis 2001 saß er erstmals im Bundestag, war 2001 kurz Innensenator in Hamburg, wurde 2002 SPD-Generalsekretär unter Gerhard Schröder und war von 2007 bis 2009 Bundesminister für Arbeit und Soziales. Von 2011 bis 2018 regierte er als Erster Bürgermeister Hamburg, anschließend war er Bundesfinanzminister und Vizekanzler im Kabinett Merkel. Von Dezember 2021 bis Mai 2025 war er Bundeskanzler an der Spitze der ersten Ampelkoalition aus SPD, Grünen und FDP auf Bundesebene. Seither gehört er dem Bundestag als Abgeordneter für Potsdam an.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Die soziale Neun: Politik als Teilhabe am Ganzen</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Die <strong>soziale Neun (SO9)</strong> findet nach Naranjo ihre Identität im Dazugehören und Mitwirken: Sie ist weniger Einzelkämpferin als Teil eines Gefüges, das sie stützt. Eine Parteilaufbahn, die mit dem Eintritt als Siebzehnjähriger beginnt und über den Hamburger Landesverband, das Generalsekretariat und den stellvertretenden Parteivorsitz bis ins Kanzleramt reicht, ist ein besonders klares Beispiel für diese Verankerung. Scholz hat seine Karriere fast durchgehend innerhalb der Strukturen seiner Partei und der Regierungen gemacht, in denen sie beteiligt war.</p>
+          <p class="vb-intro">Dazu passt, dass er in seinen Ämtern wiederholt als Vermittler und Verwalter von Koalitionen tätig war: in der Großen Koalition als Finanzminister, in Hamburg als Regierungschef, erst mit absoluter Mehrheit, später in einer Koalition mit den Grünen, und im Bund an der Spitze eines Dreierbündnisses, das drei sehr verschiedene Parteien zusammenführen musste. Die Fähigkeit, eine Gruppe auszuhalten und zusammenzuhalten, ist das Kernthema der sozialen Neun.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Der Einserflügel: Akten, Zahlen und Haltung</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der <strong>Einserflügel</strong> gibt der Neun Ordnung, Sachlichkeit und den Anspruch, es richtig zu machen. Bei Scholz zeigt er sich im nüchternen, präzisen Auftreten, in der juristischen Prägung, im Fachanwalt für Arbeitsrecht und in der Arbeitsweise, die ihm den Ruf des gründlich vorbereiteten Aktenmenschen eintrug. Sein knapper, stark kontrollierter Redestil brachte ihm schon als Generalsekretär den Spitznamen ›Scholzomat‹ ein: Er sagt nur, was er abgewogen hat.</p>
+          <p class="vb-intro">Die Einser-Seite der Neun zeigt sich auch darin, dass Gelassenheit hier auf Pflichtbewusstsein beruht. Der hanseatische Ton, Verlässlichkeit vor Auftritt, passt zu einer Neun, die ihre Ruhe aus Ordnung bezieht.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Die Substanz: Krisen verwalten, Koalitionen führen</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Als Finanzminister stand Scholz in der Pandemie vor der Aufgabe, in kurzer Zeit große Hilfspakete für Wirtschaft und Beschäftigte zu organisieren. Als Kanzler regierte er von Beginn an unter Krisenbedingungen: Wenige Wochen nach dem russischen Angriff auf die Ukraine sprach er am 27. Februar 2022 im Bundestag von einer ›Zeitenwende‹ und kündigte ein Sondervermögen für die Bundeswehr an. Die Energiekrise und die Frage der Waffenlieferungen an die Ukraine bestimmten die folgenden Jahre. Die Koalition zerbrach im November 2024; nach verlorener Vertrauensfrage und der Bundestagswahl im Februar 2025, bei der die SPD 16,4 Prozent erreichte, endete seine Amtszeit im Mai 2025.</p>
+          <p class="vb-intro">Bemerkenswert ist, was danach geschah: Scholz zog sich nicht zurück, sondern blieb als einfacher Abgeordneter im Bundestag, wie vor ihm Helmut Kohl. Die soziale Neun bleibt im Gefüge, auch wenn die Rolle kleiner wird.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Licht und Schatten der sozialen Neun mit Einserflügel</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Die Stärke liegt in der Beständigkeit: Scholz hielt über Jahrzehnte Ämter, in denen es darauf ankam, Konflikte nicht eskalieren zu lassen und Mehrheiten zu sichern. Ruhe, Sachlichkeit und Ausdauer sind die Kehrseite der Neun, die sich nicht aus der Fassung bringen lässt.</p>
+          <p class="vb-intro">Zum selben Muster gehört ein Schatten, den auch Beobachter beschrieben haben: Wer Spannungen eher dämpft als ausspricht, wirkt nach außen schwer greifbar. Der knappe, wenig emotionale Ton stand in der öffentlichen Debatte oft im Mittelpunkt, ebenso der Eindruck, Entscheidungen würden eher abgewogen als erklärt. Das lässt sich als typische Neunen-Neigung lesen, die Mitte zu halten und innere Positionen zurückzuhalten, statt sie zuzuspitzen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Drei Gesichter der Neun im Kanzleramt: Scholz, Merkel und Erhard</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Mit <a href="javascript:void(0)" data-route="beruehmte-ludwig-erhard">Ludwig Erhard</a> (SE9w1) verbindet Scholz der Einserflügel: Beide sind Neunen mit Sinn für Sachlichkeit und Ordnung, Erhard als Wirtschaftsminister und Kanzler auf dem Feld der Wirtschaftspolitik, Scholz als Jurist und Finanzpolitiker.</p>
+          <p class="vb-intro">Sein direkter Vorgänger im Amt, <a href="javascript:void(0)" data-route="beruehmte-angela-merkel">Angela Merkel</a> (SE9w8), ist als anderer Neunen-Typ ein aufschlussreiches Gegenbild: Bei ihr trägt der Achterflügel die Durchsetzungskraft, die selbsterhaltende Neun verlässt sich auf Sicherheit und Abwarten, während bei Scholz die soziale Neun das Gefüge der Partei und der Koalition in den Mittelpunkt stellt.</p>
+          ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+          ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+          ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+        </blockquote>
+
+      </div>
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/so9", label:"SO9 – Der Büffel: Subtyp-Profil"},
+        {route:"lebensmusterkompass/so9", label:"Lebensmusterkompass: SO9 – Büffel"},
+        {route:"beruehmte-ludwig-erhard", label:"Porträt: Ludwig Erhard (SE9w1) – Bundeskanzler, anderer Subtyp"},
+        {route:"beruehmte-angela-merkel", label:"Porträt: Angela Merkel (SE9w8) – Bundeskanzlerin, andere Neun"},
+        {route:"beruehmte-jens-riewa", label:"Porträt: Jens Riewa (SO9w1) – derselbe Subtyp"},
+      ])}
+    </div>
+  `);
+}

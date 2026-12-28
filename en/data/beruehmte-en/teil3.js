@@ -3251,3 +3251,70 @@ export function igorJefticPortraitPage() {
     </div>
   `);
 }
+
+export function olafScholzPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Famous Personalities")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-olaf-scholz-portrait.jpg" alt="Olaf Scholz – portrait" class="krim-portrait-img" loading="lazy" onerror="this.onerror=null;this.src='/assets/portraits/beruehmte-olaf-scholz-portrait.jpg'" />
+        </div>
+        <p class="krim-portrait-name">Olaf Scholz</p>
+        <p class="krim-portrait-typ">SO9w1 &middot; Social Type 9 with a One-Wing</p>
+        <p class="krim-portrait-subtitle">German politician (SPD), Chancellor 2021&ndash;2025, b. 1958 &ndash; Animal match: Buffalo</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. The Buffalo That Keeps the Herd Together</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The buffalo rarely runs at the front, but where it stands, the herd stays together. Its calm is not inertia but a form of leadership through steadiness. That is the image of the social Nine, who carries a community without pushing into the foreground.</p>
+          <p class="vb-intro">Olaf Scholz was born on 14 June 1958 in Osnabr&uuml;ck and grew up in Hamburg-Rahlstedt, where he took his Abitur in 1977. He joined the SPD as early as 1975, studied law in Hamburg from 1978 to 1984, did his civilian service in a state care facility and worked as a lawyer from 1985, later as a specialist in labour law. He first sat in the Bundestag from 1998 to 2001, was briefly Hamburg&rsquo;s interior senator in 2001, became SPD general secretary under Gerhard Schr&ouml;der in 2002 and served as Federal Minister of Labour and Social Affairs from 2007 to 2009. From 2011 to 2018 he governed Hamburg as First Mayor, then served as Federal Minister of Finance and Vice Chancellor in Merkel&rsquo;s cabinet. From December 2021 to May 2025 he was Chancellor, heading the first federal &ldquo;traffic light&rdquo; coalition of the SPD, the Greens and the FDP. Since then he has remained in the Bundestag as a member for Potsdam.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. The Social Nine: Politics as Belonging to the Whole</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The <strong>social Nine (SO9)</strong> finds identity, according to Naranjo, in belonging and taking part: less a lone fighter than a member of a structure that supports it. A party career that begins with joining at seventeen and runs through the Hamburg state party, the general secretaryship and the deputy chairmanship all the way to the Chancellery is a particularly clear example of this rootedness. Scholz made his career almost entirely within the structures of his party and the governments it belonged to.</p>
+          <p class="vb-intro">It fits that he repeatedly worked as a mediator and manager of coalitions: as finance minister in the grand coalition, as head of government in Hamburg, first with an absolute majority and later in a coalition with the Greens, and at federal level at the head of a three-party alliance that had to unite three very different parties. The ability to endure a group and hold it together is the core theme of the social Nine.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. The One-Wing: Files, Figures and Bearing</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The <strong>One-wing</strong> gives the Nine order, objectivity and the wish to do things properly. In Scholz it shows in a sober, precise manner, in his legal training, in his work as a labour-law specialist and in a working style that earned him a reputation as a thoroughly prepared man of the files. His terse, tightly controlled way of speaking earned him the nickname &lsquo;Scholzomat&rsquo; as general secretary: he says only what he has weighed.</p>
+          <p class="vb-intro">The One side of the Nine also shows in the way composure rests on a sense of duty. The Hanseatic tone, reliability before performance, suits a Nine who draws calm from order.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. The Substance: Managing Crises, Leading Coalitions</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">As finance minister during the pandemic, Scholz had to organise large aid packages for businesses and employees within a short time. As Chancellor he governed under crisis conditions from the start: a few days after Russia&rsquo;s attack on Ukraine he spoke in the Bundestag on 27 February 2022 of a &lsquo;Zeitenwende&rsquo; (turning point) and announced a special fund for the Bundeswehr. The energy crisis and the question of arms deliveries to Ukraine shaped the following years. The coalition collapsed in November 2024; after a lost confidence vote and the federal election of February 2025, in which the SPD won 16.4 per cent, his term ended in May 2025.</p>
+          <p class="vb-intro">What happened next is notable: Scholz did not withdraw but stayed on as an ordinary member of the Bundestag, as Helmut Kohl had done before him. The social Nine stays within the structure even when the role gets smaller.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Light and Shadow of the Social Nine with a One-Wing</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The strength lies in constancy: for decades Scholz held offices in which the point was to keep conflicts from escalating and to secure majorities. Calm, objectivity and endurance are the other side of a Nine who is not easily thrown.</p>
+          <p class="vb-intro">The same pattern carries a shadow that observers have also described: someone who dampens tensions rather than voicing them can seem hard to pin down. His terse, unemotional tone was often at the centre of public debate, as was the impression that decisions were weighed rather than explained. This can be read as a typical Nine tendency to hold the middle and keep inner positions back instead of sharpening them.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Three Faces of the Nine in the Chancellery: Scholz, Merkel and Erhard</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">What links Scholz with <a href="javascript:void(0)" data-route="beruehmte-ludwig-erhard">Ludwig Erhard</a> (SE9w1) is the One-wing: both are Nines with a feeling for objectivity and order, Erhard as economics minister and Chancellor in economic policy, Scholz as a lawyer and finance politician.</p>
+          <p class="vb-intro">His direct predecessor, <a href="javascript:void(0)" data-route="beruehmte-angela-merkel">Angela Merkel</a> (SE9w8), is an instructive counter-image as a different Nine: in her the Eight-wing carries the assertiveness, and the self-preservation Nine relies on security and waiting, whereas in Scholz the social Nine puts the fabric of the party and the coalition at the centre.</p>
+          ${bookTip("wer-du-wirklich-bist-band-1", "The nine types in their depth – defense patterns, passions, and the path to essence.", "Wer du wirklich bist – Band 1")}
+          ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 subtypes: passions, protective strategies, and paths to healing from therapeutic practice.", "Die verborgene Dynamik der 27 Subtypen")}
+          ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 personalities, 27 inner logics &ndash; the handbook for precise self- and other-awareness in the Enneagram.", "Die 27 Persönlichkeiten des Enneagramms")}
+        </blockquote>
+
+      </div>
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"All Famous Personalities"},
+        {route:"subtype/so9", label:"SO9 – The Buffalo: Subtype Profile"},
+        {route:"lebensmusterkompass/so9", label:"Life Pattern Compass: SO9 – Buffalo"},
+        {route:"beruehmte-ludwig-erhard", label:"Portrait: Ludwig Erhard (SE9w1) – Chancellor, different subtype"},
+        {route:"beruehmte-angela-merkel", label:"Portrait: Angela Merkel (SE9w8) – Chancellor, a different Nine"},
+        {route:"beruehmte-jens-riewa", label:"Portrait: Jens Riewa (SO9w1) – same subtype"},
+      ])}
+    </div>
+  `);
+}
