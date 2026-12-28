@@ -3221,3 +3221,69 @@ export function ottoWaalkesPortraitPage() {
     </div>
   `);
 }
+
+export function dietherKrebsPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-diether-krebs-portrait.jpg" alt="Diether Krebs – Porträt" class="krim-portrait-img" loading="lazy" onerror="this.onerror=null;this.src='/assets/portraits/beruehmte-diether-krebs-portrait.jpg'" />
+        </div>
+        <p class="krim-portrait-name">Diether Krebs</p>
+        <p class="krim-portrait-typ">SO9w1 &middot; Sozialer Typ 9 mit Einserflügel</p>
+        <p class="krim-portrait-subtitle">Deutscher Schauspieler und Komiker, 1947&ndash;2000 &ndash; Tierentsprechung: Büffel</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Der Büffel, der in vielen Rollen zu Hause ist</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Büffel gehört zur Herde und bewegt sich doch frei in ihr. Er kann sich anpassen, ohne sich zu verlieren, und er bleibt vertraut, auch wenn er sich verwandelt. Das ist das Bild der sozialen Neun, die in der Gemeinschaft ihren Platz findet und aus diesem Platz heraus wirkt.</p>
+          <p class="vb-intro">Diether Krebs wurde am 11. August 1947 in Essen geboren. Seine Eltern führten dort ein Schreibwarengeschäft, sein Patenonkel war der Rechtsanwalt und SPD-Politiker Diether Posser. Erste Bühnenerfahrung sammelte er in der Schule am Humboldt-Gymnasium, später ließ er sich an der Folkwang-Hochschule in Essen zum Schauspieler ausbilden und trat zuerst am Stadttheater Oberhausen auf. Der Durchbruch kam im Fernsehen: In ›Ein Herz und eine Seele‹ spielte er Mitte der Siebzigerjahre den Schwiegersohn des ›Ekel Alfred‹. Es folgten das ZDF-Format ›SOKO 5113‹ und eine einzelne Folge als ›Tatort‹-Kommissar. Mit Sketch-Serien wurde er zum Fernsehstar: ›Sketchup‹ (1984–1986), ›Rudis Tagesshow‹ in den Achtzigerjahren und ›Voll daneben‹ um 1990. Er starb am 4. Januar 2000 mit 52 Jahren in Hamburg.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Die soziale Neun: Der Partner im Ensemble</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Die <strong>soziale Neun (SO9)</strong> findet nach Naranjo ihre Identität in der Teilhabe. Krebs steht dafür in zweierlei Weise: Erstens war er ein ausgesprochener Ensemblespieler, dessen Sketche vom Zusammenspiel lebten, mit Beatrice Richter und später mit Iris Berben, die ihn Jahre später als ihren kongenialen Partner beschrieb. Zweitens verschwand er in seinen Figuren: Er spielte in ›Sketchup‹ eine ganze Galerie unterschiedlicher Typen, vom Spießer bis zum Spinner, und bot dem Publikum immer wieder neue Spiegel des Alltags an.</p>
+          <p class="vb-intro">Dass ausgerechnet die Rolle des Schwiegersohns in einer Familienserie ihn bekannt machte, passt zum Muster: Er war der, der in einer Gruppe mit dabei ist und ihr die Pointe zuspielt.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Der Einserflügel: Perfektion hinter der Leichtigkeit</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der <strong>Einserflügel</strong> gibt der Neun Genauigkeit und den Anspruch, es richtig zu machen. Bei Krebs zeigt er sich im Handwerk hinter der Leichtigkeit: Er galt vielen als Workaholic und Perfektionist, der als Schauspieler, Sänger, Texter, Produzent und Regisseur arbeitete. Aus seiner Feder stammt unter anderem der Text von Herbert Grönemeyers ›Currywurst‹. Gerade die Komik des Alltags verlangt genaue Beobachtung, und diese Genauigkeit gehört zur Einser-Seite der Neun.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Die Substanz: Der Komiker, der den Alltag spiegelte</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Krebs hat die deutsche Fernsehunterhaltung der Achtzigerjahre geprägt. ›Sketchup‹ gilt bis heute als Meilenstein der Sketch-Comedy, mit hohen Einschaltquoten. Hinzu kamen Parodien wie ›Rudis Tagesshow‹, die Nachrichtensendungen auf die Schippe nahm. Als Musiker landete er 1991 mit dem ›Müsli-Martin‹ (›Ich bin der Martin, ne‹) einen Hit, und im Kino war er unter anderem in ›Go Trabi Go‹ (1991) und in ›Bang Boom Bang – Ein todsicheres Ding‹ (1999) zu sehen.</p>
+          <p class="vb-intro">Bemerkenswert ist seine Wandlungsfähigkeit: Er wechselte zwischen Familienserie, Krimi, Sketch und Kino, ohne an einem Fach zu kleben. Das ist die Beweglichkeit einer Neun, die sich in jede Gemeinschaft einfühlt.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Licht und Schatten der sozialen Neun mit Einserflügel</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Die Stärke liegt in der Verbindung von Wärme und Präzision. Krebs brachte das Publikum zum Lachen, ohne jemanden vorzuführen, und seine Figuren waren oft liebevolle Zerrbilder der Nachbarn und Kollegen, die jeder kennt.</p>
+          <p class="vb-intro">Der Schatten gehört zum selben Muster: Wer in vielen Rollen aufgeht und dabei mit hohem Anspruch arbeitet, kann sich leicht überfordern. Das Bild des Workaholics passt zu einer Neun mit starkem Einserflügel, die ihre eigenen Bedürfnisse hinter der Arbeit für die Gemeinschaft zurückstellt.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Drei Gesichter der Neun im deutschen Fernsehen: Krebs, Heck und Waalkes</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Mit <a href="javascript:void(0)" data-route="beruehmte-dieter-thomas-heck">Dieter Thomas Heck</a> (SO9w1) verbindet Krebs der Subtyp: Beide haben das Fernsehen der Bundesrepublik geprägt, Heck als Moderator, Krebs als Komiker, beide als vertraute Gesichter, die ein Millionenpublikum begleiteten.</p>
+          <p class="vb-intro">Als Gegenbild eignet sich <a href="javascript:void(0)" data-route="beruehmte-otto-waalkes">Otto Waalkes</a> (SO7w6): Auch er ist Komiker, aber als soziale Sieben lebt er von Einfällen, Tempo und dem Spiel mit der Gruppe als Publikum, während Krebs als soziale Neun in der Gruppe aufgeht und seine Pointen aus dem Zusammenspiel zieht.</p>
+          ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+          ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+          ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+        </blockquote>
+
+      </div>
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/so9", label:"SO9 – Der Büffel: Subtyp-Profil"},
+        {route:"lebensmusterkompass/so9", label:"Lebensmusterkompass: SO9 – Büffel"},
+        {route:"beruehmte-dieter-thomas-heck", label:"Porträt: Dieter Thomas Heck (SO9w1) – derselbe Subtyp"},
+        {route:"beruehmte-otto-waalkes", label:"Porträt: Otto Waalkes (SO7w6) – Komiker, anderer Subtyp"},
+        {route:"beruehmte-bill-murray", label:"Porträt: Bill Murray (SO9w1) – derselbe Subtyp, Komik im Ensemble"},
+      ])}
+    </div>
+  `);
+}

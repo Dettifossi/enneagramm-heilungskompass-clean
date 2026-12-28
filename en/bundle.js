@@ -11,7 +11,7 @@ _LAZY_DATA.beziehungen = { spec: "../data/beziehungspaarungen.js", assign: m => 
 import { DIFFERENZIERUNGEN } from "../data/differenzierungen.js?v=5";
 let SITUATIONSKOMPASS = null;
 _LAZY_DATA.situationskompass = { spec: "../data/situationskompass.js", assign: m => { SITUATIONSKOMPASS = m.SITUATIONSKOMPASS; } };
-import { registerEntries, registerEntriesEN } from "../data/register.js?v=559";
+import { registerEntries, registerEntriesEN } from "../data/register.js?v=560";
 import { psychogrammErklaerung, psychogrammDaten } from "../data/psychogramme-erklaerung.js?v=3";
 import { TIERENTSPRECHUNGEN_EN as TIERENTSPRECHUNGEN } from "../data/tierentsprechungen_en.js?v=1";
 import { VERHALTEN_EN as VERHALTEN } from "../data/verhalten_en.js?v=1";
@@ -521,6 +521,7 @@ const sonoyaMizunoPortraitPage = () => _lazyPage("./data/beruehmte-en/teil8.js",
 const julietteBinochePortraitPage = () => _lazyPage("./data/beruehmte-en/teil8.js", "julietteBinochePortraitPage");
 const olafScholzPortraitPage = () => _lazyPage("./data/beruehmte-en/teil3.js", "olafScholzPortraitPage");
 const billMurrayPortraitPage = () => _lazyPage("./data/beruehmte-en/teil6.js", "billMurrayPortraitPage");
+const dietherKrebsPortraitPage = () => _lazyPage("./data/beruehmte-en/teil1.js", "dietherKrebsPortraitPage");
 const herfriedMuenklerPortraitPage = () => _lazyPage("./data/beruehmte-en/teil8.js", "herfriedMuenklerPortraitPage");
 const mariaCallasPortraitPage = () => _lazyPage("./data/beruehmte-en/teil8.js", "mariaCallasPortraitPage");
 const henryShukmanPortraitPage = () => _lazyPage("./data/beruehmte-en/teil8.js", "henryShukmanPortraitPage");
@@ -3904,6 +3905,10 @@ const BERUEHMT_PORTRAITS = [
     heading:"Bill Murray \u2013 Social Type 9",
     teaser:"SO9w1 \u00b7 born 1950. American actor and comedian (\u201cGhostbusters\u201d, \u201cGroundhog Day\u201d, \u201cLost in Translation\u201d), Oscar nominee, Mark Twain Prize winner. The buffalo with a One-wing: dry composure, the ensemble instead of the spotlight. Animal match: Buffalo.",
     land:"USA", tags:["Schauspiel","Film"], gender:"m"},
+  { route:"beruehmte-diether-krebs", name:"Diether Krebs", added:"2026-12-28", subtyp:"SO9w1",
+    heading:"Diether Krebs \u2013 Social Type 9",
+    teaser:"SO9w1 \u00b7 1947\u20132000. German actor and comedian (\u201cEin Herz und eine Seele\u201d, \u201cSketchup\u201d, \u201cM\u00fcsli-Martin\u201d). The buffalo with a One-wing: the partner in the ensemble, versatile and perfectionist. Animal match: Buffalo.",
+    land:"Germany", tags:["Schauspiel","Medien"], gender:"m"},
 { route:"beruehmte-karl-lagerfeld", name:"Karl Lagerfeld", added:"2026-07-20", subtyp:"SO3w4",
     heading:"Karl Lagerfeld – Social Type 3",
     teaser:"SO3w4 · 1933–2019. Fashion icon, creative director of Chanel and Fendi. The cheetah who transformed himself into a symbol - and behind it lived a life of books, aesthetics and hidden depth.",
@@ -49081,6 +49086,7 @@ function subtypeSchaubilderPage() {
       "beruehmte-juliette-binoche": julietteBinochePortraitPage,
       "beruehmte-olaf-scholz": olafScholzPortraitPage,
       "beruehmte-bill-murray": billMurrayPortraitPage,
+      "beruehmte-diether-krebs": dietherKrebsPortraitPage,
       "beruehmte-adele-neuhauser": adeleNeuhauserPortraitPage,
       "beruehmte-sterling-north": sterlingNorthPortraitPage,
       "beruehmte-william-shakespeare": williamShakespearePortraitPage,

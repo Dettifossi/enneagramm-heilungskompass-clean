@@ -3327,3 +3327,69 @@ export function alexanderDudaPortraitPage() {
     </div>
   `);
 }
+
+export function dietherKrebsPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Famous Personalities")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-diether-krebs-portrait.jpg" alt="Diether Krebs – portrait" class="krim-portrait-img" loading="lazy" onerror="this.onerror=null;this.src='/assets/portraits/beruehmte-diether-krebs-portrait.jpg'" />
+        </div>
+        <p class="krim-portrait-name">Diether Krebs</p>
+        <p class="krim-portrait-typ">SO9w1 &middot; Social Type 9 with a One-Wing</p>
+        <p class="krim-portrait-subtitle">German actor and comedian, 1947&ndash;2000 &ndash; Animal match: Buffalo</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. The Buffalo at Home in Many Roles</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The buffalo belongs to the herd and yet moves freely within it. It can adapt without losing itself, and it stays familiar even as it transforms. That is the image of the social Nine, who finds a place in the community and works from that place.</p>
+          <p class="vb-intro">Diether Krebs was born on 11 August 1947 in Essen. His parents ran a stationery shop there, and his godfather was the lawyer and SPD politician Diether Posser. He gained his first stage experience at school, later trained as an actor at the Folkwang school in Essen and first performed at the Stadttheater Oberhausen. His breakthrough came on television: in the mid-1970s he played the son-in-law of &lsquo;Ekel Alfred&rsquo; in the sitcom &lsquo;Ein Herz und eine Seele&rsquo;. Then came the ZDF series &lsquo;SOKO 5113&rsquo; and a single episode as a &lsquo;Tatort&rsquo; detective. He became a television star with sketch series: &lsquo;Sketchup&rsquo; (1984&ndash;1986), &lsquo;Rudis Tagesshow&rsquo; in the 1980s and &lsquo;Voll daneben&rsquo; around 1990. He died in Hamburg on 4 January 2000, aged 52.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. The Social Nine: The Partner in the Ensemble</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The <strong>social Nine (SO9)</strong> finds identity, according to Naranjo, in participation. Krebs stands for that in two ways. First, he was a distinct ensemble player whose sketches lived on interplay, with Beatrice Richter and later with Iris Berben, who years afterwards described him as her congenial partner. Second, he disappeared into his characters: in &lsquo;Sketchup&rsquo; he played a whole gallery of different types, from the philistine to the crank, offering the audience ever new mirrors of everyday life.</p>
+          <p class="vb-intro">That it was the role of the son-in-law in a family series that made him known fits the pattern: he was the one who is part of a group and feeds it the punchline.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. The One-Wing: Perfection Behind the Lightness</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The <strong>One-wing</strong> gives the Nine precision and the wish to do things properly. In Krebs it shows in the craft behind the lightness: many regarded him as a workaholic and perfectionist who worked as actor, singer, lyricist, producer and director. Among other things, he wrote the lyrics of Herbert Gr&ouml;nemeyer&rsquo;s &lsquo;Currywurst&rsquo;. Everyday comedy demands exact observation, and this exactness belongs to the One side of the Nine.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. The Substance: The Comedian Who Mirrored Everyday Life</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Krebs shaped German television entertainment in the 1980s. &lsquo;Sketchup&rsquo; is still regarded as a milestone of sketch comedy, with high ratings. There were also parodies such as &lsquo;Rudis Tagesshow&rsquo;, which sent up news programmes. As a singer he had a hit in 1991 with &lsquo;M&uuml;sli-Martin&rsquo; (&lsquo;Ich bin der Martin, ne&rsquo;), and in cinema he appeared in &lsquo;Go Trabi Go&rsquo; (1991) and &lsquo;Bang Boom Bang&rsquo; (1999), among others.</p>
+          <p class="vb-intro">His versatility is remarkable: he moved between family series, crime drama, sketch and cinema without sticking to one field. That is the mobility of a Nine who attunes to every community.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Light and Shadow of the Social Nine with a One-Wing</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The strength lies in combining warmth and precision. Krebs made audiences laugh without exposing anyone, and his characters were often affectionate caricatures of the neighbours and colleagues everyone knows.</p>
+          <p class="vb-intro">The shadow belongs to the same pattern: someone who loses himself in many roles while working to high standards can easily overstretch. The picture of the workaholic fits a Nine with a strong One-wing who puts his own needs behind work for the community.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Three Faces of the Nine in German Television: Krebs, Heck and Waalkes</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">What links Krebs with <a href="javascript:void(0)" data-route="beruehmte-dieter-thomas-heck">Dieter Thomas Heck</a> (SO9w1) is the subtype: both shaped West German television, Heck as a presenter, Krebs as a comedian, both as familiar faces who accompanied millions of viewers.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-otto-waalkes">Otto Waalkes</a> (SO7w6) makes a fitting counter-image: he is a comedian too, but as a social Seven he lives on ideas, speed and playing with the group as an audience, whereas Krebs as a social Nine dissolves into the group and draws his punchlines from the interplay.</p>
+          ${bookTip("wer-du-wirklich-bist-band-1", "The nine types in their depth – defense patterns, passions, and the path to essence.", "Wer du wirklich bist – Band 1")}
+          ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 subtypes: passions, protective strategies, and paths to healing from therapeutic practice.", "Die verborgene Dynamik der 27 Subtypen")}
+          ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 personalities, 27 inner logics &ndash; the handbook for precise self- and other-awareness in the Enneagram.", "Die 27 Persönlichkeiten des Enneagramms")}
+        </blockquote>
+
+      </div>
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"All Famous Personalities"},
+        {route:"subtype/so9", label:"SO9 – The Buffalo: Subtype Profile"},
+        {route:"lebensmusterkompass/so9", label:"Life Pattern Compass: SO9 – Buffalo"},
+        {route:"beruehmte-dieter-thomas-heck", label:"Portrait: Dieter Thomas Heck (SO9w1) – same subtype"},
+        {route:"beruehmte-otto-waalkes", label:"Portrait: Otto Waalkes (SO7w6) – comedian, different subtype"},
+        {route:"beruehmte-bill-murray", label:"Portrait: Bill Murray (SO9w1) – same subtype, comedy in the ensemble"},
+      ])}
+    </div>
+  `);
+}
