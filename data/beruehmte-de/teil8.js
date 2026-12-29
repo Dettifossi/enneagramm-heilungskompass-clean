@@ -3347,3 +3347,70 @@ export function janJosefLiefersPortraitPage() {
     </div>
   `);
 }
+
+export function markWaschkePortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-mark-waschke-portrait.jpg" alt="Mark Waschke – Porträt" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Mark Waschke</p>
+        <p class="krim-portrait-typ">SO1w2 &middot; Sozialer Typ 1 mit Zweierflügel</p>
+        <p class="krim-portrait-subtitle">Schauspieler, geb. 1972 in Wattenscheid &ndash; Tierentsprechung: Gans</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Die Gans: wachsam für das Ganze</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Die <strong>Gans</strong> hält Wache für die Gemeinschaft und schlägt an, wenn etwas aus der Ordnung gerät. Mark Waschke wurde am 10. März 1972 in Wattenscheid geboren, heute ein Stadtteil von Bochum. Nach Angaben der Biografien spielte er zuerst im örtlichen Kindertheater und später in einer Laientheatergruppe. 1991 zog er nach Berlin und begann ein Philosophiestudium, das er zugunsten der Schauspielerei abbrach.</p>
+          <p class="vb-intro">Er studierte Schauspiel an der Hochschule für Schauspielkunst Ernst Busch in Berlin und gehörte von 1999 bis 2008 zum Ensemble der Berliner Schaubühne, wo er bis heute auf der Bühne steht. Bekannt wurde er einem breiten Publikum als Kommissar Robert Karow im Berliner ›Tatort‹, den er seit 2015 spielt, zunächst an der Seite von Meret Becker, später mit Corinna Harfouch.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Die soziale Eins: der Maßstab für die Gemeinschaft</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Claudio Naranjo benannte die soziale Eins mit ›Nicht-Anpassung‹, gemeint als Treue zum eigenen Maßstab auch gegen den Strom der Gruppe. Die soziale Eins fragt nicht nur, was richtig ist, sondern was für alle gelten sollte. Diese Haltung lässt sich in Waschkes Karow wiedererkennen, einem Ermittler, der Regeln und Menschen nach seinem eigenen, strengen Maßstab misst und dafür kaum Rücksicht auf Beliebtheit nimmt. Die FAZ beschrieb die Figur bei ihrem Start 2015 als arrogant und schwer zugänglich.</p>
+          <p class="vb-intro">Auch Waschkes eigener Umgang mit der Rolle passt zu diesem Muster: Wie er im Interview mit web.de sagte, überlegte er sich vor gut zehn Jahren sehr genau, ob er die Rolle annehmen sollte, weil man in Deutschland danach vor allem als ›Tatort‹-Kommissar wahrgenommen werde. Das ist die Gründlichkeit der Eins, die eine Entscheidung erst nach sorgfältiger Prüfung trifft.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Der Zweierflügel: Wärme im Ensemble</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der <strong>Zweierflügel (w2)</strong> mildert die Strenge der Eins durch Zuwendung zum Gegenüber. Bei Waschke zeigt sich das in der Arbeit im Ensemble, am Theater wie im Duo des Berliner ›Tatort‹. Über den Abschied von Meret Becker sagte er im selben Interview, er bedaure ihn sehr, könne ihn aber nachvollziehen, weil für sie eine Epoche zu Ende gewesen sei. Dieser Satz verbindet Bindung mit Respekt vor der Entscheidung der anderen, wie es für die Eins mit Zweierflügel typisch ist.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Das Werk: Schaubühne, Film, ›Tatort‹</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Für seine Hauptrolle in Juraj Herz&rsquo; Drama ›Habermann‹ (2010) erhielt Waschke den Bayerischen Filmpreis als bester Darsteller. Daneben stehen Fernsehfilme und Kinoproduktionen, darunter ›Tatort‹-Folgen schon vor Karow, sowie die Arbeit an der Schaubühne, von ›Unter Eis‹ (2004) bis ›Die Affen‹ (2020). Seit 2010 spricht er außerdem den Ermittler Nadir Taraki im ›Radio Tatort‹. Die Stuttgarter Zeitung nennt Identität ein Kernthema seiner Arbeit, in der Rolle des Karow wie im Privatleben.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Wut als Kraft: die Leidenschaft der Eins</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Die Leidenschaft der Eins ist der <strong>Zorn</strong>, oft unterdrückt und als Anspruch an sich und andere getarnt. Waschke geht damit ungewöhnlich offen um: Im Januar 2023 sagte er t-online zufolge, er empfinde sogar Wut als etwas Positives und Gefühle ließen sich nicht abstellen. Das entspricht dem Heilungsweg der Eins, den Zorn nicht zu verdrängen, sondern als Energie wahrzunehmen, die dann nicht mehr gegen andere gerichtet werden muss.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallelen im selben Subtyp: Michael Fassbender und Igor Jeftić</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-michael-fassbender">Michael Fassbender (SO1w2)</a> steht ebenfalls im selben Subtyp und mit demselben Flügel, ein Schauspieler, der seine Rollen mit großer Genauigkeit und Disziplin anlegt. <a href="javascript:void(0)" data-route="beruehmte-igor-jeftic">Igor Jeftić (SO1w2)</a> teilt als Fernsehdarsteller dasselbe Muster der verlässlichen, an einem inneren Maßstab orientierten Arbeit. Bei Waschke kommt die Bühne hinzu, auf der die Wachsamkeit der Gans in Spielhaltung übersetzt wird.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Was bleibt: ein Schauspieler mit Maßstab</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Was bleibt, ist ein Schauspieler, der zwischen Theater und Fernsehen seinen Maßstab hält und in einer populären Reihe eine unbequeme Figur trägt. Die Typisierung basiert auf dem Lebenslauf und auf dem Enneagramm-Profiling-System von David L. Rathmer, nicht auf Kenntnis seines Innenlebens.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/so1", label:"SO1 – Die Gans: Subtyp-Profil"},
+        {route:"beruehmte-michael-fassbender", label:"Porträt: Michael Fassbender (SO1w2)"},
+        {route:"beruehmte-igor-jeftic", label:"Porträt: Igor Jeftić (SO1w2)"},
+        {route:"lebensmusterkompass", label:"Lebensmusterkompass"},
+      ])}
+    </div>
+  `);
+}

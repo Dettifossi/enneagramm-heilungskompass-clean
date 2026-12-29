@@ -3354,3 +3354,70 @@ export function marisaBurgerPortraitPage() {
     </div>
   `);
 }
+
+export function markWaschkePortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Famous Personalities")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-mark-waschke-portrait.jpg" alt="Mark Waschke – Portrait" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Mark Waschke</p>
+        <p class="krim-portrait-typ">SO1w2 &middot; Social Type 1 with a Two-Wing</p>
+        <p class="krim-portrait-subtitle">Actor, b. 1972 in Wattenscheid &ndash; Animal correspondence: Goose</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. The Goose: Keeping Watch for the Whole</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The <strong>goose</strong> keeps watch for the community and raises the alarm when something falls out of order. Mark Waschke was born on 10 March 1972 in Wattenscheid, today a district of Bochum. According to biographies he first acted in the local children&rsquo;s theater and later in an amateur group. In 1991 he moved to Berlin and began studying philosophy, which he abandoned for acting.</p>
+          <p class="vb-intro">He trained at the Ernst Busch Academy of Dramatic Arts in Berlin and belonged to the ensemble of the Berlin Schaubühne from 1999 to 2008, where he still appears on stage. A broad audience knows him as Detective Robert Karow in the Berlin &lsquo;Tatort&rsquo;, a role he has played since 2015, first alongside Meret Becker, later with Corinna Harfouch.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. The Social One: the Standard for the Community</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Claudio Naranjo named the social One &lsquo;non-adaptability&rsquo;, meaning loyalty to one&rsquo;s own standard even against the current of the group. The social One asks not only what is right but what should apply to everyone. This attitude can be recognized in Waschke&rsquo;s Karow, an investigator who measures rules and people by his own strict standard and shows little concern for being liked. When the character launched in 2015, the FAZ described him as arrogant and hard to approach.</p>
+          <p class="vb-intro">Waschke&rsquo;s own approach to the role also fits this pattern: as he said in an interview with web.de, he thought very carefully about whether to accept it more than ten years ago, because in Germany one is afterwards seen mainly as the &lsquo;Tatort&rsquo; detective. This is the thoroughness of the One, who decides only after careful examination.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. The Two-Wing: Warmth in the Ensemble</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The <strong>Two-wing (w2)</strong> softens the One&rsquo;s strictness through attention to the other person. In Waschke this shows in ensemble work, on stage as in the duo of the Berlin &lsquo;Tatort&rsquo;. About Meret Becker&rsquo;s departure he said in the same interview that he regretted it very much but could understand it, because for her an era had ended. This sentence combines attachment with respect for the other&rsquo;s decision, as is typical for a One with a Two-wing.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. The Work: Schaubühne, Film, &lsquo;Tatort&rsquo;</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">For his lead role in Juraj Herz&rsquo;s drama &lsquo;Habermann&rsquo; (2010), Waschke won the Bavarian Film Award for best actor. Alongside it stand TV films and cinema productions, including &lsquo;Tatort&rsquo; episodes even before Karow, and his work at the Schaubühne, from &lsquo;Unter Eis&rsquo; (2004) to &lsquo;Die Affen&rsquo; (2020). Since 2010 he has also voiced the investigator Nadir Taraki in &lsquo;Radio Tatort&rsquo;. The Stuttgarter Zeitung calls identity a core theme of his work, in the role of Karow as in his private life.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Anger as Strength: the Passion of the One</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The passion of the One is <strong>anger</strong>, often suppressed and disguised as a demand on oneself and others. Waschke handles it unusually openly: in January 2023, according to t-online, he said he experiences even anger as something positive and that feelings cannot be switched off. This corresponds to the One&rsquo;s path of healing, not to suppress anger but to perceive it as energy that then no longer needs to be directed against others.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallels in the Same Subtype: Michael Fassbender and Igor Jeftić</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-michael-fassbender">Michael Fassbender (SO1w2)</a> shares subtype and wing, an actor who builds his roles with great precision and discipline. <a href="javascript:void(0)" data-route="beruehmte-igor-jeftic">Igor Jeftić (SO1w2)</a> shares, as a television actor, the same pattern of reliable work guided by an inner standard. In Waschke the stage is added, where the goose&rsquo;s watchfulness is translated into acting.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. What Remains: an Actor with a Standard</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">What remains is an actor who holds his standard between theater and television and carries an uncomfortable character in a popular series. The typing is based on the life story and on the Enneagram profiling system of David L. Rathmer, not on knowledge of his inner life.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "The nine types in depth – protective patterns, passions, and the path to essence.", "Who You Really Are – Volume 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 subtypes: passions, protective strategies, and healing paths from therapeutic practice.", "The Hidden Dynamics of the 27 Subtypes")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 character profiles compared – how the subtypes of the same type differ from one another.", "The 27 Personalities of the Enneagram")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"All Famous Personalities"},
+        {route:"subtype/so1", label:"SO1 – The Goose: Subtype Profile"},
+        {route:"beruehmte-michael-fassbender", label:"Portrait: Michael Fassbender (SO1w2)"},
+        {route:"beruehmte-igor-jeftic", label:"Portrait: Igor Jeftić (SO1w2)"},
+        {route:"lebensmusterkompass", label:"Life Pattern Compass"},
+      ])}
+    </div>
+  `);
+}
