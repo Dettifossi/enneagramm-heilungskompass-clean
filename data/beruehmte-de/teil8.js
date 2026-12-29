@@ -2218,44 +2218,44 @@ export function anneWillPortraitPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-anne-will-portrait.jpg" alt="Anne Will" class="krim-portrait-img" loading="lazy" />
         </div>
         <p class="krim-portrait-name">Anne Will</p>
-        <p class="krim-portrait-typ">SE3w4 &middot; Selbsterhaltende Drei mit Viererflügel</p>
-        <p class="krim-portrait-subtitle">Journalistin &amp; Moderatorin, geb. 1966 &ndash; Tierentsprechung: Waschbär</p>
+        <p class="krim-portrait-typ">SO7w6 &middot; Sozialer Typ 7 mit Sechserflügel</p>
+        <p class="krim-portrait-subtitle">Journalistin &amp; Moderatorin, geb. 1966 &ndash; Tierentsprechung: Biber</p>
       </div>
       <div class="page-content">
 
-        <h2 class="vb-section">1. Der Waschbär, der sich sein Territorium erarbeitet</h2>
+        <h2 class="vb-section">1. Der Biber, der Abschnitt für Abschnitt weiterbaut</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Der <strong>Waschbär</strong> ist die Tierentsprechung der selbsterhaltenden Drei: kein Auftritt für die Galerie, sondern geschickte, beharrliche Arbeit, mit der er sich ein sicheres Revier schafft. Anne Will, am 18. März 1966 in Köln geboren, volontierte beim Sender Freies Berlin und moderierte ab 1999 die ›Sportschau‹, nach Angaben von turi2 als erste Frau in diesem Format. Von April 2001 bis Juni 2007 stand sie bei den ›Tagesthemen‹ vor der Kamera, abwechselnd mit Ulrich Wickert und später Tom Buhrow. Am 14. September 2007 startete ihre eigene politische Talkshow ›Anne Will‹ im Ersten, die bis zur letzten Ausgabe am 3. Dezember 2023 lief, 553 Folgen lang.</p>
-          <p class="vb-intro">Dieser Weg wirkt wie eine Leiter, die Sprosse für Sprosse erklommen wurde: Sport, Nachrichten, politischer Talk, jeder Schritt auf das Können des vorigen gebaut. Der Waschbär prüft, bevor er greift, und hält fest, was er einmal als sicher erkannt hat.</p>
+          <p class="vb-intro">Der <strong>Biber</strong> ist die Tierentsprechung der sozialen Sieben: ein Baumeister, der rastlos und im Dienst der Gemeinschaft baut. Anne Will, am 18. März 1966 in Köln geboren, volontierte beim Sender Freies Berlin und moderierte ab 1999 die ›Sportschau‹, nach Angaben von turi2 als erste Frau in diesem Format. Von April 2001 bis Juni 2007 stand sie bei den ›Tagesthemen‹ vor der Kamera, abwechselnd mit Ulrich Wickert und später Tom Buhrow. Am 14. September 2007 startete ihre eigene politische Talkshow ›Anne Will‹ im Ersten, die bis zur letzten Ausgabe am 3. Dezember 2023 lief, 553 Folgen lang.</p>
+          <p class="vb-intro">Dieser Weg liest sich wie ein Bauwerk aus mehreren Abschnitten: Sport, Nachrichten, politischer Talk, jedes Feld ein neuer Raum und doch auf dem Handwerk des vorigen errichtet. Die Sieben wechselt gern das Gelände; die soziale Sieben bleibt dabei einer Aufgabe und einem Publikum verpflichtet.</p>
         </blockquote>
 
-        <h2 class="vb-section">2. Die selbsterhaltende Drei: Kompetenz als Sicherheit</h2>
+        <h2 class="vb-section">2. Die soziale Sieben: Vielseitigkeit im Dienst der Sache</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Die <strong>selbsterhaltende Drei (SE3)</strong> ist der Kontratyp der Drei, also die Form des Typs, die am wenigsten nach Eitelkeit aussieht. Sie sucht nicht den Applaus, sondern die Sicherheit, die aus verlässlichem Können kommt. Wills eigene Beschreibung klingt entsprechend: ›Ich bin sowieso ein ruhiger Typ‹, und als ihre Stärken nennt sie Ruhe, Souveränität, journalistische Kompetenz und gute Vorbereitung. Das ist die Selbstdarstellung einer Fachfrau, nicht einer Entertainerin. Das Bild von sich selbst, das die Drei pflegt, ist hier das einer Fachfrau, die ihr Handwerk beherrscht und nichts dem Zufall überlässt.</p>
-          <p class="vb-intro">Dass sie 1999 in einem damals von Männern geprägten Feld, dem Sportjournalismus, antrat und dort bestand, passt zur selben Logik. Ein Platz, der durch nachweisbare Leistung erobert ist, ist sicherer als einer, der durch Charme gewonnen wurde.</p>
+          <p class="vb-intro">Die <strong>soziale Sieben (SO7)</strong> ist der Kontratyp der Sieben: Sie wirkt ernster, verantwortungsvoller und pflichtbewusster, als man es von einer Sieben erwartet, und nach Naranjo findet sie Erfüllung im Dienst an anderen statt im eigenen Vergnügen. Wills eigene Beschreibung passt dazu: ›Ich bin sowieso ein ruhiger Typ‹, und als ihre Stärken nennt sie Ruhe, Souveränität, journalistische Kompetenz und gute Vorbereitung. Das ist das Selbstbild einer Pflichtbewussten, nicht einer, die den Spaß in den Vordergrund stellt.</p>
+          <p class="vb-intro">Dass sie 1999 in einem damals von Männern geprägten Feld, dem Sportjournalismus, antrat und von dort zu den Nachrichten und zum politischen Gespräch weiterzog, zeigt die Beweglichkeit der Sieben. Die Beweglichkeit steht hier im Dienst eines Auftrags: Informieren und Fragen stellen, damit andere sich eine Meinung bilden können.</p>
         </blockquote>
 
-        <h2 class="vb-section">3. Der Viererflügel: Selbstbeobachtung und die Frage nach der Person</h2>
+        <h2 class="vb-section">3. Der Sechserflügel: Vorbereitung, Verlässlichkeit, Selbstprüfung</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Der <strong>Viererflügel (w4)</strong> gibt der selbsterhaltenden Drei die Neigung, sich selbst von außen zu betrachten und Unverwechselbares zu suchen. Ein Moment aus der ZDF-Sendung ›Til Tonight‹ zeigt das: Will kritisierte dort ihre eigene Sprache als ›übersteigert, extra korrekt, superangesagt‹ und nannte das selbst ›hochunsympathisch‹. Wer sich so ironisch in den Blick nimmt, hat einen Spiegel, den die reine Sachorientierung der Drei allein nicht mitbringt. Darin zeigt sich die Selbstbefragung des Viererflügels.</p>
-          <p class="vb-intro">Auch das Motto ihrer Sendung, ›Politisch denken, persönlich fragen‹, trägt diese Färbung: Neben der Sachposition interessiert sie, wer die Person hinter dem Amt ist. Eine selbsterhaltende Drei mit schwach ausgeprägtem Viererflügel bliebe eher bei der reinen Sachlichkeit; hier kommt die leise persönliche Frage hinzu.</p>
+          <p class="vb-intro">Der <strong>Sechserflügel (w6)</strong> gibt der Sieben Gründlichkeit, Verlässlichkeit und ein Gespür für Risiken. Bei Will zeigt er sich in der Vorbereitung, die sie selbst als ihre Stärke nennt: Wer jede Sendung so vorbereitet, dass keine Frage ins Leere geht, sichert sich ab. Zum Sechserflügel gehört auch die kritische Selbstprüfung. In der ZDF-Sendung ›Til Tonight‹ nannte Will ihre eigene Sprache ›übersteigert, extra korrekt, superangesagt‹ und fand das selbst ›hochunsympathisch‹. Wer sich so ironisch in den Blick nimmt, prüft die eigene Wirkung genau.</p>
+          <p class="vb-intro">Auch das Motto ihrer Sendung, ›Politisch denken, persönlich fragen‹, trägt diese Färbung: Neben der Sachposition interessiert sie, wer die Person hinter dem Amt ist. Das ist die Zugewandtheit der sozialen Sieben, verbunden mit dem Sechserflügel, der Verbindlichkeit sucht.</p>
         </blockquote>
 
         <h2 class="vb-section">4. Die Bühne, die sie nicht wollte</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">›Ich habe mich vor der Kamera total unwohl gefühlt‹, sagte Will rückblickend über ihre frühen Jahre. Für eine selbsterhaltende Drei ist das stimmig: Die Bühne gehört zum Beruf, aber das Wohlgefühl auf ihr ist nicht das Ziel. Die Unsicherheit wird nicht durch Rückzug beantwortet, sondern durch noch mehr Vorbereitung, noch mehr Verlässlichkeit. Wer jede Sendung so gründlich vorbereitet, dass keine Frage ins Leere geht, schützt sich vor der Angst, vor aller Augen zu scheitern.</p>
+          <p class="vb-intro">›Ich habe mich vor der Kamera total unwohl gefühlt‹, sagte Will rückblickend über ihre frühen Jahre. Eine Sieben weicht dem Unbehagen sonst gern aus. Hier wird es nicht durch Rückzug beantwortet, sondern durch noch mehr Vorbereitung und noch mehr Verlässlichkeit: Das ist der Sechserflügel, der Sicherheit aus Gründlichkeit gewinnt. Die Bühne gehört zum Beruf, aber das Wohlgefühl auf ihr war nicht das Ziel.</p>
         </blockquote>
 
-        <h2 class="vb-section">5. Licht und Schatten der selbsterhaltenden Drei mit Viererflügel</h2>
+        <h2 class="vb-section">5. Licht und Schatten der sozialen Sieben mit Sechserflügel</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Das Licht liegt in der Verlässlichkeit über mehr als zwei Jahrzehnte: Eine Moderatorin, der man zutraute, bei jedem Thema vorbereitet und fair zu sein. Die Strenge gegen sich selbst, die sie öffentlich beschrieb, ist dabei kein Fremdkörper, sondern die Rückseite des Könnens.</p>
-          <p class="vb-intro">Der Schatten gehört zum Muster der Drei. Ihre Leidenschaft ist die Eitelkeit, und bei der selbsterhaltenden Drei versteckt sie sich im Auftreten der Sachlichkeit: Wer ›extra korrekt‹ erscheint, pflegt auch ein Bild. Will hat das selbst benannt. Die Gefahr bleibt, dass die Korrektheit zur Fassade wird, die kühler wirkt, als sie gemeint ist.</p>
+          <p class="vb-intro">Das Licht liegt in der Verlässlichkeit über mehr als zwei Jahrzehnte und in der Vielseitigkeit: eine Moderatorin, der man zutraute, bei jedem Thema vorbereitet und fair zu sein. Die Strenge gegen sich selbst, die sie öffentlich beschrieb, ist dabei kein Fremdkörper, sondern die Rückseite des Könnens.</p>
+          <p class="vb-intro">Der Schatten gehört zum Muster der Sieben: Die Pflicht kann so ernst genommen werden, dass die Leichtigkeit hinter der Korrektheit verschwindet. Wer ›extra korrekt‹ erscheint, pflegt auch ein Bild, und Will hat das selbst benannt. Die Gefahr bleibt, dass die Korrektheit kühler wirkt, als sie gemeint ist.</p>
         </blockquote>
 
-        <h2 class="vb-section">6. Zwei Waschbären auf demselben Sendeplatz</h2>
+        <h2 class="vb-section">6. Parallelen und ein Gegenbild</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Am 3. Dezember 2023 lief die letzte Ausgabe von ›Anne Will‹, verabschiedet mit den Worten ›Danke, danke, danke‹. Ihren Sonntagabend-Sendeplatz im Ersten übernahm <a href="javascript:void(0)" data-route="beruehmte-caren-miosga">Caren Miosga (SE3w4)</a>, ebenfalls Waschbär mit Viererflügel. Beide stehen für Kompetenz statt Glanz; im Porträt Miosgas ist beschrieben, wie sich ihr ruhigerer Ton von Wills Gesprächsführung unterscheidet. Dieselbe Grundhaltung kann sich im selben Subtyp in verschiedenen Stilen zeigen.</p>
-          <p class="vb-intro">Auch <a href="javascript:void(0)" data-route="beruehmte-kathrin-bauerfeind">Kathrin Bauerfeind (SE3w4)</a> gehört in diese Reihe: Journalistinnen, die ihre Stellung über nachweisbares Können aufgebaut haben.</p>
+          <p class="vb-intro">Im selben Subtyp und mit demselben Flügel stehen zwei Journalisten, die auf ganz anderen Feldern bauen: <a href="javascript:void(0)" data-route="beruehmte-paul-ronzheimer">Paul Ronzheimer (SO7w6)</a>, der als Kriegsreporter dorthin geht, wo andere nicht hinkönnen, und <a href="javascript:void(0)" data-route="beruehmte-alexander-bommes">Alexander Bommes (SO7w6)</a>, der als Journalist und Moderator seine Vielseitigkeit auf festem Grund entfaltet. Will baut mit dem politischen Gespräch.</p>
+          <p class="vb-intro">Am 3. Dezember 2023 lief die letzte Ausgabe von ›Anne Will‹, verabschiedet mit den Worten ›Danke, danke, danke‹. Ihren Sonntagabend-Sendeplatz im Ersten übernahm <a href="javascript:void(0)" data-route="beruehmte-caren-miosga">Caren Miosga (SE3w4)</a>, eine selbsterhaltende Drei mit Viererflügel. Im Porträt Miosgas ist beschrieben, wie sich ihr ruhigerer Ton von Wills Gesprächsführung unterscheidet. Derselbe Sendeplatz, aber zwei Subtypen: hier das Können als stilles Revier, dort die Vielseitigkeit im Dienst des Publikums.</p>
         </blockquote>
 
         <h2 class="vb-section">7. Die Frau, die ihre eigene Korrektheit durchschaute</h2>
@@ -2269,10 +2269,10 @@ export function anneWillPortraitPage() {
       ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
       ${relatedLinks([
         {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
-        {route:"subtype/se3", label:"SE3 – Der Waschbär: Subtyp-Profil"},
-        {route:"beruehmte-caren-miosga", label:"Porträt: Caren Miosga (SE3w4)"},
-        {route:"beruehmte-kathrin-bauerfeind", label:"Porträt: Kathrin Bauerfeind (SE3w4)"},
-        {route:"beruehmte-jens-riewa", label:"Porträt: Jens Riewa (SO9w1)"},
+        {route:"subtype/so7", label:"SO7 – Der Biber: Subtyp-Profil"},
+        {route:"beruehmte-paul-ronzheimer", label:"Porträt: Paul Ronzheimer (SO7w6)"},
+        {route:"beruehmte-alexander-bommes", label:"Porträt: Alexander Bommes (SO7w6)"},
+        {route:"beruehmte-caren-miosga", label:"Porträt: Caren Miosga (SE3w4) – dieselbe Sendeplatz-Nachfolge, anderer Subtyp"},
       ])}
     </div>
   `);

@@ -2797,44 +2797,44 @@ export function anneWillPortraitPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-anne-will-portrait.jpg" alt="Anne Will" class="krim-portrait-img" loading="lazy" />
         </div>
         <p class="krim-portrait-name">Anne Will</p>
-        <p class="krim-portrait-typ">SP3w4 &middot; Self-Preservation Three with a Four-Wing</p>
-        <p class="krim-portrait-subtitle">Journalist &amp; talk show host, b. 1966 &ndash; Animal correspondence: Raccoon</p>
+        <p class="krim-portrait-typ">SO7w6 &middot; Social Seven with a Six-Wing</p>
+        <p class="krim-portrait-subtitle">Journalist &amp; talk show host, b. 1966 &ndash; Animal correspondence: Beaver</p>
       </div>
       <div class="page-content">
 
-        <h2 class="vb-section">1. The Raccoon That Works Its Way to a Territory</h2>
+        <h2 class="vb-section">1. The Beaver That Keeps Building, Section by Section</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>raccoon</strong> is the animal correspondence of the Self-Preservation Three: no performance for the gallery, but skilled, persistent work that builds a safe territory. Anne Will, born on 18 March 1966 in Cologne, trained as a volunteer at Sender Freies Berlin and presented the ›Sportschau‹ from 1999, according to turi2 as the first woman in that format. From April 2001 to June 2007 she was on camera for the ›Tagesthemen‹ news, alternating with Ulrich Wickert and later Tom Buhrow. On 14 September 2007 her own political talk show ›Anne Will‹ began on Das Erste, running until the last episode on 3 December 2023, 553 episodes in all.</p>
-          <p class="vb-intro">This path looks like a ladder climbed rung by rung: sport, news, political talk, each step built on the skill of the one before. The raccoon tests before it grabs and holds on to what it has once found secure.</p>
+          <p class="vb-intro">The <strong>beaver</strong> is the animal correspondence of the Social Seven: a builder who works restlessly in the service of the community. Anne Will, born on 18 March 1966 in Cologne, trained as a volunteer at Sender Freies Berlin and presented the ›Sportschau‹ from 1999, according to turi2 as the first woman in that format. From April 2001 to June 2007 she was on camera for the ›Tagesthemen‹ news, alternating with Ulrich Wickert and later Tom Buhrow. On 14 September 2007 her own political talk show ›Anne Will‹ began on Das Erste, running until the last episode on 3 December 2023, 553 episodes in all.</p>
+          <p class="vb-intro">This path reads like a structure built in several sections: sport, news, political talk, each field a new room and yet raised on the craft of the one before. The Seven likes to change terrain; the Social Seven stays committed to a task and to an audience while doing so.</p>
         </blockquote>
 
-        <h2 class="vb-section">2. The Self-Preservation Three: Competence as Security</h2>
+        <h2 class="vb-section">2. The Social Seven: Versatility in the Service of the Cause</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>Self-Preservation Three (SP3)</strong> is the countertype of the Three, the form of the type that looks least like vanity. It does not seek applause but the security that comes from reliable skill. Will's own description fits: ›Ich bin sowieso ein ruhiger Typ‹ (›I am a calm type anyway‹), and she names calm, composure, journalistic competence and good preparation as her strengths. That is the self-presentation of a professional, not of an entertainer. The picture of herself that the Three cultivates is here that of a professional who masters the craft and leaves nothing to chance.</p>
-          <p class="vb-intro">That in 1999 she entered a field then shaped by men, sports journalism, and held her ground there fits the same logic. A place won by demonstrable performance is safer than one won by charm.</p>
+          <p class="vb-intro">The <strong>Social Seven (SO7)</strong> is the countertype of the Seven: it seems more serious, responsible and dutiful than one expects of a Seven, and according to Naranjo it finds fulfillment in serving others rather than in its own pleasure. Will's own description fits: ›Ich bin sowieso ein ruhiger Typ‹ (›I am a calm type anyway‹), and she names calm, composure, journalistic competence and good preparation as her strengths. That is the self-image of someone dutiful, not of someone who puts fun first.</p>
+          <p class="vb-intro">That in 1999 she entered a field then shaped by men, sports journalism, and moved on from there to the news and to political conversation shows the mobility of the Seven. Here the mobility serves a commission: to inform and to ask questions so that others can form an opinion.</p>
         </blockquote>
 
-        <h2 class="vb-section">3. The Four-Wing: Self-Observation and the Question About the Person</h2>
+        <h2 class="vb-section">3. The Six-Wing: Preparation, Reliability, Self-Examination</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>Four-wing (w4)</strong> gives the Self-Preservation Three a tendency to look at oneself from outside and to seek what is distinctive. A moment from the ZDF show ›Til Tonight‹ shows it: Will criticized her own language there as ›übersteigert, extra korrekt, superangesagt‹ (›exaggerated, extra correct, super trendy‹) and called that herself ›hochunsympathisch‹ (›highly unsympathetic‹). Someone who puts herself in view that ironically has a mirror that the Three's plain focus on the task does not bring along. In this shows the self-questioning of the Four-wing.</p>
-          <p class="vb-intro">The motto of her show, ›Politisch denken, persönlich fragen‹ (›think politically, ask personally‹), carries the same coloring: beside the position, she is interested in who the person behind the office is. A Self-Preservation Three with a weakly developed Four-wing would more likely stay with pure objectivity; here the quiet personal question is added.</p>
+          <p class="vb-intro">The <strong>Six-wing (w6)</strong> gives the Seven thoroughness, reliability and a sense for risk. In Will it shows in the preparation she names as her strength: whoever prepares every show so that no question falls flat is securing herself. Critical self-examination also belongs to the Six-wing. On the ZDF show ›Til Tonight‹ Will called her own language ›übersteigert, extra korrekt, superangesagt‹ (›exaggerated, extra correct, super trendy‹) and found that herself ›hochunsympathisch‹ (›highly unsympathetic‹). Someone who views herself that ironically examines her own effect closely.</p>
+          <p class="vb-intro">The motto of her show, ›Politisch denken, persönlich fragen‹ (›think politically, ask personally‹), carries the same coloring: beside the position, she is interested in who the person behind the office is. That is the attentiveness of the Social Seven, joined with the Six-wing that looks for commitment.</p>
         </blockquote>
 
         <h2 class="vb-section">4. The Stage She Did Not Want</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">›Ich habe mich vor der Kamera total unwohl gefühlt‹ (›I felt completely uncomfortable in front of the camera‹), Will said, looking back on her early years. For a Self-Preservation Three that is consistent: the stage belongs to the job, but feeling at ease on it is not the goal. The insecurity is answered not by withdrawal but by still more preparation, still more reliability. Someone who prepares every show so thoroughly that no question falls flat protects herself from the fear of failing in front of everyone.</p>
+          <p class="vb-intro">›Ich habe mich vor der Kamera total unwohl gefühlt‹ (›I felt completely uncomfortable in front of the camera‹), Will said, looking back on her early years. A Seven otherwise likes to avoid discomfort. Here it is answered not by withdrawal but by still more preparation and still more reliability: that is the Six-wing, which gains security from thoroughness. The stage belongs to the job, but feeling at ease on it was not the goal.</p>
         </blockquote>
 
-        <h2 class="vb-section">5. Light and Shadow of the Self-Preservation Three with a Four-Wing</h2>
+        <h2 class="vb-section">5. Light and Shadow of the Social Seven with a Six-Wing</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The light lies in reliability over more than two decades: a host trusted to be prepared and fair on any topic. The strictness toward herself that she described publicly is no foreign body here but the reverse side of her skill.</p>
-          <p class="vb-intro">The shadow belongs to the Three's pattern. Its passion is vanity, and in the Self-Preservation Three it hides in the look of objectivity: whoever appears ›extra correct‹ is also cultivating an image. Will named this herself. The risk remains that correctness becomes a facade that reads colder than it is meant.</p>
+          <p class="vb-intro">The light lies in reliability over more than two decades and in versatility: a host trusted to be prepared and fair on any topic. The strictness toward herself that she described publicly is no foreign body here but the reverse side of her skill.</p>
+          <p class="vb-intro">The shadow belongs to the Seven's pattern: duty can be taken so seriously that lightness disappears behind correctness. Whoever appears ›extra correct‹ is also cultivating an image, and Will named this herself. The risk remains that correctness reads colder than it is meant.</p>
         </blockquote>
 
-        <h2 class="vb-section">6. Two Raccoons on the Same Broadcast Slot</h2>
+        <h2 class="vb-section">6. Parallels and a Counter-Image</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The last episode of ›Anne Will‹ aired on 3 December 2023, signed off with the words ›Danke, danke, danke‹ (›thank you, thank you, thank you‹). Her Sunday-evening slot on Das Erste was taken over by <a href="javascript:void(0)" data-route="beruehmte-caren-miosga">Caren Miosga (SP3w4)</a>, likewise a raccoon with a four-wing. Both stand for competence over glamor; Miosga's portrait describes how her calmer tone differs from Will's way of conducting interviews. The same basic stance can show itself in different styles within one subtype.</p>
-          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-kathrin-bauerfeind">Kathrin Bauerfeind (SP3w4)</a> also belongs in this line: journalists who built their standing on demonstrable skill.</p>
+          <p class="vb-intro">Two journalists share the subtype and the wing while building in very different fields: <a href="javascript:void(0)" data-route="beruehmte-paul-ronzheimer">Paul Ronzheimer (SO7w6)</a>, who as a war reporter goes where others cannot, and <a href="javascript:void(0)" data-route="beruehmte-alexander-bommes">Alexander Bommes (SO7w6)</a>, who as journalist and presenter unfolds his versatility on solid ground. Will builds with political conversation.</p>
+          <p class="vb-intro">The last episode of ›Anne Will‹ aired on 3 December 2023, signed off with the words ›Danke, danke, danke‹ (›thank you, thank you, thank you‹). Her Sunday-evening slot on Das Erste was taken over by <a href="javascript:void(0)" data-route="beruehmte-caren-miosga">Caren Miosga (SP3w4)</a>, a self-preservation Three with a Four-wing. Miosga's portrait describes how her calmer tone differs from Will's way of conducting interviews. The same broadcast slot, but two subtypes: here skill as a quiet territory, there versatility in the service of the audience.</p>
         </blockquote>
 
         <h2 class="vb-section">7. The Woman Who Saw Through Her Own Correctness</h2>
@@ -2848,10 +2848,10 @@ export function anneWillPortraitPage() {
       ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 character profiles compared – how the subtypes of the same type differ from one another.", "The 27 Personalities of the Enneagram")}
       ${relatedLinks([
         {route:"beruehmte-persoenlichkeiten", label:"All Famous Personalities"},
-        {route:"subtype/se3", label:"SP3 – The Raccoon: Subtype Profile"},
-        {route:"beruehmte-caren-miosga", label:"Portrait: Caren Miosga (SP3w4)"},
-        {route:"beruehmte-kathrin-bauerfeind", label:"Portrait: Kathrin Bauerfeind (SP3w4)"},
-        {route:"beruehmte-jens-riewa", label:"Portrait: Jens Riewa (SO9w1)"},
+        {route:"subtype/so7", label:"SO7 – The Beaver: Subtype Profile"},
+        {route:"beruehmte-paul-ronzheimer", label:"Portrait: Paul Ronzheimer (SO7w6)"},
+        {route:"beruehmte-alexander-bommes", label:"Portrait: Alexander Bommes (SO7w6)"},
+        {route:"beruehmte-caren-miosga", label:"Portrait: Caren Miosga (SP3w4) – successor in the same slot, different subtype"},
       ])}
     </div>
   `);
