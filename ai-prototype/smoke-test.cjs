@@ -615,6 +615,8 @@ const ROUTES = [
   { hash: "en/#beruehmte-bill-murray", label: "Neues EN-Porträt: Bill Murray" },
   { hash: "#beruehmte-diether-krebs", label: "Neues Porträt: Diether Krebs" },
   { hash: "en/#beruehmte-diether-krebs", label: "Neues EN-Porträt: Diether Krebs" },
+  { hash: "#beruehmte-ulrike-c-tscharre", label: "Neues Porträt: Ulrike C. Tscharre" },
+  { hash: "en/#beruehmte-ulrike-c-tscharre", label: "Neues EN-Porträt: Ulrike C. Tscharre" },
 ];
 
 function startServer() {

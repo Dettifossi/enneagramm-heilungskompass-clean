@@ -508,7 +508,7 @@ export const LEBENSMUSTERKOMPASS = {
   SX2: {
     tier: "Camel",
     kernthema: "Turning an entire audience into a single, personal encounter",
-    beispiele: ["Bruce Darnell", "Georg Preusse (Mary)", "Karin Thaler", "RJ Mitte", "Monika Gruber", "Dr. Bernard Faye", "Matthias Schweighöfer", "Milow", "Clueso", "Pamela Reif", "Anastasiia Metelkina", "Braco", "Elvis Presley", "Sammy Davis Jr.", "Giacomo Casanova", "Isadora Duncan", "Cleopatra", "Pamela Smart", "Mary Magdalene", "Ryan Gosling", "Mata Hari", "Tobias Beck"],
+    beispiele: ["Bruce Darnell", "Georg Preusse (Mary)", "Karin Thaler", "RJ Mitte", "Monika Gruber", "Dr. Bernard Faye", "Matthias Schweighöfer", "Milow", "Clueso", "Pamela Reif", "Anastasiia Metelkina", "Braco", "Elvis Presley", "Sammy Davis Jr.", "Giacomo Casanova", "Isadora Duncan", "Cleopatra", "Pamela Smart", "Mary Magdalene", "Ryan Gosling", "Mata Hari", "Tobias Beck", "Ulrike C. Tscharre"],
     fingerabdruecke: [
       {
         titel: "Intimacy at scale – the many become one",

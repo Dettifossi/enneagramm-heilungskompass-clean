@@ -11,7 +11,7 @@ _LAZY_DATA.beziehungen = { spec: "../data/beziehungspaarungen.js", assign: m => 
 import { DIFFERENZIERUNGEN } from "../data/differenzierungen.js?v=5";
 let SITUATIONSKOMPASS = null;
 _LAZY_DATA.situationskompass = { spec: "../data/situationskompass.js", assign: m => { SITUATIONSKOMPASS = m.SITUATIONSKOMPASS; } };
-import { registerEntries, registerEntriesEN } from "../data/register.js?v=561";
+import { registerEntries, registerEntriesEN } from "../data/register.js?v=562";
 import { psychogrammErklaerung, psychogrammDaten } from "../data/psychogramme-erklaerung.js?v=3";
 import { TIERENTSPRECHUNGEN_EN as TIERENTSPRECHUNGEN } from "../data/tierentsprechungen_en.js?v=1";
 import { VERHALTEN_EN as VERHALTEN } from "../data/verhalten_en.js?v=1";
@@ -522,6 +522,7 @@ const julietteBinochePortraitPage = () => _lazyPage("./data/beruehmte-en/teil8.j
 const olafScholzPortraitPage = () => _lazyPage("./data/beruehmte-en/teil3.js", "olafScholzPortraitPage");
 const billMurrayPortraitPage = () => _lazyPage("./data/beruehmte-en/teil6.js", "billMurrayPortraitPage");
 const dietherKrebsPortraitPage = () => _lazyPage("./data/beruehmte-en/teil1.js", "dietherKrebsPortraitPage");
+const ulrikeCTscharrePortraitPage = () => _lazyPage("./data/beruehmte-en/teil13.js", "ulrikeCTscharrePortraitPage");
 const herfriedMuenklerPortraitPage = () => _lazyPage("./data/beruehmte-en/teil8.js", "herfriedMuenklerPortraitPage");
 const mariaCallasPortraitPage = () => _lazyPage("./data/beruehmte-en/teil8.js", "mariaCallasPortraitPage");
 const henryShukmanPortraitPage = () => _lazyPage("./data/beruehmte-en/teil8.js", "henryShukmanPortraitPage");
@@ -3909,6 +3910,10 @@ const BERUEHMT_PORTRAITS = [
     heading:"Diether Krebs \u2013 Social Type 9",
     teaser:"SO9w1 \u00b7 1947\u20132000. German actor and comedian (\u201cEin Herz und eine Seele\u201d, \u201cSketchup\u201d, \u201cM\u00fcsli-Martin\u201d). The buffalo with a One-wing: the partner in the ensemble, versatile and perfectionist. Animal match: Buffalo.",
     land:"Germany", tags:["Schauspiel","Medien"], gender:"m"},
+ { route:"beruehmte-ulrike-c-tscharre", name:"Ulrike C. Tscharre", added:"2026-12-29", subtyp:"SX2w3",
+    heading:"Ulrike C. Tscharre \u2013 Sexual Type 2",
+    teaser:"SX2w3 \u00b7 born 1972 in Bad Urach. German actress (Marion Beimer in \u2018Lindenstra\u00dfe\u2019, \u2018L\u00f6segeld\u2019, \u2018Zielfahnder\u2019, \u2018Tatort\u2019). The Camel whose roles often live from the encounter of two. Animal correspondence: Camel.",
+    land:"Germany", tags:["Schauspiel","Film"], gender:"f"},
 { route:"beruehmte-karl-lagerfeld", name:"Karl Lagerfeld", added:"2026-07-20", subtyp:"SO3w4",
     heading:"Karl Lagerfeld – Social Type 3",
     teaser:"SO3w4 · 1933–2019. Fashion icon, creative director of Chanel and Fendi. The cheetah who transformed himself into a symbol - and behind it lived a life of books, aesthetics and hidden depth.",
@@ -49087,6 +49092,7 @@ function subtypeSchaubilderPage() {
       "beruehmte-olaf-scholz": olafScholzPortraitPage,
       "beruehmte-bill-murray": billMurrayPortraitPage,
       "beruehmte-diether-krebs": dietherKrebsPortraitPage,
+      "beruehmte-ulrike-c-tscharre": ulrikeCTscharrePortraitPage,
       "beruehmte-adele-neuhauser": adeleNeuhauserPortraitPage,
       "beruehmte-sterling-north": sterlingNorthPortraitPage,
       "beruehmte-william-shakespeare": williamShakespearePortraitPage,

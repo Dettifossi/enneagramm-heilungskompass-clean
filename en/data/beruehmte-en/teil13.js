@@ -3339,3 +3339,66 @@ export function axelPrahlPortraitPage() {
     </div>
   `);
 }
+
+export function ulrikeCTscharrePortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Famous Personalities")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-ulrike-c-tscharre-portrait.jpg" alt="Ulrike C. Tscharre – Portrait" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Ulrike C. Tscharre</p>
+        <p class="krim-portrait-typ">SX2w3 &middot; Sexual Type 2 with a Three-Wing</p>
+        <p class="krim-portrait-subtitle">Actress, b. 1972 in Bad Urach &ndash; Animal correspondence: Camel</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. The Camel: Long Distances Without Much Fuss</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The <strong>camel</strong> covers long distances without making much fuss about it. Ulrike C. Tscharre was born on 15 May 1972 in Bad Urach. According to profiles, she founded her own theater group with friends at 16, studied modern German and English literature after school and began training at the Akademie für Darstellende Kunst in Ulm, which she broke off after two years. Smaller engagements in Stuttgart and Bregenz followed.</p>
+          <p class="vb-intro">A broad audience knew her from 2001 to 2010 as Marion Beimer, Mother Beimer&rsquo;s daughter, in &lsquo;Lindenstraße&rsquo;. Later she appeared in Dominik Graf&rsquo;s ten-part &lsquo;Im Angesicht des Verbrechens&rsquo;, in several episodes of &lsquo;Tatort&rsquo; and &lsquo;Polizeiruf 110&rsquo;, and in cinema. The Berliner Zeitung calls her one of the busiest German actresses.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. The Sexual Two: the Encounter of Two</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Claudio Naranjo named the sexual Two &lsquo;aggression/seduction&rsquo;, meaning an active moving toward the other. What counts for her is not the group but the one person opposite. This can be found again in Tscharre&rsquo;s choice of roles, which often live from two-person constellations: in the crime drama &lsquo;Lösegeld&rsquo; (2012) she calmly turns a man&rsquo;s head as a femme fatale to get hold of a bag of diamonds. For this role she was nominated for the German Television Award as best actress.</p>
+          <p class="vb-intro">In &lsquo;Zielfahnder: Flucht in die Karpaten&rsquo; (2016) she plays alongside Ronald Zehrfeld; that too brought a nomination in 2017, for the Jupiter Award as best German TV actress. She has also met the theme of relationships in the TV drama &lsquo;Wo ist die Liebe hin&rsquo;, in which a couple falls into crisis after 15 happy years of marriage.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. The Three-Wing: Work, Variety, Visible Success</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The <strong>Three-wing (w3)</strong> gives the Two drive and the will to become visible through work. In Tscharre it shows in the breadth of her work: IMDbPro lists more than 100 titles, from TV films and series to cinema productions such as &lsquo;Werk ohne Autor&rsquo; (2018, international title &lsquo;Never Look Away&rsquo;). There are also audiobooks she has read, among them novels by Joy Fielding.</p>
+          <p class="vb-intro">What stands out is how both qualities combine: she seeks closeness to the character and to her counterpart while keeping up a high pace of work. That is the pattern of the sexual Two with a Three-wing, which translates warmth into visible achievement.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. From the Swabian Provinces to Berlin</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">According to the Berliner Zeitung, Tscharre was born in southern Germany and at some point moved to Berlin, which remains without alternative for her. The city&rsquo;s gruffness irritated her at first. That she is married to a true East Berliner helps her, by her own account. For the camel this is a familiar picture: it endures strange terrain when it has a person at its side.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Parallels in the Same Subtype</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The actress <a href="javascript:void(0)" data-route="beruehmte-karin-thaler">Karin Thaler (SX2w3)</a>, likewise known from a long-running series, shares subtype and wing: with Thaler the core lies in the one great relationship, the one with her mother. <a href="javascript:void(0)" data-route="beruehmte-rj-mitte">RJ Mitte (SX2w3)</a> also works as an actor in the same pattern. In Tscharre the Two shows less in a single story than in the series of encounters that her roles form.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. What Remains: an Actress of Two-Person Scenes</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">In retrospect, what remains is an actress who came from a small theater group in southern Germany to the roles of major directors, and whose characters often live from closeness to a single person. The typing is based on the life story and on the Enneagram profiling system of David L. Rathmer, not on knowledge of her inner life.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "The nine types in depth – protective patterns, passions, and the path to essence.", "Who You Really Are – Volume 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 subtypes: passions, protective strategies, and healing paths from therapeutic practice.", "The Hidden Dynamics of the 27 Subtypes")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 character profiles compared – how the subtypes of the same type differ from one another.", "The 27 Personalities of the Enneagram")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"All Famous Personalities"},
+        {route:"subtype/sx2", label:"SX2 – The Camel: Subtype Profile"},
+        {route:"beruehmte-karin-thaler", label:"Portrait: Karin Thaler (SX2w3)"},
+        {route:"beruehmte-rj-mitte", label:"Portrait: RJ Mitte (SX2w3)"},
+        {route:"lebensmusterkompass", label:"Life Pattern Compass"},
+      ])}
+    </div>
+  `);
+}

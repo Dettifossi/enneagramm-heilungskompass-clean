@@ -3274,3 +3274,66 @@ export function axelPrahlPortraitPage() {
     </div>
   `);
 }
+
+export function ulrikeCTscharrePortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-ulrike-c-tscharre-portrait.jpg" alt="Ulrike C. Tscharre – Porträt" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Ulrike C. Tscharre</p>
+        <p class="krim-portrait-typ">SX2w3 &middot; Sexueller Typ 2 mit Dreierflügel</p>
+        <p class="krim-portrait-subtitle">Schauspielerin, geb. 1972 in Bad Urach &ndash; Tierentsprechung: Kamel</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Das Kamel: weite Strecken ohne viel Aufhebens</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Das <strong>Kamel</strong> legt weite Strecken zurück, ohne viel Aufhebens davon zu machen. Ulrike C. Tscharre wurde am 15. Mai 1972 in Bad Urach geboren. Nach Porträts gründete sie mit 16 Jahren mit Freunden eine eigene Theatergruppe, studierte nach dem Abitur neuere deutsche und englische Literatur und begann eine Ausbildung an der Akademie für Darstellende Kunst in Ulm, die sie nach zwei Jahren abbrach. Kleinere Engagements in Stuttgart und Bregenz folgten.</p>
+          <p class="vb-intro">Einem breiten Publikum wurde sie von 2001 bis 2010 als Marion Beimer, Tochter von Mutter Beimer, in der ›Lindenstraße‹ bekannt. Danach war sie unter anderem in Dominik Grafs zehnteiligem ›Im Angesicht des Verbrechens‹ zu sehen, in mehreren Folgen von ›Tatort‹ und ›Polizeiruf 110‹ und im Kino. Die Berliner Zeitung nennt sie eine der meistbeschäftigten deutschen Schauspielerinnen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Die sexuelle Zwei: die Begegnung zu zweit</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Claudio Naranjo benannte die sexuelle Zwei mit ›Aggressivität/Verführung‹, gemeint als aktives Zugehen auf den anderen. Bei ihr zählt nicht die Gruppe, sondern der eine Mensch gegenüber. Diese Ausprägung lässt sich in Tscharres Rollenwahl wiederfinden, die oft von Zweierkonstellationen lebt: In dem Krimidrama ›Lösegeld‹ (2012) dreht sie als Femme fatale einem Mann in aller Seelenruhe den Kopf, um an einen Beutel Diamanten zu kommen. Für diese Rolle war sie für den Deutschen Fernsehpreis als beste Schauspielerin nominiert.</p>
+          <p class="vb-intro">In ›Zielfahnder: Flucht in die Karpaten‹ (2016) spielt sie an der Seite von Ronald Zehrfeld, auch dafür gab es 2017 eine Nominierung, für den Jupiter Award als beste deutsche Fernsehschauspielerin. Dem Beziehungsthema ist sie auch im Fernsehdrama ›Wo ist die Liebe hin‹ begegnet, in dem ein Paar nach 15 glücklichen Ehejahren in eine Krise gerät.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Der Dreierflügel: Arbeit, Vielfalt, sichtbarer Erfolg</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der <strong>Dreierflügel (w3)</strong> gibt der Zwei Tatkraft und den Willen, in der Arbeit sichtbar zu werden. Bei Tscharre zeigt er sich in der Breite ihres Werks: IMDbPro führt über 100 Titel, vom Fernsehfilm über Serien bis zu Kinoproduktionen wie ›Werk ohne Autor‹ (2018, internationaler Titel ›Never Look Away‹). Dazu kommen Hörbücher, die sie eingesprochen hat, unter anderem Romane von Joy Fielding.</p>
+          <p class="vb-intro">Auffällig ist die Verbindung beider Eigenschaften: Sie sucht die Nähe zur Figur und zum Gegenüber und hält zugleich ein hohes Arbeitstempo. Das ist das Muster der sexuellen Zwei mit Dreierflügel, die ihre Wärme in sichtbare Leistung übersetzt.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Von der schwäbischen Provinz nach Berlin</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Laut Berliner Zeitung kam Tscharre in Süddeutschland zur Welt und ist irgendwann nach Berlin gezogen, das für sie bis heute ohne Alternative ist. Die Ruppigkeit der Stadt hat sie anfangs irritiert. Dass sie mit einem echten Ost-Berliner verheiratet ist, hilft ihr nach eigener Aussage. Für das Kamel ist das ein vertrautes Bild: Es hält fremdes Gelände aus, wenn es dort einen Menschen an der Seite hat.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Parallelen im selben Subtyp</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Im selben Subtyp und mit demselben Flügel steht die Schauspielerin <a href="javascript:void(0)" data-route="beruehmte-karin-thaler">Karin Thaler (SX2w3)</a>, ebenfalls aus einer Langzeitserie bekannt: Bei Thaler liegt der Kern in der einen großen Beziehung, der zu ihrer Mutter. Auch <a href="javascript:void(0)" data-route="beruehmte-rj-mitte">RJ Mitte (SX2w3)</a> arbeitet als Schauspieler im selben Muster. Bei Tscharre zeigt sich die Zwei weniger in einer einzigen Geschichte als in der Reihe der Begegnungen, die ihre Rollen bilden.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Was bleibt: eine Schauspielerin der Zweierszenen</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Im Rückblick bleibt eine Schauspielerin, die aus einer kleinen Theatergruppe in Süddeutschland in die Rollen großer Regisseure kam und deren Figuren oft von der Nähe zu einem einzelnen Menschen leben. Die Typisierung basiert auf dem Lebenslauf und auf dem Enneagramm-Profiling-System von David L. Rathmer, nicht auf Kenntnis ihres Innenlebens.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/sx2", label:"SX2 – Das Kamel: Subtyp-Profil"},
+        {route:"beruehmte-karin-thaler", label:"Porträt: Karin Thaler (SX2w3)"},
+        {route:"beruehmte-rj-mitte", label:"Porträt: RJ Mitte (SX2w3)"},
+        {route:"lebensmusterkompass", label:"Lebensmusterkompass"},
+      ])}
+    </div>
+  `);
+}
