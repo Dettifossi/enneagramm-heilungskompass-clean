@@ -3360,3 +3360,70 @@ export function ilseAignerPortraitPage() {
     </div>
   `);
 }
+
+export function dominikGrafPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Famous Personalities")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-dominik-graf-portrait.jpg" alt="Dominik Graf – Portrait" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Dominik Graf</p>
+        <p class="krim-portrait-typ">SE5w4 &middot; Self-Preservation Type 5 with a Four-Wing</p>
+        <p class="krim-portrait-subtitle">Film director and screenwriter, b. 1952 in Munich &ndash; Animal correspondence: Owl</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. The Owl: Observing from the Dusk</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The <strong>owl</strong> sees more than others in the half-light and observes for a long time before acting. Dominik Graf was born on 6 September 1952 in Munich, the son of the acting couple Robert Graf and Selma Urfer. According to biographies he actually wanted to become a musician. He attended a boarding school, where he took his school-leaving exam, and studied German literature and musicology from 1972 to 1974 before moving in 1974 to the University of Television and Film Munich.</p>
+          <p class="vb-intro">Since then he has worked as a director, screenwriter and occasional actor. His best-known works include &lsquo;Hotte im Paradies&rsquo; and &lsquo;Der Felsen&rsquo; (both 2002), &lsquo;Der rote Kakadu&rsquo;, &lsquo;Die geliebten Schwestern&rsquo; (2014), &lsquo;Fabian oder Der Gang vor die Hunde&rsquo; (2021) and the ten-part series &lsquo;Im Angesicht des Verbrechens&rsquo;.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. The Self-Preservation Five: the Castle of Knowledge</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Claudio Naranjo named the self-preservation Five &lsquo;castle&rsquo; or &lsquo;refuge&rsquo;: withdrawal becomes a deliberately built place in which knowledge and supplies give safety. In Graf this can be found again in his cinephilia, the enormous knowledge of film, music and literature from which his work draws. His essay film &lsquo;Das Wispern im Berg der Dinge&rsquo; (1997), made together with his close friend, the film critic Michael Althen, carries this collector&rsquo;s attitude in its very title.</p>
+          <p class="vb-intro">His path into television also fits this pattern. According to a portrait in the Sonntagsblatt, television was for the young Graf a promising medium that adults declared dangerous. Later it offered him the chance to tell stories full of ambivalence that he could not tell in cinema.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. The Four-Wing: Melancholy and Individuality</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The <strong>Four-wing (w4)</strong> gives the Five feeling, individuality and a sense of the tragic. In Graf it shows in material that lives from loss, ambivalence and outsiders, for example in &lsquo;Die geliebten Schwestern&rsquo; about Schiller and the Lengefeld sisters, or in &lsquo;Fabian&rsquo; after Erich K&auml;stner. A film about his friend Althen, who died in 2011, described by filmportal as a mix of homage and cinematic obituary, shows the warmth behind the observer&rsquo;s stance.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. The Work: Television as an Art Form</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">With &lsquo;Im Angesicht des Verbrechens&rsquo; (2010), Graf portrayed the criminal milieu of Berlin in the 2000s in ten parts. According to filmportal, the series received the German Television Award for best multi-part production, the Grimme Award in the fiction category and the directing prize at the 2011 Bavarian Television Awards. There are also episodes for &lsquo;Polizeiruf 110&rsquo; and other crime series, the film &lsquo;Dreileben &ndash; Komm mir nicht nach&rsquo; (2011) and many essay films. He has been a member of the Akademie der K&uuml;nste Berlin since 1994 and of the Bavarian Academy of Fine Arts since 2012, and he has taught since 2004 as professor of feature film directing at the International Film School Cologne.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. The Five&rsquo;s Passion: Stinginess with Oneself, Abundance in the Work</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The passion of the Five is <strong>avarice</strong>: holding back time, feeling and closeness so as not to become empty. In a director who, according to moviepilot, took part in around seventy films and several series, the opposite stands out: an abundance drawn from withdrawal. For the owl this is the healthy path: it shares its observation instead of hoarding it. In this sense his films are the castle&rsquo;s gift to the community.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallels in the Same Subtype: Sidney Lumet and Franz Kafka</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-sidney-lumet">Sidney Lumet (SE5w4)</a> shares subtype and wing: a director who shows people under pressure, morality and institutions with exact, quiet observation. <a href="javascript:void(0)" data-route="beruehmte-franz-kafka">Franz Kafka (SE5w4)</a> in turn built himself a castle of language and observation. In Graf the withdrawal becomes cinema that takes the viewer into ambivalence.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. What Remains: a Director with Staying Power</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">What remains is a director who combines knowledge, melancholy and precision into an unmistakable body of work. The typing is based on the life story and on the Enneagram profiling system of David L. Rathmer, not on knowledge of his inner life.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "The nine types in depth – protective patterns, passions, and the path to essence.", "Who You Really Are – Volume 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 subtypes: passions, protective strategies, and healing paths from therapeutic practice.", "The Hidden Dynamics of the 27 Subtypes")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 character profiles compared – how the subtypes of the same type differ from one another.", "The 27 Personalities of the Enneagram")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"All Famous Personalities"},
+        {route:"subtype/se5", label:"SE5 – The Owl: Subtype Profile"},
+        {route:"beruehmte-sidney-lumet", label:"Portrait: Sidney Lumet (SE5w4)"},
+        {route:"beruehmte-franz-kafka", label:"Portrait: Franz Kafka (SE5w4)"},
+        {route:"lebensmusterkompass", label:"Life Pattern Compass"},
+      ])}
+    </div>
+  `);
+}

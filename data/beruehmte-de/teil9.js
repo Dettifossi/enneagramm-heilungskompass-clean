@@ -3249,3 +3249,70 @@ export function beltracchiMalerPortraitPage() {
     </div>
   `);
 }
+
+export function dominikGrafPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-dominik-graf-portrait.jpg" alt="Dominik Graf – Porträt" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Dominik Graf</p>
+        <p class="krim-portrait-typ">SE5w4 &middot; Selbsterhaltungs-Typ 5 mit Vierer-Flügel</p>
+        <p class="krim-portrait-subtitle">Regisseur und Drehbuchautor, geb. 1952 in München &ndash; Tierentsprechung: Eule</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Die Eule: beobachten aus der Dämmerung</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Die <strong>Eule</strong> sieht in der Dämmerung mehr als andere und beobachtet lange, bevor sie handelt. Dominik Graf wurde am 6. September 1952 in München geboren, als Sohn des Schauspielerehepaars Robert Graf und Selma Urfer. Nach den Biografien wollte er eigentlich Musiker werden. Er besuchte ein Internat, machte dort das Abitur und studierte von 1972 bis 1974 Germanistik und Musikwissenschaft, bevor er 1974 an die Hochschule für Fernsehen und Film in München wechselte.</p>
+          <p class="vb-intro">Seither arbeitet er als Regisseur, Drehbuchautor und gelegentlich als Darsteller. Zu seinen bekanntesten Werken zählen ›Hotte im Paradies‹ und ›Der Felsen‹ (beide 2002), ›Der rote Kakadu‹, ›Die geliebten Schwestern‹ (2014), ›Fabian oder Der Gang vor die Hunde‹ (2021) und die zehnteilige Serie ›Im Angesicht des Verbrechens‹.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Der Selbsterhaltungs-Fünfer: die Burg aus Wissen</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Claudio Naranjo benannte den Selbsterhaltungs-Fünfer mit ›Burg‹ oder ›Zuflucht‹: Der Rückzug wird zu einem bewusst gebauten Ort, in dem Wissen und Vorräte Sicherheit geben. Bei Graf lässt sich das in seiner Cinephilie wiederfinden, dem enormen Wissen über Film, Musik und Literatur, aus dem seine Arbeit schöpft. Sein Essayfilm ›Das Wispern im Berg der Dinge‹ (1997), den er gemeinsam mit seinem engen Freund, dem Filmkritiker Michael Althen, drehte, trägt diese Sammlerhaltung schon im Titel.</p>
+          <p class="vb-intro">Auch sein Weg ins Fernsehen passt zu diesem Muster. Dem jungen Graf war das Fernsehen nach einem Porträt des Sonntagsblatts als Kind ein verheißungsvolles, von den Erwachsenen aber als gefährlich erklärtes Medium. Später bot es ihm die Möglichkeit, Geschichten voller Ambivalenzen zu erzählen, die er im Kino so nicht erzählen konnte.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Der Vierer-Flügel: Melancholie und Eigenart</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der <strong>Vierer-Flügel (w4)</strong> gibt dem Fünfer Gefühl, Eigenart und einen Sinn für das Tragische. Bei Graf zeigt er sich in Stoffen, die von Verlust, Ambivalenz und Außenseitern leben, etwa in ›Die geliebten Schwestern‹ über Schiller und die Schwestern von Lengefeld oder in ›Fabian‹ nach Erich Kästner. Ein Film über den Freund Althen, der 2011 starb, nach Angaben von filmportal eine Mischung aus Hommage und filmischem Nachruf, zeigt die Wärme hinter der Beobachterhaltung.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Das Werk: Fernsehen als Kunstform</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Mit ›Im Angesicht des Verbrechens‹ (2010) zeichnete Graf das kriminelle Milieu im Berlin der Nullerjahre in zehn Teilen. Die Serie erhielt laut filmportal den Deutschen Fernsehpreis als bester Mehrteiler, den Grimme-Preis in der Kategorie Fiktion und den Regiepreis beim Bayerischen Fernsehpreis 2011. Dazu kommen Reihenarbeiten für ›Polizeiruf 110‹ und andere Krimis, der Film ›Dreileben – Komm mir nicht nach‹ (2011) und viele Essayfilme. Er ist seit 1994 Mitglied der Akademie der Künste Berlin und seit 2012 der Bayerischen Akademie der Schönen Künste, und er lehrt seit 2004 als Professor für Spielfilmregie an der Internationalen Filmschule Köln.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Die Leidenschaft des Fünfers: Geiz mit sich, Fülle im Werk</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Die Leidenschaft des Fünfers ist der <strong>Geiz</strong>: das Zurückhalten von Zeit, Gefühl und Nähe, um nicht leer zu werden. Bei einem Regisseur, der nach moviepilot an rund siebzig Filmen und mehreren Serien beteiligt war, fällt das Gegenteil auf: eine Fülle, die er aus dem Rückzug schöpft. Für die Eule ist das der gesunde Weg: Sie teilt ihre Beobachtung, statt sie zu horten. Seine Filme sind in diesem Sinn die Gabe der Burg an die Gemeinschaft.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallelen im selben Subtyp: Sidney Lumet und Franz Kafka</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-sidney-lumet">Sidney Lumet (SE5w4)</a> steht im selben Subtyp und mit demselben Flügel: ein Regisseur, der Menschen unter Druck, Moral und Institutionen mit genauer, ruhiger Beobachtung zeigt. <a href="javascript:void(0)" data-route="beruehmte-franz-kafka">Franz Kafka (SE5w4)</a> wiederum baute sich eine Burg aus Sprache und Beobachtung. Bei Graf wird der Rückzug zum Kino, das den Zuschauer in die Ambivalenz mitnimmt.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Was bleibt: ein Regisseur mit langem Atem</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Was bleibt, ist ein Regisseur, der Wissen, Melancholie und Genauigkeit zu einem unverwechselbaren Werk verbindet. Die Typisierung basiert auf dem Lebenslauf und auf dem Enneagramm-Profiling-System von David L. Rathmer, nicht auf Kenntnis seines Innenlebens.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/se5", label:"SE5 – Die Eule: Subtyp-Profil"},
+        {route:"beruehmte-sidney-lumet", label:"Porträt: Sidney Lumet (SE5w4)"},
+        {route:"beruehmte-franz-kafka", label:"Porträt: Franz Kafka (SE5w4)"},
+        {route:"lebensmusterkompass", label:"Lebensmusterkompass"},
+      ])}
+    </div>
+  `);
+}

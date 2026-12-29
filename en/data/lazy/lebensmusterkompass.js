@@ -341,7 +341,7 @@ export const LEBENSMUSTERKOMPASS = {
   SE5: {
     tier: "Owl",
     kernthema: "Retreat as a deliberately built fortress – quiet observation instead of flight",
-    beispiele: ["Simone Menne", "Juliane Koepcke", "Larry Sanger", "Roger Akelius", "Sidney Lumet", "Dr. Christian Rätsch", "Xu Bing", "Franz Kafka", "Peter Lustig", "Warren Buffett", "Vera Birkenbihl", "Charles Darwin", "Marie Curie", "René Descartes", "Hermann Hesse", "Baruch Spinoza", "Carl Tanzler", "Joachim Kroll", "Carl Friedrich Gauss", "Prof. Dr. Ingo Zimmermann", "Nicodemus", "Robert Crumb", "Harald Lesch", "Stanley Mandelstam", "Duncan Haldane"],
+    beispiele: ["Simone Menne", "Juliane Koepcke", "Larry Sanger", "Roger Akelius", "Sidney Lumet", "Dr. Christian Rätsch", "Xu Bing", "Franz Kafka", "Peter Lustig", "Warren Buffett", "Vera Birkenbihl", "Charles Darwin", "Marie Curie", "René Descartes", "Hermann Hesse", "Baruch Spinoza", "Carl Tanzler", "Joachim Kroll", "Carl Friedrich Gauss", "Prof. Dr. Ingo Zimmermann", "Nicodemus", "Robert Crumb", "Harald Lesch", "Stanley Mandelstam", "Duncan Haldane", "Dominik Graf"],
     fingerabdruecke: [
       {
         titel: "Retreat as a deliberately built 'fortress' instead of mere flight",

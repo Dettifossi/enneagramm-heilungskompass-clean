@@ -341,7 +341,7 @@ export const LEBENSMUSTERKOMPASS = {
   SE5: {
     tier: "Eule",
     kernthema: "Der Rückzug als bewusst gebaute Burg – stille Beobachtung statt Flucht",
-    beispiele: ["Simone Menne", "Juliane Koepcke", "Larry Sanger", "Roger Akelius", "Sidney Lumet", "Dr. Christian Rätsch", "Xu Bing", "Franz Kafka", "Peter Lustig", "Warren Buffett", "Vera Birkenbihl", "Charles Darwin", "Marie Curie", "René Descartes", "Hermann Hesse", "Baruch de Spinoza", "Carl Tanzler", "Joachim Kroll", "Carl Friedrich Gauß", "Prof. Dr. Ingo Zimmermann", "Nikodemus", "Robert Crumb", "Harald Lesch", "Stanley Mandelstam", "Duncan Haldane"],
+    beispiele: ["Simone Menne", "Juliane Koepcke", "Larry Sanger", "Roger Akelius", "Sidney Lumet", "Dr. Christian Rätsch", "Xu Bing", "Franz Kafka", "Peter Lustig", "Warren Buffett", "Vera Birkenbihl", "Charles Darwin", "Marie Curie", "René Descartes", "Hermann Hesse", "Baruch de Spinoza", "Carl Tanzler", "Joachim Kroll", "Carl Friedrich Gauß", "Prof. Dr. Ingo Zimmermann", "Nikodemus", "Robert Crumb", "Harald Lesch", "Stanley Mandelstam", "Duncan Haldane", "Dominik Graf"],
     fingerabdruecke: [
       {
         titel: "Der Rückzug als bewusst gebaute ›Burg‹ statt bloße Flucht",

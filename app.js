@@ -1,6 +1,6 @@
 // Register der nachladbaren Datenblöcke (muss vor den Einträgen in _LAZY_DATA stehen)
 const _LAZY_DATA = {};
-import { registerEntries, registerEntriesEN } from "./data/register.js?v=564";
+import { registerEntries, registerEntriesEN } from "./data/register.js?v=565";
 import { psychogrammErklaerung, psychogrammDaten } from "./data/psychogramme-erklaerung.js?v=3";
 
 // ── Porträt-Seiten werden erst beim Aufruf geladen (statt alle beim Start) ─────────
@@ -502,6 +502,7 @@ const billMurrayPortraitPage = () => _lazyPage("./data/beruehmte-de/teil5.js", "
 const dietherKrebsPortraitPage = () => _lazyPage("./data/beruehmte-de/teil7.js", "dietherKrebsPortraitPage");
 const ulrikeCTscharrePortraitPage = () => _lazyPage("./data/beruehmte-de/teil11.js", "ulrikeCTscharrePortraitPage");
 const markWaschkePortraitPage = () => _lazyPage("./data/beruehmte-de/teil8.js", "markWaschkePortraitPage");
+const dominikGrafPortraitPage = () => _lazyPage("./data/beruehmte-de/teil9.js", "dominikGrafPortraitPage");
 const taddlPortraitPage = () => _lazyPage("./data/beruehmte-de/teil8.js", "taddlPortraitPage");
 const tuttyTranPortraitPage = () => _lazyPage("./data/beruehmte-de/teil8.js", "tuttyTranPortraitPage");
 const winifredCharlesworthPortraitPage = () => _lazyPage("./data/beruehmte-de/teil8.js", "winifredCharlesworthPortraitPage");
@@ -29741,6 +29742,10 @@ const BERUEHMT_PORTRAITS = [
     heading:"Mark Waschke \u2013 Sozialer Typ 1",
     teaser:"SO1w2 \u00b7 geb. 1972 in Wattenscheid. Schauspieler (Kommissar Karow im Berliner \u203aTatort\u2039, Schaub\u00fchne, \u203aHabermann\u2039). Die Gans, die Ma\u00dfst\u00e4be h\u00e4lt. Tierentsprechung: Gans.",
     land:"Deutschland", tags:["Schauspiel","Film"], gender:"m"},
+  { route:"beruehmte-dominik-graf", name:"Dominik Graf", added:"2026-12-29", subtyp:"SE5w4",
+    heading:"Dominik Graf \u2013 Selbsterhaltungs-Typ 5",
+    teaser:"SE5w4 \u00b7 geb. 1952 in M\u00fcnchen. Regisseur und Drehbuchautor (\u203aIm Angesicht des Verbrechens\u2039, \u203aFabian\u2039, \u203aDie geliebten Schwestern\u2039). Die Eule, deren R\u00fcckzug zur Burg aus Wissen wird. Tierentsprechung: Eule.",
+    land:"Deutschland", tags:["Film","Regie"], gender:"m"},
   { route:"beruehmte-laurie-marker", name:"Dr. Laurie Marker", added:"2026-08-17", subtyp:"SO3w4",
     heading:"Dr. Laurie Marker \u2013 Soziale Typ 3",
     teaser:"SO3w4 \u00b7 geb. 1954. Verhaltensforscherin, Gr\u00fcnderin des Cheetah Conservation Fund. Wurde selbst Farmerin in Namibia, um Farmer vom Gepardenschutz zu \u00fcberzeugen \u2013 TIME \u201eHero for the Planet\u201c. Tierentsprechung: Gepard.",
@@ -69509,6 +69514,7 @@ const ROUTES = {
       "beruehmte-diether-krebs": dietherKrebsPortraitPage,
       "beruehmte-ulrike-c-tscharre": ulrikeCTscharrePortraitPage,
       "beruehmte-mark-waschke": markWaschkePortraitPage,
+      "beruehmte-dominik-graf": dominikGrafPortraitPage,
       "kriminalpsychologie": kriminalpsychologiePage,
       "enneagramm-bibel": enneagrammBibelPage,
       "bibel-josef-von-arimathaea": josefVonArimathaeaPage,
