@@ -3298,7 +3298,7 @@ export function ulrikeCTscharrePortraitPage() {
 
         <h2 class="vb-section">2. Die sexuelle Zwei: die Begegnung zu zweit</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Claudio Naranjo benannte die sexuelle Zwei mit ›Aggressivität/Verführung‹, gemeint als aktives Zugehen auf den anderen. Bei ihr zählt nicht die Gruppe, sondern der eine Mensch gegenüber. Diese Ausprägung lässt sich in Tscharres Rollenwahl wiederfinden, die oft von Zweierkonstellationen lebt: In dem Krimidrama ›Lösegeld‹ (2012) dreht sie als Femme fatale einem Mann in aller Seelenruhe den Kopf, um an einen Beutel Diamanten zu kommen. Für diese Rolle war sie für den Deutschen Fernsehpreis als beste Schauspielerin nominiert.</p>
+          <p class="vb-intro">Claudio Naranjo benannte die sexuelle Zwei mit ›Aggressivität/Verführung‹, gemeint als aktives Zugehen auf den anderen. Bei ihr zählt nicht die Gruppe, sondern der eine Mensch gegenüber. Diese Ausprägung lässt sich in Tscharres Rollenwahl wiederfinden, die oft von Zweierkonstellationen lebt: In dem Krimidrama ›Lösegeld‹ (2012) verdreht sie als Femme fatale einem Mann in aller Seelenruhe den Kopf, um an einen Beutel Diamanten zu kommen. Für diese Rolle war sie für den Deutschen Fernsehpreis als beste Schauspielerin nominiert.</p>
           <p class="vb-intro">In ›Zielfahnder: Flucht in die Karpaten‹ (2016) spielt sie an der Seite von Ronald Zehrfeld, auch dafür gab es 2017 eine Nominierung, für den Jupiter Award als beste deutsche Fernsehschauspielerin. Dem Beziehungsthema ist sie auch im Fernsehdrama ›Wo ist die Liebe hin‹ begegnet, in dem ein Paar nach 15 glücklichen Ehejahren in eine Krise gerät.</p>
         </blockquote>
 
