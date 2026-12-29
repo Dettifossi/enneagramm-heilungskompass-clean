@@ -3342,3 +3342,69 @@ export function beltracchiMalerPortraitPage() {
     </div>
   `);
 }
+
+export function peterSattmannPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Famous Personalities")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-peter-sattmann-portrait.jpg" alt="Peter Sattmann – Portrait" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Peter Sattmann</p>
+        <p class="krim-portrait-typ">SX7w6 &middot; Sexual Type 7 with a Six-Wing</p>
+        <p class="krim-portrait-subtitle">Actor and musician, 1947&ndash;2025 &ndash; Animal correspondence: Chimpanzee</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. The Chimpanzee: Curious, Agile, in Many Roles</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The <strong>chimpanzee</strong> is curious, agile and instantly wholly absorbed in whatever captivates it. Peter Sattmann was born on 26 December 1947 in Zwickau and later grew up on Lake Constance. He trained at the Neue Schauspielschule M&uuml;nchen. His career began in 1969 at the Deutsches Theater G&ouml;ttingen, and his breakthrough came under Claus Peymann at the Staatstheater Stuttgart, where he was named &lsquo;Actor of the Year&rsquo; in 1975 and 1977. Later he also played under Peymann in Bochum.</p>
+          <p class="vb-intro">Millions of viewers knew him from television productions, including &lsquo;Der Alte&rsquo; (1977), &lsquo;Das gro&szlig;e Geheimnis&rsquo; (1989), &lsquo;Im Visier der Zielfahnder&rsquo; (2002), &lsquo;Jenseits von Blau&rsquo;, &lsquo;Von Gewalt keine Rede&rsquo;, &lsquo;Die Erfinderbraut&rsquo; and several &lsquo;Tatort&rsquo; episodes. More than 180 film and television roles are credited to him. He died on Christmas Day 2025, one day before his 78th birthday, after a long illness, in Brandenburg.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. The Sexual Seven: Wholly in What Captivates Him</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Claudio Naranjo named the sexual Seven &lsquo;suggestibility&rsquo;: the ability to be taken over by an idea, a person or a moment and to lose oneself in it. In Sattmann this can be found again in the breadth of his work, from municipal theater to TV films to music, for he was also a composer and, according to Wikipedia, wrote music for several productions. Instead of settling on one field, he moved between stage, camera and composition.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. The Six-Wing: the Inscrutable Doubter</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The <strong>Six-wing (w6)</strong> gives the Seven watchfulness and a sense for the double-bottomed. According to the profile in prisma, Sattmann was often cast in serious, even dark roles: crooks and inscrutable, shady figures were his specialty, as were figures of authority such as doctor or boss, agent or detective. The Seven, who keeps every option open, meets the Six here, who distrusts every appearance. It fits that, according to the dpa report, he described himself as a loner and egocentric.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. The Work: the Familiar Face</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">On a Monday evening in May 2015, Sattmann played two roles in prime time, an episode role in &lsquo;Tatort&rsquo; and a lead role in the ZDF melodrama &lsquo;Ein Sommer in Marrakesch&rsquo;, reaching almost 14 million viewers combined. Even in this period he stayed connected to the theater. As early as 2011 he said that the time of big roles for older men was over, that most roles were written for men between 35 and 45, and that today one has to take everything that comes.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. The Seven&rsquo;s Passion: Gluttony as Hunger for Life</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The passion of the Seven is <strong>gluttony</strong>, the hunger for more experience, more roles, more life. That an actor took on so many characters over decades can be read as a healthy form of it: the hunger for life found an outlet in acting. According to the prisma report, the role of father was his favorite role; his three daughters include Paula, his daughter with the actress Katja Riemann.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallels in the Same Subtype: Johannes Heesters and Rudi Carrell</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-johannes-heesters">Johannes Heesters (SX7w6)</a> likewise shares subtype and wing: an actor and singer who returned to the stage again and again over decades. <a href="javascript:void(0)" data-route="beruehmte-rudi-carrell">Rudi Carrell (SX7w6)</a> also combined versatility with the ability to captivate an audience as an entertainer. In Sattmann the same pattern shows more in the character field than in entertainment.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. What Remains: a Familiar, Versatile Face</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">What remains is an actor and musician who shaped German television for decades with an unmistakable face, a man between the Stuttgart stage and television millions. The typing is based on the life story and on the Enneagram profiling system of David L. Rathmer, not on knowledge of his inner life.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "The nine types in depth – protective patterns, passions, and the path to essence.", "Who You Really Are – Volume 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 subtypes: passions, protective strategies, and healing paths from therapeutic practice.", "The Hidden Dynamics of the 27 Subtypes")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 character profiles compared – how the subtypes of the same type differ from one another.", "The 27 Personalities of the Enneagram")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"All Famous Personalities"},
+        {route:"subtype/sx7", label:"SX7 – The Chimpanzee: Subtype Profile"},
+        {route:"beruehmte-johannes-heesters", label:"Portrait: Johannes Heesters (SX7w6)"},
+        {route:"beruehmte-rudi-carrell", label:"Portrait: Rudi Carrell (SX7w6)"},
+        {route:"lebensmusterkompass", label:"Life Pattern Compass"},
+      ])}
+    </div>
+  `);
+}

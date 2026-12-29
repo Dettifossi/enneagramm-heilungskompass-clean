@@ -621,6 +621,8 @@ const ROUTES = [
   { hash: "en/#beruehmte-mark-waschke", label: "Neues EN-Porträt: Mark Waschke" },
   { hash: "#beruehmte-dominik-graf", label: "Neues Porträt: Dominik Graf" },
   { hash: "en/#beruehmte-dominik-graf", label: "Neues EN-Porträt: Dominik Graf" },
+  { hash: "#beruehmte-peter-sattmann", label: "Neues Porträt: Peter Sattmann" },
+  { hash: "en/#beruehmte-peter-sattmann", label: "Neues EN-Porträt: Peter Sattmann" },
 ];
 
 function startServer() {

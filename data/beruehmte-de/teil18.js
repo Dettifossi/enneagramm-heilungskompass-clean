@@ -3321,3 +3321,69 @@ export function paulRonzheimerPortraitPage() {
     </div>
   `);
 }
+
+export function peterSattmannPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-peter-sattmann-portrait.jpg" alt="Peter Sattmann – Porträt" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Peter Sattmann</p>
+        <p class="krim-portrait-typ">SX7w6 &middot; Sexueller Typ 7 mit Sechserflügel</p>
+        <p class="krim-portrait-subtitle">Schauspieler und Musiker, 1947&ndash;2025 &ndash; Tierentsprechung: Schimpanse</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Der Schimpanse: neugierig, beweglich, in vielen Rollen</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der <strong>Schimpanse</strong> ist neugierig, beweglich und sofort ganz bei der Sache, die ihn gerade fesselt. Peter Sattmann wurde am 26. Dezember 1947 in Zwickau geboren und wuchs später am Bodensee auf. Er absolvierte seine Ausbildung an der Neuen Schauspielschule München. Seine Laufbahn begann 1969 am Deutschen Theater Göttingen, den Durchbruch hatte er unter Claus Peymann am Staatstheater Stuttgart, wo er 1975 und 1977 jeweils zum ›Schauspieler des Jahres‹ gekürt wurde. Später spielte er unter Peymann auch in Bochum.</p>
+          <p class="vb-intro">Einem Millionenpublikum wurde er durch Fernsehproduktionen vertraut, darunter ›Der Alte‹ (1977), ›Das große Geheimnis‹ (1989), ›Im Visier der Zielfahnder‹ (2002), ›Jenseits von Blau‹, ›Von Gewalt keine Rede‹, ›Die Erfinderbraut‹ und mehrere ›Tatort‹-Folgen. Mehr als 180 Film- und Fernsehrollen werden ihm zugeschrieben. Er starb am ersten Weihnachtsfeiertag 2025, einen Tag vor seinem 78. Geburtstag, nach langer Krankheit in Brandenburg.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Der sexuelle Siebener: ganz in dem, was ihn fesselt</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Claudio Naranjo benannte den sexuellen Siebener mit ›Suggestibilität‹: die Fähigkeit, sich von einer Idee, einer Person oder einem Moment ganz einnehmen zu lassen und darin aufzugehen. Bei Sattmann lässt sich das in der Breite seines Werks wiederfinden, vom Stadttheater über Fernsehfilme bis zur Musik, denn er war auch Komponist und schrieb nach Angaben der Wikipedia Musik zu mehreren Produktionen. Statt sich auf ein Fach festzulegen, wechselte er zwischen Bühne, Kamera und Komposition.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Der Sechserflügel: der undurchschaubare Zweifler</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der <strong>Sechserflügel (w6)</strong> gibt dem Siebener Wachsamkeit und einen Sinn für das Doppelbödige. Nach dem Porträt in prisma war Sattmann häufig auf ernste, ja düstere Rollen abonniert: Ganoven und undurchschaubare, zwielichtige Figuren waren sein Fach, ebenso Respektspersonen wie Arzt oder Chef, Agent oder Detektiv. Der Siebener, der alle Möglichkeiten offenhält, trifft hier auf die Sechs, die jedem Schein misstraut. Dazu passt, dass er sich nach der dpa-Meldung selbst als Eigenbrötler und Egozentriker bezeichnete.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Das Werk: das vertraute Gesicht</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">An einem Montagabend im Mai 2015 spielte Sattmann zur besten Sendezeit gleich zwei Rollen, eine Episodenrolle im ›Tatort‹ und eine Hauptrolle im ZDF-Melodrama ›Ein Sommer in Marrakesch‹, und kam zusammengerechnet auf fast 14 Millionen Zuschauer. Auch in dieser Zeit blieb er dem Theater verbunden. Er sagte schon 2011, die Zeit der großen Rollen für ältere Männer sei vorbei, die meisten Rollen würden für Männer zwischen 35 und 45 geschrieben, heute müsse man alles mitnehmen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Die Leidenschaft des Siebeners: Völlerei als Lebenshunger</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Die Leidenschaft der Sieben ist die <strong>Völlerei</strong>, der Hunger nach mehr Erfahrung, mehr Rollen, mehr Leben. Dass ein Schauspieler über Jahrzehnte so viele Figuren annahm, lässt sich als gesunde Form davon lesen: Der Lebenshunger fand im Spiel ein Ventil. Nach dem Bericht in prisma war die Vaterrolle seine liebste Rolle; zu seinen drei Töchtern gehört Paula, die Tochter mit der Schauspielerin Katja Riemann.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallelen im selben Subtyp: Johannes Heesters und Rudi Carrell</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-johannes-heesters">Johannes Heesters (SX7w6)</a> steht ebenfalls im selben Subtyp und mit demselben Flügel: ein Schauspieler und Sänger, der über Jahrzehnte immer wieder auf die Bühne zurückkehrte. <a href="javascript:void(0)" data-route="beruehmte-rudi-carrell">Rudi Carrell (SX7w6)</a> verband als Entertainer ebenfalls Vielseitigkeit mit der Fähigkeit, ein Publikum zu fesseln. Bei Sattmann zeigt sich dasselbe Muster eher im Charakterfach als in der Unterhaltung.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Was bleibt: ein vertrautes, vielseitiges Gesicht</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Was bleibt, ist ein Schauspieler und Musiker, der das deutsche Fernsehen über Jahrzehnte mit einem unverwechselbaren Gesicht prägte, ein Mann zwischen Stuttgarter Bühne und Fernsehmillionen. Die Typisierung basiert auf dem Lebenslauf und auf dem Enneagramm-Profiling-System von David L. Rathmer, nicht auf Kenntnis seines Innenlebens.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/sx7", label:"SX7 – Der Schimpanse: Subtyp-Profil"},
+        {route:"beruehmte-johannes-heesters", label:"Porträt: Johannes Heesters (SX7w6)"},
+        {route:"beruehmte-rudi-carrell", label:"Porträt: Rudi Carrell (SX7w6)"},
+        {route:"lebensmusterkompass", label:"Lebensmusterkompass"},
+      ])}
+    </div>
+  `);
+}

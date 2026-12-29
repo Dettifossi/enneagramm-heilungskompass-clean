@@ -11,7 +11,7 @@ _LAZY_DATA.beziehungen = { spec: "../data/beziehungspaarungen.js", assign: m => 
 import { DIFFERENZIERUNGEN } from "../data/differenzierungen.js?v=5";
 let SITUATIONSKOMPASS = null;
 _LAZY_DATA.situationskompass = { spec: "../data/situationskompass.js", assign: m => { SITUATIONSKOMPASS = m.SITUATIONSKOMPASS; } };
-import { registerEntries, registerEntriesEN } from "../data/register.js?v=564";
+import { registerEntries, registerEntriesEN } from "../data/register.js?v=565";
 import { psychogrammErklaerung, psychogrammDaten } from "../data/psychogramme-erklaerung.js?v=3";
 import { TIERENTSPRECHUNGEN_EN as TIERENTSPRECHUNGEN } from "../data/tierentsprechungen_en.js?v=1";
 import { VERHALTEN_EN as VERHALTEN } from "../data/verhalten_en.js?v=1";
@@ -525,6 +525,7 @@ const dietherKrebsPortraitPage = () => _lazyPage("./data/beruehmte-en/teil1.js",
 const ulrikeCTscharrePortraitPage = () => _lazyPage("./data/beruehmte-en/teil13.js", "ulrikeCTscharrePortraitPage");
 const markWaschkePortraitPage = () => _lazyPage("./data/beruehmte-en/teil4.js", "markWaschkePortraitPage");
 const dominikGrafPortraitPage = () => _lazyPage("./data/beruehmte-en/teil14.js", "dominikGrafPortraitPage");
+const peterSattmannPortraitPage = () => _lazyPage("./data/beruehmte-en/teil11.js", "peterSattmannPortraitPage");
 const herfriedMuenklerPortraitPage = () => _lazyPage("./data/beruehmte-en/teil8.js", "herfriedMuenklerPortraitPage");
 const mariaCallasPortraitPage = () => _lazyPage("./data/beruehmte-en/teil8.js", "mariaCallasPortraitPage");
 const henryShukmanPortraitPage = () => _lazyPage("./data/beruehmte-en/teil8.js", "henryShukmanPortraitPage");
@@ -3924,6 +3925,10 @@ const BERUEHMT_PORTRAITS = [
     heading:"Dominik Graf \u2013 Self-Preservation Type 5",
     teaser:"SE5w4 \u00b7 born 1952 in Munich. German film director and screenwriter (\u2018Im Angesicht des Verbrechens\u2019, \u2018Fabian\u2019, \u2018Die geliebten Schwestern\u2019). The Owl whose withdrawal becomes a castle of knowledge. Animal correspondence: Owl.",
     land:"Germany", tags:["Film","Regie"], gender:"m"},
+  { route:"beruehmte-peter-sattmann", name:"Peter Sattmann", added:"2026-12-29", subtyp:"SX7w6",
+    heading:"Peter Sattmann \u2013 Sexual Type 7",
+    teaser:"SX7w6 \u00b7 1947\u20132025. German actor and musician (\u2018Der Alte\u2019, \u2018Tatort\u2019, \u2018Im Visier der Zielfahnder\u2019). The Chimpanzee in the character field: curious, versatile, often cast as shady. Animal correspondence: Chimpanzee.",
+    land:"Germany", tags:["Schauspiel","Film"], gender:"m"},
 { route:"beruehmte-karl-lagerfeld", name:"Karl Lagerfeld", added:"2026-07-20", subtyp:"SO3w4",
     heading:"Karl Lagerfeld – Social Type 3",
     teaser:"SO3w4 · 1933–2019. Fashion icon, creative director of Chanel and Fendi. The cheetah who transformed himself into a symbol - and behind it lived a life of books, aesthetics and hidden depth.",
@@ -49105,6 +49110,7 @@ function subtypeSchaubilderPage() {
       "beruehmte-ulrike-c-tscharre": ulrikeCTscharrePortraitPage,
       "beruehmte-mark-waschke": markWaschkePortraitPage,
       "beruehmte-dominik-graf": dominikGrafPortraitPage,
+      "beruehmte-peter-sattmann": peterSattmannPortraitPage,
       "beruehmte-adele-neuhauser": adeleNeuhauserPortraitPage,
       "beruehmte-sterling-north": sterlingNorthPortraitPage,
       "beruehmte-william-shakespeare": williamShakespearePortraitPage,
