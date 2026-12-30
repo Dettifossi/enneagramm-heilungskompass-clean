@@ -3452,3 +3452,69 @@ export function carrieFisherPortraitPage() {
     </div>
   `);
 }
+
+export function sandraMaischbergerPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-sandra-maischberger-portrait.jpg" alt="Sandra Maischberger – Porträt" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Sandra Maischberger</p>
+        <p class="krim-portrait-typ">SE3w2 &middot; Selbsterhaltender Typ 3 mit Zweier-Flügel</p>
+        <p class="krim-portrait-subtitle">Journalistin und Fernsehmoderatorin, geb. 1966 &ndash; Tierentsprechung: Waschbär</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Der Waschbär: neugierig, geschickt, mit den Pfoten an der Sache</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der <strong>Waschbär</strong> prüft die Dinge mit den Pfoten, ehe er zugreift, und macht aus dem, was er findet, etwas Brauchbares. Sandra Maischberger wurde am 25. August 1966 in München geboren, ein Teil ihrer Kindheit verlief in Frascati bei Rom, danach wuchs sie in Garching bei München auf. Ihr Vater war Physiker, ihre Mutter Reiseleiterin. Das Studium der Kommunikationswissenschaft brach sie nach eigener Aussage nach drei Tagen ab, schon als Abiturientin arbeitete sie beim Bayerischen Rundfunk, später besuchte sie die Deutsche Journalistenschule in München.</p>
+          <p class="vb-intro">Ihr Weg führte über Bayern 2 und Bayern 3 zu der Jugendsendung ›Live aus dem Schlachthof‹, in der sie 1989 die Nachfolge von Günther Jauch antrat, dann zu ›Talk im Turm‹, zu ›Spiegel TV Interview‹ und ab 2000 zu ihrer eigenen Talkshow auf n-tv. Seit September 2003 läuft ihre Sendung im Ersten, heute als ›maischberger‹. Stand der Angaben: Ende 2025.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Der selbsterhaltende Dreier: Können statt Glänzen</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der selbsterhaltende Dreier ist der Kontratyp der Drei: Er muss nicht glänzen, er will, dass etwas trägt. Bei Maischberger zeigt sich das in der Arbeit hinter dem Bildschirm. Sie gründete im Jahr 2000 mit ihrem Mann, dem Kameramann Jan Kerhart, und einer Partnerin die Produktionsfirma Vincent Television (heute Vincent Productions) und führt sie als Geschäftsführerin. Ihre Sendung ist also nicht nur ihr Auftritt, sondern auch ihr Betrieb. Sie fragt, plant und produziert, und das über Jahrzehnte verlässlich.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Der Zweier-Flügel: Zuwendung im Gespräch</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der <strong>Zweier-Flügel (w2)</strong> gibt der Drei Wärme und Beziehungsfähigkeit. Maischberger ist in der Branche für Gespräche bekannt, die den Gast nicht vorführen. Die Jury des Hanns-Joachim-Friedrichs-Preises würdigte 2000, dass es ihr gelinge, die Persönlichkeit der Interviewten ohne Indiskretion darzustellen. Ihre langen Gesprächsbücher mit Helmut Schmidt (›Hand aufs Herz‹, 2002) und Hildegard Hamm-Brücher (›Ich bin so frei‹, 2003) zeigen dieselbe Haltung: Sie hört zu, hakt nach und lässt den anderen sprechen. Als Kind, so erzählt sie selbst, habe sie ihren Eltern Löcher in den Bauch gefragt, und sie wollte vor allem eines: fragen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Das Werk: Interview als Handwerk</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Die fachliche Substanz ihrer Arbeit ist das Interview. Maischberger bringt in ihrer ARD-Sendung meist fünf bis sechs Gäste mit gegensätzlichen Positionen an einen Tisch, die Sendung läuft seit Mai 2022 dienstags und mittwochs. Am 9. Februar 2025 moderierte sie gemeinsam mit Maybrit Illner das Fernsehduell vor der Bundestagswahl. Auszeichnungen reichen vom Deutschen Fernsehpreis (2000) über die Goldene Kamera (2002 und 2008) bis zum Bundesverdienstkreuz am Bande (2013) und der Auszeichnung ›Journalistin des Jahres‹ in der Kategorie Unterhaltung (2024, Medium Magazin). Bemerkenswert ist, wie wenig davon nach Show aussieht: Das Können liegt in der Vorbereitung und im Zuhören.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Die Leidenschaft der Drei: das Bild und die Sache</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Die Leidenschaft der Drei ist die <strong>Täuschung</strong>, das Spiel mit dem Bild, das man von sich zeigt. Der selbsterhaltende Dreier lebt sie am leisesten: Er überzeugt durch Leistung, nicht durch Auftritt. Wie sich das bei Maischberger genau auswirkt, lässt sich von außen nicht sagen. Auffällig ist nur, dass sie ihr Privatleben seit Jahren überwiegend aus der Öffentlichkeit heraushält und die Sache vor die Person stellt.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallelen: Barbara Bleisch und Caren Miosga</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Im selben Subtyp steht <a href="javascript:void(0)" data-route="beruehmte-barbara-bleisch">Dr. Barbara Bleisch (SE3w2)</a>, die in der ›Sternstunde Philosophie‹ ebenfalls vom Fragen und Übersetzen lebt. Beim selben Kerntyp mit anderem Flügel steht <a href="javascript:void(0)" data-route="beruehmte-caren-miosga">Caren Miosga (SE3w4)</a>, die als Moderatorin ebenfalls die Fragen stellt, statt die Show zu machen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Was bleibt: die Fragende</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Sandra Maischberger steht für ein Fernsehen, das Gespräche ernst nimmt und dem Gegenüber Raum lässt. Die Typisierung basiert auf dem öffentlich bekannten Lebenslauf und auf dem Enneagramm-Profiling-System von David L. Rathmer, nicht auf Kenntnis ihres Innenlebens.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/se3", label:"SE3 – Der Waschbär: Subtyp-Profil"},
+        {route:"beruehmte-barbara-bleisch", label:"Porträt: Dr. Barbara Bleisch (SE3w2)"},
+        {route:"beruehmte-caren-miosga", label:"Porträt: Caren Miosga (SE3w4)"},
+        {route:"lebensmusterkompass", label:"Lebensmusterkompass"},
+      ])}
+    </div>
+  `);
+}

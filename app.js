@@ -1,6 +1,6 @@
 // Register der nachladbaren Datenblöcke (muss vor den Einträgen in _LAZY_DATA stehen)
 const _LAZY_DATA = {};
-import { registerEntries, registerEntriesEN } from "./data/register.js?v=567";
+import { registerEntries, registerEntriesEN } from "./data/register.js?v=568";
 import { psychogrammErklaerung, psychogrammDaten } from "./data/psychogramme-erklaerung.js?v=3";
 
 // ── Porträt-Seiten werden erst beim Aufruf geladen (statt alle beim Start) ─────────
@@ -505,6 +505,7 @@ const markWaschkePortraitPage = () => _lazyPage("./data/beruehmte-de/teil8.js", 
 const dominikGrafPortraitPage = () => _lazyPage("./data/beruehmte-de/teil9.js", "dominikGrafPortraitPage");
 const peterSattmannPortraitPage = () => _lazyPage("./data/beruehmte-de/teil18.js", "peterSattmannPortraitPage");
 const carrieFisherPortraitPage = () => _lazyPage("./data/beruehmte-de/teil18.js", "carrieFisherPortraitPage");
+const sandraMaischbergerPortraitPage = () => _lazyPage("./data/beruehmte-de/teil18.js", "sandraMaischbergerPortraitPage");
 const taddlPortraitPage = () => _lazyPage("./data/beruehmte-de/teil8.js", "taddlPortraitPage");
 const tuttyTranPortraitPage = () => _lazyPage("./data/beruehmte-de/teil8.js", "tuttyTranPortraitPage");
 const winifredCharlesworthPortraitPage = () => _lazyPage("./data/beruehmte-de/teil8.js", "winifredCharlesworthPortraitPage");
@@ -29752,6 +29753,10 @@ const BERUEHMT_PORTRAITS = [
     heading:"Peter Sattmann \u2013 Sexueller Typ 7",
     teaser:"SX7w6 \u00b7 1947\u20132025. Schauspieler und Musiker (\u203aDer Alte\u2039, \u203aTatort\u2039, \u203aIm Visier der Zielfahnder\u2039). Der Schimpanse im Charakterfach: neugierig, vielseitig, oft zwielichtig besetzt. Tierentsprechung: Schimpanse.",
     land:"Deutschland", tags:["Schauspiel","Film"], gender:"m"},
+  { route:"beruehmte-sandra-maischberger", name:"Sandra Maischberger", added:"2026-12-30", subtyp:"SE3w2",
+    heading:"Sandra Maischberger \u2013 Selbsterhaltender Typ 3",
+    teaser:"SE3w2 \u00b7 geb. 1966. Journalistin und Fernsehmoderatorin, seit 2003 Talkshow im Ersten (\u203amaischberger\u2039), Produzentin (Vincent Productions). Das Interview als Handwerk: fragen, zuh\u00f6ren, den Gast nicht vorf\u00fchren. Tierentsprechung: Waschb\u00e4r.",
+    land:"Deutschland", tags:["Medien"], gender:"f"},
   { route:"beruehmte-carrie-fisher", name:"Carrie Fisher", added:"2026-12-30", subtyp:"SE3w4",
     heading:"Carrie Fisher \u2013 Selbsterhaltender Typ 3",
     teaser:"SE3w4 \u00b7 1956\u20132016. Schauspielerin und Schriftstellerin (\u203aStar Wars\u2039, \u203aPostcards from the Edge\u2039, \u203aWishful Drinking\u2039), Mutter von Billie Lourd. Der Waschbär, der aus dem Rampenlicht Arbeit und eine eigene Stimme macht. Tierentsprechung: Waschbär.",
@@ -69527,6 +69532,7 @@ const ROUTES = {
       "beruehmte-dominik-graf": dominikGrafPortraitPage,
       "beruehmte-peter-sattmann": peterSattmannPortraitPage,
       "beruehmte-carrie-fisher": carrieFisherPortraitPage,
+      "beruehmte-sandra-maischberger": sandraMaischbergerPortraitPage,
       "kriminalpsychologie": kriminalpsychologiePage,
       "enneagramm-bibel": enneagrammBibelPage,
       "bibel-josef-von-arimathaea": josefVonArimathaeaPage,

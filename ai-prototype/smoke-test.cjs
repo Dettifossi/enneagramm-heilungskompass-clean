@@ -624,6 +624,8 @@ const ROUTES = [
   { hash: "#beruehmte-peter-sattmann", label: "Neues Porträt: Peter Sattmann" },
   { hash: "en/#beruehmte-peter-sattmann", label: "Neues EN-Porträt: Peter Sattmann" },
   { hash: "#beruehmte-carrie-fisher", label: "Neues Porträt: Carrie Fisher" },
+  { hash: "#beruehmte-sandra-maischberger", label: "Neues Porträt: Sandra Maischberger" },
+  { hash: "en/#beruehmte-sandra-maischberger", label: "Neues EN-Porträt: Sandra Maischberger" },
   { hash: "en/#beruehmte-carrie-fisher", label: "Neues EN-Porträt: Carrie Fisher" },
 ];
 

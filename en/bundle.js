@@ -11,7 +11,7 @@ _LAZY_DATA.beziehungen = { spec: "../data/beziehungspaarungen.js", assign: m => 
 import { DIFFERENZIERUNGEN } from "../data/differenzierungen.js?v=5";
 let SITUATIONSKOMPASS = null;
 _LAZY_DATA.situationskompass = { spec: "../data/situationskompass.js", assign: m => { SITUATIONSKOMPASS = m.SITUATIONSKOMPASS; } };
-import { registerEntries, registerEntriesEN } from "../data/register.js?v=567";
+import { registerEntries, registerEntriesEN } from "../data/register.js?v=568";
 import { psychogrammErklaerung, psychogrammDaten } from "../data/psychogramme-erklaerung.js?v=3";
 import { TIERENTSPRECHUNGEN_EN as TIERENTSPRECHUNGEN } from "../data/tierentsprechungen_en.js?v=1";
 import { VERHALTEN_EN as VERHALTEN } from "../data/verhalten_en.js?v=1";
@@ -527,6 +527,7 @@ const markWaschkePortraitPage = () => _lazyPage("./data/beruehmte-en/teil4.js", 
 const dominikGrafPortraitPage = () => _lazyPage("./data/beruehmte-en/teil14.js", "dominikGrafPortraitPage");
 const peterSattmannPortraitPage = () => _lazyPage("./data/beruehmte-en/teil11.js", "peterSattmannPortraitPage");
 const carrieFisherPortraitPage = () => _lazyPage("./data/beruehmte-en/teil11.js", "carrieFisherPortraitPage");
+const sandraMaischbergerPortraitPage = () => _lazyPage("./data/beruehmte-en/teil11.js", "sandraMaischbergerPortraitPage");
 const herfriedMuenklerPortraitPage = () => _lazyPage("./data/beruehmte-en/teil8.js", "herfriedMuenklerPortraitPage");
 const mariaCallasPortraitPage = () => _lazyPage("./data/beruehmte-en/teil8.js", "mariaCallasPortraitPage");
 const henryShukmanPortraitPage = () => _lazyPage("./data/beruehmte-en/teil8.js", "henryShukmanPortraitPage");
@@ -3930,6 +3931,10 @@ const BERUEHMT_PORTRAITS = [
     heading:"Peter Sattmann \u2013 Sexual Type 7",
     teaser:"SX7w6 \u00b7 1947\u20132025. German actor and musician (\u2018Der Alte\u2019, \u2018Tatort\u2019, \u2018Im Visier der Zielfahnder\u2019). The Chimpanzee in the character field: curious, versatile, often cast as shady. Animal correspondence: Chimpanzee.",
     land:"Germany", tags:["Schauspiel","Film"], gender:"m"},
+{ route:"beruehmte-sandra-maischberger", name:"Sandra Maischberger", added:"2026-12-30", subtyp:"SE3w2",
+    heading:"Sandra Maischberger \u2013 Self-Preservation Type 3",
+    teaser:"SE3w2 \u00b7 born 1966. German journalist and TV host, since 2003 her talk show on ARD (\u2018maischberger\u2019), producer (Vincent Productions). The interview as a craft: asking, listening, never exposing the guest. Animal correspondence: Raccoon.",
+    land:"Germany", tags:["Medien"], gender:"f"},
 { route:"beruehmte-carrie-fisher", name:"Carrie Fisher", added:"2026-12-30", subtyp:"SE3w4",
     heading:"Carrie Fisher \u2013 Self-Preservation Type 3",
     teaser:"SE3w4 \u00b7 1956\u20132016. American actress and writer (\u2018Star Wars\u2019, \u2018Postcards from the Edge\u2019, \u2018Wishful Drinking\u2019), mother of Billie Lourd. The Raccoon who turns the spotlight into work and a voice of her own. Animal correspondence: Raccoon.",
@@ -49117,6 +49122,7 @@ function subtypeSchaubilderPage() {
       "beruehmte-dominik-graf": dominikGrafPortraitPage,
       "beruehmte-peter-sattmann": peterSattmannPortraitPage,
       "beruehmte-carrie-fisher": carrieFisherPortraitPage,
+      "beruehmte-sandra-maischberger": sandraMaischbergerPortraitPage,
       "beruehmte-adele-neuhauser": adeleNeuhauserPortraitPage,
       "beruehmte-sterling-north": sterlingNorthPortraitPage,
       "beruehmte-william-shakespeare": williamShakespearePortraitPage,

@@ -3473,3 +3473,69 @@ export function carrieFisherPortraitPage() {
     </div>
   `);
 }
+
+export function sandraMaischbergerPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Famous Personalities")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-sandra-maischberger-portrait.jpg" alt="Sandra Maischberger – Portrait" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Sandra Maischberger</p>
+        <p class="krim-portrait-typ">SE3w2 &middot; Self-Preservation Type 3 with a Two-wing</p>
+        <p class="krim-portrait-subtitle">Journalist and TV host, born 1966 &ndash; Animal correspondence: Raccoon</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. The Raccoon: curious, skilful, paws on the matter</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The <strong>raccoon</strong> tests things with its paws before it grabs, and turns what it finds into something useful. Sandra Maischberger was born on 25 August 1966 in Munich; part of her childhood was spent in Frascati near Rome, after that she grew up in Garching near Munich. Her father was a physicist, her mother a tour guide. By her own account she dropped her communication studies after three days, and later attended the German School of Journalism in Munich.</p>
+          <p class="vb-intro">Her path led through the Bavarian radio stations Bayern 2 and Bayern 3 to the youth programme ‘Live aus dem Schlachthof’, where she succeeded Günther Jauch in 1989, then to ‘Talk im Turm’, to ‘Spiegel TV Interview’ and, from 2000, to her own talk show on n-tv. Since September 2003 her show has aired on ARD, today as ‘maischberger’. Status of the information: end of 2025.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. The self-preservation Three: competence instead of glitter</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The self-preservation Three is the counter-type of the Three: it does not need to shine, it wants something that holds. In Maischberger this shows in the work behind the screen. In 2000 she founded the production company Vincent Television (today Vincent Productions) with her husband, the cameraman Jan Kerhart, and a partner, and she runs it as managing director. Her show is therefore not only her stage but also her business. She asks, plans and produces, reliably, over decades.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. The Two-wing: warmth in conversation</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The <strong>Two-wing (w2)</strong> gives the Three warmth and a talent for relationship. Maischberger is known in the trade for conversations that do not expose the guest. In 2000 the jury of the Hanns Joachim Friedrichs Award recognised that she portrays the personality of her interviewees without indiscretion. Her long conversation books with Helmut Schmidt (‘Hand aufs Herz’, 2002) and Hildegard Hamm-Brücher (‘Ich bin so frei’, 2003) show the same attitude: she listens, follows up and lets the other person speak. As a child, she says, she pestered her parents with questions, and above all she wanted to ask.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. The work: the interview as a craft</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The substance of her work is the interview. In her ARD show Maischberger usually seats five or six guests with opposing positions at one table; since May 2022 the show airs on Tuesdays and Wednesdays. On 9 February 2025 she co-moderated, with Maybrit Illner, the television duel before the federal election. Her awards range from the German Television Award (2000) and the Golden Camera (2002 and 2008) to the Federal Cross of Merit (2013) and ‘Journalist of the Year’ in the entertainment category (2024, Medium Magazin). It is remarkable how little of this looks like show: the skill lies in preparation and in listening.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. The passion of the Three: the image and the matter</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The passion of the Three is <strong>vanity / deceit</strong>, the play with the image one shows of oneself. The self-preservation Three lives it most quietly: it convinces through achievement, not performance. How this plays out in Maischberger cannot be said from the outside. It is only noticeable that for years she has kept her private life largely out of the public eye and puts the matter before the person.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallels: Barbara Bleisch and Caren Miosga</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">In the same subtype stands <a href="javascript:void(0)" data-route="beruehmte-barbara-bleisch">Dr. Barbara Bleisch (SE3w2)</a>, who likewise lives on asking and translating in ‘Sternstunde Philosophie’. With the same core type but the other wing stands <a href="javascript:void(0)" data-route="beruehmte-caren-miosga">Caren Miosga (SE3w4)</a>, who as a host also asks the questions instead of making the show.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. What remains: the one who asks</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Sandra Maischberger stands for a kind of television that takes conversation seriously and leaves room for the person opposite. The typing is based on the publicly known life story and on David L. Rathmer’s Enneagram profiling system, not on knowledge of her inner life.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "The nine types in depth – protective patterns, passions, and the path to essence.", "Who You Really Are – Volume 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 subtypes: passions, protective strategies, and healing paths from therapeutic practice.", "The Hidden Dynamics of the 27 Subtypes")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 character profiles compared – how the subtypes of the same type differ from one another.", "The 27 Personalities of the Enneagram")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"All famous personalities"},
+        {route:"subtype/se3", label:"SE3 – The Raccoon: Subtype Profile"},
+        {route:"beruehmte-barbara-bleisch", label:"Portrait: Dr. Barbara Bleisch (SE3w2)"},
+        {route:"beruehmte-caren-miosga", label:"Portrait: Caren Miosga (SE3w4)"},
+        {route:"lebensmusterkompass", label:"Life Pattern Compass"},
+      ])}
+    </div>
+  `);
+}
