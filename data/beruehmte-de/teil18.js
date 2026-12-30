@@ -3387,3 +3387,68 @@ export function peterSattmannPortraitPage() {
     </div>
   `);
 }
+
+export function carrieFisherPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Berühmte Persönlichkeiten")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-carrie-fisher-portrait.jpg" alt="Carrie Fisher – Porträt" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Carrie Fisher</p>
+        <p class="krim-portrait-typ">SE3w4 &middot; Selbsterhaltender Typ 3 mit Vierer-Flügel</p>
+        <p class="krim-portrait-subtitle">Schauspielerin und Schriftstellerin, 1956&ndash;2016 &ndash; Tierentsprechung: Waschbär</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. Der Waschbär: geschickt, erfinderisch, immer mit den Pfoten dran</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der <strong>Waschbär</strong> prüft die Welt mit den Pfoten, ist erfinderisch und macht aus Wenigem etwas, das funktioniert. Carrie Fisher wurde am 21. Oktober 1956 in Kalifornien geboren, als Tochter des Sängers Eddie Fisher und der Schauspielerin Debbie Reynolds. Sie wuchs mitten in Hollywood auf, im Schatten einer sehr öffentlichen Familiengeschichte. Ihr Filmdebüt hatte sie 1975 in ›Shampoo‹, weltberühmt wurde sie 1977 als Prinzessin Leia in ›Star Wars‹, einer Rolle, die sie bis 1983 und ab 2015 erneut spielte.</p>
+          <p class="vb-intro">Neben der Schauspielerei arbeitete sie als Autorin. 1987 erschien ihr erster Roman ›Postcards from the Edge‹, nach dem sie 1990 selbst das Drehbuch zum Film mit Meryl Streep schrieb; dafür wurde sie für einen BAFTA nominiert. Es folgten weitere Romane und die Memoiren ›Wishful Drinking‹, ›Shockaholic‹ und ›The Princess Diarist‹. Sie starb am 27. Dezember 2016 mit 60 Jahren in Los Angeles, wenige Tage nach einem schweren Herzinfarkt.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. Der selbsterhaltende Dreier: Können statt Glänzen</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der selbsterhaltende Dreier ist der Kontratyp der Drei: Er glänzt nicht, er arbeitet, und er sorgt dafür, dass etwas Verlässliches entsteht. Bei Fisher zeigt sich das in der Handwerklichkeit ihres zweiten Standbeins. Sie war nicht nur das Gesicht einer Filmreihe, sondern schrieb Romane und Drehbücher und arbeitete auch als Script-Doktorin, also als jemand, der fremde Drehbücher verbessert. Das Rampenlicht, in das sie hineingeboren wurde, übersetzte sie in Arbeit und in einen eigenen Ton.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. Der Vierer-Flügel: Tiefe und Selbstironie</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der <strong>Vierer-Flügel (w4)</strong> gibt der Drei Innenschau, Ausdruckskraft und den Mut zur eigenen Geschichte. Fisher verarbeitete ihr Leben in halb autobiografischen Romanen, in dem Ein-Frau-Stück ›Wishful Drinking‹ und in Memoiren, scharfzüngig und selbstironisch. Sie sprach öffentlich über ihre Sucht und ihre psychische Erkrankung und wurde damit für viele Menschen zu einer Stimme für mehr Offenheit. Der Dreier, der leistet, trifft hier auf die Vier, die das Eigene zeigt, statt es zu verbergen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. Das Werk: Leia, Postcards und die Bühne</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Als Prinzessin Leia wurde sie zur Ikone, als Autorin zur Stimme mit eigenem Humor. Aus ihrem Bühnenstück ›Wishful Drinking‹ wurde 2008 ein Buch, das Stück selbst lief später auch am Broadway. Ihre letzte Veröffentlichung zu Lebzeiten war ›The Princess Diarist‹ (2016), das auf Tagebüchern aus der Zeit der ersten ›Star Wars‹-Dreharbeiten beruht. Dass sie als Frau in einer männlich geprägten Filmwelt ihren Platz nicht nur behauptete, sondern mit Wort und Witz erweiterte, gehört zu ihrem Vermächtnis.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. Die Leidenschaft der Drei: Täuschung als Schutz, Echtheit als Weg</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Die Leidenschaft der Drei ist die <strong>Täuschung</strong>, das Spiel mit dem Bild, das man von sich zeigt. Fisher begegnete ihr auf ungewöhnliche Weise: Sie machte die eigenen Brüche zum Gegenstand ihrer Arbeit und nahm dem Bild damit die Macht. Aus dem Selbstschutz des Waschbären, der erst prüft, bevor er zugreift, wurde bei ihr ein Schreiben, das ohne Maske auskommt.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallelen im selben Subtyp: Billie Lourd</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Ihre Tochter <a href="javascript:void(0)" data-route="beruehmte-billie-lourd">Billie Lourd (SE3w4)</a> steht im selben Subtyp mit demselben Flügel. Auch sie erarbeitet sich Rolle für Rolle ihren eigenen Platz in der Filmwelt, im selben Metier wie die Mutter, aber mit eigener Handschrift.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Was bleibt: die Stimme, die Offenheit zur Arbeit machte</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Was bleibt, ist eine Schauspielerin und Autorin, die einer Generation das Bild der Prinzessin schenkte und dahinter eine eigene, kluge Stimme zeigte. Die Typisierung basiert auf dem Lebenslauf und auf dem Enneagramm-Profiling-System von David L. Rathmer, nicht auf Kenntnis ihres Innenlebens.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "Die neun Typen in ihrer Tiefe – Schutzmuster, Leidenschaften und der Weg zur Essenz.", "Wer du wirklich bist – Band 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 Subtypen: Leidenschaften, Schutzstrategien und Heilungswege aus der therapeutischen Praxis.", "Die verborgene Dynamik der 27 Subtypen")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
+        {route:"subtype/se3", label:"SE3 – Der Waschbär: Subtyp-Profil"},
+        {route:"beruehmte-billie-lourd", label:"Porträt: Billie Lourd (SE3w4)"},
+        {route:"lebensmusterkompass", label:"Lebensmusterkompass"},
+      ])}
+    </div>
+  `);
+}

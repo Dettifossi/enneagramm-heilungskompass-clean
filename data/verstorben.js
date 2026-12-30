@@ -521,4 +521,5 @@ export const VERSTORBEN = new Set([
   "beruehmte-wolfgang-voelz",
   "beruehmte-diether-krebs",
   "beruehmte-peter-sattmann",
+  "beruehmte-carrie-fisher",
 ]);

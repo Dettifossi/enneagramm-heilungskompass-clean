@@ -3408,3 +3408,68 @@ export function peterSattmannPortraitPage() {
     </div>
   `);
 }
+
+export function carrieFisherPortraitPage() {
+  return shell(`
+    <div class="page-container">
+      ${pageHeader("Famous Personalities")}
+      <div id="js-back-target" data-route="beruehmte-persoenlichkeiten" style="display:none;"></div>
+      <div class="krim-portrait-wrap">
+        <div class="krim-portrait-frame">
+          <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-carrie-fisher-portrait.jpg" alt="Carrie Fisher – Portrait" class="krim-portrait-img" loading="lazy" />
+        </div>
+        <p class="krim-portrait-name">Carrie Fisher</p>
+        <p class="krim-portrait-typ">SE3w4 &middot; Self-Preservation Type 3 with a Four-Wing</p>
+        <p class="krim-portrait-subtitle">Actress and writer, 1956&ndash;2016 &ndash; Animal correspondence: Raccoon</p>
+      </div>
+      <div class="page-content">
+
+        <h2 class="vb-section">1. The Raccoon: nimble, inventive, always hands-on</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The <strong>raccoon</strong> tests the world with its paws, is inventive, and makes something that works out of very little. Carrie Fisher was born on 21 October 1956 in California, the daughter of the singer Eddie Fisher and the actress Debbie Reynolds. She grew up in the middle of Hollywood, in the shadow of a very public family story. She made her film debut in 1975 in ‘Shampoo’ and became world-famous in 1977 as Princess Leia in ‘Star Wars’, a role she played until 1983 and again from 2015.</p>
+          <p class="vb-intro">Alongside acting she worked as a writer. Her first novel, ‘Postcards from the Edge’, appeared in 1987; in 1990 she wrote the screenplay for the film version with Meryl Streep herself and was nominated for a BAFTA for it. More novels followed, as well as the memoirs ‘Wishful Drinking’, ‘Shockaholic’ and ‘The Princess Diarist’. She died on 27 December 2016 in Los Angeles, aged 60, a few days after a severe heart attack.</p>
+        </blockquote>
+
+        <h2 class="vb-section">2. The self-preservation Three: competence over glitter</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The self-preservation Three is the counter-type of the Three: it does not shine, it works, and it makes sure something dependable comes of it. In Fisher this shows in the craftsmanship of her second career. She was not only the face of a film series but wrote novels and screenplays and also worked as a script doctor, someone who improves other people’s scripts. She turned the spotlight she was born into into work and into a voice of her own.</p>
+        </blockquote>
+
+        <h2 class="vb-section">3. The Four-wing: depth and self-irony</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The <strong>Four-wing (w4)</strong> gives the Three introspection, expressiveness, and the courage to tell one’s own story. Fisher turned her life into semi-autobiographical novels, the one-woman show ‘Wishful Drinking’ and memoirs, sharp-tongued and self-ironic. She spoke publicly about her addiction and her mental illness and became a voice for greater openness for many people. The Three who achieves meets the Four who shows what is its own instead of hiding it.</p>
+        </blockquote>
+
+        <h2 class="vb-section">4. The work: Leia, Postcards and the stage</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">As Princess Leia she became an icon, as an author a voice with a humour of her own. Her stage show ‘Wishful Drinking’ became a book in 2008, and the show itself later ran on Broadway. Her last publication in her lifetime was ‘The Princess Diarist’ (2016), based on diaries from the time of the first ‘Star Wars’ shoot. That, as a woman in a male-dominated film world, she not only held her place but widened it with words and wit is part of her legacy.</p>
+        </blockquote>
+
+        <h2 class="vb-section">5. The passion of the Three: deception as protection, authenticity as the way</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The passion of the Three is <strong>vanity / deceit</strong>, the play with the image one shows of oneself. Fisher met it in an unusual way: she made her own fractures the subject of her work and thereby took the power from the image. From the raccoon’s self-protection, testing before it grabs, grew a kind of writing that needs no mask.</p>
+        </blockquote>
+
+        <h2 class="vb-section">6. Parallels in the same subtype: Billie Lourd</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Her daughter <a href="javascript:void(0)" data-route="beruehmte-billie-lourd">Billie Lourd (SE3w4)</a> stands in the same subtype with the same wing. She, too, earns her own place in the film world role by role, in the same trade as her mother but with her own signature.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. What remains: the voice that turned openness into work</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">What remains is an actress and author who gave a generation the image of the princess and showed a clever voice of her own behind it. The typing is based on the life story and on David L. Rathmer’s Enneagram profiling system, not on knowledge of her inner life.</p>
+        </blockquote>
+
+      </div>
+      ${bookTip("wer-du-wirklich-bist-band-1", "The nine types in depth – protective patterns, passions, and the path to essence.", "Who You Really Are – Volume 1")}
+      ${bookTip("die-verborgene-dynamik-der-27-subtypen", "27 subtypes: passions, protective strategies, and healing paths from therapeutic practice.", "The Hidden Dynamics of the 27 Subtypes")}
+      ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 character profiles compared – how the subtypes of the same type differ from one another.", "The 27 Personalities of the Enneagram")}
+      ${relatedLinks([
+        {route:"beruehmte-persoenlichkeiten", label:"All famous personalities"},
+        {route:"subtype/se3", label:"SE3 – The Raccoon: Subtype Profile"},
+        {route:"beruehmte-billie-lourd", label:"Portrait: Billie Lourd (SE3w4)"},
+        {route:"lebensmusterkompass", label:"Life Pattern Compass"},
+      ])}
+    </div>
+  `);
+}

@@ -623,6 +623,8 @@ const ROUTES = [
   { hash: "en/#beruehmte-dominik-graf", label: "Neues EN-Porträt: Dominik Graf" },
   { hash: "#beruehmte-peter-sattmann", label: "Neues Porträt: Peter Sattmann" },
   { hash: "en/#beruehmte-peter-sattmann", label: "Neues EN-Porträt: Peter Sattmann" },
+  { hash: "#beruehmte-carrie-fisher", label: "Neues Porträt: Carrie Fisher" },
+  { hash: "en/#beruehmte-carrie-fisher", label: "Neues EN-Porträt: Carrie Fisher" },
 ];
 
 function startServer() {
