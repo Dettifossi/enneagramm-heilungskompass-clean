@@ -61,7 +61,7 @@ export const LEBENSMUSTERKOMPASS = {
   SX8: {
     tier: "Crocodile",
     kernthema: "Patient waiting, then complete, lightning-fast seizure (Naranjo: Possession)",
-    beispiele: ["Harland Sanders", "Adele Neuhauser", "Pablo Picasso", "Prof. Grahame Webb", "Donald J. Trump", "Diogenes of Sinope", "Giacomo Puccini", "Gerhard Schröder", "Ruth Bader Ginsburg", "Genesis P-Orridge", "Eli Jaxon-Bear", "John McAfee", "Jeffrey Epstein", "John Wayne", "Saul on the Road to Damascus", "Paul Gauguin", "Sean Penn", "Gert Postel", "Javier Tebas"],
+    beispiele: ["Harland Sanders", "Adele Neuhauser", "Pablo Picasso", "Prof. Grahame Webb", "Donald J. Trump", "Diogenes of Sinope", "Giacomo Puccini", "Gerhard Schröder", "Ruth Bader Ginsburg", "Genesis P-Orridge", "Eli Jaxon-Bear", "John McAfee", "Jeffrey Epstein", "John Wayne", "Saul on the Road to Damascus", "Paul Gauguin", "Sean Penn", "Gert Postel", "Javier Tebas", "Gunter Gabriel"],
     fingerabdruecke: [
       {
         titel: "Patient waiting, then complete, lightning-fast seizure",
@@ -71,7 +71,7 @@ export const LEBENSMUSTERKOMPASS = {
       {
         titel: "Radical, unprotected public life instead of retreat",
         beschreibung: "Instead of hiding, one's own life or conviction is lived demonstratively in public – without regard for social expectations or etiquette, and precisely because of that, hard to ignore.",
-        beleg: "Diogenes of Sinope, who lived 'without a house, without possessions, without shame' in the marketplace of Athens: 'The crocodile doesn't hide – it lies visibly on the bank, and whoever passes must reckon with it'; Donald Trump: 'He dominates rooms, draws in cameras, is never neutral'; Giacomo Puccini, who 'paid no regard to etiquette' and 'still drew the full attention of every room' he entered; John Wayne, whose sheer physical presence on screen towered over every scene – never half-hearted, never in the background – and who publicly named his 1964 cancer 'The Big C' rather than hide it.; Javier Tebas, who attacked opponents such as Real Madrid president Florentino Pérez, Paris Saint-Germain and the internet provider Cloudflare publicly and partly on X, but apologised or backed down after individual outbursts"
+        beleg: "Diogenes of Sinope, who lived 'without a house, without possessions, without shame' in the marketplace of Athens: 'The crocodile doesn't hide – it lies visibly on the bank, and whoever passes must reckon with it'; Donald Trump: 'He dominates rooms, draws in cameras, is never neutral'; Giacomo Puccini, who 'paid no regard to etiquette' and 'still drew the full attention of every room' he entered; John Wayne, whose sheer physical presence on screen towered over every scene – never half-hearted, never in the background – and who publicly named his 1964 cancer 'The Big C' rather than hide it.; Javier Tebas, who attacked opponents such as Real Madrid president Florentino Pérez, Paris Saint-Germain and the internet provider Cloudflare publicly and partly on X, but apologised or backed down after individual outbursts; Gunter Gabriel, who called Hamburg his wife, made headlines with outbursts and escapades and paid off his debts in public with living-room concerts"
       },
       {
         titel: "Relentless drive that never fades over a whole lifetime",

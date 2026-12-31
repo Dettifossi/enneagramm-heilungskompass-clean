@@ -61,7 +61,7 @@ export const LEBENSMUSTERKOMPASS = {
   SX8: {
     tier: "Krokodil",
     kernthema: "Geduldiges Warten, dann vollständiger, blitzschneller Zugriff (Naranjo: Besitz/Besitzergreifung)",
-    beispiele: ["Harland Sanders", "Adele Neuhauser", "Pablo Picasso", "Prof. Grahame Webb", "Donald J. Trump", "Diogenes von Sinope", "Giacomo Puccini", "Gerhard Schröder", "Ruth Bader Ginsburg", "Genesis P-Orridge", "Eli Jaxon-Bear", "John McAfee", "Jeffrey Epstein", "John Wayne", "Saulus auf dem Weg nach Damaskus", "Paul Gauguin", "Sean Penn", "Gert Postel", "Javier Tebas"],
+    beispiele: ["Harland Sanders", "Adele Neuhauser", "Pablo Picasso", "Prof. Grahame Webb", "Donald J. Trump", "Diogenes von Sinope", "Giacomo Puccini", "Gerhard Schröder", "Ruth Bader Ginsburg", "Genesis P-Orridge", "Eli Jaxon-Bear", "John McAfee", "Jeffrey Epstein", "John Wayne", "Saulus auf dem Weg nach Damaskus", "Paul Gauguin", "Sean Penn", "Gert Postel", "Javier Tebas", "Gunter Gabriel"],
     fingerabdruecke: [
       {
         titel: "Geduldiges Warten, dann vollständiger, blitzschneller Zugriff",
@@ -71,7 +71,7 @@ export const LEBENSMUSTERKOMPASS = {
       {
         titel: "Radikale, ungeschützte Öffentlichkeit statt Rückzug",
         beschreibung: "Statt sich zu verbergen, wird das eigene Leben oder die eigene Überzeugung demonstrativ öffentlich gelebt – ohne Rücksicht auf gesellschaftliche Erwartungen oder Etikette, und gerade dadurch schwer zu ignorieren.",
-        beleg: "Diogenes von Sinope, der ›ohne Haus, ohne Besitz, ohne Scham‹ auf dem Marktplatz von Athen lebte: ›Das Krokodil verbirgt sich nicht – es liegt sichtbar am Ufer, und wer vorbeikommt, muss sich mit ihm auseinandersetzen‹; Donald Trump: ›Er dominiert Räume, zieht Kameras an, ist nie neutral‹; Giacomo Puccini, der ›keine Rücksicht auf Etikette‹ nahm und ›trotzdem die volle Aufmerksamkeit jedes Raums‹ auf sich zog; John Wayne, dessen bloße körperliche Präsenz auf der Leinwand jede Szene überragte – nie halbherzig, nie im Hintergrund – und der auch seinen Krebs 1964 öffentlich als ›The Big C‹ benannte, statt ihn zu verbergen.; Javier Tebas, der Gegner wie Real-Madrid-Präsident Florentino Pérez, Paris Saint-Germain und den Internetdienstleister Cloudflare öffentlich und teils auf X angriff, sich nach einzelnen Ausfällen aber entschuldigte oder zurücknahm"
+        beleg: "Diogenes von Sinope, der ›ohne Haus, ohne Besitz, ohne Scham‹ auf dem Marktplatz von Athen lebte: ›Das Krokodil verbirgt sich nicht – es liegt sichtbar am Ufer, und wer vorbeikommt, muss sich mit ihm auseinandersetzen‹; Donald Trump: ›Er dominiert Räume, zieht Kameras an, ist nie neutral‹; Giacomo Puccini, der ›keine Rücksicht auf Etikette‹ nahm und ›trotzdem die volle Aufmerksamkeit jedes Raums‹ auf sich zog; John Wayne, dessen bloße körperliche Präsenz auf der Leinwand jede Szene überragte – nie halbherzig, nie im Hintergrund – und der auch seinen Krebs 1964 öffentlich als ›The Big C‹ benannte, statt ihn zu verbergen.; Javier Tebas, der Gegner wie Real-Madrid-Präsident Florentino Pérez, Paris Saint-Germain und den Internetdienstleister Cloudflare öffentlich und teils auf X angriff, sich nach einzelnen Ausfällen aber entschuldigte oder zurücknahm; Gunter Gabriel, der Hamburg seine Frau nannte, mit Pöbeleien und Eskapaden in den Schlagzeilen stand und seine Schulden öffentlich mit Wohnzimmerkonzerten abtrug"
       },
       {
         titel: "Unermüdlicher, über ein ganzes Leben nie erlöschender Antrieb",

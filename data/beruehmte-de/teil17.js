@@ -3378,9 +3378,9 @@ export function oliverReedPortraitPage() {
           <p class="vb-intro">Der Schatten ist, dass die Rudel-Loyalität sich gegen den Einzelnen wenden kann. Wer in der Runde nicht Nein sagen kann, trinkt bis zum Schluss mit. Der Neunerflügel nimmt die Warnsignale nicht ernst genug, und die Acht hält Schwäche für etwas, das man nicht zeigt.</p>
         </blockquote>
 
-        <h2 class="vb-section">7. Parallelen im selben Subtyp: Bud Spencer, Gunter Gabriel und Joshua Richards</h2>
+        <h2 class="vb-section">7. Parallelen im selben Subtyp: Bud Spencer und Joshua Richards</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-bud-spencer">Bud Spencer</a> (SO8w9) ist die ruhige Variante: Auch er stand für Solidarität und Familie, setzte seine Wucht aber nur ein, wenn es nötig war. Reed zeigt dieselbe Grundkraft mit der lauteren, geselligeren Seite des Subtyps. Bei <a href="javascript:void(0)" data-route="beruehmte-gunter-gabriel">Gunter Gabriel</a> (SO8w9) findet sich das Muster der harten Schale und des weichen Kerns, und auch <a href="javascript:void(0)" data-route="beruehmte-joshua-richards">Joshua Richards</a> (SO8w9) steht für Kraft, die für andere da ist.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-bud-spencer">Bud Spencer</a> (SO8w9) ist die ruhige Variante: Auch er stand für Solidarität und Familie, setzte seine Wucht aber nur ein, wenn es nötig war. Reed zeigt dieselbe Grundkraft mit der lauteren, geselligeren Seite des Subtyps. Auch <a href="javascript:void(0)" data-route="beruehmte-joshua-richards">Joshua Richards</a> (SO8w9) steht für Kraft, die für andere da ist.</p>
         </blockquote>
 
         <h2 class="vb-section">8. Wo ein Löwe seine Spur hinterlassen hat</h2>
@@ -3397,7 +3397,6 @@ export function oliverReedPortraitPage() {
         {route:"subtype/so8", label:"SO8 – Der Löwe: Subtyp-Profil"},
         {route:"lebensmusterkompass/so8", label:"Lebensmusterkompass: SO8 – Löwe"},
         {route:"beruehmte-bud-spencer", label:"Porträt: Bud Spencer (SO8w9)"},
-        {route:"beruehmte-gunter-gabriel", label:"Porträt: Gunter Gabriel (SO8w9)"},
         {route:"beruehmte-joshua-richards", label:"Porträt: Joshua Richards (SO8w9)"},
       ])}
     </div>

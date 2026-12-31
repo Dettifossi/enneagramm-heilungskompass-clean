@@ -11,7 +11,7 @@ _LAZY_DATA.beziehungen = { spec: "../data/beziehungspaarungen.js", assign: m => 
 import { DIFFERENZIERUNGEN } from "../data/differenzierungen.js?v=5";
 let SITUATIONSKOMPASS = null;
 _LAZY_DATA.situationskompass = { spec: "../data/situationskompass.js", assign: m => { SITUATIONSKOMPASS = m.SITUATIONSKOMPASS; } };
-import { registerEntries, registerEntriesEN } from "../data/register.js?v=569";
+import { registerEntries, registerEntriesEN } from "../data/register.js?v=570";
 import { psychogrammErklaerung, psychogrammDaten } from "../data/psychogramme-erklaerung.js?v=3";
 import { TIERENTSPRECHUNGEN_EN as TIERENTSPRECHUNGEN } from "../data/tierentsprechungen_en.js?v=1";
 import { VERHALTEN_EN as VERHALTEN } from "../data/verhalten_en.js?v=1";
@@ -5195,9 +5195,9 @@ const BERUEHMT_PORTRAITS = [
     heading:"Bud Spencer – Social Type 8",
     teaser:"SO8w9 · Carlo Pedersoli, 1929–2016. Actor, swimmer, entrepreneur, family man. Four Fists for a Halleluja. The lion that does not need to roar – it is simply there. Animal correspondence: Lion.",
     land:"Italy", tags:["Schauspiel"], gender:"m"},
-{ route:"beruehmte-gunter-gabriel", name:"Gunter Gabriel", added:"2026-09-19", subtyp:"SO8w9",
-    heading:"Gunter Gabriel – Social Type 8",
-    teaser:"SO8w9 · 1942–2017. Singer, pioneer of German country music. \"Er ist ein Kerl (der 30-Tonner Diesel),\" close friendship with Johnny Cash. The lion with a hard shell and a soft core who gave workers their own voice in Schlager.",
+{ route:"beruehmte-gunter-gabriel", name:"Gunter Gabriel", added:"2026-09-19", subtyp:"SX8w9",
+    heading:"Gunter Gabriel – Sexual Type 8",
+    teaser:"SX8w9 · 1942–2017. Singer, pioneer of German country music. \"Er ist ein Kerl (der 30-Tonner Diesel),\" close friendship with Johnny Cash. The crocodile that lived all or nothing – with a hard shell and a soft core.",
     land:"Germany", tags:["Musik"], gender:"m"},
 { route:"beruehmte-karl-marx", name:"Karl Marx", added:"2026-08-04", subtyp:"SO8w9",
     heading:"Karl Marx – Social Type 8",

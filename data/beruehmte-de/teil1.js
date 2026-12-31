@@ -2190,45 +2190,55 @@ export function gunterGabrielPortraitPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-gunter-gabriel-portrait.jpg" alt="Gunter Gabriel – Porträt" class="krim-portrait-img" loading="lazy" />
         </div>
         <p class="krim-portrait-name">Gunter Gabriel</p>
-        <p class="krim-portrait-typ">SO8w9 · Sozialer Typ 8 mit Neunerflügel</p>
-        <p class="krim-portrait-subtitle">Sänger, Wegbereiter des deutschen Country, 1942–2017 – Tierentsprechung: Löwe</p>
+        <p class="krim-portrait-typ">SX8w9 · Sexueller Typ 8 mit Neunerflügel</p>
+        <p class="krim-portrait-subtitle">Sänger, Wegbereiter des deutschen Country, 1942–2017 – Tierentsprechung: Krokodil</p>
       </div>
       <div class="page-content">
 
-        <h2 class="vb-section">1. Der Löwe</h2>
+        <h2 class="vb-section">1. Das Krokodil</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Der <strong>Löwe</strong> gilt als das Tier des sozialen Typs 8 – ein Tier, das nicht brüllen muss, um zu wirken, dessen bloße Anwesenheit aber jeden Raum verändert. Bei Gunter Gabriel war diese Präsenz von Anfang an körperlich spürbar: eine tiefe, raue Stimme, eine Statur, die niemand übersah, und eine Direktheit, die viele als unangenehm empfanden – und die trotzdem, oder gerade deshalb, Millionen Menschen erreichte.</p>
-          <p class="vb-intro">Geboren 1942 in Bünde als Günter Caspelherr, verlor er mit vier Jahren seine Mutter, wuchs bei einem gewalttätigen Vater auf, verließ die Schule früh, um zu arbeiten, und schlug sich mit harten körperlichen Jobs durch halb Europa. Kein geschützter Weg in die Musik, sondern einer, den sich der Löwe selbst freikämpfen musste.</p>
+          <p class="vb-intro">Das <strong>Krokodil</strong> ist die Tierentsprechung der sexuellen Acht. Es lebt an der Grenze zwischen zwei Elementen, liegt scheinbar reglos da und packt dann mit ganzer Kraft zu. Halbheiten kennt es nicht. Bei Gunter Gabriel war diese Wucht körperlich zu spüren: eine tiefe, raue Stimme, eine Statur, die niemand übersah, und eine Direktheit, die viele abstieß und ebenso viele anzog.</p>
+          <p class="vb-intro">1942 in Bünde als Günter Caspelherr geboren, verlor er mit vier Jahren seine Mutter und wuchs bei einem gewalttätigen Vater auf, den er nach eigenen Worten gehasst hat. Er verließ die Schule früh und schlug sich mit harter Arbeit durch. Wer so beginnt, lernt: Nichts wird geschenkt, was man will, muss man sich nehmen.</p>
         </blockquote>
 
-        <h2 class="vb-section">2. Die soziale Acht: Solidarität mit den Arbeitern</h2>
+        <h2 class="vb-section">2. Die sexuelle Acht: alles oder nichts</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Die soziale Acht kämpft nicht für sich allein, sondern stellt ihre Kraft in den Dienst einer Gruppe, mit der sie sich identifiziert – bei Bud Spencer war das die eigene Familie, bei Karl Marx die Ausgebeuteten, bei Gunter Gabriel die deutschen Fernfahrer und Arbeiter. Sein erster großer Hit 1974, ›Er ist ein Kerl (der 30-Tonner Diesel)‹, gab einer ganzen Berufsgruppe zum ersten Mal eine eigene, unverwechselbare Stimme im deutschen Schlager.</p>
-          <p class="vb-intro">Gabriel positionierte sich bewusst als einer von ihnen, nicht als jemand, der über sie sang. Diese Identifikation mit der arbeitenden Bevölkerung war keine Pose, sondern gespeist aus der eigenen, harten Biografie – ein Löwe, der sein Rudel aus eigener Erfahrung kannte, nicht aus der Distanz der Bühne.</p>
+          <p class="vb-intro">Die sexuelle Acht ist der <strong>Verstärkungstyp</strong> unter den Achtern: Ihre Kraft zeigt sich am sichtbarsten, leidenschaftlich, rebellisch, herausfordernd und magnetisch. Sie will das Leben nicht verwalten, sondern ganz haben. Naranjo verbindet diesen Subtyp mit dem Besitzergreifen.</p>
+          <p class="vb-intro">Genau so lebte Gabriel: große Erfolge, große Ausgaben, große Lieben, großer Absturz. Alkohol, Schulden, Pöbeleien und zotige Bemerkungen brachten ihn regelmäßig in die Schlagzeilen. Seine älteste Tochter Yvonne nannte ihn den aufregendsten Menschen, den sie je kennengelernt habe. Das beschreibt die magnetische Seite ebenso wie die anstrengende.</p>
         </blockquote>
 
-        <h2 class="vb-section">3. Der Neunerflügel: Die harte Schale mit dem weichen Kern</h2>
+        <h2 class="vb-section">3. Die Leidenschaft: Frauen, Idole, ein Hausboot</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Der <strong>Neunerflügel (w9)</strong> bringt der sozialen Acht eine Ruhe und eine Verbindlichkeit, die unter der rauen Oberfläche liegt. Wegbegleiter und Journalisten beschrieben Gabriel wiederholt genau in diesem Bild: ein Star mit harter Schale und weichem Kern. Wer ihn nur nach seiner direkten, oft schroffen Art beurteilte, übersah leicht, was darunter lag.</p>
-          <p class="vb-intro">Seine tiefe Freundschaft mit Johnny Cash – dem er auch musikalisch nacheiferte, dessen Lieder er ins Deutsche übertrug – zeigt diese Neunerflügel-Seite: eine loyale, langjährige Verbindung zu einem Gleichgesinnten, jenseits der lauten Bühnenpersona. Der Löwe, der außerhalb des Rudels ruhig werden kann.</p>
+          <p class="vb-intro">Die Intensität der sexuellen Acht richtet sich auf das Gegenüber. Gabriel war viermal verheiratet und hatte vier Kinder. Seine Tochter berichtet von ständig neuen Freundinnen und unendlich viel Stress mit ihnen. Eroberung fiel ihm leichter als das ruhige Bleiben, und als Vater bezeichnete er sich selbst als Versager.</p>
+          <p class="vb-intro">Auch Orte und Vorbilder eignete er sich leidenschaftlich an. Hamburg, wo er auf einem Hausboot lebte, nannte er seine Frau. Johnny Cash verehrte er nicht aus der Ferne: Er suchte die Begegnung, wurde sein Freund und nahm in Cashs Studio in Tennessee ein Album auf. Hingabe ohne Sicherheitsabstand.</p>
         </blockquote>
 
-        <h2 class="vb-section">4. Die tatsächliche Leistung: Wegbereiter des deutschen Country</h2>
+        <h2 class="vb-section">4. Der Neunerflügel: harte Schale, weicher Kern</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Gunter Gabriel gilt als einer der wichtigsten Wegbereiter der Countrymusik im deutschsprachigen Raum. Mit dem Trucker-Song ›Er ist ein Kerl‹ und der Goldenen Europa dafür etablierte er einen eigenständigen deutschsprachigen Country-Schlager-Stil, der zuvor so nicht existierte. Über seine persönliche Freundschaft mit Johnny Cash brachte er amerikanische Countrymusik einem deutschen Publikum nahe, das sie zuvor kaum kannte, und coverte dessen Lieder in deutscher Sprache.</p>
-          <p class="vb-intro">Diese Leistung liegt jenseits jeder Enneagramm-Deutung – eine eigenständige musikalische Pionierarbeit, die ein neues Genre im deutschen Schlager etablierte. Was der Subtyp-Rahmen zusätzlich sichtbar macht, ist, wie sehr diese Musik aus echter, gelebter Identifikation mit ihrem Thema entstand, nicht aus kalkulierter Marktlücke.</p>
+          <p class="vb-intro">Der <strong>Neunerflügel (w9)</strong> legt unter die Glut eine breite, gutmütige Ruhe. Wegbegleiter beschrieben immer wieder den weichen Kern unter der rauen Schale. Großzügigkeit gehörte dazu: Wenn der Vater Geld hatte, so seine Tochter, hatten alle welches. Auch die lange Treue zu Johnny Cash, über Jahrzehnte und über dessen Tod hinaus, zeigt diese beständige Seite.</p>
         </blockquote>
 
-        <h2 class="vb-section">5. Licht und Schatten der sozialen Acht</h2>
+        <h2 class="vb-section">5. Die tatsächliche Leistung: Wegbereiter des deutschen Country</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Als Stärke zeigt sich bei Gabriel die SO8w9 als jemand, der seine Kraft und Direktheit in den Dienst einer Gruppe stellt, die sonst kaum eine eigene Stimme im Schlager hatte – authentisch bis zur Kompromisslosigkeit.</p>
-          <p class="vb-intro">Der Schatten der Acht zeigt sich in genau dieser Kompromisslosigkeit: Gabriel eckte häufig an, seine schroffe Art brachte ihn wiederholt in Konflikt mit dem Musikbetrieb und in seinem Privatleben. Finanzielle Fehlentscheidungen bei Immobiliengeschäften und mehrere gescheiterte Ehen prägten die 1980er-Jahre – ein Löwe, der ebenso hart mit sich selbst umging wie mit anderen, und der genau daran zeitweise scheiterte.</p>
+          <p class="vb-intro">Gunter Gabriel gilt als einer der wichtigsten Wegbereiter der Countrymusik im deutschsprachigen Raum. Mit ›Er ist ein Kerl (der 30-Tonner Diesel)‹ gab er 1974 den Fernfahrern eine eigene Stimme, mit ›Hey Boss, ich brauch mehr Geld‹ den Arbeitern. Er schrieb und komponierte, übertrug Lieder von Johnny Cash ins Deutsche, veröffentlichte 2009 ›Sohn aus dem Volk‹ und spielte 2010 die Titelrolle im Stück ›Hello, I'm Johnny Cash‹ (›Hallo, ich bin Johnny Cash‹).</p>
+          <p class="vb-intro">Seine Glaubwürdigkeit war keine Marktstrategie: Er sang mit derselben Unbedingtheit, mit der er lebte.</p>
         </blockquote>
 
-        <h2 class="vb-section">6. Der Heilungsweg: Von der Härte zur echten Stärke</h2>
+        <h2 class="vb-section">6. Licht und Schatten</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Der Entwicklungsweg der Acht führt von der Frage <em>Muss ich hart sein, um nicht verletzt zu werden?</em> zur Erkenntnis <em>Wahre Stärke zeigt sich gerade darin, verletzlich sein zu können.</em> Gabriels Leben – von der frühen, traumatischen Kindheit über die harte Kompromisslosigkeit seiner Erfolgsjahre bis zu den persönlichen Rückschlägen der 1980er – liest sich wie ein langer, oft schmerzhafter Weg zu genau dieser Erkenntnis.</p>
-          <p class="vb-intro">Dass ausgerechnet seine Freundschaft mit Johnny Cash (SE3w4) – einem Mann, der selbst tief durch eigene Kämpfe gegangen war – zu den konstantesten Verbindungen seines Lebens zählte, zeigt die reife Neunerflügel-Seite: ein Löwe, der außerhalb des Kampfes echte Nähe zulassen konnte, statt sich ihr durch Härte zu entziehen.</p>
+          <p class="vb-intro">Im Licht zeigt die sexuelle Acht Lebenshunger, Mut, Großzügigkeit und eine Echtheit, die andere mitreißt. Im Schatten wird aus Nähe eine Machtprobe und aus Intensität Kampf und Maßlosigkeit. Bei Immobiliengeschäften verspekulierte sich Gabriel und verlor Millionen, neue Hits blieben aus, Ehen zerbrachen.</p>
+          <p class="vb-intro">Doch das Krokodil gibt nicht auf. Um seine Schulden abzutragen, bot er im Fernsehen an, für 1.000 Euro in Wohnzimmern zu spielen, und tourte durch Stuben und Schrebergärten. Er starb am 22. Juni 2017 im Alter von 75 Jahren.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. Der Heilungsweg: von der Eroberung zur Nähe</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">Der Weg der sexuellen Acht führt nicht dahin, zahm zu werden, sondern zu erfahren, dass Nähe ohne Eroberung tiefer trägt: aus Kampf wird Begegnung, aus Besitz freie Verbindung. Für einen Mann, der als Kind früh die Mutter verlor und vom Vater Gewalt erfuhr, ist das Vertrauen darauf der schwerste Schritt.</p>
+          <p class="vb-intro">In den Wohnzimmerkonzerten, ohne große Bühne und auf Augenhöhe mit seinen Zuhörern, lässt sich etwas von dieser schlichten Nähe ahnen.</p>
+        </blockquote>
+
+        <h2 class="vb-section">8. Parallelen bei der sexuellen Acht</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="#beruehmte-sean-penn">Sean Penn (SX8w7)</a> und <a href="#beruehmte-paul-gauguin">Paul Gauguin (SX8w7)</a> zeigen denselben Subtyp mit dem Siebenerflügel: rastloser und stärker nach außen drängend. Gabriel trägt mit dem Neunerflügel dieselbe Glut auf einem breiteren, erdigeren Grund.</p>
         </blockquote>
 
       </div>
@@ -2237,11 +2247,11 @@ export function gunterGabrielPortraitPage() {
       ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
       ${relatedLinks([
         {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
-        {route:"subtype/so8", label:"SO8 – Der Löwe: Subtyp-Profil"},
-        {route:"beruehmte-bud-spencer", label:"Porträt: Bud Spencer (SO8w9)"},
-        {route:"beruehmte-karl-marx", label:"Porträt: Karl Marx (SO8w9)"},
+        {route:"subtype/sx8", label:"SX8 – Das Krokodil: Subtyp-Profil"},
+        {route:"lebensmusterkompass/sx8", label:"Lebensmusterkompass: SX8 – Krokodil"},
+        {route:"beruehmte-sean-penn", label:"Porträt: Sean Penn (SX8w7)"},
+        {route:"beruehmte-paul-gauguin", label:"Porträt: Paul Gauguin (SX8w7)"},
         {route:"beruehmte-johnny-cash", label:"Porträt: Johnny Cash (SE3w4)"},
-        {route:"beruehmte-joshua-richards", label:"Porträt: Joshua Richards (SO8w9)"},
       ])}
     </div>
   `);

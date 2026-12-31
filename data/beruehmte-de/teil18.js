@@ -255,7 +255,7 @@ export function budSpencerPortraitPage() {
         {route:"beruehmte-michelle-obama", label:"Portr\u00e4t: Michelle Obama (SO8w7)"},
         {route:"beruehmte-carsten-stahl", label:"Porträt: Carsten Stahl (SO8w7)"},
         {route:"beruehmte-donald-trump", label:"Porträt: Donald J. Trump (SX8w7)"},
-        {route:"beruehmte-gunter-gabriel", label:"Porträt: Gunter Gabriel (SO8w9)"},
+        {route:"beruehmte-gunter-gabriel", label:"Porträt: Gunter Gabriel (SX8w9)"},
         {route:"beruehmte-jamaica-kincaid", label:"Porträt: Jamaica Kincaid (SO8w9)"},
         {route:"beruehmte-karl-marx", label:"Porträt: Karl Marx (SO8w9)"},
         {route:"beruehmte-mohammed", label:"Porträt: Mohammed ibn Abdullah (SO8w9)"},

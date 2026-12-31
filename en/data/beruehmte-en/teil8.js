@@ -3283,9 +3283,9 @@ export function oliverReedPortraitPage() {
           <p class="vb-intro">The shadow is that pack loyalty can turn against the individual. Whoever cannot say no in the round drinks to the end. The Nine-wing does not take warning signs seriously enough, and the Eight regards weakness as something one does not show.</p>
         </blockquote>
 
-        <h2 class="vb-section">7. Parallels in the Same Subtype: Bud Spencer, Gunter Gabriel and Joshua Richards</h2>
+        <h2 class="vb-section">7. Parallels in the Same Subtype: Bud Spencer and Joshua Richards</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-bud-spencer">Bud Spencer</a> (SO8w9) is the calm variant: he too stood for solidarity and family but used his force only when needed. Reed shows the same basic strength with the louder, more sociable side of the subtype. In <a href="javascript:void(0)" data-route="beruehmte-gunter-gabriel">Gunter Gabriel</a> (SO8w9) we find the pattern of the hard shell and the soft core, and <a href="javascript:void(0)" data-route="beruehmte-joshua-richards">Joshua Richards</a> (SO8w9) also stands for strength that is there for others.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-bud-spencer">Bud Spencer</a> (SO8w9) is the calm variant: he too stood for solidarity and family but used his force only when needed. Reed shows the same basic strength with the louder, more sociable side of the subtype. And <a href="javascript:void(0)" data-route="beruehmte-joshua-richards">Joshua Richards</a> (SO8w9) also stands for strength that is there for others.</p>
         </blockquote>
 
         <h2 class="vb-section">8. Where a Lion Left His Mark</h2>
@@ -3302,7 +3302,6 @@ export function oliverReedPortraitPage() {
         {route:"subtype/so8", label:"SO8 – The Lion: Subtype Profile"},
         {route:"lebensmusterkompass/so8", label:"Life Pattern Compass: SO8 – Lion"},
         {route:"beruehmte-bud-spencer", label:"Portrait: Bud Spencer (SO8w9)"},
-        {route:"beruehmte-gunter-gabriel", label:"Portrait: Gunter Gabriel (SO8w9)"},
         {route:"beruehmte-joshua-richards", label:"Portrait: Joshua Richards (SO8w9)"},
       ])}
     </div>

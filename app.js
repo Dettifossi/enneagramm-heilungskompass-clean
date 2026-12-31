@@ -1,6 +1,6 @@
 // Register der nachladbaren Datenblöcke (muss vor den Einträgen in _LAZY_DATA stehen)
 const _LAZY_DATA = {};
-import { registerEntries, registerEntriesEN } from "./data/register.js?v=569";
+import { registerEntries, registerEntriesEN } from "./data/register.js?v=570";
 import { psychogrammErklaerung, psychogrammDaten } from "./data/psychogramme-erklaerung.js?v=3";
 
 // ── Porträt-Seiten werden erst beim Aufruf geladen (statt alle beim Start) ─────────
@@ -31021,9 +31021,9 @@ const BERUEHMT_PORTRAITS = [
     heading:"Bud Spencer \u2013 Sozialer Typ 8",
     teaser:"SO8w9 \u00b7 Carlo Pedersoli, 1929\u20132016. Schauspieler, Schwimmer, Unternehmer, Familienvater. Vier F\u00e4uste f\u00fcr ein Halleluja. Der L\u00f6we, der nicht braucht zu br\u00fcllen \u2013 er ist einfach da. Tierentsprechung: L\u00f6we.",
     land:"Italien", tags:["Schauspiel"], gender:"m" },
-  { route:"beruehmte-gunter-gabriel", name:"Gunter Gabriel", added:"2026-09-19", subtyp:"SO8w9",
-    heading:"Gunter Gabriel – Sozialer Typ 8",
-    teaser:"SO8w9 · 1942–2017. Sänger, Wegbereiter des deutschen Country. ›Er ist ein Kerl (der 30-Tonner Diesel)‹, enge Freundschaft mit Johnny Cash. Der Löwe mit harter Schale und weichem Kern, der den Arbeitern im Schlager eine eigene Stimme gab.",
+  { route:"beruehmte-gunter-gabriel", name:"Gunter Gabriel", added:"2026-09-19", subtyp:"SX8w9",
+    heading:"Gunter Gabriel – Sexueller Typ 8",
+    teaser:"SX8w9 · 1942–2017. Sänger, Wegbereiter des deutschen Country. ›Er ist ein Kerl (der 30-Tonner Diesel)‹, enge Freundschaft mit Johnny Cash. Das Krokodil, das alles oder nichts lebte – mit harter Schale und weichem Kern.",
     land:"Deutschland", tags:["Musik"], gender:"m" },
   { route:"beruehmte-karl-marx", name:"Karl Marx", added:"2026-08-04", subtyp:"SO8w9",
     heading:"Karl Marx \u2013 Sozialer Typ 8",

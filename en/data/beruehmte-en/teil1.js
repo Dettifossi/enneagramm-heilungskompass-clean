@@ -2257,45 +2257,55 @@ export function gunterGabrielPortraitPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-gunter-gabriel-portrait.jpg" alt="Gunter Gabriel – Portrait" class="krim-portrait-img" loading="lazy" />
         </div>
         <p class="krim-portrait-name">Gunter Gabriel</p>
-        <p class="krim-portrait-typ">SO8w9 &middot; Social Type 8 with Nine-wing</p>
-        <p class="krim-portrait-subtitle">Singer, pioneer of German country music, 1942–2017 – Animal equivalent: Lion</p>
+        <p class="krim-portrait-typ">SX8w9 · Sexual Type 8 with Nine Wing</p>
+        <p class="krim-portrait-subtitle">Singer, pioneer of German country music, 1942–2017 – animal correspondence: Crocodile</p>
       </div>
       <div class="page-content">
 
-        <h2 class="vb-section">1. The Lion</h2>
+        <h2 class="vb-section">1. The crocodile</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>lion</strong> is the animal counterpart of the social Type 8 – an animal that does not need to roar to have an effect, whose mere presence changes every room it enters. In Gunter Gabriel this presence was physically tangible from the start: a deep, gravelly voice, a build no one overlooked, and a directness many found abrasive – and which nonetheless, or precisely because of it, reached millions of people.</p>
-          <p class="vb-intro">Born in 1942 in Bünde as Günter Caspelherr, he lost his mother at age four, grew up with a violent father, left school early to work, and made his way through half of Europe with hard physical jobs. Not a sheltered path into music, but one the lion had to fight his own way through.</p>
+          <p class="vb-intro">The <strong>crocodile</strong> is the animal correspondence of the sexual Eight. It lives on the border between two elements, lies seemingly motionless and then strikes with all its strength. It does nothing by halves. With Gunter Gabriel this force could be felt physically: a deep, rough voice, a build nobody could overlook and a bluntness that repelled many and attracted just as many.</p>
+          <p class="vb-intro">Born in Bünde in 1942 as Günter Caspelherr, he lost his mother at four and grew up with a violent father whom, in his own words, he hated. He left school early and got by with hard work. Someone who starts like this learns that nothing is given: what you want, you have to take.</p>
         </blockquote>
 
-        <h2 class="vb-section">2. The social Eight: solidarity with the workers</h2>
+        <h2 class="vb-section">2. The sexual Eight: all or nothing</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The social Eight does not fight for itself alone, but puts its strength in service of a group it identifies with – for Bud Spencer that was his own family, for Karl Marx the exploited, for Gunter Gabriel the German truck drivers and workers. His first major hit in 1974, "Er ist ein Kerl (der 30-Tonner Diesel)" ("He's a Real Man, the 30-Ton Diesel"), gave an entire working-class group its own, unmistakable voice in German Schlager for the first time.</p>
-          <p class="vb-intro">Gabriel deliberately positioned himself as one of them, not as someone singing about them from a distance. This identification with the working population was no pose, but drawn from his own hard biography – a lion who knew his pride from lived experience, not from the distance of the stage.</p>
+          <p class="vb-intro">The sexual Eight is the <strong>amplifier type</strong> among the Eights: its strength shows most visibly, passionate, rebellious, challenging and magnetic. It does not want to manage life but to have all of it. Naranjo links this subtype with possessiveness.</p>
+          <p class="vb-intro">That is how Gabriel lived: big successes, big spending, big loves, a big fall. Alcohol, debts, abusive outbursts and bawdy remarks regularly put him in the headlines. His eldest daughter Yvonne called him the most exciting person she had ever known. That describes the magnetic side as well as the exhausting one.</p>
         </blockquote>
 
-        <h2 class="vb-section">3. The nine wing: the hard shell with the soft core</h2>
+        <h2 class="vb-section">3. The passion: women, idols, a houseboat</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>nine wing (w9)</strong> gives the social Eight a calm and a steadfastness that lies beneath the rough surface. Companions and journalists repeatedly described Gabriel in exactly this image: a star with a hard shell and a soft core. Anyone who judged him only by his direct, often abrasive manner easily missed what lay underneath.</p>
-          <p class="vb-intro">His deep friendship with Johnny Cash – whom he also emulated musically, translating his songs into German – shows this nine-wing side: a loyal, long-standing bond with a kindred spirit, beyond the loud stage persona. The lion who could grow calm outside the pride.</p>
+          <p class="vb-intro">The intensity of the sexual Eight turns towards a counterpart. Gabriel was married four times and had four children. His daughter speaks of constantly new girlfriends and endless stress with them. Conquering came more easily to him than quietly staying, and he called himself a failure as a father.</p>
+          <p class="vb-intro">He took hold of places and idols just as passionately. He called Hamburg, where he lived on a houseboat, his wife. He did not admire Johnny Cash from afar: he sought him out, became his friend and recorded an album in Cash's studio in Tennessee. Devotion without a safety distance.</p>
         </blockquote>
 
-        <h2 class="vb-section">4. The actual achievement: pioneer of German country music</h2>
+        <h2 class="vb-section">4. The Nine wing: hard shell, soft core</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Gunter Gabriel is considered one of the most important pioneers of country music in the German-speaking world. With the trucker song "Er ist ein Kerl" and the Golden Europa award for it, he established an independent German-language country-Schlager style that had not existed before. Through his personal friendship with Johnny Cash, he brought American country music to a German audience that had barely known it, and covered his songs in German.</p>
-          <p class="vb-intro">This achievement lies beyond any Enneagram interpretation – independent musical pioneering work that established a new genre within German Schlager. What the subtype framework additionally reveals is how much this music grew out of genuine, lived identification with its subject, rather than a calculated market gap.</p>
+          <p class="vb-intro">The <strong>Nine wing (w9)</strong> places a broad, good-natured calm beneath the fire. Companions repeatedly described the soft core under the rough shell. Generosity was part of it: when her father had money, his daughter said, everyone had some. His long loyalty to Johnny Cash, over decades and beyond Cash's death, also shows this steady side.</p>
         </blockquote>
 
-        <h2 class="vb-section">5. Light and shadow of the social Eight</h2>
+        <h2 class="vb-section">5. The actual achievement: pioneer of German country music</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">In its light, the SO8w9 shows up in Gabriel as someone who puts his strength and directness in service of a group that otherwise had barely any voice of its own in Schlager – authentic to the point of being uncompromising.</p>
-          <p class="vb-intro">The shadow of the Eight shows up in exactly this uncompromising quality: Gabriel repeatedly clashed with the music industry and in his private life because of his abrasive manner. Financial missteps in real estate deals and several failed marriages marked the 1980s – a lion who was as hard on himself as on others, and who at times foundered on exactly that.</p>
+          <p class="vb-intro">Gunter Gabriel is regarded as one of the most important pioneers of country music in the German-speaking world. In 1974, with 'Er ist ein Kerl (der 30-Tonner Diesel)' ('He's a Real Guy, the 30-Ton Diesel'), he gave truck drivers a voice of their own, and with 'Hey Boss, ich brauch mehr Geld' ('Hey Boss, I Need More Money') he did the same for workers. He wrote and composed, adapted Johnny Cash songs into German, released 'Sohn aus dem Volk' ('Son of the People') in 2009 and played the lead in the stage play 'Hello, I'm Johnny Cash' in 2010.</p>
+          <p class="vb-intro">His credibility was no marketing strategy: he sang with the same unconditional intensity with which he lived.</p>
         </blockquote>
 
-        <h2 class="vb-section">6. The path to healing: from hardness to true strength</h2>
+        <h2 class="vb-section">6. Light and shadow</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The Eight's path to healing leads from the question <em>Do I have to be hard so I won't get hurt?</em> to the realization <em>True strength shows precisely in being able to be vulnerable.</em> Gabriel's life – from his early, traumatic childhood through the uncompromising hardness of his successful years to the personal setbacks of the 1980s – reads like a long, often painful path to exactly this realization.</p>
-          <p class="vb-intro">That his friendship with Johnny Cash (SP3w4) – a man who had himself gone through deep struggles of his own – counted among the most constant bonds of his life shows the mature nine-wing side: a lion who could allow real closeness outside the fight, instead of avoiding it through hardness.</p>
+          <p class="vb-intro">In the light, the sexual Eight shows a hunger for life, courage, generosity and an authenticity that carries others along. In the shadow, closeness becomes a test of power and intensity turns into fighting and excess. Gabriel speculated badly in property and lost millions, new hits failed to appear, marriages broke up.</p>
+          <p class="vb-intro">But the crocodile does not give up. To pay off his debts he offered on television to play in people's living rooms for 1,000 euros, and toured parlours and allotment gardens. He died on 22 June 2017 at the age of 75.</p>
+        </blockquote>
+
+        <h2 class="vb-section">7. The path of healing: from conquest to closeness</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro">The path of the sexual Eight does not lead to becoming tame but to experiencing that closeness without conquest carries deeper: fighting becomes encounter, possession becomes free connection. For a man who lost his mother early and suffered violence from his father, trusting this is the hardest step.</p>
+          <p class="vb-intro">In the living-room concerts, without a big stage and at eye level with his listeners, one can sense something of this simple closeness.</p>
+        </blockquote>
+
+        <h2 class="vb-section">8. Parallels among sexual Eights</h2>
+        <blockquote class="vb-blockquote">
+          <p class="vb-intro"><a href="#beruehmte-sean-penn">Sean Penn (SX8w7)</a> and <a href="#beruehmte-paul-gauguin">Paul Gauguin (SX8w7)</a> show the same subtype with the Seven wing: more restless and pushing further outwards. With the Nine wing, Gabriel carries the same fire on broader, earthier ground.</p>
         </blockquote>
 
       </div>
@@ -2304,11 +2314,11 @@ export function gunterGabrielPortraitPage() {
       ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 character profiles compared – how subtypes of the same type differ from one another.", "The 27 Personalities of the Enneagram")}
       ${relatedLinks([
         {route:"beruehmte-persoenlichkeiten", label:"All famous personalities"},
-        {route:"subtype/so8", label:"SO8 – The Lion: subtype profile"},
-        {route:"beruehmte-bud-spencer", label:"Portrait: Bud Spencer (SO8w9)"},
-        {route:"beruehmte-karl-marx", label:"Portrait: Karl Marx (SO8w9)"},
-        {route:"beruehmte-johnny-cash", label:"Portrait: Johnny Cash (SP3w4)"},
-        {route:"beruehmte-joshua-richards", label:"Portrait: Joshua Richards (SE8w9)"},
+        {route:"subtype/sx8", label:"SX8 – The Crocodile: subtype profile"},
+        {route:"lebensmusterkompass/sx8", label:"Life Pattern Compass: SX8 – Crocodile"},
+        {route:"beruehmte-sean-penn", label:"Portrait: Sean Penn (SX8w7)"},
+        {route:"beruehmte-paul-gauguin", label:"Portrait: Paul Gauguin (SX8w7)"},
+        {route:"beruehmte-johnny-cash", label:"Portrait: Johnny Cash (SE3w4)"},
       ])}
     </div>
   `);

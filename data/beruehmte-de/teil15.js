@@ -2853,10 +2853,10 @@ export function joshuaRichardsPortraitPage() {
           <p class="vb-intro">Bear Wolf ist ein fiktiver Wrestler, der dem echten Wrestler Giant Haystacks nachempfunden ist; Richards spielt ihn seit der Einführung der Figur 2019. Aus der Rolle spricht Respekt für einen Menschen mit harter Schale, ein Muster, das sich auch bei den anderen Löwen im Kompass findet.</p>
         </blockquote>
 
-        <h2 class="vb-section">5. Parallele im selben Subtyp: Bud Spencer und Gunter Gabriel</h2>
+        <h2 class="vb-section">5. Parallele im selben Subtyp: Bud Spencer</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Unter den SO8w9ern dieses Kompasses stehen mehrere kräftige Männer mit weichem Kern. <a href="#beruehmte-bud-spencer">Bud Spencer (SO8w9)</a> war der Löwe, der nicht brüllen musste, ein gutmütiger Riese, der Familie und Gemeinschaft über den Ruhm stellte. <a href="#beruehmte-gunter-gabriel">Gunter Gabriel (SO8w9)</a> gab den Arbeitern im Schlager eine Stimme und hatte eine harte Schale mit weichem Kern.</p>
-          <p class="vb-intro">Der Unterschied: Bud Spencer und Gabriel traten als Gesicht ihrer eigenen Sache auf, Richards verkörpert die Figur eines anderen und bleibt als Schauspieler im Ensemble. Die Gemeinsamkeit: körperliche Wucht, die mit Güte verbunden ist.</p>
+          <p class="vb-intro">Unter den SO8w9ern dieses Kompasses stehen mehrere kräftige Männer mit weichem Kern. <a href="#beruehmte-bud-spencer">Bud Spencer (SO8w9)</a> war der Löwe, der nicht brüllen musste, ein gutmütiger Riese, der Familie und Gemeinschaft über den Ruhm stellte.</p>
+          <p class="vb-intro">Der Unterschied: Bud Spencer trat als Gesicht seiner eigenen Sache auf, Richards verkörpert die Figur eines anderen und bleibt als Schauspieler im Ensemble. Die Gemeinsamkeit: körperliche Wucht, die mit Güte verbunden ist.</p>
         </blockquote>
 
         <h2 class="vb-section">6. Licht und Schatten der sozialen Acht mit Neunerflügel</h2>
@@ -2879,7 +2879,6 @@ export function joshuaRichardsPortraitPage() {
         {route:"subtype/so8", label:"SO8 – Der Löwe: Subtyp-Profil"},
         {route:"lebensmusterkompass/so8", label:"Lebensmusterkompass: SO8 – Löwe"},
         {route:"beruehmte-bud-spencer", label:"Porträt: Bud Spencer (SO8w9)"},
-        {route:"beruehmte-gunter-gabriel", label:"Porträt: Gunter Gabriel (SO8w9)"},
         {route:"beruehmte-mohammed", label:"Porträt: Mohammed (SO8w9)"},
       ])}
     </div>

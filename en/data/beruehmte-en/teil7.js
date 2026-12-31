@@ -2760,10 +2760,10 @@ export function joshuaRichardsPortraitPage() {
           <p class="vb-intro">Bear Wolf is a fictional wrestler modelled on the real wrestler Giant Haystacks; Richards has played him since the character was introduced in 2019. The role speaks of respect for a person with a hard shell, a pattern also found in the other lions in the Compass.</p>
         </blockquote>
 
-        <h2 class="vb-section">5. Parallel in the same subtype: Bud Spencer and Gunter Gabriel</h2>
+        <h2 class="vb-section">5. Parallel in the same subtype: Bud Spencer</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Among the SO8w9s in this Compass are several strong men with a soft core. <a href="#beruehmte-bud-spencer">Bud Spencer (SO8w9)</a> was the lion who did not have to roar, a good-natured giant who put family and community above fame. <a href="#beruehmte-gunter-gabriel">Gunter Gabriel (SO8w9)</a> gave workers a voice in schlager and had a hard shell with a soft core.</p>
-          <p class="vb-intro">The difference: Bud Spencer and Gabriel appeared as the face of their own cause, Richards embodies the figure of another and remains in the ensemble as an actor. What they share: physical impact connected with kindness.</p>
+          <p class="vb-intro">Among the SO8w9s in this Compass are several strong men with a soft core. <a href="#beruehmte-bud-spencer">Bud Spencer (SO8w9)</a> was the lion who did not have to roar, a good-natured giant who put family and community above fame.</p>
+          <p class="vb-intro">The difference: Bud Spencer appeared as the face of his own cause, Richards embodies the figure of another and remains in the ensemble as an actor. What they share: physical impact connected with kindness.</p>
         </blockquote>
 
         <h2 class="vb-section">6. Light and shadow of the social Eight with a Nine-wing</h2>
@@ -2786,7 +2786,6 @@ export function joshuaRichardsPortraitPage() {
         {route:"subtype/so8", label:"SO8 – The Lion: Subtype Profile"},
         {route:"lebensmusterkompass/so8", label:"Life Pattern Compass: SO8 – Lion"},
         {route:"beruehmte-bud-spencer", label:"Portrait: Bud Spencer (SO8w9)"},
-        {route:"beruehmte-gunter-gabriel", label:"Portrait: Gunter Gabriel (SO8w9)"},
         {route:"beruehmte-mohammed", label:"Portrait: Mohammed (SO8w9)"},
       ])}
     </div>
