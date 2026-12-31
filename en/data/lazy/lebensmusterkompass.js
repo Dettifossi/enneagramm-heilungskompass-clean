@@ -395,7 +395,7 @@ export const LEBENSMUSTERKOMPASS = {
   SO4: {
     tier: "Armadillo",
     kernthema: "A hard shell on the outside, an extraordinarily sensitive inside underneath (Naranjo: Shame)",
-    beispiele: ["Rianne van Rompaey", "Martha Graham", "Romy Schneider", "Michael Jackson", "Taddl (Daniel Tjarks)", "Til Schweiger", "Johnny Depp", "John Lennon", "Javier Parisi", "Fiona Apple", "Edgar Allan Poe", "Heraclitus", "Hippocrates of Kos", "Gustav Mahler", "Marcel Proust", "Elliot Rodger", "Dr. Mariella Superina", "Thomas", "Heinrich Heine", "Edvard Munch", "Alan Watts", "Ajeet Kaur", "Prof. Lauren Gardner", "Cat Stevens / Yusuf Islam", "Hans Christian Andersen", "Hugh Grant", "Michael Stipe", "Alice Miller", "Fabian Kahl", "Ole Nymoen", "Eddie Redmayne", "Joachim Löw", "Benny Safdie", "William James Sidis"],
+    beispiele: ["Reinhard Mey", "Rianne van Rompaey", "Martha Graham", "Romy Schneider", "Michael Jackson", "Taddl (Daniel Tjarks)", "Til Schweiger", "Johnny Depp", "John Lennon", "Javier Parisi", "Fiona Apple", "Edgar Allan Poe", "Heraclitus", "Hippocrates of Kos", "Gustav Mahler", "Marcel Proust", "Elliot Rodger", "Dr. Mariella Superina", "Thomas", "Heinrich Heine", "Edvard Munch", "Alan Watts", "Ajeet Kaur", "Prof. Lauren Gardner", "Cat Stevens / Yusuf Islam", "Hans Christian Andersen", "Hugh Grant", "Michael Stipe", "Alice Miller", "Fabian Kahl", "Ole Nymoen", "Eddie Redmayne", "Joachim Löw", "Benny Safdie", "William James Sidis"],
     fingerabdruecke: [
       {
         titel: "A hard shell on the outside, an extraordinarily sensitive inside underneath",
@@ -675,7 +675,7 @@ export const LEBENSMUSTERKOMPASS = {
   SX9: {
     tier: "Sloth",
     kernthema: "Merging with a single being, work, or style instead of belonging to a group",
-    beispiele: ["Henri Rousseau", "Reinhard Mey", "Mariele Millowitsch", "James Stewart", "Gary Cooper", "Dominik Krause", "Richy Müller", "Viggo Mortensen", "Craig Foster", "Dr. Jane Goodall", "Ana Salceda", "Keanu Reeves", "Dakota Johnson", "Heike Makatsch", "Mario Barth", "Diego Velázquez", "Dr. Carl Rogers", "Friedensreich Hundertwasser", "Iga Świątek", "Sophie Marceau", "Wolfgang Beltracchi", "Lucy Cooke", "Elizabeth Barrett Browning", "Kris Marshall", "Ed Gein", "Mother Mary", "Ed Sheeran", "Eckhart Tolle", "Helge Schneider", "Jon Bon Jovi", "David Guetta", "Adam Sandler", "Jürgen Drews", "François Damiens", "Michael Berryman", "Peter Maffay", "Ringo Starr", "Willie Nelson", "Owen Wilson", "Mads Mikkelsen", "Amber Benson", "Stefan Homburg", "Dustin Hoffman", "Auguste Rodin", "Art Garfunkel", "Janosch", "Wolfgang Beltracchi"],
+    beispiele: ["Henri Rousseau", "Mariele Millowitsch", "James Stewart", "Gary Cooper", "Dominik Krause", "Richy Müller", "Viggo Mortensen", "Craig Foster", "Dr. Jane Goodall", "Ana Salceda", "Keanu Reeves", "Dakota Johnson", "Heike Makatsch", "Mario Barth", "Diego Velázquez", "Dr. Carl Rogers", "Friedensreich Hundertwasser", "Iga Świątek", "Sophie Marceau", "Wolfgang Beltracchi", "Lucy Cooke", "Elizabeth Barrett Browning", "Kris Marshall", "Ed Gein", "Mother Mary", "Ed Sheeran", "Eckhart Tolle", "Helge Schneider", "Jon Bon Jovi", "David Guetta", "Adam Sandler", "Jürgen Drews", "François Damiens", "Michael Berryman", "Peter Maffay", "Ringo Starr", "Willie Nelson", "Owen Wilson", "Mads Mikkelsen", "Amber Benson", "Stefan Homburg", "Dustin Hoffman", "Auguste Rodin", "Art Garfunkel", "Janosch", "Wolfgang Beltracchi"],
     fingerabdruecke: [
       {
         titel: "The one bond instead of many contacts",

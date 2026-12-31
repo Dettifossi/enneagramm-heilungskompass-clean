@@ -1424,46 +1424,46 @@ export function reinhardMeyPortraitPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-reinhard-mey-v2-portrait.jpg" alt="Reinhard Mey" class="krim-portrait-img" loading="lazy" />
         </div>
         <p class="krim-portrait-name">Reinhard Mey</p>
-        <p class="krim-portrait-typ">SX9w1 &middot; Sexueller Typ 9 mit Einserflügel</p>
-        <p class="krim-portrait-subtitle">Deutscher Liedermacher, geb. 1942 in Berlin &ndash; Tierentsprechung: Faultier</p>
+        <p class="krim-portrait-typ">SO4w3 &middot; Sozialer Typ 4 mit Dreierflügel</p>
+        <p class="krim-portrait-subtitle">Deutscher Liedermacher, geb. 1942 in Berlin &ndash; Tierentsprechung: Gürteltier</p>
       </div>
       <div class="page-content">
 
-        <h2 class="vb-section">1. Das Faultier mit der Gitarre</h2>
+        <h2 class="vb-section">1. Das Gürteltier mit der Gitarre</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Das <strong>Faultier</strong> ist das Tier der sexuellen Neun: Es spart seine Kraft für das, was wirklich zählt, und wenn es sich verbindet, tut es das ganz. Reinhard Mey steht seit über fünf Jahrzehnten mit seiner Gitarre auf der Bühne, ohne Show und ohne große Gesten, ein Mann, ein Instrument, ein Lied. Seine Lieder handeln vom Alltag und der Familie, vom Ärger mit Behörden und vom Abschied nach einem gemeinsamen Abend.</p>
+          <p class="vb-intro">Das <strong>Gürteltier</strong> ist das Tier der sozialen Vier: Es trägt seine Empfindsamkeit unter einem Panzer und bleibt dem Rudel doch zugewandt, immer mit der Frage, wo es dazugehört und wie es dort gesehen wird. Reinhard Mey steht seit über fünf Jahrzehnten mit seiner Gitarre auf der Bühne, ohne Show und ohne große Gesten, ein Mann, ein Instrument, ein Lied. Seine Lieder handeln vom Alltag und der Familie, vom Ärger mit Behörden und vom Abschied nach einem gemeinsamen Abend.</p>
           <p class="vb-intro">Reinhard Mey wurde am 21. Dezember 1942 in Berlin geboren und legte 1963 am Französischen Gymnasium Abitur und Baccalauréat ab. In Frankreich trat er als Frédérik Mey auf und nahm dort mehrere Alben auf. In Deutschland gelang ihm 1971 der Durchbruch mit einer Live-Platte und dem Lied &sbquo;Der Mörder ist immer der Gärtner&lsquo;. &sbquo;Über den Wolken&lsquo; (1974) kam 2005 bei der ZDF-Wahl der besten Lieder des Jahrhunderts auf Platz vier. Insgesamt schrieb er mehr als 500 Lieder.</p>
         </blockquote>
 
-        <h2 class="vb-section">2. Die sexuelle Neun: Verbindung mit dem Einen</h2>
+        <h2 class="vb-section">2. Die soziale Vier: zugehörig und doch ein wenig anders</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Dr. Claudio Naranjo nannte die sexuelle Neun den Subtyp der Vereinigung: Sie sucht nicht die Gruppe, sondern ein einzelnes Gegenüber, einen Menschen oder ein Werk, und geht darin auf. Bei Mey ist das die Treue zu wenigen großen Bindungen. 1977 heiratete er Hella Mey, das Paar lebt bis heute in Berlin-Frohnau, und Kinder und Familie standen bis in die frühen 1990er-Jahre im Mittelpunkt seiner Lieder. Er geht nicht im Betrieb auf, sondern in seiner Sache: der Gitarre, dem Lied, dem Text.</p>
-          <p class="vb-intro">Auch das Fliegen, das ihn zu &sbquo;Über den Wolken&lsquo; brachte, ist eine solche Hingabe: Er wollte nicht nur darüber singen, sondern selbst fliegen. 1973 erwarb er die Privatpilotenlizenz, drei Jahre später die Instrumentenflugberechtigung, 1982 die Lizenz für Hubschrauber und 1984 die Berechtigung zum Kunstflug. Dass er sein Leben lang bei dem blieb, was ihm wichtig ist, und dabei weder laut noch aufdringlich wurde, ist das Wesen der Neun.</p>
-          <p class="vb-intro">Selbst das Lampenfieber trägt er so, als wäre es ein Teil der Verbindung zum Publikum: &sbquo;Es ist jeden Abend da. Es ist der Motor, der mich antreibt … der Wettkampf mit mir selbst, der freie Fall, der Triumph über die Angst.&lsquo;</p>
+          <p class="vb-intro">Dr. Claudio Naranjo beschrieb die soziale Vier über die <em>Scham</em>: das leise Gefühl, nicht ganz so zu sein wie die anderen, und die Sehnsucht, trotzdem in der Gemeinschaft aufgenommen zu werden. Wer so gebaut ist, beobachtet genau, wie er auf andere wirkt und wo er in der Gruppe steht. Bei Mey lässt sich das an seinem Weg lesen: Er wuchs in Berlin auf, besuchte das Französische Gymnasium, legte Abitur und Baccalauréat ab und trat in Frankreich als Frédérik Mey auf, ein Künstler zwischen zwei Sprachen und zwei Kulturen.</p>
+          <p class="vb-intro">Auch in Deutschland fand er seinen Platz über den eigenen Ton. Seine Lieder sprechen vom Alltag und von Behörden, von der kleinen Beobachtung und dem einzelnen Menschen im großen Apparat, und gerade darin haben sich viele Zuhörer wiedererkannt. Ein Lied wie &sbquo;Gute Nacht, Freunde&lsquo; ist ein Abschied von einem Kreis, zu dem er sich zugehörig fühlt.</p>
         </blockquote>
 
-        <h2 class="vb-section">3. Der Einserflügel: Maßstab, Genauigkeit und Vorbereitung</h2>
+        <h2 class="vb-section">3. Der Dreierflügel: Bühne, Leistung und Vorbereitung</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Der <strong>Einserflügel</strong> gibt der Neun einen inneren Maßstab für Richtig und Falsch und den Anspruch, eine Sache ordentlich zu machen. Bei Mey zeigt er sich in der Vorbereitung: Nach Aufzeichnungen von ihm erscheint er rund fünf Stunden vor einem großen Auftritt in der Halle, macht einen gründlichen Soundcheck und spielt das gesamte Programm einmal allein durch. Vor das Publikum tritt er erst, wenn alles geprüft ist. Instrumentenflug verlangt dasselbe: festen Verfahren und Regeln genau zu folgen.</p>
-          <p class="vb-intro">Derselbe Maßstab zeigt sich in seinen Haltungen. Pazifistische Lieder wie &sbquo;Nein, meine Söhne geb&lsquo; ich nicht&lsquo; ziehen sich durch sein Werk, seit den 1990er-Jahren immer häufiger. Er lebt vegetarisch, setzt sich für den Tierschutz ein und schrieb Lieder wie &sbquo;Die Würde des Schweins ist unantastbar&lsquo;. Mit &sbquo;Die Kinder von Izieu&lsquo; erinnert er an Kinder, die Opfer der NS-Verbrechen wurden.</p>
+          <p class="vb-intro">Der <strong>Dreierflügel</strong> gibt der Vier den Zug zur Bühne und zum sichtbaren Gelingen: Die Besonderheit soll nicht nur gefühlt, sondern gezeigt und anerkannt werden. Bei Mey zeigt er sich in Leistung und Vorbereitung. Nach Aufzeichnungen von ihm erscheint er rund fünf Stunden vor einem großen Auftritt in der Halle, macht einen gründlichen Soundcheck und spielt das gesamte Programm einmal allein durch. Vor das Publikum tritt er erst, wenn alles geprüft ist. Mehr als 500 Lieder, die Goldene Schallplatte 1971 und Platz vier der ZDF-Wahl der besten Lieder des Jahrhunderts für &sbquo;Über den Wolken&lsquo; (2005) zeigen, dass dieses Streben getragen wurde.</p>
+          <p class="vb-intro">Auch das Fliegen gehört in dieses Bild: Er wollte nicht nur darüber singen, sondern es können. 1973 erwarb er die Privatpilotenlizenz, drei Jahre später die Instrumentenflugberechtigung, 1982 die Lizenz für Hubschrauber und 1984 die Berechtigung zum Kunstflug. Jede dieser Stufen ist ein überprüfbarer Beweis des Könnens.</p>
+          <p class="vb-intro">Das Lampenfieber gehört bei ihm dazu: &sbquo;Es ist jeden Abend da. Es ist der Motor, der mich antreibt … der Wettkampf mit mir selbst, der freie Fall, der Triumph über die Angst.&lsquo; Die Bühne ist für die Vier mit Dreierflügel der Ort, an dem die Unsicherheit in Leistung verwandelt wird.</p>
         </blockquote>
 
-        <h2 class="vb-section">4. Sanft im Ton, fest in der Sache</h2>
+        <h2 class="vb-section">4. Dazugehören, ohne sich zu verbiegen</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Nach seiner Goldenen Schallplatte 1971 galt Mey manchen als kommerziell, linke Kritiker nannten ihn einen &sbquo;Rückzugslyriker&lsquo;. Er antwortete darauf 1972 mit dem Lied &sbquo;Mein Achtel Lorbeerblatt&lsquo;, nicht mit einer Rechtfertigung. Auch seinen Spott über Handwerker, Regietheater und Politiker trägt er mit leiser Ironie vor.</p>
-          <p class="vb-intro">Wo sein Maßstab berührt ist, gibt er nicht nach. Bei seinem Lied &sbquo;Sei wachsam&lsquo; strich er eine umstrittene Zeile nicht und zog sich deshalb für mehrere Jahre als Moderator von &sbquo;Songs an einem Sommerabend&lsquo; zurück. So wirkt die sexuelle Neun mit Einserflügel: gelassen und umgänglich, solange es um Nebensachen geht, und unverrückbar, wenn ein Grundsatz berührt ist.</p>
+          <p class="vb-intro">Nach seiner Goldenen Schallplatte 1971 galt Mey manchen als kommerziell, linke Kritiker nannten ihn einen &sbquo;Rückzugslyriker&lsquo;. Für eine soziale Vier ist das ein empfindlicher Punkt, denn hier wird ihr Platz in der Gemeinschaft in Frage gestellt. Er antwortete 1972 mit dem Lied &sbquo;Mein Achtel Lorbeerblatt&lsquo;, nicht mit einer Rechtfertigung. Auch seinen Spott über Handwerker, Regietheater und Politiker trägt er mit leiser Ironie vor.</p>
+          <p class="vb-intro">Seine Haltungen geben ihm einen Platz in der Gemeinschaft, ohne dass er sich anpasst. Pazifistische Lieder wie &sbquo;Nein, meine Söhne geb&lsquo; ich nicht&lsquo; ziehen sich durch sein Werk, seit den 1990er-Jahren immer häufiger. Er lebt vegetarisch, setzt sich für den Tierschutz ein und schrieb Lieder wie &sbquo;Die Würde des Schweins ist unantastbar&lsquo;. Mit &sbquo;Die Kinder von Izieu&lsquo; erinnert er an Kinder, die Opfer der NS-Verbrechen wurden. Bei &sbquo;Sei wachsam&lsquo; strich er eine umstrittene Zeile nicht und zog sich deshalb für mehrere Jahre als Moderator von &sbquo;Songs an einem Sommerabend&lsquo; zurück: Er nahm die Distanz in Kauf, bevor er das eigene Lied verbog.</p>
         </blockquote>
 
         <h2 class="vb-section">5. Der Verlust des Sohnes</h2>
         <blockquote class="vb-blockquote">
           <p class="vb-intro">Meys Sohn Maximilian, geboren 1982, lag rund fünf Jahre im Wachkoma und starb im Mai 2014 mit 32 Jahren. Das Album &sbquo;Mairegen&lsquo; brachte Mey 2010 wegen der Krankheit seines Sohnes ohne jede Werbung heraus. Er verzichtete damit auf das, was im Musikgeschäft üblich ist, und stellte die Familie vor die Öffentlichkeit.</p>
-          <p class="vb-intro">Hier zeigt sich die Bindung der sexuellen Neun in ihrer tiefsten Form: Er hält an dem Menschen fest, auch wenn er ihn nicht mehr erreicht, und trägt die Last still, ohne Klage nach außen. Mey stand in diesen Jahren weiter auf der Bühne und veröffentlichte 2013 das Album &sbquo;dann mach&lsquo;s gut&lsquo;. Der Schmerz geht in die Kunst, nicht in die Öffentlichkeit.</p>
+          <p class="vb-intro">Hier zeigt sich die Tiefe der Vier: Das Leid wird nicht ausgestellt, sondern getragen und in Lieder verwandelt. Mey stand in diesen Jahren weiter auf der Bühne und veröffentlichte 2013 das Album &sbquo;dann mach&lsquo;s gut&lsquo;. Der Schmerz geht in die Kunst, nicht in die Öffentlichkeit.</p>
         </blockquote>
 
         <h2 class="vb-section">6. Parallelen im selben Subtyp</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-art-garfunkel">Art Garfunkel</a> (SX9w1) teilt Subtyp und Flügel: Auch er ist ein Sänger, der sich ruhig bewegt, ganz in der Verbindung zu einem Gegenüber aufgeht, dort im Duo, bei Mey im Lied und in der Familie, und dabei leise bleibt.</p>
-          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-rod-stewart">Rod Stewart</a> (SX9w1) ist ebenfalls ein Sänger, der sich Zeit lässt und dessen Stimme ein Lied zu seinem eigenen macht. Bei Mey liegt das Eigene in der Stimme und im Text, bei Stewart in der Aneignung fremder Lieder.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-michael-jackson">Michael Jackson</a> (SO4w3) teilt Subtyp und Flügel: Auch er ist ein Sänger, der sein Anderssein auf die große Bühne trägt und dort Anerkennung sucht, bei Jackson im Spektakel, bei Mey im leisen Lied mit der Gitarre.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-hans-christian-andersen">Hans Christian Andersen</a> (SO4w3) las seine Märchen selbst vor Publikum und suchte so die Anerkennung einer Gesellschaft, in der er sich als Außenseiter fühlte. Mey tritt ebenfalls allein vor sein Publikum, mit der Gitarre statt dem Märchenbuch.</p>
         </blockquote>
 
       </div>
@@ -1472,9 +1472,9 @@ export function reinhardMeyPortraitPage() {
       ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 Charakterprofile im Vergleich – wie sich die Subtypen desselben Typs voneinander unterscheiden.", "Die 27 Persönlichkeiten des Enneagramms")}
       ${relatedLinks([
         {route:"beruehmte-persoenlichkeiten", label:"Alle berühmten Persönlichkeiten"},
-        {route:"subtype/sx9", label:"SX9 – Das Faultier: Subtyp-Profil"},
-        {route:"beruehmte-art-garfunkel", label:"Porträt: Art Garfunkel (SX9w1) – derselbe Subtyp"},
-        {route:"beruehmte-rod-stewart", label:"Porträt: Rod Stewart (SX9w1)"},
+        {route:"subtype/so4", label:"SO4 – Das Gürteltier: Subtyp-Profil"},
+        {route:"beruehmte-michael-jackson", label:"Porträt: Michael Jackson (SO4w3) – derselbe Subtyp"},
+        {route:"beruehmte-hans-christian-andersen", label:"Porträt: Hans Christian Andersen (SO4w3)"},
       ])}
     </div>
   `);

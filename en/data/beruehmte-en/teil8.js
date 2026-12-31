@@ -1343,46 +1343,46 @@ export function reinhardMeyPortraitPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-reinhard-mey-v2-portrait.jpg" alt="Reinhard Mey" class="krim-portrait-img" loading="lazy" />
         </div>
         <p class="krim-portrait-name">Reinhard Mey</p>
-        <p class="krim-portrait-typ">SX9w1 &middot; Sexual Type 9 with One-wing</p>
-        <p class="krim-portrait-subtitle">German singer-songwriter, b. 1942 in Berlin &ndash; Animal correspondence: Sloth</p>
+        <p class="krim-portrait-typ">SO4w3 &middot; Social Type 4 with Three-wing</p>
+        <p class="krim-portrait-subtitle">German singer-songwriter, b. 1942 in Berlin &ndash; Animal correspondence: Armadillo</p>
       </div>
       <div class="page-content">
 
-        <h2 class="vb-section">1. The Sloth with a Guitar</h2>
+        <h2 class="vb-section">1. The Armadillo with a Guitar</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>sloth</strong> is the animal of the sexual Nine: it saves its strength for what really matters, and when it connects, it does so completely. Reinhard Mey has stood on stage with his guitar for over five decades, without show and without grand gestures: one man, one instrument, one song. His songs are about everyday life and family, trouble with officialdom, and the farewell after an evening together.</p>
+          <p class="vb-intro">The <strong>armadillo</strong> is the animal of the social Four: it carries its sensitivity under a shell and yet stays turned toward the herd, always asking where it belongs and how it is seen there. Reinhard Mey has stood on stage with his guitar for over five decades, without show and without grand gestures, one man, one instrument, one song. His songs deal with everyday life and family, with trouble with officialdom and with parting after an evening together.</p>
           <p class="vb-intro">Reinhard Mey was born on 21 December 1942 in Berlin and in 1963 passed both the Abitur and the Baccalauréat at the French Gymnasium (a secondary school with French as its language of instruction). In France he performed as Frédérik Mey and recorded several albums there. In Germany his breakthrough came in 1971 with a live record and the song "Der Mörder ist immer der Gärtner" ("The Murderer Is Always the Gardener"). "Über den Wolken" ("Above the Clouds," 1974) ranked fourth in the 2005 ZDF poll of the best songs of the century. In all he wrote more than 500 songs.</p>
         </blockquote>
 
-        <h2 class="vb-section">2. The Sexual Nine: Connection with the One</h2>
+        <h2 class="vb-section">2. The Social Four: Belonging and Yet a Little Different</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Dr. Claudio Naranjo called the sexual Nine the subtype of union: it seeks not the group but a single counterpart, a person or a work, and merges into it. In Mey this is loyalty to a few great bonds. In 1977 he married Hella Mey, the couple still lives in Berlin-Frohnau, and children and family were at the centre of his songs until the early 1990s. He does not dissolve into the business but into his cause: the guitar, the song, the text.</p>
-          <p class="vb-intro">Flying, which led him to "Über den Wolken," is such a devotion too: he did not want merely to sing about it but to fly himself. In 1973 he acquired a private pilot's licence, three years later the instrument rating, in 1982 the helicopter licence and in 1984 the aerobatics rating. That he stayed all his life with what matters to him, without becoming loud or pushy, is the nature of the Nine.</p>
-          <p class="vb-intro">Even stage fright he carries as if it were part of the bond with his audience: "It is there every evening. It is the engine that drives me … the contest with myself, the free fall, the triumph over fear."</p>
+          <p class="vb-intro">Dr. Claudio Naranjo described the social Four through <em>shame</em>: the quiet feeling of not being quite like the others, and the longing to be taken into the community all the same. Anyone built this way watches closely how they come across and where they stand in the group. In Mey this can be read in his path: he grew up in Berlin, attended the French Gymnasium, passed both the Abitur and the Baccalauréat, and performed in France as Frédérik Mey, an artist between two languages and two cultures.</p>
+          <p class="vb-intro">In Germany too he found his place through his own tone. His songs speak of everyday life and officialdom, of the small observation and the individual in the large apparatus, and many listeners recognised themselves in exactly that. A song such as &ldquo;Gute Nacht, Freunde&rdquo; is a farewell from a circle to which he feels he belongs.</p>
         </blockquote>
 
-        <h2 class="vb-section">3. The One-Wing: Standard, Precision and Preparation</h2>
+        <h2 class="vb-section">3. The Three-Wing: Stage, Achievement and Preparation</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>One-wing</strong> gives the Nine an inner standard of right and wrong and the wish to do a thing properly. In Mey it shows in his preparation: according to recordings of him, he arrives about five hours before a big performance, does a thorough soundcheck and then plays the whole programme through once, alone. He steps in front of the audience only when everything has been checked. Instrument flying demands the same: following fixed procedures and rules precisely.</p>
-          <p class="vb-intro">The same standard shows in his convictions. Pacifist songs such as "Nein, meine Söhne geb' ich nicht" ("No, I Won't Give Up My Sons") run through his work, more and more often since the 1990s. He lives vegetarian, campaigns for animal welfare and wrote songs such as "Die Würde des Schweins ist unantastbar" ("The Dignity of the Pig Is Inviolable"). With "Die Kinder von Izieu" ("The Children of Izieu") he remembers children who were victims of Nazi crimes.</p>
+          <p class="vb-intro">The <strong>Three-wing</strong> gives the Four a pull toward the stage and visible success: the distinctiveness is not only to be felt but shown and recognised. In Mey it shows in achievement and preparation. According to recordings of him, he arrives about five hours before a big performance, does a thorough soundcheck and plays the entire programme through once alone. He steps in front of the audience only when everything has been checked. More than 500 songs, the gold record in 1971 and fourth place in the ZDF vote for the best songs of the century for &ldquo;Über den Wolken&rdquo; (2005) show that this striving was rewarded.</p>
+          <p class="vb-intro">Flying belongs in this picture too: he did not want only to sing about it but to be able to do it. In 1973 he acquired a private pilot&rsquo;s licence, three years later the instrument rating, in 1982 the helicopter licence and in 1984 the aerobatics rating. Each of these steps is a verifiable proof of skill.</p>
+          <p class="vb-intro">Stage fright is part of it for him: &ldquo;It is there every evening. It is the engine that drives me … the contest with myself, the free fall, the triumph over fear.&rdquo; For the Four with a Three-wing, the stage is the place where uncertainty is turned into achievement.</p>
         </blockquote>
 
-        <h2 class="vb-section">4. Gentle in Tone, Firm in Substance</h2>
+        <h2 class="vb-section">4. Belonging Without Bending</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">After his gold record in 1971 some considered Mey commercial, and left-wing critics called him a "Rückzugslyriker" (a poet of withdrawal). He answered in 1972 with the song "Mein Achtel Lorbeerblatt" ("My Eighth of a Bay Leaf"), not with a justification. He delivers even his mockery of tradesmen, experimental theatre and politicians with quiet irony.</p>
-          <p class="vb-intro">Where his standard is touched, he does not give way. With his song "Sei wachsam" ("Be Vigilant") he did not cut a controversial line and for that reason withdrew for several years as host of "Songs an einem Sommerabend" ("Songs on a Summer Evening"). This is how the sexual Nine with a One-wing works: relaxed and easy-going as long as minor matters are at stake, and immovable when a principle is touched.</p>
+          <p class="vb-intro">After his gold record in 1971 some considered Mey commercial, and left-wing critics called him a &ldquo;Rückzugslyriker&rdquo; (a poet of withdrawal). For a social Four this is a sensitive spot, because it questions their place in the community. He answered in 1972 with the song &ldquo;Mein Achtel Lorbeerblatt&rdquo; (&ldquo;My Eighth of a Bay Leaf&rdquo;), not with a justification. His mockery of craftsmen, directors&rsquo; theatre and politicians he also delivers with quiet irony.</p>
+          <p class="vb-intro">His convictions give him a place in the community without his adapting. Pacifist songs such as &ldquo;Nein, meine Söhne geb&rsquo; ich nicht&rdquo; (&ldquo;No, I Won&rsquo;t Give Up My Sons&rdquo;) run through his work, more and more often since the 1990s. He lives vegetarian, campaigns for animal welfare and wrote songs such as &ldquo;Die Würde des Schweins ist unantastbar&rdquo; (&ldquo;The Dignity of the Pig Is Inviolable&rdquo;). With &ldquo;Die Kinder von Izieu&rdquo; he commemorates children who were victims of Nazi crimes. With &ldquo;Sei wachsam&rdquo; (&ldquo;Be Vigilant&rdquo;) he did not cut a controversial line and for that reason withdrew for several years as host of &ldquo;Songs an einem Sommerabend&rdquo; (&ldquo;Songs on a Summer Evening&rdquo;): he accepted the distance before he would bend his own song.</p>
         </blockquote>
 
         <h2 class="vb-section">5. The Loss of a Son</h2>
         <blockquote class="vb-blockquote">
           <p class="vb-intro">Mey's son Maximilian, born in 1982, lay in a coma for about five years and died in May 2014 at age 32. In 2010 Mey released the album "Mairegen" ("May Rain") without any promotion because of his son's illness. In doing so he gave up what is customary in the music business and put the family before the public.</p>
-          <p class="vb-intro">Here the bond of the sexual Nine shows in its deepest form: he holds on to the person even when he can no longer reach him, and carries the burden quietly, without complaint to the outside. Mey kept performing in those years and released the album "dann mach's gut" ("Then Take Care") in 2013. The pain goes into the art, not into the public eye.</p>
+          <p class="vb-intro">Here the depth of the Four shows: suffering is not put on display but carried and turned into songs. Mey kept performing in those years and released the album &ldquo;dann mach&rsquo;s gut&rdquo; in 2013. The pain goes into the art, not into the public eye.</p>
         </blockquote>
 
         <h2 class="vb-section">6. Parallels in the Same Subtype</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-art-garfunkel">Art Garfunkel</a> (SX9w1) shares subtype and wing: he too is a singer who moves calmly, dissolves completely into the connection with a counterpart, there in the duo, in Mey in the song and in the family, and stays quiet while doing so.</p>
-          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-rod-stewart">Rod Stewart</a> (SX9w1) is likewise a singer who takes his time and whose voice makes a song his own. In Mey the personal lies in voice and text, in Stewart in the adoption of other people's songs.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-michael-jackson">Michael Jackson</a> (SO4w3) shares subtype and wing: he too is a singer who carries his difference onto the great stage and seeks recognition there, in Jackson&rsquo;s case in spectacle, in Mey&rsquo;s in the quiet song with a guitar.</p>
+          <p class="vb-intro"><a href="javascript:void(0)" data-route="beruehmte-hans-christian-andersen">Hans Christian Andersen</a> (SO4w3) read his fairy tales aloud to audiences himself and sought the recognition of a society in which he felt like an outsider. Mey, too, steps alone in front of his audience, with a guitar instead of a book of tales.</p>
         </blockquote>
 
       </div>
@@ -1391,9 +1391,9 @@ export function reinhardMeyPortraitPage() {
       ${bookTip("die-27-persoenlichkeiten-des-enneagramms", "27 personalities, 27 inner logics &ndash; the handbook for precise self- and other-awareness in the Enneagram.", "Die 27 Persönlichkeiten des Enneagramms")}
       ${relatedLinks([
         {route:"beruehmte-persoenlichkeiten", label:"All Famous Personalities"},
-        {route:"subtype/sx9", label:"SX9 – The Sloth: subtype profile"},
-        {route:"beruehmte-art-garfunkel", label:"Portrait: Art Garfunkel (SX9w1) – same subtype"},
-        {route:"beruehmte-rod-stewart", label:"Portrait: Rod Stewart (SX9w1)"},
+        {route:"subtype/so4", label:"SO4 – The Armadillo: subtype profile"},
+        {route:"beruehmte-michael-jackson", label:"Portrait: Michael Jackson (SO4w3) – same subtype"},
+        {route:"beruehmte-hans-christian-andersen", label:"Portrait: Hans Christian Andersen (SO4w3)"},
       ])}
     </div>
   `);
