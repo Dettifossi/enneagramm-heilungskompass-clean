@@ -11,7 +11,7 @@ Das Enneagramm zeigt uns, dass jeder Typ an dieser Kreuzung anders reagiert. Der
 Die ehrlichere Frage lautet nicht: Wer hat recht? Sondern: Was will ich wirklich aus dieser Begegnung mitnehmen?
 
 Manchmal ist das Loslassen des eigenen Standpunkts nicht Niederlage. Es ist die reifste Form von Stärke.`,
-    impuls: `Gibt es gerade eine Situation, in der du recht haben willst – aber es dir mehr kosten wird, als es wert ist?`,
+    impuls: `Gibt es gerade eine Situation, in der du recht haben willst – aber es dich mehr kosten wird, als es wert ist?`,
   },
   {
     titel: "Der Splitter im Auge des anderen",
