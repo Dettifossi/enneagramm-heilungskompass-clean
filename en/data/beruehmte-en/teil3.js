@@ -1567,20 +1567,20 @@ export function warrenBuffettPortraitPage() {
         </div>
         <p class="krim-portrait-name">Warren Buffett</p>
         <p class="krim-portrait-typ">SP5w6 &middot; Self-Preservation Type 5 with six-wing wing</p>
-        <p class="krim-portrait-subtitle">Investor, entrepreneur, b. 1930 – Animal equivalent: Owl</p>
+        <p class="krim-portrait-subtitle">Investor, entrepreneur, 1930–2026 – Animal equivalent: Owl</p>
       </div>
       <div class="page-content">
 
         <h2 class="vb-section">1. The Owl from Omaha</h2>
         <blockquote class="vb-blockquote">
           <p class="vb-intro">The owl is the animal symbol of the Self-Preservation Type 5—a creature of silence, observation, and concentrated perception. It waits. It watches. It acts only when it has truly understood what it sees. And when it acts, it does so with a precision that others mistake for luck, but which requires decades of patient observation.</p>
-          <p class="vb-intro">Warren Edward Buffett, born on August 30, 1930, in Omaha, Nebraska, is perhaps the most famous owl in economic history. The man the world calls the Oracle of Omaha has lived in the same modest house in Omaha since 1958. He drives himself. He eats breakfast at McDonald's. He reads, by his own account, around five hundred pages a day. And from this simplicity, he built one of the greatest fortunes in human history—not in spite of it, but because of it.</p>
+          <p class="vb-intro">Warren Edward Buffett, born on August 30, 1930, in Omaha, Nebraska, is perhaps the most famous owl in economic history. The man the world calls the Oracle of Omaha lived in the same modest house in Omaha since 1958. He drove himself. He ate breakfast at McDonald's. He read, by his own account, around five hundred pages a day. And from this simplicity, he built one of the greatest fortunes in human history—not in spite of it, but because of it.</p>
         </blockquote>
 
         <h2 class="vb-section">2. The Self-Preservation Five: The Castle in Omaha</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">According to Naranjo, the Self-Preservation Five (SP5) is the subtype he named "Castle": one's own territory becomes a fortress. In Buffett's case, this castle is literal: his house on 5835 Farnam Street in Omaha, which he bought for $31,500 and never left. No penthouse in Manhattan. No estate in the Caribbean. The castle lies in Nebraska, and there it remains.</p>
-          <p class="vb-intro">The passion of Type Five is avarice—not as mere stinginess, but as a deeply rooted structure: the fear that one's resources will not suffice, combined with a radical restraint in expending energy, time, and money. Buffett's frugality is legendary. He eats breakfast for $3.09 or $3.30, depending on the day's market mood—and he has shared that during downturns, he switches to the cheaper option. That is avarice at the highest level: even his own breakfast is calculated.</p>
+          <p class="vb-intro">According to Naranjo, the Self-Preservation Five (SP5) is the subtype he named "Castle": one's own territory becomes a fortress. In Buffett's case, this castle was literal: his house on 5835 Farnam Street in Omaha, which he bought for $31,500 and never left. No penthouse in Manhattan. No estate in the Caribbean. The castle stood in Nebraska, and there it stayed.</p>
+          <p class="vb-intro">The passion of Type Five is avarice—not as mere stinginess, but as a deeply rooted structure: the fear that one's resources will not suffice, combined with a radical restraint in expending energy, time, and money. Buffett's frugality was legendary. He eats breakfast for $3.09 or $3.30, depending on the day's market mood—and he has shared that during downturns, he switches to the cheaper option. That is avarice at the highest level: even his own breakfast is calculated.</p>
           <p class="vb-intro">His investment strategy follows the same SP5 logic: spend nothing on what you do not fully understand. Buy only what you are prepared to hold forever. Do not waste capital—preserve it, let it grow, hoard it. Compound interest is the mathematical model of avarice: spend nothing, and what you hold doubles again and again. Buffett made this principle his philosophy of life.</p>
         </blockquote>
 
@@ -1595,7 +1595,7 @@ export function warrenBuffettPortraitPage() {
         <blockquote class="vb-blockquote">
           <p class="vb-intro">Berkshire Hathaway, today one of the most valuable companies in the world, began as a struggling textile firm that Buffett took over in 1965. What he built from it is not a traditional conglomerate, but a reflection of his personality: a collection of solid, understandable businesses—Geico, BNSF Railway, See's Candies, stakes in Coca-Cola—designed for long-term value creation rather than quick returns. Here you can see the SP5 castle as an economic structure: many chambers, all solidly built, no redundant windows.</p>
           <p class="vb-intro">The key to his success, Buffett himself says, is reading. Five hundred pages a day, for decades. Books, annual reports, newspapers, balance sheets. The SP5 does not just hoard money—it hoards knowledge. And from this hoarded knowledge grows, slowly and unspectacularly, an advantage that others mistake for genius. Buffett once put it this way: Knowledge builds up like compound interest. The owl reads until it truly understands.</p>
-          <p class="vb-intro">His annual letter to Berkshire shareholders has been mandatory reading for investors worldwide for decades—not because of the numbers, but because of its clarity. Buffett writes as the owl sees: directly, without ornament, with a precision that needs no obfuscation.</p>
+          <p class="vb-intro">His annual letter to Berkshire shareholders was mandatory reading for investors worldwide for decades—not because of the numbers, but because of its clarity. Buffett wrote as the owl sees: directly, without ornament, with a precision that needs no obfuscation.</p>
         </blockquote>
 
         <h2 class="vb-section">5. Light and Shadow: The Castle Where You Are Alone</h2>
@@ -1607,9 +1607,10 @@ export function warrenBuffettPortraitPage() {
 
         <h2 class="vb-section">6. The Owl That Gives</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The healing path of Type Five leads from the question "Do I have enough?" to the realization "Knowledge does not diminish when shared—it grows." In Buffett, this step looks like generosity—yet he remains an SP5 to the core.</p>
+          <p class="vb-intro">The healing path of Type Five leads from the question "Do I have enough?" to the realization "Knowledge does not diminish when shared—it grows." In Buffett, this step looks like generosity—yet he remained an SP5 to the core.</p>
           <p class="vb-intro">In 2006, Buffett announced his intention to donate roughly 99 percent of his fortune—primarily to the Gates Foundation and his family foundations. Together with Bill Gates, he founded The Giving Pledge, a public commitment by the ultra-wealthy to donate their riches. Looking closer at how this is executed: Buffett transfers no cash, but Berkshire shares—stock he would not have sold anyway, as selling would trigger capital gains taxes. The foundations receiving these shares are managed by people close to him. The wealth changes names, not control. The avarice of the Self-Preservation Five never stops calculating, even when wearing the face of philanthropy.</p>
-          <p class="vb-intro">Warren Buffett is still in Omaha. Still in the same house. Still eating at McDonald's for breakfast. And still reading five hundred pages a day. The owl has never stopped watching. That is the Self-Preservation Five with a Six wing. That is Warren Buffett.</p>
+          <p class="vb-intro">To the end, Warren Buffett remained the man the world knew: in Omaha, in the same house, a tireless reader. The owl never stopped watching. That is the Self-Preservation Five with a Six wing. That was Warren Buffett.</p>
+          <p class="vb-intro">Warren Buffett died on 1 December 2026 at the age of 96.</p>
         </blockquote>
 
           <p class="vb-intro">In 2012, at age 81, Buffett was diagnosed with early-stage prostate cancer – news he disclosed himself in an open letter to shareholders, with the same matter-of-fact, unruffled clarity he otherwise reserves for annual reports. How the Self-Preservation Five with a Six-wing met that diagnosis is explored in the dedicated <a href="javascript:void(0)" data-route="krankheitsportraets-warren-buffett">illness portrait on Warren Buffett</a>.</p>

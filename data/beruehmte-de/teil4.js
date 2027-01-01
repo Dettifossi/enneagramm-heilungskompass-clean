@@ -2286,7 +2286,7 @@ export function donMcleanPortraitPage() {
         </div>
         <p class="krim-portrait-name">Don McLean</p>
         <p class="krim-portrait-typ">SE4w5 · Selbsterhaltender Typ 4 mit Fünferflügel</p>
-        <p class="krim-portrait-subtitle">US-amerikanischer Liedermacher, geb. 1945 – ›American Pie‹, ›Vincent‹ – Tierentsprechung: Haustaube</p>
+        <p class="krim-portrait-subtitle">US-amerikanischer Liedermacher, 1945–2026 – ›American Pie‹, ›Vincent‹ – Tierentsprechung: Haustaube</p>
       </div>
       <div class="page-content">
 
@@ -2305,7 +2305,7 @@ export function donMcleanPortraitPage() {
 
         <h2 class="vb-section">3. Der Fünferflügel: Rückzug statt Selbstoffenbarung</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">Der <strong>Fünferflügel (w5)</strong> verstärkt bei der selbsterhaltenden Vier die Neigung, sich zurückzuziehen, statt sich zu öffnen. Noch mit 80 Jahren gilt McLean als jemand, der „nicht mehr um Relevanz kämpft" und wenig Interesse daran hat, sich selbst zu erklären – ein Leben, das sich bewusst von der Bühne weg organisiert hat: mit selbst trainierten Appaloosa-Pferden auf einer Ranch, mit fünfzig Paar maßgefertigten Westernstiefeln, in einer sehr eigenen, in sich geschlossenen Welt.</p>
+          <p class="vb-intro">Der <strong>Fünferflügel (w5)</strong> verstärkt bei der selbsterhaltenden Vier die Neigung, sich zurückzuziehen, statt sich zu öffnen. Noch mit 80 Jahren galt McLean als jemand, der „nicht mehr um Relevanz kämpft" und wenig Interesse daran hat, sich selbst zu erklären – ein Leben, das sich bewusst von der Bühne weg organisiert hat: mit selbst trainierten Appaloosa-Pferden auf einer Ranch, mit fünfzig Paar maßgefertigten Westernstiefeln, in einer sehr eigenen, in sich geschlossenen Welt. Don McLean starb am 10. Dezember 2026 in Palm Springs im Alter von 81 Jahren.</p>
           <p class="vb-intro">Während eine selbsterhaltende Vier mit stärkerem Dreierflügel ihre Zurückhaltung eher pragmatisch-leistungsorientiert einsetzen würde, um in Ruhe weiterzuarbeiten, zieht sich McLeans w5-Variante tiefer in die eigene, private gedankliche Welt zurück – Distanz nicht als Mittel zum Zweck, sondern als eigener Lebensraum.</p>
         </blockquote>
 

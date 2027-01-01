@@ -27675,7 +27675,7 @@ const KRANKHEITS_PORTRAITS = [
   { route:"krankheitsportraets-richard-ramirez", name:"Richard Ramírez", subtyp:"SX3w4", heading:"Richard Ramírez – Sexueller Typ 3", krankheit:"B-Zell-Lymphom", teaser:"SX3w4 – ›Der Night Stalker‹, 1960–2013. Diagnose eines B-Zell-Lymphoms in der Todeszelle, gestorben am 7. Juni 2013 in Greenbrae, Kalifornien, vor Vollstreckung des Todesurteils." , land:"USA", gender:"m", jahre:"1960–2013"},
   { route:"krankheitsportraets-spinoza", name:"Baruch de Spinoza", subtyp:"SE5w6", heading:"Baruch de Spinoza – Selbsterhaltender Typ 5", krankheit:"Chronische Lungenerkrankung durch Glasstaub", teaser:"SE5w6 – rationalistischer Philosoph, 1632–1677. Jahrzehntelanges Einatmen von Glasstaub beim Linsenschleifen, vermutliche Ursache seiner tödlichen Lungenerkrankung. Starb am 21. Februar 1677 in Den Haag im Alter von 44 Jahren." , land:"Niederlande", gender:"m", jahre:"1632–1677"},
   { route:"krankheitsportraets-hermann-hesse", name:"Hermann Hesse", subtyp:"SE5w6", heading:"Hermann Hesse – Selbsterhaltender Typ 5", krankheit:"Migräne, Augenleiden, wiederkehrende depressive Krisen", teaser:"SE5w6 – Schriftsteller, Nobelpreisträger, 1877–1962. Lebenslange schwere Migräne, chronische Augenleiden, Nervenzusammenbruch 1916, Psychoanalyse bei einem Schüler C. G. Jungs. Starb 1962 im Schlaf in Montagnola im Alter von 85 Jahren." , land:"Deutschland/Schweiz", gender:"m", jahre:"1877–1962"},
-  { route:"krankheitsportraets-warren-buffett", name:"Warren Buffett", subtyp:"SE5w6", heading:"Warren Buffett – Selbsterhaltender Typ 5", krankheit:"Prostatakrebs im Frühstadium, 2012 diagnostiziert", teaser:"SE5w6 – Investor und Unternehmer, geb. 1930. 2012 im Alter von 81 Jahren mit Prostatakrebs im Stadium I diagnostiziert, per offenem Aktionärsbrief bekanntgegeben. Zweimonatige Strahlentherapie, im September 2012 erfolgreich abgeschlossen, ohne Unterbrechung seiner Führungsrolle bei Berkshire Hathaway." , land:"USA", gender:"m", jahre:"geb. 1930"},
+  { route:"krankheitsportraets-warren-buffett", name:"Warren Buffett", subtyp:"SE5w6", heading:"Warren Buffett – Selbsterhaltender Typ 5", krankheit:"Prostatakrebs im Frühstadium, 2012 diagnostiziert", teaser:"SE5w6 – Investor und Unternehmer, 1930–2026. 2012 im Alter von 81 Jahren mit Prostatakrebs im Stadium I diagnostiziert, per offenem Aktionärsbrief bekanntgegeben. Zweimonatige Strahlentherapie, im September 2012 erfolgreich abgeschlossen, ohne Unterbrechung seiner Führungsrolle bei Berkshire Hathaway." , land:"USA", gender:"m", jahre:"1930–2026"},
   { route:"krankheitsportraets-voltaire", name:"Voltaire", subtyp:"SX4w3", heading:"Voltaire – Sexueller Typ 4", krankheit:"Chronische Verdauungs- und Blasenleiden", teaser:"SX4w3 – Schriftsteller und Philosoph der Aufklärung, 1694–1778. Jahrzehntelange, in Briefen exzessiv dokumentierte Verdauungs- und Blasenbeschwerden, ungebremste Produktivität trotz ständiger Klagen. Starb am 30. Mai 1778 in Paris, wenige Wochen nach seiner triumphalen Rückkehr aus dem Exil." , land:"Frankreich", gender:"m", jahre:"1694–1778"},
   { route:"krankheitsportraets-francisco-de-goya", name:"Francisco de Goya", subtyp:"SX4w3", heading:"Francisco de Goya – Sexueller Typ 4", krankheit:"Schwere Erkrankung mit bleibender Ertaubung", teaser:"SX4w3 – Spanischer Hofmaler, 1746–1828. Schwere, ungeklärte Erkrankung 1793 mit bleibender Taubheit, zweite lebensbedrohliche Krise 1819 im Gemälde ›Selbstporträt mit Dr. Arrieta‹ festgehalten. Starb am 16. April 1828 im Exil in Bordeaux.", land:"Spanien", gender:"m", jahre:"1746–1828"},
   { route:"krankheitsportraets-george-gershwin", name:"George Gershwin", subtyp:"SO7w6", heading:"George Gershwin – Sozialer Typ 7", krankheit:"Glioblastom (bösartiger Hirntumor), erste Symptome monatelang als Erschöpfung oder Nervosität fehlgedeutet", teaser:"SO7w6 – US-amerikanischer Komponist, 1898–1937. Monatelange Kopfschmerzen, Geruchshalluzinationen (verbranntes Gummi) und Konzentrationsstörungen, zunächst als Überarbeitung abgetan. Kollabierte im Juli 1937 in den MGM-Studios, starb am 11. Juli 1937 nach einer Notoperation im Alter von nur 38 Jahren." , land:"USA", gender:"m", jahre:"1898–1937"},
@@ -29891,7 +29891,7 @@ const BERUEHMT_PORTRAITS = [
     tags:["Musik"], gender:"m"},
   { route:"beruehmte-don-mclean", name:"Don McLean", added:"2026-09-21", subtyp:"SE4w5",
     heading:"Don McLean \u2013 Selbsterhaltender Typ 4",
-    teaser:"SE4w5 \u00b7 geb. 1945. Liedermacher, \u203aAmerican Pie\u2039, \u203aVincent\u2039. Verweigerte fast f\u00fcnf Jahrzehnte jede Erkl\u00e4rung der Bedeutung seines ber\u00fchmtesten Songs. Die Taube, die ihren Schmerz in Allegorien verpackt, statt ihn offen zu zeigen. Tierentsprechung: Haustaube.",
+    teaser:"SE4w5 \u00b7 1945–2026. Liedermacher, \u203aAmerican Pie\u2039, \u203aVincent\u2039. Verweigerte fast f\u00fcnf Jahrzehnte jede Erkl\u00e4rung der Bedeutung seines ber\u00fchmtesten Songs. Die Taube, die ihren Schmerz in Allegorien verpackt, statt ihn offen zu zeigen. Tierentsprechung: Haustaube.",
     tags:["Musik"], gender:"m"},
   { route:"beruehmte-leo-tolstoi", name:"Leo Tolstoi", added:"2026-08-09", subtyp:"SE4w5",
     heading:"Leo Tolstoi \u2013 Selbsterhaltender Typ 4",
@@ -30207,7 +30207,7 @@ const BERUEHMT_PORTRAITS = [
     land:"Deutschland", tags:["Medien","Wissenschaft"], gender:"m"},
   { route:"beruehmte-warren-buffett", name:"Warren Buffett", added:"2026-07-21", subtyp:"SE5w6",
     heading:"Warren Buffett \u2013 Selbsterhaltender Typ 5",
-    teaser:"SE5w6 \xb7 geb. 1930, Omaha. Investor, Unternehmer, Orakel von Omaha. F\xfcnfhundert Seiten am Tag, dasselbe Haus seit 1958, 99 Prozent des Verm\xf6gens verschenkt. Die Eule, die wartet, bis sie wirklich verstanden hat.",
+    teaser:"SE5w6 \xb7 1930–2026, Omaha. Investor, Unternehmer, Orakel von Omaha. F\xfcnfhundert Seiten am Tag, dasselbe Haus seit 1958, 99 Prozent des Verm\xf6gens verschenkt. Die Eule, die wartet, bis sie wirklich verstanden hat.",
     land:"USA", tags:["Business","Finanzen"], gender:"m"},
   { route:"beruehmte-vera-birkenbihl", name:"Vera Birkenbihl", added:"2026-07-21", subtyp:"SE5w6",
     heading:"Vera Birkenbihl \u2013 Selbsterhaltender Typ 5",
@@ -70957,7 +70957,7 @@ document.addEventListener("click", async (e) => {
 let _pdfMod = null;
 function _pdfMount() {
   if (!document.querySelector('.krim-portrait-wrap:not([data-pdf])')) return;
-  (_pdfMod || (_pdfMod = import("./data/pdf-share.js?v=33"))).then(m => m.mountPdfButton("de")).catch(() => {});
+  (_pdfMod || (_pdfMod = import("./data/pdf-share.js?v=34"))).then(m => m.mountPdfButton("de")).catch(() => {});
 }
 let _sbMod = null;
 function _sbMount() {

@@ -1894,7 +1894,7 @@ const KRANKHEITS_PORTRAITS = [
   { route:"krankheitsportraets-richard-ramirez", name:"Richard Ramírez", subtyp:"SX3w4", heading:"Richard Ramírez – Sexual Type 3", krankheit:"B-cell lymphoma", teaser:"SP3w4 – the Night Stalker, 1960–2013. Diagnosed with B-cell lymphoma on death row, died on June 7, 2013, in Greenbrae, California, before his execution could be carried out." , land:"USA", gender:"m", jahre:"1960–2013"},
   { route:"krankheitsportraets-spinoza", name:"Baruch de Spinoza", subtyp:"SE5w6", heading:"Baruch de Spinoza – Self-Preservation Type 5", krankheit:"Chronic lung disease from glass dust", teaser:"SP5w6 – rationalist philosopher, 1632–1677. Decades of inhaling glass dust while grinding lenses, likely cause of his fatal lung disease. Died on February 21, 1677, in The Hague at age 44." , land:"Netherlands", gender:"m", jahre:"1632–1677"},
   { route:"krankheitsportraets-hermann-hesse", name:"Hermann Hesse", subtyp:"SE5w6", heading:"Hermann Hesse – Self-Preservation Type 5", krankheit:"Migraine, eye ailments, recurring depressive crises", teaser:"SP5w6 – writer, Nobel laureate, 1877–1962. Lifelong severe migraines, chronic eye ailments, nervous breakdown in 1916, psychoanalysis with a student of C. G. Jung. Died in 1962 in his sleep in Montagnola at age 85." , land:"Germany/Switzerland", gender:"m", jahre:"1877–1962"},
-  { route:"krankheitsportraets-warren-buffett", name:"Warren Buffett", subtyp:"SE5w6", heading:"Warren Buffett – Self-Preservation Type 5", krankheit:"Early-Stage Prostate Cancer, Diagnosed 2012", teaser:"SP5w6 – investor and businessman, b. 1930. Diagnosed with Stage I prostate cancer in 2012 at age 81, disclosed in an open shareholder letter. Two-month course of radiation therapy, successfully completed in September 2012, with no interruption to his leadership role at Berkshire Hathaway." , land:"USA", gender:"m", jahre:"b. 1930"},
+  { route:"krankheitsportraets-warren-buffett", name:"Warren Buffett", subtyp:"SE5w6", heading:"Warren Buffett – Self-Preservation Type 5", krankheit:"Early-Stage Prostate Cancer, Diagnosed 2012", teaser:"SP5w6 – investor and businessman, 1930–2026. Diagnosed with Stage I prostate cancer in 2012 at age 81, disclosed in an open shareholder letter. Two-month course of radiation therapy, successfully completed in September 2012, with no interruption to his leadership role at Berkshire Hathaway." , land:"USA", gender:"m", jahre:"1930–2026"},
   { route:"krankheitsportraets-voltaire", name:"Voltaire", subtyp:"SX4w3", heading:"Voltaire – Sexual Type 4", krankheit:"Chronic digestive and bladder ailments", teaser:"SX4w3 – Enlightenment writer and philosopher, 1694–1778. Decades of digestive and bladder complaints, obsessively documented in letters, unrelenting productivity despite constant complaints. Died on May 30, 1778, in Paris, weeks after his triumphant return from exile." , land:"France", gender:"m", jahre:"1694–1778"},
   { route:"krankheitsportraets-francisco-de-goya", name:"Francisco de Goya", subtyp:"SX4w3", heading:"Francisco de Goya – Sexual Type 4", krankheit:"Severe illness with permanent deafness", teaser:"SX4w3 – Spanish court painter, 1746–1828. Severe, unexplained illness in 1793 with permanent deafness, second life-threatening crisis in 1819 captured in the painting 'Self-Portrait with Dr. Arrieta'. Died on April 16, 1828, in exile in Bordeaux.", land:"Spain", gender:"m", jahre:"1746–1828"},
   { route:"krankheitsportraets-george-gershwin", name:"George Gershwin", subtyp:"SO7w6", heading:"George Gershwin – Social Type 7", krankheit:"Glioblastoma (malignant brain tumor), early symptoms mistaken for exhaustion or nerves for months", teaser:"SO7w6 – American composer, 1898–1937. Months of headaches, olfactory hallucinations (burning rubber), and difficulty concentrating, initially dismissed as overwork. Collapsed at MGM Studios in July 1937, died on 11 July 1937 after emergency surgery, at only 38 years old." , land:"USA", gender:"m", jahre:"1898–1937"},
@@ -4053,7 +4053,7 @@ const BERUEHMT_PORTRAITS = [
     tags:["Musik"], gender:"m"},
 { route:"beruehmte-don-mclean", name:"Don McLean", added:"2026-09-21", subtyp:"SE4w5",
     heading:"Don McLean – Self-Preservation Type 4",
-    teaser:"SP4w5 · born 1945. Singer-songwriter, \"American Pie,\" \"Vincent.\" Refused for nearly five decades to explain the meaning of his most famous song. The dove that wraps its pain in allegory instead of showing it openly. Animal correspondence: Dove.",
+    teaser:"SP4w5 · 1945–2026. Singer-songwriter, \"American Pie,\" \"Vincent.\" Refused for nearly five decades to explain the meaning of his most famous song. The dove that wraps its pain in allegory instead of showing it openly. Animal correspondence: Dove.",
     tags:["Musik"], gender:"m"},
 { route:"beruehmte-leo-tolstoi", name:"Leo Tolstoy", added:"2026-08-09", subtyp:"SE4w5",
     heading:"Leo Tolstoy – Self-Preservation Type 4",
@@ -4425,7 +4425,7 @@ const BERUEHMT_PORTRAITS = [
     tags:["Wissenschaft"], gender:"m"},
 { route:"beruehmte-warren-buffett", name:"Warren Buffett", added:"2026-07-21", subtyp:"SE5w6",
     heading:"Warren Buffett – Self-Preservation Type 5",
-    teaser:"SP5w6 \xb7 born 1930, Omaha. Investor, entrepreneur, oracle of Omaha. Five hundred pages a day, the same house since 1958, 99 percent of the fortune given away. The owl that waits until it really understands.",
+    teaser:"SP5w6 \xb7 1930–2026, Omaha. Investor, entrepreneur, oracle of Omaha. Five hundred pages a day, the same house since 1958, 99 percent of the fortune given away. The owl that waits until it really understands.",
     tags:["Business","Finanzen"], gender:"m"},
 { route:"beruehmte-carl-friedrich-gauss", name:"Carl Friedrich Gauss", added:"2026-08-18", subtyp:"SE5w6",
     heading:"Carl Friedrich Gauss – Self-Preservation Type 5",
@@ -50798,7 +50798,7 @@ document.addEventListener("click", async (e) => {
 let _pdfMod = null;
 function _pdfMount() {
   if (!document.querySelector('.krim-portrait-wrap:not([data-pdf])')) return;
-  (_pdfMod || (_pdfMod = import("../data/pdf-share.js?v=33"))).then(m => m.mountPdfButton("en")).catch(() => {});
+  (_pdfMod || (_pdfMod = import("../data/pdf-share.js?v=34"))).then(m => m.mountPdfButton("en")).catch(() => {});
 }
 let _sbMod = null;
 function _sbMount() {

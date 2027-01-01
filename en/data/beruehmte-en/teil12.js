@@ -2330,7 +2330,7 @@ export function donMcleanPortraitPage() {
         </div>
         <p class="krim-portrait-name">Don McLean</p>
         <p class="krim-portrait-typ">SP4w5 &middot; Self-Preservation Type 4 with Five-wing</p>
-        <p class="krim-portrait-subtitle">American singer-songwriter, b. 1945 &ndash; "American Pie," "Vincent" &ndash; Animal correspondence: Dove</p>
+        <p class="krim-portrait-subtitle">American singer-songwriter, 1945–2026 &ndash; "American Pie," "Vincent" &ndash; Animal correspondence: Dove</p>
       </div>
       <div class="page-content">
 
@@ -2349,7 +2349,7 @@ export function donMcleanPortraitPage() {
 
         <h2 class="vb-section">3. The Five-Wing: Withdrawal Instead of Self-Disclosure</h2>
         <blockquote class="vb-blockquote">
-          <p class="vb-intro">The <strong>Five-wing (w5)</strong> strengthens the self-preservation Four's tendency to withdraw rather than open up. Even at 80, McLean is described as someone "no longer chasing relevance" with little interest in explaining himself – a life deliberately organized away from the stage: training his own Appaloosa horses on a ranch, owning fifty pairs of custom-made western boots, living in a very particular, self-contained world.</p>
+          <p class="vb-intro">The <strong>Five-wing (w5)</strong> strengthens the self-preservation Four's tendency to withdraw rather than open up. Even at 80, McLean was described as someone "no longer chasing relevance" with little interest in explaining himself – a life deliberately organized away from the stage: training his own Appaloosa horses on a ranch, owning fifty pairs of custom-made western boots, living in a very particular, self-contained world. Don McLean died on 10 December 2026 in Palm Springs at the age of 81.</p>
           <p class="vb-intro">While a self-preservation Four with a stronger Three-wing would use its reserve more pragmatically, to keep working undisturbed, McLean's w5 variant withdraws deeper into its own, private mental world – distance not as a means to an end, but as a living space in itself.</p>
         </blockquote>
 

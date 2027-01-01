@@ -3061,7 +3061,7 @@ export function warrenBuffettKrankheitsportraetPage() {
           <img src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/portraits/beruehmte-warren-buffett-portrait.jpg" alt="Warren Buffett – Portrait" class="krim-portrait-img" loading="lazy" />
         </div>
         <p class="krim-portrait-name">Warren Buffett</p>
-        <p class="krim-portrait-typ">SP5w6 · Self-Preservation Type 5 with Six-wing · b. 1930</p>
+        <p class="krim-portrait-typ">SP5w6 · Self-Preservation Type 5 with Six-wing · 1930–2026</p>
         <p class="krim-portrait-subtitle" style="display:flex;align-items:center;justify-content:center;gap:0.5rem;">
           <span>Animal correspondence: Owl</span>
           <span style="position:relative;width:32px;height:32px;border-radius:50%;overflow:hidden;flex-shrink:0;box-shadow:0 0 0 2px var(--gold);display:inline-block;">
@@ -3219,7 +3219,8 @@ export function warrenBuffettKrankheitsportraetPage() {
         in how he met a cancer diagnosis: matter-of-fact, fact-based, without dramatization – and
         with the same calm openness he otherwise brings to his shareholder letters. The owl that
         watched closely all its life turned that same clear gaze on its own diagnosis – and once
-        treatment was complete, returned unchanged to its post.</p>
+        treatment was complete, returned unchanged to its post.</p><p>Warren Buffett died on 1 December 2026 at the age of 96.</p>
+        
       </div>
 
       ${relatedLinks([
